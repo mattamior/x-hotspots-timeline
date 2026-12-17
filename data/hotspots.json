@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-17T12:05:00+08:00",
+  "updatedAt": "2026-12-17T20:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "菲律宾",
+        "莎拉·杜特尔特",
+        "弹劾",
+        "马科斯"
+      ],
+      "why": "这是菲律宾首位在任副总统被弹劾定罪并免职，直接改变了2028年总统选举格局，也考验菲律宾政治制度的问责能力。",
+      "id": "2133493149133644181",
+      "title": "【菲律宾·马尼拉】菲律宾参议院弹劾法庭以15票对4票判定副总统莎拉·杜特尔特有罪，将其免职并终身禁止担任公职",
+      "location": "菲律宾·马尼拉",
+      "summary": "【菲律宾·马尼拉】菲律宾参议院作为弹劾法庭12月17日作出判决，以15票有罪、4票无罪、1票弃权认定副总统莎拉·杜特尔特在弹劾条款第二项下有罪，该项指控涉及来源不明财富及其财产、负债与净值申报表（SALN）的披露问题，超过了定罪所需的14票门槛。法庭裁定解除杜特尔特的副总统职务，并取消其担任任何公职的资格，她曾表示计划参加2028年总统大选。据菲律宾媒体报道，德拉罗萨、埃斯特拉达、莱加尔达和马科莱塔四名参议员未能参与表决，参议员艾伦·彼得·卡耶塔诺投出的“审判无效”票被计为弃权；这是菲律宾历史上第二次、也是第二次以定罪告终的弹劾审判，上一次是2012年前首席大法官雷纳托·科罗纳被定罪。菲律宾总统小费迪南德·马科斯随后发表声明说，“我们的民主依然充满活力，我们的宪法取得了胜利”，并表示将在“未来几天”从国会议员中提名新的副总统，提名须经参众两院确认。",
+      "lat": 14.5995,
+      "lng": 120.9842,
+      "url": "https://x.com/PhilstarNews/status/2133493149133644181",
+      "publishedAt": "2026-12-17T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Philippine Senate impeachment court finds Vice President Sara Duterte guilty by 15 votes to 4, removing her from office and permanently barring her from public office",
+          "location": "Philippines · Manila",
+          "summary": "Sitting as an impeachment court, the Philippine Senate delivered its verdict on December 17, finding Vice President Sara Duterte guilty under Article II of the Articles of Impeachment, which concerns alleged unexplained wealth and disclosures in her statements of assets, liabilities and net worth (SALN), by 15 votes guilty, 4 not guilty and 1 abstention, exceeding the 14-vote threshold required for conviction. The court ordered Duterte removed as vice president and disqualified her from holding any public office; she had said she planned to run in the 2028 presidential election. According to Philippine media, four senators — dela Rosa, Estrada, Legarda and Marcoleta — were unable to take part in the vote, and Senator Alan Peter Cayetano's vote for a mistrial was counted as an abstention; it is only the second impeachment trial in Philippine history to reach a verdict, and the second to end in conviction, the first being the 2012 conviction of former Chief Justice Renato Corona. Philippine President Ferdinand Marcos Jr. later said in a statement, “Our democracy is alive. Our Constitution has triumphed,” and said he would nominate a new vice president from among the members of Congress “in the coming days,” subject to confirmation by both chambers.",
+          "why": "This is the first time a sitting Philippine vice president has been convicted and removed through impeachment, directly reshaping the 2028 presidential race and testing the accountability of the Philippines' political institutions.",
+          "tags": [
+            "Philippines",
+            "Sara Duterte",
+            "impeachment",
+            "Marcos"
+          ]
+        },
+        "hi": {
+          "title": "फिलीपींस की सीनेट की महाभियोग अदालत ने 15-4 के मत से उपराष्ट्रपति सारा ड्यूटर्टे को दोषी ठहराया, पद से हटाया और सार्वजनिक पद से आजीवन प्रतिबंधित किया",
+          "location": "फिलीपींस · मनीला",
+          "summary": "महाभियोग अदालत के रूप में बैठक करते हुए फिलीपींस की सीनेट ने 17 दिसंबर को फैसला सुनाया और महाभियोग के आरोपों के अनुच्छेद II के तहत उपराष्ट्रपति सारा ड्यूटर्टे को दोषी ठहराया, जो कथित अस्पष्ट संपत्ति और उनकी संपत्ति, देनदारियों और निवल मूल्य के विवरण (SALN) में दिए गए खुलासों से संबंधित है; दोषसिद्धि के पक्ष में 15, विरोध में 4 और 1 अनुपस्थित मत पड़े, जो दोषसिद्धि के लिए आवश्यक 14 मतों की सीमा से अधिक था। अदालत ने ड्यूटर्टे को उपराष्ट्रपति पद से हटाने और किसी भी सार्वजनिक पद पर रहने से अयोग्य ठहराने का आदेश दिया; उन्होंने 2028 के राष्ट्रपति चुनाव में उम्मीदवारी की योजना बताई थी। फिलीपींस के मीडिया के अनुसार, चार सीनेटर — डेला रोसा, एस्त्रादा, लेगार्डा और मार्कोलेता — मतदान में भाग नहीं ले सके, और सीनेटर एलन पीटर कायेतानो का “मिसट्रायल” का मत अनुपस्थिति के रूप में गिना गया; यह फिलीपींस के इतिहास में दूसरा महाभियोग मुकदमा है जो फैसले तक पहुंचा, और दूसरा जो दोषसिद्धि पर समाप्त हुआ, पहला 2012 में पूर्व मुख्य न्यायाधीश रेनातो कोरोना की दोषसिद्धि थी। फिलीपींस के राष्ट्रपति फर्डिनेंड मार्कोस जूनियर ने बाद में एक बयान में कहा, “हमारा लोकतंत्र जीवित है। हमारा संविधान विजयी हुआ है,” और कहा कि वे “आने वाले दिनों में” कांग्रेस के सदस्यों में से नए उपराष्ट्रपति को नामित करेंगे, जिसे दोनों सदनों की पुष्टि की आवश्यकता होगी।",
+          "why": "यह पहली बार है जब फिलीपींस के किसी कार्यरत उपराष्ट्रपति को महाभियोग के जरिए दोषी ठहराकर पद से हटाया गया है, जो 2028 के राष्ट्रपति चुनाव का परिदृश्य सीधे बदलता है और फिलीपींस की राजनीतिक संस्थाओं की जवाबदेही की परीक्षा लेता है।",
+          "tags": [
+            "फिलीपींस",
+            "सारा ड्यूटर्टे",
+            "महाभियोग",
+            "मार्कोस"
+          ]
+        },
+        "es": {
+          "title": "El tribunal de juicio político del Senado filipino declara culpable a la vicepresidenta Sara Duterte por 15 votos contra 4, la destituye y la inhabilita de por vida para cargos públicos",
+          "location": "Filipinas · Manila",
+          "summary": "Constituido en tribunal de juicio político, el Senado de Filipinas dictó sentencia el 17 de diciembre y declaró culpable a la vicepresidenta Sara Duterte del artículo II de los artículos de acusación, relativo a un supuesto enriquecimiento inexplicado y a las declaraciones de sus estados de activos, pasivos y patrimonio neto (SALN), con 15 votos de culpabilidad, 4 de no culpabilidad y 1 abstención, superando el umbral de 14 votos necesario para la condena. El tribunal ordenó la destitución de Duterte como vicepresidenta y la inhabilitó para ocupar cualquier cargo público; ella había dicho que planeaba presentarse a las elecciones presidenciales de 2028. Según medios filipinos, cuatro senadores —dela Rosa, Estrada, Legarda y Marcoleta— no pudieron participar en la votación, y el voto de “juicio nulo” del senador Alan Peter Cayetano se contabilizó como abstención; es apenas el segundo juicio político en la historia de Filipinas que llega a una sentencia, y el segundo que termina en condena, tras la condena en 2012 del ex presidente de la Corte Suprema Renato Corona. El presidente filipino Ferdinand Marcos Jr. dijo después en un comunicado: “Nuestra democracia está viva. Nuestra Constitución ha triunfado”, y afirmó que en “los próximos días” propondrá a un nuevo vicepresidente de entre los miembros del Congreso, sujeto a la confirmación de ambas cámaras.",
+          "why": "Es la primera vez que una vicepresidenta en funciones de Filipinas es condenada y destituida mediante un juicio político, lo que cambia directamente el panorama de las elecciones presidenciales de 2028 y pone a prueba la capacidad de rendición de cuentas de las instituciones políticas filipinas.",
+          "tags": [
+            "Filipinas",
+            "Sara Duterte",
+            "juicio político",
+            "Marcos"
+          ]
+        },
+        "fr": {
+          "title": "La cour de destitution du Sénat philippin déclare la vice-présidente Sara Duterte coupable par 15 voix contre 4, la démet de ses fonctions et lui interdit à vie toute fonction publique",
+          "location": "Philippines · Manille",
+          "summary": "Siégeant en cour de destitution, le Sénat philippin a rendu son verdict le 17 décembre et déclaré la vice-présidente Sara Duterte coupable au titre de l'article II des articles de mise en accusation, qui porte sur un enrichissement inexpliqué présumé et sur les déclarations figurant dans ses états de patrimoine, de dettes et d'actif net (SALN), par 15 voix pour la culpabilité, 4 contre et 1 abstention, dépassant le seuil de 14 voix requis pour une condamnation. La cour a ordonné la destitution de Duterte de son poste de vice-présidente et l'a déclarée inéligible à toute fonction publique ; elle avait dit prévoir de se présenter à l'élection présidentielle de 2028. Selon les médias philippins, quatre sénateurs — dela Rosa, Estrada, Legarda et Marcoleta — n'ont pas pu prendre part au vote, et le vote en faveur d'un « procès nul » du sénateur Alan Peter Cayetano a été compté comme une abstention ; il s'agit seulement du deuxième procès en destitution de l'histoire des Philippines à aboutir à un verdict, et du deuxième à se solder par une condamnation, après celle de l'ancien président de la Cour suprême Renato Corona en 2012. Le président philippin Ferdinand Marcos Jr. a ensuite déclaré dans un communiqué : « Notre démocratie est vivante. Notre Constitution a triomphé », et a indiqué qu'il proposerait « dans les prochains jours » un nouveau vice-président parmi les membres du Congrès, sous réserve de confirmation par les deux chambres.",
+          "why": "C'est la première fois qu'une vice-présidente philippine en exercice est condamnée et destituée à l'issue d'une procédure de destitution, ce qui rebat directement les cartes de la présidentielle de 2028 et met à l'épreuve la capacité des institutions politiques philippines à demander des comptes.",
+          "tags": [
+            "Philippines",
+            "Sara Duterte",
+            "destitution",
+            "Marcos"
+          ]
+        },
+        "ar": {
+          "title": "محكمة العزل في مجلس الشيوخ الفلبيني تدين نائبة الرئيس سارا دوتيرتي بأغلبية 15 صوتاً مقابل 4، وتعزلها من منصبها وتحظر عليها تولي المناصب العامة مدى الحياة",
+          "location": "الفلبين · مانيلا",
+          "summary": "أصدر مجلس الشيوخ الفلبيني، المنعقد كمحكمة عزل، حكمه في 17 ديسمبر وأدان نائبة الرئيس سارا دوتيرتي بموجب البند الثاني من مواد الاتهام، الذي يتعلق بثروة غير مبررة مزعومة وبالبيانات الواردة في إقراراتها بالأصول والخصوم وصافي الثروة (SALN)، بأغلبية 15 صوتاً بالإدانة مقابل 4 بالبراءة وامتناع واحد، متجاوزاً عتبة الـ14 صوتاً اللازمة للإدانة. وأمرت المحكمة بعزل دوتيرتي من منصب نائبة الرئيس وحرمانها من تولي أي منصب عام؛ وكانت قد قالت إنها تعتزم الترشح للانتخابات الرئاسية لعام 2028. ووفقاً لوسائل إعلام فلبينية، لم يتمكن أربعة أعضاء في مجلس الشيوخ — ديلا روسا وإسترادا وليغاردا وماركوليـتا — من المشاركة في التصويت، واحتُسب صوت السيناتور آلان بيتر كايتانو بـ«بطلان المحاكمة» على أنه امتناع؛ وهذه ثاني محاكمة عزل في تاريخ الفلبين تصل إلى حكم، والثانية التي تنتهي بالإدانة، بعد إدانة رئيس المحكمة العليا السابق ريناتو كورونا في 2012. وقال الرئيس الفلبيني فرديناند ماركوس الابن لاحقاً في بيان: «ديمقراطيتنا حية. لقد انتصر دستورنا»، وأعلن أنه سيرشح نائباً جديداً للرئيس من بين أعضاء الكونغرس «في الأيام المقبلة»، على أن يحظى الترشيح بموافقة المجلسين.",
+          "why": "هذه أول مرة تُدان فيها نائبة رئيس فلبينية في المنصب وتُعزل عبر إجراءات العزل، ما يغير مباشرة مشهد الانتخابات الرئاسية لعام 2028 ويختبر قدرة المؤسسات السياسية الفلبينية على المحاسبة.",
+          "tags": [
+            "الفلبين",
+            "سارا دوتيرتي",
+            "العزل",
+            "ماركوس"
+          ]
+        },
+        "ja": {
+          "title": "フィリピン上院の弾劾裁判、サラ・ドゥテルテ副大統領を15対4で有罪と判断、罷免し公職への就任を永久に禁止",
+          "location": "フィリピン・マニラ",
+          "summary": "弾劾裁判所として開かれたフィリピン上院は12月17日に判決を下し、説明のつかない資産の疑惑と資産・負債・純資産申告書（SALN）の記載内容に関わる弾劾訴追条項第2条について、サラ・ドゥテルテ副大統領を有罪15、無罪4、棄権1で有罪と判断した。これは有罪判決に必要な14票の基準を上回るものだった。裁判所はドゥテルテ氏の副大統領職からの罷免と、あらゆる公職への就任資格の剥奪を命じた。同氏は2028年の大統領選への出馬を計画していると述べていた。フィリピンのメディアによると、デラロサ、エストラーダ、レガルダ、マルコレタスの上院議員4人は採決に参加できず、アラン・ピーター・カエタノ上院議員が投じた「審理無効」の票は棄権として扱われた。これはフィリピン史上2度目の判決に至った弾劾裁判であり、2度目の有罪判決となったもので、前回は2012年のレナト・コロナ元最高裁長官の有罪判決だった。フェルディナンド・マルコス・ジュニア大統領はその後の声明で「我が国の民主主義は生きている。憲法が勝利した」と述べ、「数日中に」国会議員の中から新たな副大統領を指名すると表明した。指名は上下両院の承認を必要とする。",
+          "why": "フィリピンで現職の副大統領が弾劾により有罪とされ罷免されたのは初めてであり、2028年大統領選の構図を直接変えるとともに、フィリピンの政治制度の説明責任能力が問われることになる。",
+          "tags": [
+            "フィリピン",
+            "サラ・ドゥテルテ",
+            "弾劾",
+            "マルコス"
+          ]
+        },
+        "ko": {
+          "title": "필리핀 상원 탄핵심판정, 사라 두테르테 부통령을 15대 4로 유죄 판단, 파면하고 공직 취임 영구 금지",
+          "location": "필리핀 · 마닐라",
+          "summary": "탄핵심판정으로 열린 필리핀 상원은 12월 17일 판결을 내리고, 설명되지 않는 재산 의혹과 재산·부채·순자산 신고서(SALN) 기재 내용에 관한 탄핵소추안 제2조에 대해 사라 두테르테 부통령을 유죄 15표, 무죄 4표, 기권 1표로 유죄라고 판단했다. 이는 유죄 판결에 필요한 14표 기준을 넘은 것이다. 재판부는 두테르테의 부통령직 파면과 모든 공직 취임 자격 박탈을 명령했으며, 그는 2028년 대선 출마를 계획하고 있다고 밝힌 바 있다. 필리핀 언론에 따르면 델라 로사, 에스트라다, 레가르다, 마르콜레타 등 상원의원 4명은 표결에 참여할 수 없었고, 앨런 피터 카예타노 상원의원이 던진 '심리 무효' 표는 기권으로 처리됐다. 이는 필리핀 역사상 판결에 이른 두 번째 탄핵심판이자 두 번째로 유죄로 끝난 사례로, 앞서 2012년 레나토 코로나 전 대법원장이 유죄 판결을 받았다. 페르디난드 마르코스 주니어 대통령은 이후 성명에서 \"우리의 민주주의는 살아 있다. 우리의 헌법이 승리했다\"고 말하고, \"앞으로 며칠 안에\" 의회 의원 중에서 새 부통령을 지명하겠다고 밝혔다. 지명은 상하 양원의 인준을 받아야 한다.",
+          "why": "필리핀에서 현직 부통령이 탄핵으로 유죄 판결을 받고 파면된 것은 처음이며, 2028년 대선 구도를 직접 바꾸고 필리핀 정치 제도의 책임 추궁 능력을 시험하게 된다.",
+          "tags": [
+            "필리핀",
+            "사라 두테르테",
+            "탄핵",
+            "마르코스"
+          ]
+        },
+        "id": {
+          "title": "Pengadilan pemakzulan Senat Filipina menyatakan Wakil Presiden Sara Duterte bersalah dengan 15 suara berbanding 4, memberhentikannya dan melarangnya selamanya menduduki jabatan publik",
+          "location": "Filipina · Manila",
+          "summary": "Senat Filipina, yang bersidang sebagai pengadilan pemakzulan, menjatuhkan putusan pada 17 Desember dan menyatakan Wakil Presiden Sara Duterte bersalah atas Pasal II dari pasal-pasal pemakzulan, yang menyangkut dugaan kekayaan yang tidak dapat dijelaskan serta keterangan dalam laporan harta kekayaan, kewajiban, dan kekayaan bersihnya (SALN), dengan 15 suara bersalah, 4 tidak bersalah, dan 1 abstain, melampaui ambang 14 suara yang dibutuhkan untuk vonis bersalah. Pengadilan memerintahkan pemberhentian Duterte dari jabatan wakil presiden dan mencabut haknya untuk menduduki jabatan publik apa pun; ia sebelumnya mengatakan berencana mencalonkan diri dalam pemilihan presiden 2028. Menurut media Filipina, empat senator — dela Rosa, Estrada, Legarda, dan Marcoleta — tidak dapat ikut memberikan suara, dan suara Senator Alan Peter Cayetano untuk \"sidang batal demi hukum\" dihitung sebagai abstain; ini baru kedua kalinya sidang pemakzulan dalam sejarah Filipina berujung pada putusan, dan yang kedua berakhir dengan vonis bersalah, setelah vonis bersalah terhadap mantan Ketua Mahkamah Agung Renato Corona pada 2012. Presiden Filipina Ferdinand Marcos Jr. kemudian mengatakan dalam sebuah pernyataan, \"Demokrasi kita hidup. Konstitusi kita menang,\" dan menyatakan akan mencalonkan wakil presiden baru dari kalangan anggota Kongres \"dalam beberapa hari mendatang\", yang harus dikonfirmasi oleh kedua kamar Kongres.",
+          "why": "Ini pertama kalinya seorang wakil presiden Filipina yang sedang menjabat dinyatakan bersalah dan diberhentikan melalui pemakzulan, yang secara langsung mengubah peta pemilihan presiden 2028 dan menguji kemampuan akuntabilitas lembaga politik Filipina.",
+          "tags": [
+            "Filipina",
+            "Sara Duterte",
+            "pemakzulan",
+            "Marcos"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "欧盟",
+        "俄罗斯",
+        "制裁",
+        "乌克兰"
+      ],
+      "why": "把制裁延期周期从半年改为三年，削弱了个别成员国借定期续期阻挠制裁的空间，同时扩大了对俄金融、能源、“影子船队”和规避制裁网络的打击。",
+      "id": "2133529728636113219",
+      "title": "【比利时·布鲁塞尔】欧盟正式通过对俄第22轮制裁，将对俄经济制裁有效期延长至2029年底",
+      "location": "比利时·布鲁塞尔",
+      "summary": "【比利时·布鲁塞尔】欧盟理事会12月17日正式通过针对俄罗斯的第22轮制裁。理事会决定将对俄经济制裁的有效期延长36个月，至2029年12月底；路透社指出，此前欧盟通常每六个月就需一致同意延长一次，使现有制裁面临被削弱的风险。新制裁新增163项列名，其中包括115个俄罗斯和白俄罗斯军工综合体相关对象，以及俄罗斯“星链”替代品“Rassvet”卫星系统的开发商；欧盟还冻结另外6家俄罗斯银行的资产，对另外63家俄罗斯及第三国信贷和金融机构实施交易禁令，并首次对吉尔吉斯斯坦启用针对加密资产规避制裁的反规避工具。此外，欧盟将74艘新船只列入“影子船队”名单，使名单总数达到735艘，并禁止向在俄罗斯投保的石油和液化天然气油轮提供服务。自12月17日起，欧盟成员国将拒绝向参与对乌作战的俄罗斯现役和前作战人员发放短期签证，并限制俄罗斯运动员和代表队以俄罗斯身份参加欧盟境内的体育赛事；欧盟外交与安全政策高级代表卡娅·卡拉斯表示，“普京不应抱有幻想”，欧洲的经济压力将持续到有必要为止。",
+      "lat": 50.8503,
+      "lng": 4.3517,
+      "url": "https://x.com/eu_eeas/status/2133529728636113219",
+      "publishedAt": "2026-12-17T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "EU formally adopts 22nd package of sanctions against Russia, extending economic sanctions until the end of 2029",
+          "location": "Belgium · Brussels",
+          "summary": "The Council of the European Union on December 17 formally adopted its 22nd package of sanctions against Russia. The Council decided to extend the validity of economic sanctions on Russia for 36 months, until the end of December 2029; Reuters noted that previously EU countries generally had to agree unanimously every six months to extend them, leaving existing sanctions at risk of being watered down. The new sanctions add 163 listings, including 115 actors in the Russian and Belarusian military-industrial complexes and the developer of the Rassvet satellite system, Russia's alternative to Starlink; the EU also froze the assets of six additional Russian banks, imposed a transaction ban on a further 63 Russian and third-country credit and financial institutions, and for the first time activated its anti-circumvention tool targeting crypto-asset sanctions evasion for Kyrgyzstan. In addition, the EU added 74 new vessels to its “shadow fleet” list, bringing the total to 735, and banned the provision of services to oil and liquefied natural gas tankers insured in Russia. From December 17, EU member states will refuse short-stay visas to current and former Russian combatants who took part in combat operations against Ukraine, and will restrict Russian athletes and teams from representing Russia at sports events in the EU; EU High Representative for Foreign Affairs and Security Policy Kaja Kallas said “Putin should be under no illusion” and that Europe's economic pressure would continue as long as needed.",
+          "why": "Changing the sanctions renewal cycle from six months to three years reduces the scope for individual member states to hold sanctions hostage at periodic renewals, while widening the crackdown on Russian finance, energy, the “shadow fleet” and sanctions-evasion networks.",
+          "tags": [
+            "European Union",
+            "Russia",
+            "sanctions",
+            "Ukraine"
+          ]
+        },
+        "hi": {
+          "title": "यूरोपीय संघ ने रूस के खिलाफ 22वें प्रतिबंध पैकेज को औपचारिक रूप से अपनाया, आर्थिक प्रतिबंधों को 2029 के अंत तक बढ़ाया",
+          "location": "बेल्जियम · ब्रसेल्स",
+          "summary": "यूरोपीय संघ परिषद ने 17 दिसंबर को रूस के खिलाफ अपने 22वें प्रतिबंध पैकेज को औपचारिक रूप से अपनाया। परिषद ने रूस पर आर्थिक प्रतिबंधों की वैधता 36 महीने के लिए, यानी दिसंबर 2029 के अंत तक बढ़ाने का फैसला किया; रॉयटर्स ने बताया कि पहले यूरोपीय संघ के देशों को आमतौर पर हर छह महीने में इन्हें बढ़ाने के लिए सर्वसम्मति से सहमत होना पड़ता था, जिससे मौजूदा प्रतिबंधों के कमजोर पड़ने का जोखिम रहता था। नए प्रतिबंधों में 163 नई सूचियां जोड़ी गईं, जिनमें रूस और बेलारूस के सैन्य-औद्योगिक परिसरों से जुड़े 115 पक्ष और स्टारलिंक के रूसी विकल्प रासवेत उपग्रह प्रणाली का विकासकर्ता शामिल हैं; यूरोपीय संघ ने छह और रूसी बैंकों की संपत्ति भी फ्रीज की, रूस और तीसरे देशों की 63 अन्य ऋण और वित्तीय संस्थाओं पर लेनदेन प्रतिबंध लगाया, और किर्गिस्तान के मामले में क्रिप्टो-संपत्तियों के जरिए प्रतिबंधों से बचने के खिलाफ अपने उपकरण को पहली बार सक्रिय किया। इसके अलावा, यूरोपीय संघ ने अपने “शैडो फ्लीट” सूची में 74 नए जहाज जोड़े, जिससे कुल संख्या 735 हो गई, और रूस में बीमाकृत तेल और तरलीकृत प्राकृतिक गैस टैंकरों को सेवाएं देने पर प्रतिबंध लगाया। 17 दिसंबर से यूरोपीय संघ के सदस्य देश यूक्रेन के खिलाफ युद्ध अभियानों में भाग लेने वाले रूस के मौजूदा और पूर्व लड़ाकों को अल्पकालिक वीजा देने से इनकार करेंगे, और यूरोपीय संघ में होने वाले खेल आयोजनों में रूसी खिलाड़ियों और टीमों के रूस का प्रतिनिधित्व करने पर रोक लगाएंगे; यूरोपीय संघ की विदेश मामलों और सुरक्षा नीति की उच्च प्रतिनिधि काजा कालास ने कहा कि “पुतिन को किसी भ्रम में नहीं रहना चाहिए” और यूरोप का आर्थिक दबाव जब तक आवश्यक होगा तब तक जारी रहेगा।",
+          "why": "प्रतिबंधों के नवीनीकरण चक्र को छह महीने से तीन साल करना समय-समय पर होने वाले नवीनीकरण के दौरान अलग-अलग सदस्य देशों द्वारा प्रतिबंधों को रोकने की गुंजाइश घटाता है, और साथ ही रूस के वित्त, ऊर्जा, “शैडो फ्लीट” और प्रतिबंधों से बचने वाले नेटवर्क पर कार्रवाई का दायरा बढ़ाता है।",
+          "tags": [
+            "यूरोपीय संघ",
+            "रूस",
+            "प्रतिबंध",
+            "यूक्रेन"
+          ]
+        },
+        "es": {
+          "title": "La UE adopta formalmente su 22.º paquete de sanciones contra Rusia y prorroga las sanciones económicas hasta finales de 2029",
+          "location": "Bélgica · Bruselas",
+          "summary": "El Consejo de la Unión Europea adoptó formalmente el 17 de diciembre su 22.º paquete de sanciones contra Rusia. El Consejo decidió prorrogar la vigencia de las sanciones económicas contra Rusia por 36 meses, hasta finales de diciembre de 2029; Reuters señaló que antes los países de la UE debían acordar por unanimidad su prórroga generalmente cada seis meses, lo que dejaba las sanciones vigentes expuestas al riesgo de ser diluidas. Las nuevas sanciones añaden 163 designaciones, entre ellas 115 actores de los complejos militar-industriales de Rusia y Bielorrusia y el desarrollador del sistema de satélites Rassvet, la alternativa rusa a Starlink; la UE también congeló los activos de otros seis bancos rusos, impuso una prohibición de transacciones a otras 63 entidades de crédito y financieras rusas y de terceros países, y activó por primera vez su instrumento contra la elusión de sanciones mediante criptoactivos en el caso de Kirguistán. Además, la UE añadió 74 nuevos buques a su lista de la “flota fantasma”, con lo que el total asciende a 735, y prohibió prestar servicios a petroleros y buques de gas natural licuado asegurados en Rusia. Desde el 17 de diciembre, los Estados miembros de la UE denegarán visados de corta duración a los combatientes rusos actuales y antiguos que participaron en operaciones de combate contra Ucrania, y restringirán la participación de deportistas y equipos rusos en representación de Rusia en eventos deportivos en la UE; la alta representante de la UE para Asuntos Exteriores y Política de Seguridad, Kaja Kallas, afirmó que “Putin no debe hacerse ilusiones” y que la presión económica europea continuará mientras sea necesario.",
+          "why": "Cambiar el ciclo de renovación de las sanciones de seis meses a tres años reduce el margen de los Estados miembros individuales para bloquearlas en las renovaciones periódicas, al tiempo que amplía la presión sobre las finanzas, la energía, la “flota fantasma” y las redes de elusión de sanciones de Rusia.",
+          "tags": [
+            "Unión Europea",
+            "Rusia",
+            "sanciones",
+            "Ucrania"
+          ]
+        },
+        "fr": {
+          "title": "L'UE adopte formellement son 22e paquet de sanctions contre la Russie et prolonge les sanctions économiques jusqu'à la fin de 2029",
+          "location": "Belgique · Bruxelles",
+          "summary": "Le Conseil de l'Union européenne a formellement adopté le 17 décembre son 22e paquet de sanctions contre la Russie. Le Conseil a décidé de prolonger de 36 mois la validité des sanctions économiques contre la Russie, jusqu'à la fin décembre 2029 ; Reuters a relevé qu'auparavant, les pays de l'UE devaient généralement s'accorder à l'unanimité tous les six mois pour les prolonger, ce qui exposait les sanctions existantes au risque d'être affaiblies. Les nouvelles sanctions ajoutent 163 inscriptions sur les listes, dont 115 acteurs des complexes militaro-industriels russe et biélorusse et le développeur du système satellitaire Rassvet, l'alternative russe à Starlink ; l'UE a également gelé les avoirs de six banques russes supplémentaires, imposé une interdiction de transactions à 63 autres établissements de crédit et financiers russes et de pays tiers, et activé pour la première fois, à l'égard du Kirghizstan, son outil de lutte contre le contournement des sanctions par les crypto-actifs. En outre, l'UE a ajouté 74 nouveaux navires à sa liste de la « flotte fantôme », portant le total à 735, et interdit la fourniture de services aux pétroliers et méthaniers assurés en Russie. À compter du 17 décembre, les États membres de l'UE refuseront les visas de court séjour aux combattants russes actuels et anciens ayant participé à des opérations de combat contre l'Ukraine, et limiteront la possibilité pour les athlètes et équipes russes de représenter la Russie lors de manifestations sportives dans l'UE ; la haute représentante de l'UE pour les affaires étrangères et la politique de sécurité, Kaja Kallas, a déclaré que « Poutine ne doit se faire aucune illusion » et que la pression économique européenne se poursuivrait aussi longtemps que nécessaire.",
+          "why": "Le passage d'un cycle de renouvellement des sanctions de six mois à trois ans réduit la marge de manœuvre des États membres qui voudraient les bloquer lors des renouvellements périodiques, tout en élargissant la pression sur les finances, l'énergie, la « flotte fantôme » et les réseaux de contournement des sanctions de la Russie.",
+          "tags": [
+            "Union européenne",
+            "Russie",
+            "sanctions",
+            "Ukraine"
+          ]
+        },
+        "ar": {
+          "title": "الاتحاد الأوروبي يعتمد رسمياً حزمة العقوبات الثانية والعشرين على روسيا ويمدد العقوبات الاقتصادية حتى نهاية 2029",
+          "location": "بلجيكا · بروكسل",
+          "summary": "اعتمد مجلس الاتحاد الأوروبي في 17 ديسمبر رسمياً حزمته الثانية والعشرين من العقوبات على روسيا. وقرر المجلس تمديد صلاحية العقوبات الاقتصادية على روسيا لمدة 36 شهراً، حتى نهاية ديسمبر 2029؛ وأشارت رويترز إلى أن دول الاتحاد كانت في السابق مضطرة عموماً إلى الموافقة بالإجماع على تمديدها كل ستة أشهر، ما كان يعرّض العقوبات القائمة لخطر التخفيف. وتضيف العقوبات الجديدة 163 إدراجاً، من بينها 115 جهة في المجمعين الصناعيين العسكريين الروسي والبيلاروسي، ومطوّر نظام الأقمار الصناعية «راسفيت»، البديل الروسي لستارلينك؛ كما جمّد الاتحاد أصول ستة بنوك روسية إضافية، وفرض حظر معاملات على 63 مؤسسة ائتمانية ومالية أخرى روسية ومن دول ثالثة، وفعّل لأول مرة أداته لمكافحة التحايل على العقوبات عبر الأصول المشفرة في حالة قيرغيزستان. وإضافة إلى ذلك، أدرج الاتحاد 74 سفينة جديدة في قائمته لـ«أسطول الظل»، ليصل العدد الإجمالي إلى 735 سفينة، وحظر تقديم الخدمات لناقلات النفط والغاز الطبيعي المسال المؤمَّن عليها في روسيا. واعتباراً من 17 ديسمبر، سترفض الدول الأعضاء في الاتحاد منح تأشيرات قصيرة الأجل للمقاتلين الروس الحاليين والسابقين الذين شاركوا في عمليات قتالية ضد أوكرانيا، وستقيّد مشاركة الرياضيين والفرق الروسية باسم روسيا في الفعاليات الرياضية داخل الاتحاد؛ وقالت الممثلة العليا للاتحاد للشؤون الخارجية والسياسة الأمنية كايا كالاس إن «بوتين يجب ألا تكون لديه أي أوهام» وإن الضغط الاقتصادي الأوروبي سيستمر طالما كان ذلك ضرورياً.",
+          "why": "تغيير دورة تجديد العقوبات من ستة أشهر إلى ثلاث سنوات يقلص هامش الدول الأعضاء المنفردة لعرقلة العقوبات عند التجديدات الدورية، ويوسّع في الوقت نفسه نطاق الضغط على المالية والطاقة و«أسطول الظل» وشبكات التحايل على العقوبات الروسية.",
+          "tags": [
+            "الاتحاد الأوروبي",
+            "روسيا",
+            "العقوبات",
+            "أوكرانيا"
+          ]
+        },
+        "ja": {
+          "title": "EU、対ロシア第22次制裁パッケージを正式採択、対ロ経済制裁の期限を2029年末まで延長",
+          "location": "ベルギー・ブリュッセル",
+          "summary": "欧州連合理事会は12月17日、ロシアに対する第22次制裁パッケージを正式に採択した。理事会はロシアへの経済制裁の有効期間を36カ月、2029年12月末まで延長することを決定した。ロイター通信は、これまでEU諸国はおおむね6カ月ごとに全会一致で延長に合意する必要があり、既存の制裁が骨抜きにされるリスクがあったと指摘した。新たな制裁では163件が新たにリストに追加され、その中にはロシアとベラルーシの軍需産業に関わる115の対象や、ロシア版スターリンクとされる衛星システム「ラスヴェト」の開発企業が含まれる。EUはさらにロシアの銀行6行の資産を凍結し、ロシアおよび第三国の信用機関・金融機関63機関に取引禁止を課し、暗号資産を用いた制裁逃れに対抗する措置をキルギスに対して初めて発動した。また、EUは「影の船団」リストに新たに74隻を追加して合計735隻とし、ロシアで保険に加入している石油・液化天然ガスタンカーへのサービス提供を禁止した。12月17日から、EU加盟国はウクライナに対する戦闘に参加している、または参加したロシアの戦闘員への短期ビザ発給を拒否し、EU域内のスポーツ大会でロシアの選手やチームがロシアを代表して参加することを制限する。EUの外交・安全保障政策上級代表カヤ・カラス氏は「プーチンは幻想を抱くべきではない」とし、欧州の経済的圧力は必要な限り続くと述べた。",
+          "why": "制裁の更新周期を半年から3年に変えることで、個別の加盟国が定期的な更新の際に制裁を阻止できる余地が小さくなり、同時にロシアの金融、エネルギー、「影の船団」、制裁回避網への締め付けが広がる。",
+          "tags": [
+            "EU",
+            "ロシア",
+            "制裁",
+            "ウクライナ"
+          ]
+        },
+        "ko": {
+          "title": "EU, 대러시아 22차 제재 패키지 공식 채택, 대러 경제 제재를 2029년 말까지 연장",
+          "location": "벨기에 · 브뤼셀",
+          "summary": "유럽연합 이사회는 12월 17일 러시아에 대한 22차 제재 패키지를 공식 채택했다. 이사회는 대러 경제 제재의 유효 기간을 36개월, 즉 2029년 12월 말까지 연장하기로 결정했다. 로이터는 이전에는 EU 국가들이 대체로 6개월마다 만장일치로 연장에 합의해야 했으며, 이로 인해 기존 제재가 약화될 위험이 있었다고 지적했다. 새 제재는 163건을 명단에 추가했으며, 여기에는 러시아와 벨라루스 군수산업 관련 115개 대상과 러시아판 스타링크인 '라스베트' 위성 시스템 개발사가 포함된다. EU는 또 러시아 은행 6곳의 자산을 추가로 동결하고, 러시아 및 제3국의 신용·금융기관 63곳에 거래 금지를 부과했으며, 암호자산을 통한 제재 회피에 대응하는 도구를 키르기스스탄에 대해 처음으로 발동했다. 또한 EU는 '그림자 선단' 명단에 선박 74척을 새로 추가해 총 735척으로 늘렸고, 러시아에서 보험에 가입한 석유 및 액화천연가스 운반선에 대한 서비스 제공을 금지했다. 12월 17일부터 EU 회원국은 우크라이나에 대한 전투에 참여했거나 참여한 러시아 현역 및 전직 전투원에게 단기 비자 발급을 거부하고, EU 내 스포츠 행사에서 러시아 선수와 팀이 러시아를 대표해 참가하는 것을 제한한다. 카야 칼라스 EU 외교·안보정책 고위대표는 \"푸틴은 착각해서는 안 된다\"며 유럽의 경제적 압박은 필요한 한 계속될 것이라고 말했다.",
+          "why": "제재 갱신 주기를 6개월에서 3년으로 바꾸면 개별 회원국이 정기 갱신 때 제재를 막을 수 있는 여지가 줄어들고, 동시에 러시아의 금융, 에너지, '그림자 선단', 제재 회피 네트워크에 대한 압박이 확대된다.",
+          "tags": [
+            "EU",
+            "러시아",
+            "제재",
+            "우크라이나"
+          ]
+        },
+        "id": {
+          "title": "UE secara resmi mengesahkan paket sanksi ke-22 terhadap Rusia dan memperpanjang sanksi ekonomi hingga akhir 2029",
+          "location": "Belgia · Brussel",
+          "summary": "Dewan Uni Eropa pada 17 Desember secara resmi mengesahkan paket sanksi ke-22 terhadap Rusia. Dewan memutuskan memperpanjang masa berlaku sanksi ekonomi terhadap Rusia selama 36 bulan, hingga akhir Desember 2029; Reuters mencatat bahwa sebelumnya negara-negara UE umumnya harus menyetujui perpanjangan secara bulat setiap enam bulan, sehingga sanksi yang ada berisiko dilemahkan. Sanksi baru menambahkan 163 pencantuman, termasuk 115 pihak di kompleks industri militer Rusia dan Belarus serta pengembang sistem satelit Rassvet, alternatif Starlink buatan Rusia; UE juga membekukan aset enam bank Rusia lainnya, memberlakukan larangan transaksi terhadap 63 lembaga kredit dan keuangan lain dari Rusia dan negara ketiga, serta untuk pertama kalinya mengaktifkan instrumen anti-pengelakan sanksi melalui aset kripto terhadap Kirgizstan. Selain itu, UE menambahkan 74 kapal baru ke daftar \"armada bayangan\"-nya sehingga totalnya menjadi 735 kapal, dan melarang penyediaan jasa bagi kapal tanker minyak dan gas alam cair yang diasuransikan di Rusia. Mulai 17 Desember, negara anggota UE akan menolak visa kunjungan singkat bagi kombatan Rusia, baik yang masih aktif maupun mantan, yang ikut serta dalam operasi tempur melawan Ukraina, dan membatasi atlet serta tim Rusia untuk mewakili Rusia dalam ajang olahraga di UE; Perwakilan Tinggi UE untuk Urusan Luar Negeri dan Kebijakan Keamanan Kaja Kallas mengatakan \"Putin tidak boleh berilusi\" dan tekanan ekonomi Eropa akan berlanjut selama diperlukan.",
+          "why": "Mengubah siklus perpanjangan sanksi dari enam bulan menjadi tiga tahun mengurangi ruang bagi negara anggota tertentu untuk menghambat sanksi pada perpanjangan berkala, sekaligus memperluas tekanan terhadap keuangan, energi, \"armada bayangan\", dan jaringan pengelakan sanksi Rusia.",
+          "tags": [
+            "Uni Eropa",
+            "Rusia",
+            "sanksi",
+            "Ukraina"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "乌克兰",
+        "泽连斯基",
+        "特朗普",
+        "欧盟"
+      ],
+      "why": "泽连斯基与特朗普的公开争执凸显美乌在和谈问题上的分歧，而欧洲加大对乌克兰的政治和财政支持，显示出跨大西洋阵营内部的裂痕。",
+      "id": "2133311560793669824",
+      "title": "【比利时·布鲁塞尔】泽连斯基指责特朗普“站在俄罗斯一边”，欧盟在布鲁塞尔向乌克兰表示支持并追加拨付30亿欧元",
+      "location": "比利时·布鲁塞尔",
+      "summary": "【比利时·布鲁塞尔】乌克兰总统泽连斯基12月17日在布鲁塞尔会见欧洲理事会主席安东尼奥·科斯塔和欧盟委员会主席乌尔苏拉·冯德莱恩，此前一天他指责美国总统特朗普“站在俄罗斯一边”。特朗普在迈阿密G20峰会结束时表示，他相信普京想达成结束战争的协议，但不认为泽连斯基想这样做；泽连斯基援引自己接受法国BFM电视台采访时的话说，美国总统称发动攻击的俄罗斯总统想结束战争、而乌克兰总统不想，这是“无稽之谈”，“表明他站在俄罗斯一边”。记者问及他对2027年的愿望时，泽连斯基回答“和平”。冯德莱恩在X上对泽连斯基说“我们与你站在一起”，并表示欧盟当天再拨付30亿欧元，用于在战时维持乌克兰国家运转，双方还签署了加强国防工业一体化的协议，并决定开启乌克兰入盟谈判的其余集群。欧盟领导人还在峰会上同意“大幅”减少向俄罗斯公民发放的签证。",
+      "lat": 50.8503,
+      "lng": 4.3517,
+      "url": "https://x.com/ZelenskyyUa/status/2133311560793669824",
+      "publishedAt": "2026-12-17T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Zelensky accuses Trump of “taking Russia's side” as EU shows support for Ukraine in Brussels and disburses another €3 billion",
+          "location": "Belgium · Brussels",
+          "summary": "Ukrainian President Volodymyr Zelensky met European Council President António Costa and European Commission President Ursula von der Leyen in Brussels on December 17, a day after accusing US President Donald Trump of “taking Russia's side.” At the close of the G20 summit in Miami, Trump said he believed Putin wanted a deal to end the war but did not believe Zelensky did; citing an interview he gave to France's BFM TV, Zelensky said that for the US president to say the Russian president, who had attacked Ukraine, wanted to end the war while the Ukrainian president did not was “nonsense” and “shows that he is taking Russia's side.” Asked by reporters what his wish for 2027 was, Zelensky replied “peace.” Von der Leyen told Zelensky on X, “we are with you,” and said the EU was disbursing a further €3 billion that day to keep the Ukrainian state running in wartime; the two sides also signed an agreement for closer integration of their defence industries, and it was decided to open the remaining clusters of Ukraine's accession talks. EU leaders also agreed at their summit to “substantially” reduce the number of visas issued to Russian nationals.",
+          "why": "The public spat between Zelensky and Trump highlights US-Ukrainian differences over peace talks, while Europe's increased political and financial support for Ukraine reveals rifts within the transatlantic camp.",
+          "tags": [
+            "Ukraine",
+            "Zelensky",
+            "Trump",
+            "European Union"
+          ]
+        },
+        "hi": {
+          "title": "ज़ेलेंस्की ने ट्रंप पर “रूस का पक्ष लेने” का आरोप लगाया; ब्रसेल्स में यूरोपीय संघ ने यूक्रेन के प्रति समर्थन जताया और 3 अरब यूरो अतिरिक्त जारी किए",
+          "location": "बेल्जियम · ब्रसेल्स",
+          "summary": "यूक्रेन के राष्ट्रपति वोलोदिमिर ज़ेलेंस्की 17 दिसंबर को ब्रसेल्स में यूरोपीय परिषद के अध्यक्ष आंतोनियो कोस्ता और यूरोपीय आयोग की अध्यक्ष उर्सुला फोन डेर लेयेन से मिले, इसके एक दिन पहले उन्होंने अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप पर “रूस का पक्ष लेने” का आरोप लगाया था। मियामी में जी20 शिखर सम्मेलन के समापन पर ट्रंप ने कहा था कि उन्हें लगता है कि पुतिन युद्ध समाप्त करने के लिए समझौता चाहते हैं, लेकिन उन्हें नहीं लगता कि ज़ेलेंस्की ऐसा चाहते हैं; फ्रांस के बीएफएम टीवी को दिए अपने साक्षात्कार का हवाला देते हुए ज़ेलेंस्की ने कहा कि अमेरिकी राष्ट्रपति का यह कहना कि यूक्रेन पर हमला करने वाले रूसी राष्ट्रपति युद्ध समाप्त करना चाहते हैं जबकि यूक्रेन के राष्ट्रपति नहीं चाहते, “बकवास” है, और यह “दिखाता है कि वे रूस का पक्ष ले रहे हैं।” पत्रकारों द्वारा 2027 के लिए उनकी इच्छा पूछे जाने पर ज़ेलेंस्की ने “शांति” कहा। फोन डेर लेयेन ने एक्स पर ज़ेलेंस्की से कहा, “हम आपके साथ हैं,” और बताया कि यूरोपीय संघ उस दिन युद्ध के समय यूक्रेनी राज्य को चलाने के लिए 3 अरब यूरो और जारी कर रहा है; दोनों पक्षों ने अपने रक्षा उद्योगों के करीबी एकीकरण के लिए एक समझौते पर भी हस्ताक्षर किए, और यूक्रेन की सदस्यता वार्ता के शेष क्लस्टर खोलने का फैसला किया गया। यूरोपीय संघ के नेताओं ने अपने शिखर सम्मेलन में रूसी नागरिकों को दिए जाने वाले वीजा की संख्या “काफी हद तक” कम करने पर भी सहमति जताई।",
+          "why": "ज़ेलेंस्की और ट्रंप के बीच सार्वजनिक विवाद शांति वार्ता को लेकर अमेरिका और यूक्रेन के मतभेदों को उजागर करता है, जबकि यूक्रेन को यूरोप के बढ़ते राजनीतिक और वित्तीय समर्थन से अटलांटिक पार के खेमे के भीतर दरारें सामने आती हैं।",
+          "tags": [
+            "यूक्रेन",
+            "ज़ेलेंस्की",
+            "ट्रंप",
+            "यूरोपीय संघ"
+          ]
+        },
+        "es": {
+          "title": "Zelenski acusa a Trump de “ponerse del lado de Rusia”; la UE muestra su apoyo a Ucrania en Bruselas y desembolsa otros 3.000 millones de euros",
+          "location": "Bélgica · Bruselas",
+          "summary": "El presidente de Ucrania, Volodímir Zelenski, se reunió el 17 de diciembre en Bruselas con el presidente del Consejo Europeo, António Costa, y la presidenta de la Comisión Europea, Ursula von der Leyen, un día después de acusar al presidente de Estados Unidos, Donald Trump, de “ponerse del lado de Rusia”. Al cierre de la cumbre del G20 en Miami, Trump dijo que creía que Putin quería un acuerdo para poner fin a la guerra, pero que no creía que Zelenski lo quisiera; citando una entrevista que concedió a la televisión francesa BFM TV, Zelenski dijo que era un “disparate” que el presidente de Estados Unidos afirmara que el presidente ruso, que atacó a Ucrania, quería poner fin a la guerra mientras que el presidente ucraniano no, y que eso “demuestra que se está poniendo del lado de Rusia”. Cuando los periodistas le preguntaron cuál era su deseo para 2027, Zelenski respondió “paz”. Von der Leyen dijo a Zelenski en X: “estamos contigo”, y anunció que la UE desembolsaba ese día otros 3.000 millones de euros para mantener en funcionamiento el Estado ucraniano en tiempos de guerra; ambas partes también firmaron un acuerdo para una mayor integración de sus industrias de defensa, y se decidió abrir los grupos de negociación restantes para la adhesión de Ucrania. Los líderes de la UE también acordaron en su cumbre reducir “sustancialmente” el número de visados concedidos a ciudadanos rusos.",
+          "why": "El enfrentamiento público entre Zelenski y Trump pone de relieve las diferencias entre Estados Unidos y Ucrania sobre las negociaciones de paz, mientras que el aumento del apoyo político y financiero europeo a Ucrania revela fisuras dentro del bloque transatlántico.",
+          "tags": [
+            "Ucrania",
+            "Zelenski",
+            "Trump",
+            "Unión Europea"
+          ]
+        },
+        "fr": {
+          "title": "Zelensky accuse Trump de « se ranger du côté de la Russie » ; l'UE affiche son soutien à l'Ukraine à Bruxelles et débloque 3 milliards d'euros supplémentaires",
+          "location": "Belgique · Bruxelles",
+          "summary": "Le président ukrainien Volodymyr Zelensky a rencontré le 17 décembre à Bruxelles le président du Conseil européen António Costa et la présidente de la Commission européenne Ursula von der Leyen, au lendemain de ses accusations selon lesquelles le président américain Donald Trump « se range du côté de la Russie ». À la clôture du sommet du G20 à Miami, Trump a dit croire que Poutine voulait un accord pour mettre fin à la guerre, mais ne pas croire que Zelensky le souhaitait ; citant un entretien accordé à la chaîne française BFM TV, Zelensky a déclaré qu'il était « absurde » que le président des États-Unis affirme que le président russe, qui a attaqué l'Ukraine, veut mettre fin à la guerre alors que le président ukrainien ne le veut pas, et que cela « montre qu'il se range du côté de la Russie ». Interrogé par des journalistes sur son souhait pour 2027, Zelensky a répondu « la paix ». Mme von der Leyen a écrit à Zelensky sur X : « nous sommes avec vous », et a indiqué que l'UE débloquait ce jour-là 3 milliards d'euros supplémentaires pour permettre à l'État ukrainien de fonctionner en temps de guerre ; les deux parties ont également signé un accord pour une intégration plus étroite de leurs industries de défense, et il a été décidé d'ouvrir les derniers chapitres des négociations d'adhésion de l'Ukraine. Les dirigeants de l'UE sont également convenus lors de leur sommet de réduire « substantiellement » le nombre de visas délivrés aux ressortissants russes.",
+          "why": "La passe d'armes publique entre Zelensky et Trump met en lumière les divergences entre les États-Unis et l'Ukraine sur les pourparlers de paix, tandis que le soutien politique et financier accru de l'Europe à l'Ukraine révèle des fissures au sein du camp transatlantique.",
+          "tags": [
+            "Ukraine",
+            "Zelensky",
+            "Trump",
+            "Union européenne"
+          ]
+        },
+        "ar": {
+          "title": "زيلينسكي يتهم ترامب بـ«الانحياز إلى روسيا»، والاتحاد الأوروبي يُظهر دعمه لأوكرانيا في بروكسل ويصرف 3 مليارات يورو إضافية",
+          "location": "بلجيكا · بروكسل",
+          "summary": "التقى الرئيس الأوكراني فولوديمير زيلينسكي في 17 ديسمبر في بروكسل رئيس المجلس الأوروبي أنطونيو كوستا ورئيسة المفوضية الأوروبية أورسولا فون دير لاين، بعد يوم من اتهامه الرئيس الأمريكي دونالد ترامب بـ«الانحياز إلى روسيا». وكان ترامب قد قال في ختام قمة مجموعة العشرين في ميامي إنه يعتقد أن بوتين يريد اتفاقاً لإنهاء الحرب، لكنه لا يعتقد أن زيلينسكي يريد ذلك؛ ونقل زيلينسكي عن مقابلة أجراها مع قناة BFM TV الفرنسية قوله إن قول الرئيس الأمريكي إن الرئيس الروسي، الذي هاجم أوكرانيا، يريد إنهاء الحرب بينما لا يريد الرئيس الأوكراني ذلك هو «هراء»، وإن ذلك «يُظهر أنه ينحاز إلى روسيا». وعندما سأله الصحفيون عن أمنيته لعام 2027، أجاب زيلينسكي: «السلام». وقالت فون دير لاين لزيلينسكي على منصة إكس: «نحن معك»، وأعلنت أن الاتحاد الأوروبي يصرف في ذلك اليوم 3 مليارات يورو إضافية لإبقاء الدولة الأوكرانية قائمة في زمن الحرب؛ كما وقّع الجانبان اتفاقاً لتكامل أوثق بين صناعاتهما الدفاعية، وتقرر فتح المجموعات التفاوضية المتبقية لمفاوضات انضمام أوكرانيا. ووافق قادة الاتحاد الأوروبي أيضاً في قمتهم على خفض عدد التأشيرات الممنوحة للمواطنين الروس «بشكل كبير».",
+          "why": "يُبرز الخلاف العلني بين زيلينسكي وترامب التباينات بين الولايات المتحدة وأوكرانيا بشأن محادثات السلام، بينما يكشف الدعم السياسي والمالي الأوروبي المتزايد لأوكرانيا عن تصدعات داخل المعسكر العابر للأطلسي.",
+          "tags": [
+            "أوكرانيا",
+            "زيلينسكي",
+            "ترامب",
+            "الاتحاد الأوروبي"
+          ]
+        },
+        "ja": {
+          "title": "ゼレンスキー氏、トランプ氏が「ロシアの側に立っている」と非難、EUはブリュッセルでウクライナへの支持を示し30億ユーロを追加拠出",
+          "location": "ベルギー・ブリュッセル",
+          "summary": "ウクライナのゼレンスキー大統領は12月17日、ブリュッセルで欧州理事会のコスタ議長および欧州委員会のフォンデアライエン委員長と会談した。その前日、同氏はトランプ米大統領が「ロシアの側に立っている」と非難していた。トランプ氏はマイアミでのG20サミット閉幕時、プーチン氏は戦争終結の合意を望んでいると思うが、ゼレンスキー氏が望んでいるとは思わないと述べた。ゼレンスキー氏はフランスのBFMテレビとのインタビューを引用し、ウクライナを攻撃したロシア大統領は戦争を終わらせたいのにウクライナ大統領は望んでいないと米国大統領が言うのは「でたらめ」であり、「彼がロシアの側に立っていることを示している」と述べた。記者団から2027年への願いを問われたゼレンスキー氏は「平和」と答えた。フォンデアライエン氏はXでゼレンスキー氏に「私たちはあなたとともにある」と伝え、EUが戦時下でウクライナ国家の運営を維持するため、この日さらに30億ユーロを拠出すると述べた。双方は防衛産業のより緊密な統合に関する協定にも署名し、ウクライナの加盟交渉の残りのクラスターを開始することが決定された。EU首脳はまた、サミットでロシア国民に発給するビザを「大幅に」削減することで合意した。",
+          "why": "ゼレンスキー氏とトランプ氏の公然の対立は和平協議をめぐる米ウクライナ間の相違を浮き彫りにし、欧州によるウクライナへの政治的・財政的支援の強化は大西洋を挟んだ陣営内の亀裂を示している。",
+          "tags": [
+            "ウクライナ",
+            "ゼレンスキー",
+            "トランプ",
+            "EU"
+          ]
+        },
+        "ko": {
+          "title": "젤렌스키, 트럼프가 \"러시아 편을 들고 있다\"고 비난…EU는 브뤼셀에서 우크라이나 지지 표명하고 30억 유로 추가 지급",
+          "location": "벨기에 · 브뤼셀",
+          "summary": "볼로디미르 젤렌스키 우크라이나 대통령은 12월 17일 브뤼셀에서 안토니우 코스타 유럽이사회 의장, 우르줄라 폰데어라이엔 유럽연합 집행위원장과 회담했다. 하루 전 그는 도널드 트럼프 미국 대통령이 \"러시아 편을 들고 있다\"고 비난했다. 트럼프는 마이애미 G20 정상회의 폐막 때 푸틴은 전쟁 종식을 위한 합의를 원한다고 믿지만 젤렌스키가 원한다고는 생각하지 않는다고 말했다. 젤렌스키는 프랑스 BFM TV와의 인터뷰를 인용해, 우크라이나를 공격한 러시아 대통령은 전쟁을 끝내고 싶어 하는데 우크라이나 대통령은 원하지 않는다는 미국 대통령의 말은 \"헛소리\"이며 \"그가 러시아 편을 들고 있음을 보여준다\"고 말했다. 기자들이 2027년에 대한 바람을 묻자 젤렌스키는 \"평화\"라고 답했다. 폰데어라이엔은 X에서 젤렌스키에게 \"우리는 당신과 함께한다\"고 전하고, EU가 전시 우크라이나 국가 운영을 유지하기 위해 이날 30억 유로를 추가로 지급한다고 밝혔다. 양측은 방위산업의 보다 긴밀한 통합에 관한 협정에도 서명했으며, 우크라이나 가입 협상의 나머지 클러스터를 개시하기로 결정했다. EU 정상들은 또 정상회의에서 러시아 국민에게 발급하는 비자를 \"대폭\" 줄이기로 합의했다.",
+          "why": "젤렌스키와 트럼프의 공개 설전은 평화 협상을 둘러싼 미국과 우크라이나의 이견을 부각하며, 유럽의 우크라이나에 대한 정치·재정적 지원 확대는 대서양 진영 내부의 균열을 드러낸다.",
+          "tags": [
+            "우크라이나",
+            "젤렌스키",
+            "트럼프",
+            "EU"
+          ]
+        },
+        "id": {
+          "title": "Zelensky menuduh Trump \"berpihak pada Rusia\"; UE menunjukkan dukungan bagi Ukraina di Brussel dan mencairkan tambahan 3 miliar euro",
+          "location": "Belgia · Brussel",
+          "summary": "Presiden Ukraina Volodymyr Zelensky bertemu Presiden Dewan Eropa António Costa dan Presiden Komisi Eropa Ursula von der Leyen di Brussel pada 17 Desember, sehari setelah menuduh Presiden AS Donald Trump \"berpihak pada Rusia\". Pada penutupan KTT G20 di Miami, Trump mengatakan ia percaya Putin menginginkan kesepakatan untuk mengakhiri perang, tetapi tidak percaya Zelensky menginginkannya; mengutip wawancara yang ia berikan kepada stasiun televisi Prancis BFM TV, Zelensky mengatakan bahwa pernyataan presiden AS bahwa presiden Rusia, yang menyerang Ukraina, ingin mengakhiri perang sementara presiden Ukraina tidak, adalah \"omong kosong\", dan \"menunjukkan bahwa ia berpihak pada Rusia\". Ketika ditanya wartawan tentang harapannya untuk 2027, Zelensky menjawab \"perdamaian\". Von der Leyen mengatakan kepada Zelensky di X, \"kami bersama Anda\", dan menyatakan UE hari itu mencairkan tambahan 3 miliar euro untuk menjaga negara Ukraina tetap berjalan di masa perang; kedua pihak juga menandatangani perjanjian untuk integrasi yang lebih erat antara industri pertahanan mereka, dan diputuskan untuk membuka klaster-klaster yang tersisa dalam negosiasi aksesi Ukraina. Para pemimpin UE juga sepakat dalam KTT mereka untuk mengurangi \"secara substansial\" jumlah visa yang diberikan kepada warga negara Rusia.",
+          "why": "Perseteruan terbuka antara Zelensky dan Trump menyoroti perbedaan antara AS dan Ukraina soal perundingan damai, sementara meningkatnya dukungan politik dan keuangan Eropa bagi Ukraina menyingkap retakan di dalam kubu transatlantik.",
+          "tags": [
+            "Ukraina",
+            "Zelensky",
+            "Trump",
+            "Uni Eropa"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "乌克兰",
+        "俄罗斯",
+        "扎波罗热",
+        "哈尔科夫"
+      ],
+      "why": "在换俘和和谈取得进展之际，俄军仍加强对扎波罗热等前线城市的打击，显示战场局势并未随外交接触而缓和。",
+      "id": "2133503019958542693",
+      "title": "【乌克兰·扎波罗热】俄军袭击乌克兰扎波罗热和哈尔科夫地区，乌方称过去24小时至少8人死亡、70多人受伤",
+      "location": "乌克兰·扎波罗热",
+      "summary": "【乌克兰·扎波罗热】据路透社报道，乌克兰地方当局12月17日说，俄军在过去24小时对乌克兰东南部扎波罗热地区和东北部哈尔科夫地区的袭击至少造成8人死亡、70多人受伤。扎波罗热地区官员伊万·费多罗夫在Telegram上说，该地区有4人死亡，其中包括一名儿童；在扎波罗热市，救援人员扑救一栋五层公寓楼的大火，居民仓促逃离。哈尔科夫州州长奥列格·西涅胡博夫说，哈尔科夫市有三名男子和一名85岁老妇遇难。俄罗斯国防部称，俄军打击了扎波罗热两座第聂伯河上的桥梁，称其被用于为乌军运送物资，其中一座连续第三天遭到打击。莫斯科否认故意袭击平民，而俄美推动的和平谈判仍在进行，本周俄乌在白俄罗斯附近完成了大规模换俘。",
+      "lat": 47.8388,
+      "lng": 35.1396,
+      "url": "https://x.com/kathmandupost/status/2133503019958542693",
+      "publishedAt": "2026-12-17T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Russian strikes hit Ukraine's Zaporizhzhia and Kharkiv regions, killing at least 8 and wounding more than 70 in 24 hours, Ukrainian officials say",
+          "location": "Ukraine · Zaporizhzhia",
+          "summary": "According to Reuters, Ukrainian local authorities said on December 17 that Russian attacks on Ukraine's southeastern Zaporizhzhia region and northeastern Kharkiv region over the past 24 hours killed at least eight people and wounded more than 70. Zaporizhzhia regional official Ivan Fedorov said on Telegram that four people, including a child, were killed in the region; in the city of Zaporizhzhia, emergency workers battled a fire at a five-storey apartment block as residents fled in haste. Kharkiv regional Governor Oleh Synehubov said three men and an 85-year-old woman were killed in the city of Kharkiv. Russia's defence ministry said its forces struck two bridges over the Dnipro River in Zaporizhzhia that it said were used to transport supplies for the Ukrainian military, with one of them hit for the third day in a row. Moscow denies deliberately targeting civilians, while US-led peace efforts continue and Russia and Ukraine carried out a large prisoner exchange near Belarus this week.",
+          "why": "Even as the prisoner exchange and peace talks make progress, Russia is stepping up strikes on front-line cities such as Zaporizhzhia, showing that the battlefield situation has not eased along with diplomatic contacts.",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "Zaporizhzhia",
+            "Kharkiv"
+          ]
+        },
+        "hi": {
+          "title": "रूसी हमलों ने यूक्रेन के ज़ापोरिज्जिया और खारकीव क्षेत्रों को निशाना बनाया, यूक्रेनी अधिकारियों के अनुसार 24 घंटे में कम से कम 8 की मौत और 70 से अधिक घायल",
+          "location": "यूक्रेन · ज़ापोरिज्जिया",
+          "summary": "रॉयटर्स के अनुसार, यूक्रेन के स्थानीय अधिकारियों ने 17 दिसंबर को कहा कि पिछले 24 घंटों में यूक्रेन के दक्षिण-पूर्वी ज़ापोरिज्जिया क्षेत्र और उत्तर-पूर्वी खारकीव क्षेत्र पर रूसी हमलों में कम से कम आठ लोगों की मौत हुई और 70 से अधिक घायल हुए। ज़ापोरिज्जिया के क्षेत्रीय अधिकारी इवान फेडोरोव ने टेलीग्राम पर कहा कि इस क्षेत्र में एक बच्चे सहित चार लोगों की मौत हुई; ज़ापोरिज्जिया शहर में बचावकर्मी पांच मंजिला अपार्टमेंट इमारत में लगी आग बुझाने में जुटे थे, जबकि निवासी जल्दबाजी में भाग निकले। खारकीव के क्षेत्रीय गवर्नर ओलेह सिनेहुबोव ने कहा कि खारकीव शहर में तीन पुरुषों और एक 85 वर्षीय महिला की मौत हुई। रूस के रक्षा मंत्रालय ने कहा कि उसकी सेनाओं ने ज़ापोरिज्जिया में नीपर नदी पर बने दो पुलों पर हमला किया, जिनका उपयोग उसके अनुसार यूक्रेनी सेना के लिए आपूर्ति ले जाने में किया जाता था, और इनमें से एक पुल लगातार तीसरे दिन निशाना बना। मॉस्को नागरिकों को जानबूझकर निशाना बनाने से इनकार करता है, जबकि अमेरिका के नेतृत्व वाले शांति प्रयास जारी हैं और इस सप्ताह रूस और यूक्रेन ने बेलारूस के पास बड़े पैमाने पर कैदियों का आदान-प्रदान किया।",
+          "why": "कैदी आदान-प्रदान और शांति वार्ता में प्रगति के बावजूद रूस ज़ापोरिज्जिया जैसे अग्रिम मोर्चे के शहरों पर हमले तेज कर रहा है, जो दर्शाता है कि कूटनीतिक संपर्कों के बावजूद युद्धक्षेत्र की स्थिति शांत नहीं हुई है।",
+          "tags": [
+            "यूक्रेन",
+            "रूस",
+            "ज़ापोरिज्जिया",
+            "खारकीव"
+          ]
+        },
+        "es": {
+          "title": "Ataques rusos golpean las regiones ucranianas de Zaporiyia y Járkov; según las autoridades ucranianas, al menos 8 muertos y más de 70 heridos en 24 horas",
+          "location": "Ucrania · Zaporiyia",
+          "summary": "Según Reuters, las autoridades locales ucranianas informaron el 17 de diciembre de que los ataques rusos contra la región suroriental de Zaporiyia y la región nororiental de Járkov en las últimas 24 horas causaron al menos ocho muertos y más de 70 heridos. El responsable regional de Zaporiyia, Ivan Fedorov, dijo en Telegram que cuatro personas, entre ellas un niño, murieron en la región; en la ciudad de Zaporiyia, los equipos de emergencia combatían un incendio en un bloque de apartamentos de cinco plantas mientras los residentes huían a toda prisa. El gobernador regional de Járkov, Oleg Synegubov, dijo que tres hombres y una mujer de 85 años murieron en la ciudad de Járkov. El Ministerio de Defensa ruso afirmó que sus fuerzas atacaron dos puentes sobre el río Dniéper en Zaporiyia que, según dijo, se utilizaban para transportar suministros al ejército ucraniano, y que uno de ellos fue alcanzado por tercer día consecutivo. Moscú niega atacar deliberadamente a civiles, mientras continúan los esfuerzos de paz liderados por Estados Unidos y Rusia y Ucrania realizaron esta semana un gran intercambio de prisioneros cerca de Bielorrusia.",
+          "why": "Aunque el intercambio de prisioneros y las negociaciones de paz avanzan, Rusia intensifica los ataques contra ciudades del frente como Zaporiyia, lo que muestra que la situación en el campo de batalla no se ha calmado pese a los contactos diplomáticos.",
+          "tags": [
+            "Ucrania",
+            "Rusia",
+            "Zaporiyia",
+            "Járkov"
+          ]
+        },
+        "fr": {
+          "title": "Des frappes russes touchent les régions ukrainiennes de Zaporijjia et de Kharkiv : au moins 8 morts et plus de 70 blessés en 24 heures selon les autorités ukrainiennes",
+          "location": "Ukraine · Zaporijjia",
+          "summary": "Selon Reuters, les autorités locales ukrainiennes ont indiqué le 17 décembre que les attaques russes contre la région de Zaporijjia, dans le sud-est, et celle de Kharkiv, dans le nord-est de l'Ukraine, avaient fait au moins huit morts et plus de 70 blessés au cours des dernières 24 heures. Le responsable régional de Zaporijjia, Ivan Fedorov, a déclaré sur Telegram que quatre personnes, dont un enfant, avaient été tuées dans la région ; dans la ville de Zaporijjia, les secouristes luttaient contre un incendie dans un immeuble d'habitation de cinq étages, tandis que des habitants fuyaient précipitamment. Le gouverneur régional de Kharkiv, Oleh Synehubov, a indiqué que trois hommes et une femme de 85 ans avaient été tués dans la ville de Kharkiv. Le ministère russe de la Défense a affirmé que ses forces avaient frappé deux ponts sur le Dniepr à Zaporijjia, qui servaient selon lui au transport de ravitaillement pour l'armée ukrainienne, l'un d'eux ayant été touché pour le troisième jour consécutif. Moscou nie viser délibérément des civils, alors que les efforts de paix menés par les États-Unis se poursuivent et que la Russie et l'Ukraine ont procédé cette semaine à un important échange de prisonniers près de la Biélorussie.",
+          "why": "Alors même que l'échange de prisonniers et les pourparlers de paix progressent, la Russie intensifie ses frappes sur des villes du front comme Zaporijjia, ce qui montre que la situation sur le champ de bataille ne s'est pas apaisée malgré les contacts diplomatiques.",
+          "tags": [
+            "Ukraine",
+            "Russie",
+            "Zaporijjia",
+            "Kharkiv"
+          ]
+        },
+        "ar": {
+          "title": "ضربات روسية تستهدف منطقتي زابوريجيا وخاركيف الأوكرانيتين، ومسؤولون أوكرانيون يقولون إن 8 أشخاص على الأقل قتلوا وأصيب أكثر من 70 خلال 24 ساعة",
+          "location": "أوكرانيا · زابوريجيا",
+          "summary": "وفقاً لرويترز، قالت السلطات المحلية الأوكرانية في 17 ديسمبر إن الهجمات الروسية على منطقة زابوريجيا جنوب شرقي أوكرانيا ومنطقة خاركيف شمال شرقيها خلال الـ24 ساعة الماضية أسفرت عن مقتل ثمانية أشخاص على الأقل وإصابة أكثر من 70. وقال المسؤول الإقليمي في زابوريجيا إيفان فيدوروف على تيليغرام إن أربعة أشخاص، بينهم طفل، قُتلوا في المنطقة؛ وفي مدينة زابوريجيا، كافح عمال الطوارئ حريقاً في مبنى سكني من خمسة طوابق بينما فر السكان على عجل. وقال حاكم منطقة خاركيف أوليغ سينيغوبوف إن ثلاثة رجال وامرأة تبلغ 85 عاماً قُتلوا في مدينة خاركيف. وقالت وزارة الدفاع الروسية إن قواتها استهدفت جسرين فوق نهر دنيبرو في زابوريجيا قالت إنهما كانا يُستخدمان لنقل الإمدادات للجيش الأوكراني، وإن أحد الجسرين تعرض للقصف لليوم الثالث على التوالي. وتنفي موسكو استهداف المدنيين عمداً، في حين تستمر جهود السلام التي تقودها الولايات المتحدة، وأجرت روسيا وأوكرانيا هذا الأسبوع عملية تبادل كبيرة للأسرى قرب بيلاروسيا.",
+          "why": "رغم التقدم في تبادل الأسرى ومحادثات السلام، تكثف روسيا ضرباتها على مدن خط المواجهة مثل زابوريجيا، ما يدل على أن الوضع في ساحة المعركة لم يهدأ مع الاتصالات الدبلوماسية.",
+          "tags": [
+            "أوكرانيا",
+            "روسيا",
+            "زابوريجيا",
+            "خاركيف"
+          ]
+        },
+        "ja": {
+          "title": "ロシア軍の攻撃がウクライナのザポリージャ州とハリコフ州を直撃、ウクライナ当局は24時間で少なくとも8人死亡、70人以上負傷と発表",
+          "location": "ウクライナ・ザポリージャ",
+          "summary": "ロイター通信によると、ウクライナの地方当局は12月17日、過去24時間にウクライナ南東部のザポリージャ州と北東部のハリコフ州へのロシア軍の攻撃で、少なくとも8人が死亡し、70人以上が負傷したと発表した。ザポリージャ州の地方当局者イワン・フェドロフ氏はテレグラムで、同州で子ども1人を含む4人が死亡したと述べた。ザポリージャ市では、住民が慌てて避難する中、緊急作業員が5階建てアパートの火災の消火に当たった。ハリコフ州のシネフボフ知事は、ハリコフ市で男性3人と85歳の女性が死亡したと述べた。ロシア国防省は、ウクライナ軍への物資輸送に使われていたとして、ザポリージャのドニプロ川にかかる2つの橋を攻撃したと述べ、そのうち1つは3日連続で攻撃されたとした。モスクワは民間人を故意に狙っていることを否定している。一方、米国主導の和平努力は続いており、ロシアとウクライナは今週、ベラルーシ付近で大規模な捕虜交換を実施した。",
+          "why": "捕虜交換や和平協議が進展する中でも、ロシアはザポリージャなど前線の都市への攻撃を強めており、外交的な接触にもかかわらず戦場の状況が緩和していないことを示している。",
+          "tags": [
+            "ウクライナ",
+            "ロシア",
+            "ザポリージャ",
+            "ハリコフ"
+          ]
+        },
+        "ko": {
+          "title": "러시아군 공격으로 우크라이나 자포리자·하르키우 지역 피격, 우크라이나 당국은 24시간 동안 최소 8명 사망·70여 명 부상 발표",
+          "location": "우크라이나 · 자포리자",
+          "summary": "로이터에 따르면 우크라이나 지방 당국은 12월 17일, 지난 24시간 동안 우크라이나 남동부 자포리자 지역과 북동부 하르키우 지역에 대한 러시아군의 공격으로 최소 8명이 숨지고 70여 명이 다쳤다고 밝혔다. 자포리자 지역 관리 이반 페도로우는 텔레그램에서 이 지역에서 어린이 1명을 포함해 4명이 숨졌다고 말했다. 자포리자 시에서는 주민들이 서둘러 대피하는 가운데 구조대원들이 5층짜리 아파트 화재를 진압했다. 하르키우 지역 올레흐 시네후보우 주지사는 하르키우 시에서 남성 3명과 85세 여성이 숨졌다고 밝혔다. 러시아 국방부는 우크라이나군에 물자를 수송하는 데 사용됐다며 자포리자의 드니프로강 다리 2곳을 타격했다고 밝혔으며, 그중 한 곳은 사흘 연속 공격을 받았다고 했다. 모스크바는 민간인을 고의로 겨냥했다는 점을 부인하고 있으며, 미국이 주도하는 평화 노력은 계속되고 있고 러시아와 우크라이나는 이번 주 벨라루스 인근에서 대규모 포로 교환을 실시했다.",
+          "why": "포로 교환과 평화 협상이 진전되는 와중에도 러시아는 자포리자 등 전선 도시에 대한 공격을 강화하고 있어, 외교적 접촉에도 불구하고 전장 상황이 완화되지 않았음을 보여준다.",
+          "tags": [
+            "우크라이나",
+            "러시아",
+            "자포리자",
+            "하르키우"
+          ]
+        },
+        "id": {
+          "title": "Serangan Rusia menghantam wilayah Zaporizhzhia dan Kharkiv di Ukraina; pejabat Ukraina menyebut sedikitnya 8 tewas dan lebih dari 70 terluka dalam 24 jam",
+          "location": "Ukraina · Zaporizhzhia",
+          "summary": "Menurut Reuters, otoritas setempat Ukraina mengatakan pada 17 Desember bahwa serangan Rusia terhadap wilayah Zaporizhzhia di tenggara dan wilayah Kharkiv di timur laut Ukraina selama 24 jam terakhir menewaskan sedikitnya delapan orang dan melukai lebih dari 70 orang. Pejabat wilayah Zaporizhzhia Ivan Fedorov mengatakan di Telegram bahwa empat orang, termasuk seorang anak, tewas di wilayah itu; di kota Zaporizhzhia, petugas darurat berjibaku memadamkan kebakaran di sebuah blok apartemen lima lantai sementara warga melarikan diri dengan tergesa-gesa. Gubernur wilayah Kharkiv Oleh Synehubov mengatakan tiga pria dan seorang perempuan berusia 85 tahun tewas di kota Kharkiv. Kementerian Pertahanan Rusia mengatakan pasukannya menyerang dua jembatan di atas Sungai Dnipro di Zaporizhzhia yang menurutnya digunakan untuk mengangkut pasokan bagi militer Ukraina, dan salah satunya dihantam untuk hari ketiga berturut-turut. Moskwa membantah sengaja menyasar warga sipil, sementara upaya perdamaian yang dipimpin AS terus berlanjut dan Rusia serta Ukraina pekan ini melakukan pertukaran tawanan besar-besaran di dekat Belarus.",
+          "why": "Meski pertukaran tawanan dan perundingan damai mengalami kemajuan, Rusia meningkatkan serangan ke kota-kota garis depan seperti Zaporizhzhia, menunjukkan bahwa situasi medan perang tidak mereda seiring kontak diplomatik.",
+          "tags": [
+            "Ukraina",
+            "Rusia",
+            "Zaporizhzhia",
+            "Kharkiv"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "以色列",
+        "约旦河西岸",
+        "定居点",
+        "艾森科特"
+      ],
+      "why": "以色列新政府上任后首次推进大规模定居点建设，被外界视为检验其是否会延续内塔尼亚胡政府定居点政策的信号，可能影响巴以局势和以色列与国际社会的关系。",
+      "id": "2133349848564826301",
+      "title": "【巴勒斯坦·约旦河西岸】以色列高级规划委员会推进约旦河西岸3000多套定居点住房计划，为艾森科特政府上台后首次",
+      "location": "巴勒斯坦·约旦河西岸",
+      "summary": "【巴勒斯坦·约旦河西岸】以色列国防部负责约旦河西岸建设审批的高级规划委员会12月16日推进了约旦河西岸以色列定居点3000多套住房的建设计划，这是总理加迪·艾森科特政府上台后的首次此类决定。据《以色列时报》报道，其中938套住房获得最终批准，另外2090套通过了较早阶段的审批；以色列媒体Ynet称，相关计划涉及19个定居点，其中包括杰宁附近的三个定居点，并称这一进程始于上届政府、新政府未予叫停。据报道，委员会还给予三个定居点“前哨”正式地位。以色列国防部长阿维格多·利伯曼对这一决定表示欢迎；美国参议员克里斯·范霍伦则写道，艾森科特曾说应以其行动来评判新政府，而“它的开局并不好”，以色列和平组织“现在就和平”也批评新政府本可推迟审批却选择延续以往政策。",
+      "lat": 31.9522,
+      "lng": 35.2332,
+      "url": "https://x.com/ynetnews/status/2133349848564826301",
+      "publishedAt": "2026-12-17T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Israel's Higher Planning Council advances plans for more than 3,000 settlement homes in the West Bank, the first such move under the Eisenkot government",
+          "location": "Palestine · West Bank",
+          "summary": "The Higher Planning Council of Israel's Defence Ministry, which approves construction in the West Bank, on December 16 advanced plans for more than 3,000 housing units in Israeli settlements in the West Bank, the first such decision since Prime Minister Gadi Eisenkot's government took office. According to The Times of Israel, 938 of the units received final approval and another 2,090 cleared an earlier planning stage; Israeli outlet Ynet said the plans cover 19 settlements, including three near Jenin, and that the process began under the previous government and was not halted by the new one. According to reports, the council also granted official status to three settlement “outposts.” Israeli Defence Minister Avigdor Liberman welcomed the decision; US Senator Chris Van Hollen wrote that Eisenkot had said the new government should be judged by its actions and that “it is not off to a good start,” while the Israeli peace group Peace Now also criticised the new government for choosing continuity with past policy when it could have delayed the approvals.",
+          "why": "The new Israeli government's first move to advance large-scale settlement construction is seen as a test of whether it will continue the Netanyahu government's settlement policy, and could affect the Israeli-Palestinian situation and Israel's relations with the international community.",
+          "tags": [
+            "Israel",
+            "West Bank",
+            "settlements",
+            "Eisenkot"
+          ]
+        },
+        "hi": {
+          "title": "इज़राइल की उच्च योजना परिषद ने वेस्ट बैंक में 3,000 से अधिक बस्ती आवासों की योजनाओं को आगे बढ़ाया, आइज़ेनकोट सरकार के तहत ऐसा पहला कदम",
+          "location": "फिलिस्तीन · वेस्ट बैंक",
+          "summary": "इज़राइल के रक्षा मंत्रालय की उच्च योजना परिषद, जो वेस्ट बैंक में निर्माण को मंजूरी देती है, ने 16 दिसंबर को वेस्ट बैंक की इज़राइली बस्तियों में 3,000 से अधिक आवास इकाइयों की योजनाओं को आगे बढ़ाया; यह प्रधानमंत्री गादी आइज़ेनकोट की सरकार के सत्ता संभालने के बाद ऐसा पहला फैसला है। टाइम्स ऑफ इज़राइल के अनुसार, इनमें से 938 इकाइयों को अंतिम मंजूरी मिली और अन्य 2,090 इकाइयों ने योजना का एक प्रारंभिक चरण पार किया; इज़राइली मीडिया वाइनेट ने कहा कि ये योजनाएं 19 बस्तियों को कवर करती हैं, जिनमें जेनिन के पास की तीन बस्तियां शामिल हैं, और यह प्रक्रिया पिछली सरकार के दौरान शुरू हुई थी और नई सरकार ने इसे नहीं रोका। रिपोर्टों के अनुसार, परिषद ने तीन बस्ती “चौकियों” को आधिकारिक दर्जा भी दिया। इज़राइल के रक्षा मंत्री अविगदोर लिबरमैन ने इस फैसले का स्वागत किया; अमेरिकी सीनेटर क्रिस वैन होलेन ने लिखा कि आइज़ेनकोट ने कहा था कि नई सरकार को उसके कार्यों से आंका जाना चाहिए और “इसकी शुरुआत अच्छी नहीं है,” जबकि इज़राइली शांति समूह पीस नाउ ने भी नई सरकार की आलोचना करते हुए कहा कि वह मंजूरियों में देरी कर सकती थी, लेकिन उसने पिछली नीति की निरंतरता चुनी।",
+          "why": "नई इज़राइली सरकार द्वारा बड़े पैमाने पर बस्ती निर्माण को आगे बढ़ाने का पहला कदम इस बात की परीक्षा माना जा रहा है कि क्या वह नेतन्याहू सरकार की बस्ती नीति जारी रखेगी, और यह इज़राइल-फिलिस्तीन स्थिति तथा अंतरराष्ट्रीय समुदाय के साथ इज़राइल के संबंधों को प्रभावित कर सकता है।",
+          "tags": [
+            "इज़राइल",
+            "वेस्ट बैंक",
+            "बस्तियां",
+            "आइज़ेनकोट"
+          ]
+        },
+        "es": {
+          "title": "El Consejo Superior de Planificación de Israel impulsa planes para más de 3.000 viviendas en asentamientos de Cisjordania, la primera medida de este tipo bajo el Gobierno de Eisenkot",
+          "location": "Palestina · Cisjordania",
+          "summary": "El Consejo Superior de Planificación del Ministerio de Defensa de Israel, que aprueba la construcción en Cisjordania, impulsó el 16 de diciembre planes para más de 3.000 viviendas en asentamientos israelíes de Cisjordania, la primera decisión de este tipo desde que asumió el Gobierno del primer ministro Gadi Eisenkot. Según The Times of Israel, 938 de las viviendas recibieron la aprobación final y otras 2.090 superaron una fase anterior de planificación; el medio israelí Ynet dijo que los planes abarcan 19 asentamientos, incluidos tres cerca de Yenín, y que el proceso comenzó bajo el Gobierno anterior y no fue detenido por el nuevo. Según informes, el consejo también otorgó estatus oficial a tres “puestos avanzados” de asentamientos. El ministro de Defensa israelí, Avigdor Liberman, acogió con satisfacción la decisión; el senador estadounidense Chris Van Hollen escribió que Eisenkot había dicho que el nuevo Gobierno debía ser juzgado por sus actos y que “no ha empezado con buen pie”, mientras que el grupo pacifista israelí Peace Now también criticó al nuevo Gobierno por optar por la continuidad con la política anterior cuando podría haber retrasado las aprobaciones.",
+          "why": "La primera medida del nuevo Gobierno israelí para impulsar la construcción a gran escala de asentamientos se considera una prueba de si continuará la política de asentamientos del Gobierno de Netanyahu, y podría afectar a la situación israelí-palestina y a las relaciones de Israel con la comunidad internacional.",
+          "tags": [
+            "Israel",
+            "Cisjordania",
+            "asentamientos",
+            "Eisenkot"
+          ]
+        },
+        "fr": {
+          "title": "Le Conseil supérieur de planification israélien fait avancer des projets de plus de 3 000 logements dans les colonies de Cisjordanie, une première sous le gouvernement Eisenkot",
+          "location": "Palestine · Cisjordanie",
+          "summary": "Le Conseil supérieur de planification du ministère israélien de la Défense, qui approuve les constructions en Cisjordanie, a fait avancer le 16 décembre des projets portant sur plus de 3 000 logements dans les colonies israéliennes de Cisjordanie, la première décision de ce type depuis l'entrée en fonctions du gouvernement du Premier ministre Gadi Eisenkot. Selon le Times of Israel, 938 de ces logements ont reçu une approbation finale et 2 090 autres ont franchi une étape antérieure de la planification ; le média israélien Ynet a indiqué que les projets concernent 19 colonies, dont trois près de Jénine, et que le processus avait commencé sous le gouvernement précédent sans être interrompu par le nouveau. Selon des informations de presse, le conseil a également accordé un statut officiel à trois « avant-postes » de colonies. Le ministre israélien de la Défense, Avigdor Liberman, a salué cette décision ; le sénateur américain Chris Van Hollen a écrit qu'Eisenkot avait dit que le nouveau gouvernement devait être jugé sur ses actes et qu'« il ne prend pas un bon départ », tandis que le mouvement pacifiste israélien La Paix maintenant a également reproché au nouveau gouvernement d'avoir choisi la continuité avec la politique passée alors qu'il aurait pu reporter ces approbations.",
+          "why": "La première initiative du nouveau gouvernement israélien visant à faire avancer la construction de colonies à grande échelle est considérée comme un test pour savoir s'il poursuivra la politique de colonisation du gouvernement Netanyahu, et pourrait influer sur la situation israélo-palestinienne et sur les relations d'Israël avec la communauté internationale.",
+          "tags": [
+            "Israël",
+            "Cisjordanie",
+            "colonies",
+            "Eisenkot"
+          ]
+        },
+        "ar": {
+          "title": "مجلس التخطيط الأعلى الإسرائيلي يدفع قدماً بخطط لأكثر من 3000 وحدة سكنية في مستوطنات الضفة الغربية، في أول خطوة من نوعها في عهد حكومة آيزنكوت",
+          "location": "فلسطين · الضفة الغربية",
+          "summary": "دفع مجلس التخطيط الأعلى التابع لوزارة الدفاع الإسرائيلية، الذي يوافق على البناء في الضفة الغربية، في 16 ديسمبر بخطط لأكثر من 3000 وحدة سكنية في المستوطنات الإسرائيلية في الضفة الغربية، وهو أول قرار من نوعه منذ تولي حكومة رئيس الوزراء غادي آيزنكوت مهامها. ووفقاً لصحيفة «تايمز أوف إسرائيل»، حصلت 938 من هذه الوحدات على الموافقة النهائية وتجاوزت 2090 وحدة أخرى مرحلة تخطيط سابقة؛ وقالت وسيلة الإعلام الإسرائيلية «واي نت» إن الخطط تشمل 19 مستوطنة، بينها ثلاث قرب جنين، وإن العملية بدأت في عهد الحكومة السابقة ولم توقفها الحكومة الجديدة. ووفقاً لتقارير، منح المجلس أيضاً صفة رسمية لثلاث «بؤر استيطانية». ورحّب وزير الدفاع الإسرائيلي أفيغدور ليبرمان بالقرار؛ وكتب السيناتور الأمريكي كريس فان هولين أن آيزنكوت قال إنه ينبغي الحكم على الحكومة الجديدة بأفعالها وأن «بدايتها ليست جيدة»، كما انتقدت حركة السلام الإسرائيلية «السلام الآن» الحكومة الجديدة لاختيارها الاستمرار في السياسة السابقة بينما كان بإمكانها تأجيل الموافقات.",
+          "why": "تُعد أول خطوة للحكومة الإسرائيلية الجديدة لدفع البناء الاستيطاني على نطاق واسع اختباراً لما إذا كانت ستواصل سياسة الاستيطان التي انتهجتها حكومة نتنياهو، وقد تؤثر على الوضع الإسرائيلي الفلسطيني وعلاقات إسرائيل مع المجتمع الدولي.",
+          "tags": [
+            "إسرائيل",
+            "الضفة الغربية",
+            "المستوطنات",
+            "آيزنكوت"
+          ]
+        },
+        "ja": {
+          "title": "イスラエルの上級計画委員会、ヨルダン川西岸の入植地住宅3000戸超の計画を前進、アイゼンコット政権下で初",
+          "location": "パレスチナ・ヨルダン川西岸",
+          "summary": "ヨルダン川西岸での建設を承認するイスラエル国防省の上級計画委員会は12月16日、ヨルダン川西岸のイスラエル入植地における3000戸超の住宅建設計画を前進させた。これはガディ・アイゼンコット首相の政権発足後初めての同様の決定である。タイムズ・オブ・イスラエルによると、このうち938戸が最終承認を受け、さらに2090戸がより早い段階の計画手続きを通過した。イスラエルのメディアYnetは、計画はジェニン近郊の3入植地を含む19の入植地に及び、この手続きは前政権下で始まり新政権によって止められなかったと報じた。報道によると、委員会は3つの入植地「前哨基地」に正式な地位を与えた。イスラエルのリーベルマン国防相はこの決定を歓迎した。一方、米国のクリス・バンホーレン上院議員は、アイゼンコット氏は新政権をその行動で判断すべきだと述べていたが「幸先の良いスタートではない」と書き、イスラエルの平和団体「ピース・ナウ」も、新政権は承認を先送りすることもできたのに従来の政策の継続を選んだと批判した。",
+          "why": "イスラエル新政権による初の大規模な入植地建設の前進は、ネタニヤフ政権の入植地政策を継続するかどうかの試金石とみなされており、イスラエル・パレスチナ情勢や国際社会とイスラエルの関係に影響を与える可能性がある。",
+          "tags": [
+            "イスラエル",
+            "ヨルダン川西岸",
+            "入植地",
+            "アイゼンコット"
+          ]
+        },
+        "ko": {
+          "title": "이스라엘 고등계획위원회, 요르단강 서안 정착촌 주택 3,000채 이상 계획 추진…아이젠코트 정부 들어 처음",
+          "location": "팔레스타인 · 요르단강 서안",
+          "summary": "요르단강 서안 건설을 승인하는 이스라엘 국방부 산하 고등계획위원회는 12월 16일 요르단강 서안 이스라엘 정착촌에 3,000채가 넘는 주택을 짓는 계획을 추진했다. 이는 가디 아이젠코트 총리 정부 출범 이후 처음 나온 이런 종류의 결정이다. 타임스 오브 이스라엘에 따르면 이 가운데 938채가 최종 승인을 받았고 2,090채가 이전 단계의 계획 절차를 통과했다. 이스라엘 매체 Ynet은 이 계획들이 제닌 인근 정착촌 3곳을 포함한 19개 정착촌에 걸쳐 있으며, 이 절차는 이전 정부 때 시작돼 새 정부가 중단하지 않았다고 보도했다. 보도에 따르면 위원회는 정착촌 '전초기지' 3곳에 공식 지위를 부여하기도 했다. 아비그도르 리베르만 이스라엘 국방장관은 이 결정을 환영했다. 반면 크리스 밴 홀런 미국 상원의원은 아이젠코트가 새 정부를 행동으로 판단해야 한다고 말했다며 \"좋은 출발이 아니다\"라고 썼고, 이스라엘 평화단체 '피스 나우'도 새 정부가 승인을 미룰 수 있었는데도 기존 정책을 이어가기로 했다고 비판했다.",
+          "why": "이스라엘 새 정부의 첫 대규모 정착촌 건설 추진은 네타냐후 정부의 정착촌 정책을 계속할지 가늠하는 시험대로 여겨지며, 이스라엘-팔레스타인 상황과 국제사회와 이스라엘의 관계에 영향을 줄 수 있다.",
+          "tags": [
+            "이스라엘",
+            "요르단강 서안",
+            "정착촌",
+            "아이젠코트"
+          ]
+        },
+        "id": {
+          "title": "Dewan Perencanaan Tinggi Israel memajukan rencana lebih dari 3.000 unit rumah permukiman di Tepi Barat, yang pertama di bawah pemerintahan Eisenkot",
+          "location": "Palestina · Tepi Barat",
+          "summary": "Dewan Perencanaan Tinggi Kementerian Pertahanan Israel, yang menyetujui pembangunan di Tepi Barat, pada 16 Desember memajukan rencana pembangunan lebih dari 3.000 unit rumah di permukiman Israel di Tepi Barat, keputusan pertama semacam itu sejak pemerintahan Perdana Menteri Gadi Eisenkot mulai menjabat. Menurut The Times of Israel, 938 unit di antaranya mendapat persetujuan akhir dan 2.090 unit lainnya melewati tahap perencanaan sebelumnya; media Israel Ynet mengatakan rencana itu mencakup 19 permukiman, termasuk tiga di dekat Jenin, dan proses tersebut dimulai pada masa pemerintahan sebelumnya serta tidak dihentikan oleh pemerintahan baru. Menurut laporan, dewan juga memberikan status resmi kepada tiga \"pos terdepan\" permukiman. Menteri Pertahanan Israel Avigdor Liberman menyambut keputusan itu; Senator AS Chris Van Hollen menulis bahwa Eisenkot pernah mengatakan pemerintahan baru harus dinilai dari tindakannya dan \"awal yang buruk\", sementara kelompok perdamaian Israel Peace Now juga mengkritik pemerintahan baru karena memilih melanjutkan kebijakan sebelumnya padahal bisa menunda persetujuan tersebut.",
+          "why": "Langkah pertama pemerintahan baru Israel untuk memajukan pembangunan permukiman berskala besar dipandang sebagai ujian apakah pemerintahan itu akan melanjutkan kebijakan permukiman pemerintahan Netanyahu, dan dapat memengaruhi situasi Israel-Palestina serta hubungan Israel dengan masyarakat internasional.",
+          "tags": [
+            "Israel",
+            "Tepi Barat",
+            "permukiman",
+            "Eisenkot"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "英国",
+        "英国央行",
+        "利率",
+        "通胀"
+      ],
+      "why": "英国央行的意外按兵不动与欧洲央行等主要央行的紧缩步伐形成对比，将影响英镑、英国国债收益率以及英国家庭和企业的借贷成本。",
+      "id": "2133534965744717897",
+      "title": "【英国·伦敦】英国央行以5票对4票决定维持基准利率在4%不变，未如市场预期加息，并称最早可能在明年2月再次加息",
+      "location": "英国·伦敦",
+      "summary": "【英国·伦敦】英国央行12月17日宣布，货币政策委员会以5票对4票决定将基准利率维持在4%不变，另外4名委员投票支持加息25个基点至4.25%。路透社此前报道，金融市场此前计入了接近80%的加息概率，多数经济学家也预计会加息，因此这一决定被视为意外。英国央行表示，11月英国消费者价格指数（CPI）通胀率为3.6%，与上月持平，预计到明年年中将升至4%左右，低于11月时的预期峰值；委员会认为，11月加息后的新证据不足以支持在本次会议上连续加息，但最早可能在2月再次加息。英国央行还指出，自上次会议以来全球能源价格有所回落，但仍高于冲突前水平。",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "url": "https://x.com/bankofengland/status/2133534965744717897",
+      "publishedAt": "2026-12-17T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Bank of England votes 5-4 to keep Bank Rate at 4%, defying expectations of a hike, and says a further rise is possible as soon as February",
+          "location": "United Kingdom · London",
+          "summary": "The Bank of England announced on December 17 that its Monetary Policy Committee had voted by 5 to 4 to keep Bank Rate unchanged at 4%, with the other four members voting to raise it by 25 basis points to 4.25%. Reuters had previously reported that financial markets were pricing in a nearly 80% chance of a hike and that most economists also expected an increase, so the decision was seen as a surprise. The Bank of England said UK consumer price index (CPI) inflation was 3.6% in November, unchanged from the previous month, and is expected to rise to around 4% by the middle of next year, a lower peak than expected in November; the committee judged that the evidence since the November rate rise did not justify a back-to-back increase at this meeting, although a further increase as soon as February is possible. The Bank of England also noted that global energy prices had fallen since the previous meeting but remained higher than before the conflict.",
+          "why": "The Bank of England's surprise hold contrasts with the tightening by the European Central Bank and other major central banks, and will affect sterling, UK government bond yields and borrowing costs for British households and businesses.",
+          "tags": [
+            "United Kingdom",
+            "Bank of England",
+            "interest rates",
+            "inflation"
+          ]
+        },
+        "hi": {
+          "title": "बैंक ऑफ इंग्लैंड ने 5-4 के मत से बैंक दर को 4% पर बनाए रखने का फैसला किया, दर बढ़ाने की उम्मीदों को झुठलाया, और कहा कि फरवरी में ही फिर से वृद्धि संभव है",
+          "location": "यूनाइटेड किंगडम · लंदन",
+          "summary": "बैंक ऑफ इंग्लैंड ने 17 दिसंबर को घोषणा की कि उसकी मौद्रिक नीति समिति ने 5-4 के बहुमत से बैंक दर को 4% पर अपरिवर्तित रखने का मत दिया, जबकि अन्य चार सदस्यों ने इसे 25 आधार अंक बढ़ाकर 4.25% करने के पक्ष में मत दिया। रॉयटर्स ने पहले बताया था कि वित्तीय बाजार दर वृद्धि की लगभग 80% संभावना का मूल्यांकन कर रहे थे और अधिकांश अर्थशास्त्री भी वृद्धि की उम्मीद कर रहे थे, इसलिए इस फैसले को आश्चर्य के रूप में देखा गया। बैंक ऑफ इंग्लैंड ने कहा कि नवंबर में ब्रिटेन की उपभोक्ता मूल्य सूचकांक (सीपीआई) मुद्रास्फीति 3.6% रही, जो पिछले महीने के समान थी, और अगले वर्ष के मध्य तक लगभग 4% तक बढ़ने की उम्मीद है, जो नवंबर में अपेक्षित चरम से कम है; समिति ने माना कि नवंबर में दर बढ़ाने के बाद के प्रमाण इस बैठक में लगातार दूसरी वृद्धि को उचित नहीं ठहराते, हालांकि फरवरी में ही फिर से वृद्धि संभव है। बैंक ऑफ इंग्लैंड ने यह भी कहा कि पिछली बैठक के बाद से वैश्विक ऊर्जा कीमतें गिरी हैं, लेकिन संघर्ष से पहले के स्तर से ऊंची बनी हुई हैं।",
+          "why": "बैंक ऑफ इंग्लैंड का अप्रत्याशित ठहराव यूरोपीय केंद्रीय बैंक और अन्य प्रमुख केंद्रीय बैंकों की सख्ती के विपरीत है, और यह पाउंड, ब्रिटिश सरकारी बॉन्ड प्रतिफल तथा ब्रिटिश परिवारों और व्यवसायों की उधारी लागत को प्रभावित करेगा।",
+          "tags": [
+            "यूनाइटेड किंगडम",
+            "बैंक ऑफ इंग्लैंड",
+            "ब्याज दरें",
+            "मुद्रास्फीति"
+          ]
+        },
+        "es": {
+          "title": "El Banco de Inglaterra vota 5-4 mantener el tipo de interés en el 4%, en contra de las expectativas de una subida, y dice que podría volver a subirlo ya en febrero",
+          "location": "Reino Unido · Londres",
+          "summary": "El Banco de Inglaterra anunció el 17 de diciembre que su Comité de Política Monetaria había votado por 5 contra 4 mantener el tipo de interés oficial sin cambios en el 4%, mientras que los otros cuatro miembros votaron por subirlo 25 puntos básicos, al 4,25%. Reuters había informado previamente de que los mercados financieros descontaban una probabilidad de subida cercana al 80% y que la mayoría de los economistas también esperaban un aumento, por lo que la decisión fue vista como una sorpresa. El Banco de Inglaterra dijo que la inflación del índice de precios al consumo (IPC) del Reino Unido fue del 3,6% en noviembre, sin cambios respecto al mes anterior, y que se espera que suba a alrededor del 4% a mediados del próximo año, un pico inferior al previsto en noviembre; el comité consideró que la evidencia desde la subida de noviembre no justificaba un aumento consecutivo en esta reunión, aunque es posible una nueva subida ya en febrero. El Banco de Inglaterra también señaló que los precios mundiales de la energía habían bajado desde la reunión anterior, pero seguían por encima de los niveles previos al conflicto.",
+          "why": "La sorprendente pausa del Banco de Inglaterra contrasta con el endurecimiento del Banco Central Europeo y otros grandes bancos centrales, y afectará a la libra, a los rendimientos de la deuda pública británica y a los costes de financiación de los hogares y las empresas británicas.",
+          "tags": [
+            "Reino Unido",
+            "Banco de Inglaterra",
+            "tipos de interés",
+            "inflación"
+          ]
+        },
+        "fr": {
+          "title": "La Banque d'Angleterre vote à 5 contre 4 le maintien de son taux directeur à 4 %, contre les attentes d'une hausse, et dit qu'un relèvement est possible dès février",
+          "location": "Royaume-Uni · Londres",
+          "summary": "La Banque d'Angleterre a annoncé le 17 décembre que son comité de politique monétaire avait voté à 5 contre 4 le maintien de son taux directeur à 4 %, les quatre autres membres ayant voté pour une hausse de 25 points de base, à 4,25 %. Reuters avait précédemment rapporté que les marchés financiers intégraient une probabilité de hausse proche de 80 % et que la plupart des économistes s'attendaient également à un relèvement, si bien que la décision a été perçue comme une surprise. La Banque d'Angleterre a indiqué que l'inflation mesurée par l'indice des prix à la consommation (IPC) britannique s'établissait à 3,6 % en novembre, inchangée par rapport au mois précédent, et devrait atteindre environ 4 % au milieu de l'année prochaine, un pic inférieur à celui prévu en novembre ; le comité a estimé que les données disponibles depuis la hausse de novembre ne justifiaient pas un relèvement consécutif lors de cette réunion, même si une nouvelle hausse est possible dès février. La Banque d'Angleterre a également noté que les prix mondiaux de l'énergie avaient baissé depuis la réunion précédente, tout en restant supérieurs à leur niveau d'avant le conflit.",
+          "why": "Le statu quo surprise de la Banque d'Angleterre contraste avec le resserrement mené par la Banque centrale européenne et d'autres grandes banques centrales, et influera sur la livre, les rendements des obligations d'État britanniques et le coût du crédit pour les ménages et les entreprises du Royaume-Uni.",
+          "tags": [
+            "Royaume-Uni",
+            "Banque d'Angleterre",
+            "taux d'intérêt",
+            "inflation"
+          ]
+        },
+        "ar": {
+          "title": "بنك إنجلترا يصوت بأغلبية 5 مقابل 4 للإبقاء على سعر الفائدة عند 4% خلافاً لتوقعات رفعه، ويقول إن رفعاً جديداً ممكن في أقرب وقت في فبراير",
+          "location": "المملكة المتحدة · لندن",
+          "summary": "أعلن بنك إنجلترا في 17 ديسمبر أن لجنة السياسة النقدية صوّتت بأغلبية 5 مقابل 4 للإبقاء على سعر الفائدة الأساسي دون تغيير عند 4%، بينما صوّت الأعضاء الأربعة الآخرون لرفعه بمقدار 25 نقطة أساس إلى 4.25%. وكانت رويترز قد ذكرت سابقاً أن الأسواق المالية كانت تسعّر احتمالاً يقارب 80% لرفع الفائدة وأن معظم الاقتصاديين كانوا يتوقعون أيضاً رفعها، لذلك اعتُبر القرار مفاجئاً. وقال بنك إنجلترا إن التضخم وفق مؤشر أسعار المستهلكين في المملكة المتحدة بلغ 3.6% في نوفمبر، دون تغيير عن الشهر السابق، ومن المتوقع أن يرتفع إلى نحو 4% بحلول منتصف العام المقبل، وهي ذروة أقل مما كان متوقعاً في نوفمبر؛ ورأت اللجنة أن الأدلة منذ رفع الفائدة في نوفمبر لا تبرر رفعاً متتالياً في هذا الاجتماع، رغم أن رفعاً جديداً ممكن في أقرب وقت في فبراير. وأشار بنك إنجلترا أيضاً إلى أن أسعار الطاقة العالمية انخفضت منذ الاجتماع السابق لكنها لا تزال أعلى من مستوياتها قبل الصراع.",
+          "why": "يتناقض التثبيت المفاجئ من بنك إنجلترا مع التشديد الذي ينتجه البنك المركزي الأوروبي وبنوك مركزية كبرى أخرى، وسيؤثر على الجنيه الإسترليني وعوائد السندات الحكومية البريطانية وتكاليف الاقتراض للأسر والشركات البريطانية.",
+          "tags": [
+            "المملكة المتحدة",
+            "بنك إنجلترا",
+            "أسعار الفائدة",
+            "التضخم"
+          ]
+        },
+        "ja": {
+          "title": "イングランド銀行、5対4で政策金利を4％に据え置き、利上げ予想を覆す、早ければ2月に再利上げの可能性と表明",
+          "location": "イギリス・ロンドン",
+          "summary": "イングランド銀行は12月17日、金融政策委員会が5対4の多数決で政策金利（バンクレート）を4％に据え置くことを決定したと発表した。残る4人の委員は25ベーシスポイントの利上げにより4.25％とすることを支持した。ロイター通信は事前に、金融市場が80％近い利上げ確率を織り込んでおり、大多数のエコノミストも利上げを予想していたと報じていたため、この決定はサプライズと受け止められた。イングランド銀行は、11月の英国の消費者物価指数（CPI）上昇率は前月と変わらず3.6％で、来年半ばまでに約4％に上昇すると予想されるが、これは11月時点の予想ピークより低いと述べた。委員会は、11月の利上げ以降の証拠は今回の会合で連続して利上げすることを正当化しないと判断したが、早ければ2月に追加利上げの可能性があるとした。イングランド銀行はまた、前回会合以降、世界のエネルギー価格は低下したものの、紛争前より高い水準にとどまっていると指摘した。",
+          "why": "イングランド銀行の予想外の据え置きは、欧州中央銀行など主要中央銀行の引き締めとは対照的であり、ポンド、英国国債利回り、英国家計や企業の借入コストに影響を与える。",
+          "tags": [
+            "イギリス",
+            "イングランド銀行",
+            "金利",
+            "インフレ"
+          ]
+        },
+        "ko": {
+          "title": "영란은행, 5대 4로 기준금리 4% 동결…금리 인상 예상 뒤집어, 빠르면 2월 추가 인상 가능성 시사",
+          "location": "영국 · 런던",
+          "summary": "영란은행은 12월 17일 통화정책위원회가 5대 4로 기준금리(뱅크 레이트)를 4%로 동결하기로 결정했다고 발표했다. 나머지 4명의 위원은 25bp 인상해 4.25%로 올리는 데 찬성했다. 로이터는 앞서 금융시장이 80%에 가까운 인상 확률을 반영하고 있었고 대부분의 이코노미스트도 인상을 예상했다고 보도했으며, 이에 따라 이번 결정은 예상 밖으로 받아들여졌다. 영란은행은 11월 영국 소비자물가지수(CPI) 상승률이 전월과 같은 3.6%였으며, 내년 중반까지 약 4%로 오를 것으로 예상되는데 이는 11월 당시 예상했던 정점보다 낮다고 밝혔다. 위원회는 11월 금리 인상 이후의 증거가 이번 회의에서 연속 인상을 정당화하지 않는다고 판단했지만, 빠르면 2월에 추가 인상이 가능하다고 했다. 영란은행은 또 지난 회의 이후 세계 에너지 가격이 하락했지만 분쟁 이전보다는 높은 수준을 유지하고 있다고 지적했다.",
+          "why": "영란은행의 예상 밖 동결은 유럽중앙은행 등 주요 중앙은행의 긴축과 대비되며, 파운드화, 영국 국채 수익률, 영국 가계와 기업의 차입 비용에 영향을 줄 것이다.",
+          "tags": [
+            "영국",
+            "영란은행",
+            "금리",
+            "인플레이션"
+          ]
+        },
+        "id": {
+          "title": "Bank of England memutuskan 5-4 mempertahankan suku bunga di 4%, di luar ekspektasi kenaikan, dan mengatakan kenaikan lanjutan mungkin terjadi paling cepat pada Februari",
+          "location": "Inggris · London",
+          "summary": "Bank of England mengumumkan pada 17 Desember bahwa Komite Kebijakan Moneter memilih dengan 5 berbanding 4 untuk mempertahankan suku bunga acuan (Bank Rate) di 4%, sementara empat anggota lainnya memilih menaikkannya 25 basis poin menjadi 4,25%. Reuters sebelumnya melaporkan bahwa pasar keuangan memperhitungkan peluang kenaikan hampir 80% dan sebagian besar ekonom juga memperkirakan kenaikan, sehingga keputusan ini dipandang sebagai kejutan. Bank of England mengatakan inflasi indeks harga konsumen (CPI) Inggris pada November sebesar 3,6%, tidak berubah dari bulan sebelumnya, dan diperkirakan naik menjadi sekitar 4% pada pertengahan tahun depan, puncak yang lebih rendah dari perkiraan pada November; komite menilai bukti sejak kenaikan suku bunga pada November tidak membenarkan kenaikan berturut-turut pada pertemuan ini, meskipun kenaikan lanjutan mungkin terjadi paling cepat pada Februari. Bank of England juga mencatat bahwa harga energi global telah turun sejak pertemuan sebelumnya tetapi masih lebih tinggi dibandingkan sebelum konflik.",
+          "why": "Keputusan menahan suku bunga yang mengejutkan dari Bank of England kontras dengan pengetatan oleh Bank Sentral Eropa dan bank sentral besar lainnya, dan akan memengaruhi pound sterling, imbal hasil obligasi pemerintah Inggris, serta biaya pinjaman bagi rumah tangga dan bisnis Inggris.",
+          "tags": [
+            "Inggris",
+            "Bank of England",
+            "suku bunga",
+            "inflasi"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "欧盟",
+        "TikTok",
+        "数字服务法",
+        "未成年人保护"
+      ],
+      "why": "这是欧盟首次以“成瘾性设计”为由对大型平台处以巨额罚款，可能为全球监管社交媒体、保护未成年人树立先例，并加剧欧美与中国科技企业之间的监管摩擦。",
+      "id": "2133531449974194289",
+      "title": "【比利时·布鲁塞尔】欧盟以“成瘾性设计”为由对TikTok处以19.1亿欧元罚款，为《数字服务法》实施以来最高罚款",
+      "location": "比利时·布鲁塞尔",
+      "summary": "【比利时·布鲁塞尔】欧盟委员会12月17日宣布，依据《数字服务法》对TikTok处以19.1亿欧元（约20亿美元）罚款，理由是该平台忽视其“成瘾性设计”的有害影响；据Politico报道，这是欧盟数字平台监管规则下开出的最高罚款。欧盟委员会表示，TikTok的无限滚动、自动播放、短视频和高度个性化推送等设计强化了用户对服务的过度和强迫性使用，使许多用户极难停止使用；欧盟负责技术事务的执行副主席亨娜·维尔库宁称，这款应用“就像一台老虎机”，未成年人也可以全天候使用。欧盟委员会要求TikTok关闭无限滚动和默认视频自动播放、减少推送通知，并为未成年人设置强制休息和禁止夜间使用等保护措施，TikTok须在明年5月前提交整改方案。TikTok发言人表示“强烈不同意”这一决定并将提出上诉，称该决定“基于政治原因而非客观证据”。",
+      "lat": 50.8503,
+      "lng": 4.3517,
+      "url": "https://x.com/business/status/2133531449974194289",
+      "publishedAt": "2026-12-17T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "EU fines TikTok €1.91 billion over “addictive design,” the largest fine since the Digital Services Act took effect",
+          "location": "Belgium · Brussels",
+          "summary": "The European Commission announced on December 17 that it had fined TikTok €1.91 billion (about $2 billion) under the Digital Services Act for neglecting the “harmful impact of its addictive design”; according to Politico, it is the largest fine for a violation of the EU's digital platform regulations. The Commission said design features such as TikTok's infinite scroll, autoplay, short videos and highly personalised feeds reinforce the excessive and compulsive use of its service, making it extremely difficult for many users to disengage; the EU's executive vice-president for tech, Henna Virkkunen, said the app “functions like a slot machine” that even minors can access 24/7. The Commission ordered TikTok to disable infinite scrolling and default video autoplay, reduce push notifications, and add protections for minors such as mandatory breaks and preventing them from connecting at night; TikTok must submit a plan on how it will change its design by May next year. A TikTok spokesperson said the company “strongly disagrees” with the decision and would appeal, saying it was “based on political reasons rather than objective evidence.”",
+          "why": "This is the first time the EU has imposed a huge fine on a major platform over “addictive design,” which could set a precedent for regulating social media and protecting minors worldwide and add to regulatory friction between the West and Chinese tech companies.",
+          "tags": [
+            "European Union",
+            "TikTok",
+            "Digital Services Act",
+            "protection of minors"
+          ]
+        },
+        "hi": {
+          "title": "यूरोपीय संघ ने “लत लगाने वाले डिज़ाइन” के लिए टिकटॉक पर 1.91 अरब यूरो का जुर्माना लगाया, डिजिटल सेवा अधिनियम लागू होने के बाद सबसे बड़ा जुर्माना",
+          "location": "बेल्जियम · ब्रसेल्स",
+          "summary": "यूरोपीय आयोग ने 17 दिसंबर को घोषणा की कि उसने डिजिटल सेवा अधिनियम के तहत टिकटॉक पर 1.91 अरब यूरो (लगभग 2 अरब डॉलर) का जुर्माना लगाया है, क्योंकि उसने अपने “लत लगाने वाले डिज़ाइन के हानिकारक प्रभाव” की अनदेखी की; पॉलिटिको के अनुसार, यह यूरोपीय संघ के डिजिटल प्लेटफॉर्म नियमों के उल्लंघन के लिए सबसे बड़ा जुर्माना है। आयोग ने कहा कि टिकटॉक की अनंत स्क्रॉलिंग, ऑटोप्ले, छोटे वीडियो और अत्यधिक व्यक्तिगत फीड जैसी डिज़ाइन विशेषताएं इसकी सेवा के अत्यधिक और बाध्यकारी उपयोग को मजबूत करती हैं, जिससे कई उपयोगकर्ताओं के लिए इससे अलग होना बेहद कठिन हो जाता है; प्रौद्योगिकी के लिए यूरोपीय संघ की कार्यकारी उपाध्यक्ष हेन्ना विर्कुनेन ने कहा कि यह ऐप “एक स्लॉट मशीन की तरह काम करता है,” जिसे नाबालिग भी 24 घंटे इस्तेमाल कर सकते हैं। आयोग ने टिकटॉक को अनंत स्क्रॉलिंग और डिफ़ॉल्ट वीडियो ऑटोप्ले बंद करने, पुश नोटिफिकेशन कम करने, और नाबालिगों के लिए अनिवार्य विराम तथा रात में कनेक्ट होने से रोकने जैसे सुरक्षा उपाय जोड़ने का आदेश दिया; टिकटॉक को अगले वर्ष मई तक यह बताने वाली योजना प्रस्तुत करनी होगी कि वह अपने डिज़ाइन को कैसे बदलेगा। टिकटॉक के एक प्रवक्ता ने कहा कि कंपनी इस फैसले से “पूरी तरह असहमत” है और इसके खिलाफ अपील करेगी, और कहा कि यह “वस्तुनिष्ठ साक्ष्य के बजाय राजनीतिक कारणों पर आधारित” है।",
+          "why": "यह पहली बार है जब यूरोपीय संघ ने “लत लगाने वाले डिज़ाइन” के कारण किसी बड़े प्लेटफॉर्म पर भारी जुर्माना लगाया है, जो दुनिया भर में सोशल मीडिया के नियमन और नाबालिगों की सुरक्षा के लिए मिसाल बन सकता है और पश्चिम तथा चीनी प्रौद्योगिकी कंपनियों के बीच नियामकीय टकराव बढ़ा सकता है।",
+          "tags": [
+            "यूरोपीय संघ",
+            "टिकटॉक",
+            "डिजिटल सेवा अधिनियम",
+            "नाबालिगों की सुरक्षा"
+          ]
+        },
+        "es": {
+          "title": "La UE multa a TikTok con 1.910 millones de euros por su “diseño adictivo”, la mayor sanción desde la entrada en vigor de la Ley de Servicios Digitales",
+          "location": "Bélgica · Bruselas",
+          "summary": "La Comisión Europea anunció el 17 de diciembre que había multado a TikTok con 1.910 millones de euros (unos 2.000 millones de dólares) en virtud de la Ley de Servicios Digitales por haber descuidado el “impacto nocivo de su diseño adictivo”; según Politico, es la mayor multa por una infracción de la normativa europea sobre plataformas digitales. La Comisión dijo que características de diseño como el desplazamiento infinito, la reproducción automática, los vídeos cortos y los feeds altamente personalizados de TikTok refuerzan el uso excesivo y compulsivo de su servicio, lo que hace extremadamente difícil que muchos usuarios se desconecten; la vicepresidenta ejecutiva de la UE para asuntos tecnológicos, Henna Virkkunen, afirmó que la aplicación “funciona como una máquina tragaperras” a la que incluso los menores pueden acceder las 24 horas. La Comisión ordenó a TikTok desactivar el desplazamiento infinito y la reproducción automática de vídeos por defecto, reducir las notificaciones push y añadir protecciones para menores, como pausas obligatorias e impedirles conectarse por la noche; TikTok deberá presentar antes de mayo del próximo año un plan sobre cómo cambiará su diseño. Un portavoz de TikTok dijo que la empresa “discrepa firmemente” de la decisión y que la recurrirá, afirmando que se basa en “razones políticas y no en pruebas objetivas”.",
+          "why": "Es la primera vez que la UE impone una multa millonaria a una gran plataforma por su “diseño adictivo”, lo que podría sentar un precedente para regular las redes sociales y proteger a los menores en todo el mundo y aumentar la fricción regulatoria entre Occidente y las empresas tecnológicas chinas.",
+          "tags": [
+            "Unión Europea",
+            "TikTok",
+            "Ley de Servicios Digitales",
+            "protección de menores"
+          ]
+        },
+        "fr": {
+          "title": "L'UE inflige à TikTok une amende de 1,91 milliard d'euros pour sa « conception addictive », la plus lourde depuis l'entrée en vigueur du règlement sur les services numériques",
+          "location": "Belgique · Bruxelles",
+          "summary": "La Commission européenne a annoncé le 17 décembre avoir infligé à TikTok une amende de 1,91 milliard d'euros (environ 2 milliards de dollars) au titre du règlement sur les services numériques, pour avoir négligé « l'impact néfaste de sa conception addictive » ; selon Politico, il s'agit de la plus lourde amende pour une violation de la réglementation européenne sur les plateformes numériques. La Commission a indiqué que des caractéristiques de conception telles que le défilement infini, la lecture automatique, les vidéos courtes et les fils hautement personnalisés de TikTok renforcent l'usage excessif et compulsif de son service, rendant extrêmement difficile pour de nombreux utilisateurs de s'en détacher ; la vice-présidente exécutive de l'UE chargée du numérique, Henna Virkkunen, a affirmé que l'application « fonctionne comme une machine à sous », à laquelle même les mineurs peuvent accéder 24 heures sur 24. La Commission a ordonné à TikTok de désactiver le défilement infini et la lecture automatique des vidéos par défaut, de réduire les notifications push et d'ajouter des protections pour les mineurs, comme des pauses obligatoires et l'impossibilité de se connecter la nuit ; TikTok doit présenter d'ici mai prochain un plan sur la manière dont il modifiera sa conception. Un porte-parole de TikTok a déclaré que l'entreprise était « en profond désaccord » avec la décision et ferait appel, affirmant qu'elle reposait sur « des raisons politiques plutôt que sur des preuves objectives ».",
+          "why": "C'est la première fois que l'UE inflige une amende colossale à une grande plateforme pour sa « conception addictive », ce qui pourrait créer un précédent pour la régulation des réseaux sociaux et la protection des mineurs dans le monde et accentuer les frictions réglementaires entre l'Occident et les entreprises technologiques chinoises.",
+          "tags": [
+            "Union européenne",
+            "TikTok",
+            "règlement sur les services numériques",
+            "protection des mineurs"
+          ]
+        },
+        "ar": {
+          "title": "الاتحاد الأوروبي يغرّم تيك توك 1.91 مليار يورو بسبب «التصميم المسبب للإدمان»، في أكبر غرامة منذ دخول قانون الخدمات الرقمية حيز التنفيذ",
+          "location": "بلجيكا · بروكسل",
+          "summary": "أعلنت المفوضية الأوروبية في 17 ديسمبر أنها فرضت على تيك توك غرامة قدرها 1.91 مليار يورو (نحو ملياري دولار) بموجب قانون الخدمات الرقمية لإهماله «الأثر الضار لتصميمه المسبب للإدمان»؛ ووفقاً لموقع بوليتيكو، فهي أكبر غرامة تُفرض بسبب انتهاك قواعد الاتحاد الأوروبي الخاصة بالمنصات الرقمية. وقالت المفوضية إن خصائص تصميم مثل التمرير اللانهائي والتشغيل التلقائي ومقاطع الفيديو القصيرة والموجزات شديدة التخصيص في تيك توك تعزز الاستخدام المفرط والقسري لخدمتها، ما يجعل من الصعب للغاية على كثير من المستخدمين التوقف عن استخدامها؛ وقالت نائبة رئيس المفوضية التنفيذية للشؤون الرقمية هينا فيرككونن إن التطبيق «يعمل مثل آلة القمار» التي يمكن حتى للقاصرين الوصول إليها على مدار الساعة. وأمرت المفوضية تيك توك بتعطيل التمرير اللانهائي والتشغيل التلقائي الافتراضي لمقاطع الفيديو، وتقليل الإشعارات الفورية، وإضافة وسائل حماية للقاصرين مثل فترات الراحة الإلزامية ومنعهم من الاتصال ليلاً؛ ويتعين على تيك توك تقديم خطة بحلول مايو المقبل حول كيفية تغيير تصميمه. وقال متحدث باسم تيك توك إن الشركة «تختلف بشدة» مع القرار وستستأنفه، مؤكداً أنه «يستند إلى أسباب سياسية وليس إلى أدلة موضوعية».",
+          "why": "هذه أول مرة يفرض فيها الاتحاد الأوروبي غرامة ضخمة على منصة كبرى بسبب «التصميم المسبب للإدمان»، ما قد يشكل سابقة لتنظيم وسائل التواصل الاجتماعي وحماية القاصرين حول العالم ويزيد الاحتكاك التنظيمي بين الغرب وشركات التكنولوجيا الصينية.",
+          "tags": [
+            "الاتحاد الأوروبي",
+            "تيك توك",
+            "قانون الخدمات الرقمية",
+            "حماية القاصرين"
+          ]
+        },
+        "ja": {
+          "title": "EU、TikTokに「依存性のある設計」を理由に19億1000万ユーロの制裁金、デジタルサービス法施行後で最高額",
+          "location": "ベルギー・ブリュッセル",
+          "summary": "欧州委員会は12月17日、TikTokが「依存性のある設計の有害な影響」を軽視したとして、デジタルサービス法に基づき19億1000万ユーロ（約20億ドル）の制裁金を科したと発表した。ポリティコによると、これはEUのデジタルプラットフォーム規制違反に対する制裁金として最高額である。欧州委員会は、TikTokの無限スクロール、自動再生、短い動画、高度にパーソナライズされたフィードなどの設計上の特徴が、サービスの過度で強迫的な利用を強め、多くのユーザーが利用をやめることを極めて困難にしていると述べた。EUのデジタル担当上級副委員長ヘンナ・ビルクネン氏は、このアプリは「スロットマシンのように機能し」、未成年者でさえ24時間アクセスできると述べた。欧州委員会はTikTokに対し、無限スクロールと動画のデフォルト自動再生を無効にし、プッシュ通知を減らし、強制的な休憩や夜間の接続制限など未成年者向けの保護措置を追加するよう命じた。TikTokは来年5月までに設計をどう変更するかの計画を提出しなければならない。TikTokの広報担当者は、この決定に「強く反対」し控訴するとして、決定は「客観的な証拠ではなく政治的理由に基づいている」と述べた。",
+          "why": "EUが「依存性のある設計」を理由に大手プラットフォームに巨額の制裁金を科したのは初めてであり、世界的なSNS規制や未成年者保護の先例となる可能性があり、西側と中国のテクノロジー企業との規制をめぐる摩擦を強める可能性がある。",
+          "tags": [
+            "EU",
+            "TikTok",
+            "デジタルサービス法",
+            "未成年者保護"
+          ]
+        },
+        "ko": {
+          "title": "EU, '중독성 있는 설계'를 이유로 틱톡에 19억 1천만 유로 과징금…디지털서비스법 시행 이후 최대",
+          "location": "벨기에 · 브뤼셀",
+          "summary": "유럽연합 집행위원회는 12월 17일 틱톡이 '중독성 있는 설계의 유해한 영향'을 소홀히 했다며 디지털서비스법(DSA)에 따라 19억 1천만 유로(약 20억 달러)의 과징금을 부과했다고 발표했다. 폴리티코에 따르면 이는 EU 디지털 플랫폼 규정 위반에 대한 과징금 중 최대 규모다. 집행위원회는 틱톡의 무한 스크롤, 자동 재생, 짧은 영상, 고도로 개인화된 피드 같은 설계 기능이 서비스의 과도하고 강박적인 사용을 강화해 많은 이용자가 사용을 중단하기 극히 어렵게 만든다고 밝혔다. EU 디지털 담당 수석 부위원장 헨나 비르쿠넨은 이 앱이 \"슬롯머신처럼 작동하며\" 미성년자도 24시간 접근할 수 있다고 말했다. 집행위원회는 틱톡에 무한 스크롤과 기본 동영상 자동 재생을 비활성화하고, 푸시 알림을 줄이며, 의무적 휴식과 야간 접속 차단 등 미성년자 보호 조치를 추가하라고 명령했다. 틱톡은 내년 5월까지 설계를 어떻게 바꿀지에 대한 계획을 제출해야 한다. 틱톡 대변인은 이번 결정에 \"강하게 동의하지 않는다\"며 항소하겠다고 밝혔고, 결정이 \"객관적 증거가 아니라 정치적 이유에 기반한다\"고 말했다.",
+          "why": "EU가 '중독성 있는 설계'를 이유로 대형 플랫폼에 거액의 과징금을 부과한 것은 처음으로, 전 세계 소셜미디어 규제와 미성년자 보호의 선례가 될 수 있으며 서방과 중국 기술기업 간의 규제 마찰을 키울 수 있다.",
+          "tags": [
+            "EU",
+            "틱톡",
+            "디지털서비스법",
+            "미성년자 보호"
+          ]
+        },
+        "id": {
+          "title": "UE mendenda TikTok 1,91 miliar euro karena \"desain adiktif\", denda terbesar sejak Undang-Undang Layanan Digital berlaku",
+          "location": "Belgia · Brussel",
+          "summary": "Komisi Eropa mengumumkan pada 17 Desember bahwa pihaknya mendenda TikTok sebesar 1,91 miliar euro (sekitar 2 miliar dolar AS) berdasarkan Undang-Undang Layanan Digital karena mengabaikan \"dampak berbahaya dari desain adiktifnya\"; menurut Politico, ini adalah denda terbesar atas pelanggaran aturan platform digital UE. Komisi mengatakan fitur desain seperti gulir tanpa henti, putar otomatis, video pendek, dan umpan yang sangat dipersonalisasi di TikTok memperkuat penggunaan layanan secara berlebihan dan kompulsif, sehingga sangat sulit bagi banyak pengguna untuk berhenti; wakil presiden eksekutif UE untuk urusan teknologi, Henna Virkkunen, mengatakan aplikasi itu \"berfungsi seperti mesin slot\" yang bahkan dapat diakses anak di bawah umur 24 jam sehari. Komisi memerintahkan TikTok menonaktifkan gulir tanpa henti dan putar otomatis video secara bawaan, mengurangi notifikasi push, serta menambahkan perlindungan bagi anak di bawah umur seperti jeda wajib dan pencegahan akses pada malam hari; TikTok harus menyerahkan rencana tentang cara mengubah desainnya paling lambat Mei tahun depan. Juru bicara TikTok mengatakan perusahaan \"sangat tidak setuju\" dengan keputusan itu dan akan mengajukan banding, dengan menyatakan keputusan tersebut \"didasarkan pada alasan politik, bukan bukti objektif\".",
+          "why": "Ini pertama kalinya UE menjatuhkan denda besar kepada platform besar karena \"desain adiktif\", yang dapat menjadi preseden bagi regulasi media sosial dan perlindungan anak di bawah umur di seluruh dunia serta menambah gesekan regulasi antara Barat dan perusahaan teknologi Tiongkok.",
+          "tags": [
+            "Uni Eropa",
+            "TikTok",
+            "Undang-Undang Layanan Digital",
+            "perlindungan anak di bawah umur"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "西班牙",
+        "Vox",
+        "欧洲检察署",
+        "欧盟预算"
+      ],
+      "why": "调查发生在Vox有望成为西班牙自1975年佛朗哥去世后首个进入政府的极右翼政党之际，可能影响人民党与Vox的组阁谈判和西班牙政局走向。",
+      "id": "2133474713284280585",
+      "title": "【西班牙·马德里】欧洲检察署在西班牙警方协助下对极右翼政党Vox马德里总部采取调查措施，调查涉嫌欺诈欧盟预算等行为",
+      "location": "西班牙·马德里",
+      "summary": "【西班牙·马德里】欧洲检察署（EPPO）12月17日宣布，其驻马德里办公室当天在西班牙国家警察经济与税务犯罪部门（UDEF）的协助下，对西班牙政党Vox位于马德里的总部采取调查措施。欧洲检察署表示，所调查的事实可能构成欺诈欧盟总预算、挪用公共资金和伪造文件等罪行，并称前一天欧洲首席检察官已请求欧洲议会取消Vox欧洲议会议员豪尔赫·布克萨德的豁免权；检方强调，所有相关人员在被西班牙主管法院判定有罪之前均推定无罪。据《卫报》报道，调查似乎涉及Vox欧洲议会代表团地方助理的合同。Vox表示其代表团签订的所有合同完全合法，已得到欧洲议会和西班牙社会保障体系的认可，并称将全力配合调查，但质疑为何仅为获取两份合同和社会保险文件就采取如此大规模的行动；此次行动正值Vox与在11月29日提前大选中得票第一的人民党就组建联合政府进行谈判。",
+      "lat": 40.4168,
+      "lng": -3.7038,
+      "url": "https://x.com/EUProsecutor/status/2133474713284280585",
+      "publishedAt": "2026-12-17T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "European Public Prosecutor's Office, backed by Spanish police, carries out investigative measures at Madrid headquarters of far-right Vox party over suspected fraud against the EU budget",
+          "location": "Spain · Madrid",
+          "summary": "The European Public Prosecutor's Office (EPPO) announced on December 17 that its office in Madrid was that day conducting investigative measures at the Madrid headquarters of Spain's Vox party, supported by the Spanish National Police's economic and tax crime unit (UDEF). The EPPO said the facts under investigation may constitute possible fraud against the European Union's general budget, misappropriation of public funds and forgery, and that the day before, the European Chief Prosecutor had requested the European Parliament to lift the immunity of Vox MEP Jorge Buxadé; prosecutors stressed that all persons involved are presumed innocent until proven guilty by the competent Spanish courts. According to The Guardian, the investigation appears to concern contracts for local assistants in Vox's delegation to the European Parliament. Vox said all contracts signed by its delegation were entirely legal and had been validated by the European Parliament and the Spanish social security system, and said it would cooperate fully with the investigation, while questioning why an operation of such scale was needed simply to obtain two contracts and social security documentation; the action comes as Vox holds talks on forming a coalition government with the People's Party, which came first in the snap general election on November 29.",
+          "why": "The investigation comes as Vox looks set to become the first far-right party to enter government in Spain since Franco's death in 1975, and could affect coalition talks between the People's Party and Vox and the direction of Spanish politics.",
+          "tags": [
+            "Spain",
+            "Vox",
+            "European Public Prosecutor's Office",
+            "EU budget"
+          ]
+        },
+        "hi": {
+          "title": "यूरोपीय अभियोजक कार्यालय ने स्पेनी पुलिस के सहयोग से चरमपंथी दक्षिणपंथी पार्टी वॉक्स के मैड्रिड मुख्यालय में जांच कार्रवाई की, यूरोपीय संघ के बजट के साथ धोखाधड़ी का संदेह",
+          "location": "स्पेन · मैड्रिड",
+          "summary": "यूरोपीय अभियोजक कार्यालय (ईपीपीओ) ने 17 दिसंबर को घोषणा की कि उसका मैड्रिड कार्यालय उस दिन स्पेनी नेशनल पुलिस की आर्थिक और कर अपराध इकाई (यूडीईएफ) के सहयोग से स्पेनी पार्टी वॉक्स के मैड्रिड स्थित मुख्यालय में जांच कार्रवाई कर रहा है। ईपीपीओ ने कहा कि जांच के तहत तथ्य संभावित रूप से यूरोपीय संघ के सामान्य बजट के खिलाफ धोखाधड़ी, सार्वजनिक धन के दुरुपयोग और जालसाजी का गठन कर सकते हैं, और एक दिन पहले यूरोपीय मुख्य अभियोजक ने यूरोपीय संसद से वॉक्स के यूरोपीय संसद सदस्य होर्खे बुक्सादे की उन्मुक्ति हटाने का अनुरोध किया था; अभियोजकों ने जोर दिया कि सक्षम स्पेनी अदालतों द्वारा दोषी साबित होने तक सभी संबंधित व्यक्तियों को निर्दोष माना जाता है। द गार्जियन के अनुसार, जांच वॉक्स के यूरोपीय संसद प्रतिनिधिमंडल के स्थानीय सहायकों के अनुबंधों से संबंधित प्रतीत होती है। वॉक्स ने कहा कि उसके प्रतिनिधिमंडल द्वारा किए गए सभी अनुबंध पूरी तरह कानूनी थे और उन्हें यूरोपीय संसद तथा स्पेनी सामाजिक सुरक्षा प्रणाली द्वारा मान्य किया गया था, और कहा कि वह जांच में पूरा सहयोग करेगा, साथ ही सवाल उठाया कि केवल दो अनुबंध और सामाजिक सुरक्षा दस्तावेज प्राप्त करने के लिए इतने बड़े पैमाने के अभियान की क्या जरूरत थी; यह कार्रवाई ऐसे समय हुई है जब वॉक्स 29 नवंबर के मध्यावधि आम चुनाव में पहले स्थान पर रही पीपुल्स पार्टी के साथ गठबंधन सरकार बनाने पर बातचीत कर रही है।",
+          "why": "यह जांच ऐसे समय हुई है जब वॉक्स 1975 में फ्रांको की मृत्यु के बाद स्पेन की सरकार में शामिल होने वाली पहली चरमपंथी दक्षिणपंथी पार्टी बनने की दिशा में दिख रही है, और यह पीपुल्स पार्टी और वॉक्स के बीच गठबंधन वार्ता तथा स्पेनी राजनीति की दिशा को प्रभावित कर सकती है।",
+          "tags": [
+            "स्पेन",
+            "वॉक्स",
+            "यूरोपीय अभियोजक कार्यालय",
+            "यूरोपीय संघ बजट"
+          ]
+        },
+        "es": {
+          "title": "La Fiscalía Europea, con apoyo de la policía española, realiza diligencias de investigación en la sede de Madrid del partido ultraderechista Vox por presunto fraude al presupuesto de la UE",
+          "location": "España · Madrid",
+          "summary": "La Fiscalía Europea (EPPO) anunció el 17 de diciembre que su oficina en Madrid llevaba a cabo ese día diligencias de investigación en la sede en Madrid del partido español Vox, con el apoyo de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional. La Fiscalía Europea dijo que los hechos investigados podrían constituir un posible fraude contra el presupuesto general de la Unión Europea, malversación de fondos públicos y falsedad documental, y que el día anterior el fiscal general europeo había solicitado al Parlamento Europeo el levantamiento de la inmunidad del eurodiputado de Vox Jorge Buxadé; la fiscalía subrayó que todas las personas implicadas se presumen inocentes hasta que su culpabilidad sea probada ante los tribunales españoles competentes. Según The Guardian, la investigación parece referirse a contratos de asistentes locales de la delegación de Vox en el Parlamento Europeo. Vox afirmó que todos los contratos firmados por su delegación eran completamente legales y habían sido validados por el propio Parlamento Europeo y por la Seguridad Social española, y dijo que cooperaría plenamente con la investigación, aunque cuestionó por qué era necesaria una operación de tal envergadura solo para obtener dos contratos y documentación de la Seguridad Social; la actuación se produce mientras Vox negocia la formación de un gobierno de coalición con el Partido Popular, que quedó primero en las elecciones generales anticipadas del 29 de noviembre.",
+          "why": "La investigación se produce cuando Vox parece encaminado a convertirse en el primer partido de ultraderecha que entra en el Gobierno de España desde la muerte de Franco en 1975, y podría afectar a las negociaciones de coalición entre el Partido Popular y Vox y al rumbo de la política española.",
+          "tags": [
+            "España",
+            "Vox",
+            "Fiscalía Europea",
+            "presupuesto de la UE"
+          ]
+        },
+        "fr": {
+          "title": "Le Parquet européen, avec l'appui de la police espagnole, mène des mesures d'enquête au siège madrilène du parti d'extrême droite Vox pour suspicion de fraude au budget de l'UE",
+          "location": "Espagne · Madrid",
+          "summary": "Le Parquet européen (EPPO) a annoncé le 17 décembre que son bureau de Madrid menait ce jour-là des mesures d'enquête au siège madrilène du parti espagnol Vox, avec l'appui de l'unité de la police nationale espagnole spécialisée dans la délinquance économique et fiscale (UDEF). Le Parquet européen a indiqué que les faits faisant l'objet de l'enquête pourraient constituer une fraude au budget général de l'Union européenne, un détournement de fonds publics et un faux, et que la veille, le chef du Parquet européen avait demandé au Parlement européen la levée de l'immunité du député européen de Vox Jorge Buxadé ; le parquet a souligné que toutes les personnes concernées sont présumées innocentes jusqu'à ce que leur culpabilité soit établie par les juridictions espagnoles compétentes. Selon The Guardian, l'enquête semble porter sur des contrats d'assistants locaux de la délégation de Vox au Parlement européen. Vox a affirmé que tous les contrats conclus par sa délégation étaient entièrement légaux et avaient été validés par le Parlement européen lui-même et par la Sécurité sociale espagnole, et a dit être prêt à coopérer pleinement avec l'enquête, tout en s'étonnant qu'une opération d'une telle ampleur soit nécessaire pour simplement obtenir deux contrats et des documents de sécurité sociale ; cette action intervient alors que Vox négocie la formation d'un gouvernement de coalition avec le Parti populaire, arrivé en tête des élections législatives anticipées du 29 novembre.",
+          "why": "L'enquête intervient alors que Vox semble en passe de devenir le premier parti d'extrême droite à entrer au gouvernement en Espagne depuis la mort de Franco en 1975, et pourrait peser sur les négociations de coalition entre le Parti populaire et Vox ainsi que sur l'orientation de la politique espagnole.",
+          "tags": [
+            "Espagne",
+            "Vox",
+            "Parquet européen",
+            "budget de l'UE"
+          ]
+        },
+        "ar": {
+          "title": "النيابة العامة الأوروبية، بدعم من الشرطة الإسبانية، تنفذ إجراءات تحقيق في مقر حزب فوكس اليميني المتطرف في مدريد للاشتباه في الاحتيال على ميزانية الاتحاد الأوروبي",
+          "location": "إسبانيا · مدريد",
+          "summary": "أعلنت النيابة العامة الأوروبية (EPPO) في 17 ديسمبر أن مكتبها في مدريد كان ينفذ في ذلك اليوم إجراءات تحقيق في مقر حزب فوكس الإسباني في مدريد، بدعم من وحدة الجرائم الاقتصادية والضريبية التابعة للشرطة الوطنية الإسبانية (UDEF). وقالت النيابة العامة الأوروبية إن الوقائع قيد التحقيق قد تشكل احتيالاً محتملاً على الميزانية العامة للاتحاد الأوروبي واختلاساً للأموال العامة وتزويراً، وإن المدعي العام الأوروبي طلب في اليوم السابق من البرلمان الأوروبي رفع الحصانة عن عضو البرلمان الأوروبي عن فوكس خورخي بوكسادي؛ وشددت النيابة على أن جميع الأشخاص المعنيين يُفترض أنهم أبرياء حتى تثبت إدانتهم أمام المحاكم الإسبانية المختصة. ووفقاً لصحيفة الغارديان، يبدو أن التحقيق يتعلق بعقود المساعدين المحليين لوفد فوكس في البرلمان الأوروبي. وقال فوكس إن جميع العقود التي أبرمها وفده كانت قانونية تماماً وحظيت بمصادقة البرلمان الأوروبي ونظام الضمان الاجتماعي الإسباني، وأعلن أنه سيتعاون بشكل كامل مع التحقيق، مع تساؤله عن سبب الحاجة إلى عملية بهذا الحجم لمجرد الحصول على عقدين ووثائق الضمان الاجتماعي؛ ويأتي هذا الإجراء بينما يجري فوكس محادثات لتشكيل حكومة ائتلافية مع حزب الشعب الذي حل أولاً في الانتخابات العامة المبكرة في 29 نوفمبر.",
+          "why": "يأتي التحقيق في وقت يبدو فيه فوكس في طريقه ليصبح أول حزب يميني متطرف يدخل الحكومة في إسبانيا منذ وفاة فرانكو عام 1975، وقد يؤثر على محادثات الائتلاف بين حزب الشعب وفوكس وعلى مسار السياسة الإسبانية.",
+          "tags": [
+            "إسبانيا",
+            "فوكس",
+            "النيابة العامة الأوروبية",
+            "ميزانية الاتحاد الأوروبي"
+          ]
+        },
+        "ja": {
+          "title": "欧州検察庁、スペイン警察の支援を受け極右政党ボックスのマドリード本部で捜査措置、EU予算への詐欺の疑い",
+          "location": "スペイン・マドリード",
+          "summary": "欧州検察庁（EPPO）は12月17日、マドリードの事務所が同日、スペイン国家警察の経済・税務犯罪対策部門（UDEF）の支援を受けて、スペインの政党ボックスのマドリード本部で捜査措置を実施していると発表した。欧州検察庁は、捜査対象の事実はEU一般予算に対する詐欺、公金の横領、文書偽造に該当する可能性があると述べ、前日に欧州主席検察官が欧州議会に対し、ボックス所属の欧州議会議員ホルヘ・ブクサデ氏の免責特権の剥奪を要請したと明らかにした。検察庁は、関係者はすべて管轄のスペイン裁判所で有罪が確定するまで無罪と推定されると強調した。ガーディアン紙によると、捜査はボックスの欧州議会代表団における現地スタッフの契約に関するものとみられる。ボックスは、代表団が締結したすべての契約は完全に合法で、欧州議会自体とスペインの社会保障制度によって承認されていたと主張し、捜査に全面的に協力すると述べる一方、2件の契約と社会保障関連書類を入手するためだけになぜこれほど大規模な作戦が必要なのか疑問を呈した。この動きは、11月29日の繰り上げ総選挙で第1党となった国民党とボックスが連立政権樹立に向けて協議している中で起きた。",
+          "why": "この捜査は、ボックスが1975年のフランコ死去以来初めてスペイン政権に入る極右政党となる見通しの中で行われており、国民党とボックスの連立交渉やスペイン政治の行方に影響を与える可能性がある。",
+          "tags": [
+            "スペイン",
+            "ボックス",
+            "欧州検察庁",
+            "EU予算"
+          ]
+        },
+        "ko": {
+          "title": "유럽검찰청, 스페인 경찰 지원 받아 극우 정당 복스 마드리드 본부에서 수사 조치…EU 예산 사기 혐의",
+          "location": "스페인 · 마드리드",
+          "summary": "유럽검찰청(EPPO)은 12월 17일 마드리드 사무소가 이날 스페인 국가경찰 경제·조세범죄 수사부서(UDEF)의 지원을 받아 스페인 정당 복스의 마드리드 본부에서 수사 조치를 진행하고 있다고 발표했다. 유럽검찰청은 수사 대상 사실이 EU 일반 예산에 대한 사기, 공금 횡령, 문서 위조에 해당할 수 있다고 밝혔으며, 전날 유럽 수석검사가 유럽의회에 복스 소속 유럽의회 의원 호르헤 북사데의 면책특권 박탈을 요청했다고 전했다. 검찰청은 관련자 모두가 관할 스페인 법원에서 유죄가 입증될 때까지 무죄로 추정된다고 강조했다. 가디언에 따르면 이번 수사는 복스의 유럽의회 대표단 현지 보좌진 계약과 관련된 것으로 보인다. 복스는 대표단이 체결한 모든 계약이 전적으로 합법이며 유럽의회 자체와 스페인 사회보장 제도의 검증을 받았다고 주장했고, 수사에 전적으로 협조하겠다고 밝히면서도 계약서 2건과 사회보장 서류만 확보하기 위해 왜 이 정도 규모의 작전이 필요한지 의문을 제기했다. 이번 조치는 11월 29일 조기 총선에서 1위를 한 국민당과 복스가 연립정부 구성을 논의하는 가운데 이뤄졌다.",
+          "why": "이번 수사는 복스가 1975년 프랑코 사망 이후 스페인 정부에 처음 들어가는 극우 정당이 될 것으로 보이는 상황에서 이뤄졌으며, 국민당과 복스의 연립 협상과 스페인 정치의 향방에 영향을 줄 수 있다.",
+          "tags": [
+            "스페인",
+            "복스",
+            "유럽검찰청",
+            "EU 예산"
+          ]
+        },
+        "id": {
+          "title": "Kantor Kejaksaan Eropa, didukung polisi Spanyol, melakukan tindakan penyelidikan di kantor pusat partai sayap kanan jauh Vox di Madrid atas dugaan penipuan terhadap anggaran UE",
+          "location": "Spanyol · Madrid",
+          "summary": "Kantor Kejaksaan Eropa (EPPO) mengumumkan pada 17 Desember bahwa kantornya di Madrid hari itu melakukan tindakan penyelidikan di kantor pusat partai Spanyol Vox di Madrid, dengan dukungan unit kejahatan ekonomi dan pajak Kepolisian Nasional Spanyol (UDEF). EPPO mengatakan fakta yang diselidiki mungkin merupakan dugaan penipuan terhadap anggaran umum Uni Eropa, penyalahgunaan dana publik, dan pemalsuan, serta bahwa sehari sebelumnya Kepala Jaksa Eropa telah meminta Parlemen Eropa mencabut kekebalan anggota Parlemen Eropa dari Vox, Jorge Buxadé; jaksa menegaskan semua pihak terkait dianggap tidak bersalah sampai terbukti bersalah di pengadilan Spanyol yang berwenang. Menurut The Guardian, penyelidikan tersebut tampaknya menyangkut kontrak asisten lokal delegasi Vox di Parlemen Eropa. Vox mengatakan semua kontrak yang ditandatangani delegasinya sepenuhnya sah dan telah divalidasi oleh Parlemen Eropa sendiri serta sistem jaminan sosial Spanyol, dan menyatakan akan bekerja sama sepenuhnya dengan penyelidikan, sambil mempertanyakan mengapa operasi sebesar itu diperlukan hanya untuk memperoleh dua kontrak dan dokumen jaminan sosial; tindakan ini terjadi saat Vox menggelar pembicaraan pembentukan pemerintahan koalisi dengan Partai Rakyat, yang menempati posisi pertama dalam pemilu legislatif lebih awal pada 29 November.",
+          "why": "Penyelidikan ini terjadi saat Vox tampak akan menjadi partai sayap kanan jauh pertama yang masuk pemerintahan di Spanyol sejak kematian Franco pada 1975, dan dapat memengaruhi perundingan koalisi antara Partai Rakyat dan Vox serta arah politik Spanyol.",
+          "tags": [
+            "Spanyol",
+            "Vox",
+            "Kantor Kejaksaan Eropa",
+            "anggaran UE"
+          ]
+        }
+      }
+    },
     {
       "region": "中东",
       "source": "X 热点",
