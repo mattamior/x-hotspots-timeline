@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-18T20:05:00+08:00",
+  "updatedAt": "2026-12-19T08:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "胡塞武装",
+        "沙特阿拉伯",
+        "能源设施",
+        "也门冲突"
+      ],
+      "why": "胡塞武装把打击范围扩大到沙特首都和东部产油区的能源设施，威胁全球最大原油出口国的能源供应和红海航运安全，也关系到伊朗战争背景下的地区局势。",
+      "id": "2134076465037590635",
+      "title": "【也门·萨那】胡塞武装称对沙特利雅得、吉赞和东部省多处炼油厂、发电站和天然气设施发动袭击，沙特确认吉赞一座配电站遭袭",
+      "location": "也门·萨那",
+      "summary": "【也门·萨那】也门与伊朗结盟的胡塞武装军事发言人叶海亚·萨雷亚12月18日称，该组织对沙特多地的石油、天然气设施和发电站发动袭击，目标包括利雅得炼油厂和利雅得的一座发电站、吉赞的炼油厂和发电站，以及东部省的哈维耶天然气厂，并称还打击了塔伊兹省和焦夫省的沙特支持部队集结地。萨雷亚称这些行动是对沙特空袭胡塞控制区的报复，其说法无法得到独立核实。沙特领导的联军随后表示，胡塞武装袭击了吉赞地区迈达亚的一座配电站；沙特通讯社援引能源部消息人士称，变压器起火，少数用户短暂停电，火势已被扑灭，无人受伤，供电已恢复。这是三天内吉赞地区第二处电力设施遇袭。自7月持续约四年的停火破裂以来，胡塞武装与沙特支持的也门政府军冲突加剧，胡塞武装已控制也门全部红海沿岸并包围塔伊兹。",
+      "publishedAt": "2026-12-19T08:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2134076465037590635",
+      "lat": 15.3694,
+      "lng": 44.191,
+      "i18n": {
+        "en": {
+          "title": "Yemen's Houthis say they attacked refineries, power stations and gas facilities in Saudi Arabia's Riyadh, Jazan and Eastern Province; Saudi Arabia confirms a distribution station in Jazan was hit",
+          "location": "Yemen · Sanaa",
+          "summary": "On December 18, Yahya Saree, military spokesman for Yemen's Iran-aligned Houthis, said the group had attacked oil and gas facilities and power stations in several parts of Saudi Arabia, targeting the Riyadh refinery and a power station in Riyadh, a refinery and a power station in Jazan, and the Hawiyah gas plant in the Eastern Province, and said it had also struck gatherings of Saudi-backed forces in Taiz and Al-Jawf provinces. Saree said the operations were retaliation for Saudi airstrikes on Houthi-held areas; the claims could not be independently verified. The Saudi-led coalition later said the Houthis had attacked an electricity distribution station in Al-Madaya in the Jazan region; the Saudi Press Agency, citing an Energy Ministry source, said a transformer caught fire and power was briefly cut to a small number of customers, and that the fire was extinguished, no one was injured and power was restored. It was the second power facility in the Jazan region to be attacked within three days. Since a truce of about four years collapsed in July, fighting between the Houthis and Saudi-backed Yemeni government forces has intensified, and the Houthis have taken control of Yemen's entire Red Sea coast and encircled Taiz.",
+          "why": "The Houthis are widening their strikes to energy facilities in the Saudi capital and the oil-rich east, threatening the energy supplies of the world's largest crude exporter and Red Sea shipping security, and bearing on the regional situation amid the Iran war.",
+          "tags": [
+            "Houthis",
+            "Saudi Arabia",
+            "Energy facilities",
+            "Yemen conflict"
+          ]
+        },
+        "hi": {
+          "title": "यमन के हूतियों का दावा कि उन्होंने सऊदी अरब के रियाद, जाज़ान और पूर्वी प्रांत में रिफाइनरियों, बिजलीघरों और गैस सुविधाओं पर हमला किया; सऊदी अरब ने माना कि जाज़ान में एक वितरण स्टेशन पर हमला हुआ",
+          "location": "यमन · सना",
+          "summary": "18 दिसंबर को यमन के ईरान-समर्थित हूती समूह के सैन्य प्रवक्ता याह्या सरीह ने कहा कि समूह ने सऊदी अरब के कई हिस्सों में तेल और गैस सुविधाओं तथा बिजलीघरों पर हमले किए, जिनके निशाने में रियाद रिफाइनरी और रियाद का एक बिजलीघर, जाज़ान की एक रिफाइनरी और एक बिजलीघर, तथा पूर्वी प्रांत का हवियाह गैस संयंत्र शामिल थे, और कहा कि ताइज़ और अल-जौफ प्रांतों में सऊदी-समर्थित बलों के जमावड़े पर भी हमला किया गया। सरीह ने कहा कि ये कार्रवाइयां हूती-नियंत्रित क्षेत्रों पर सऊदी हवाई हमलों का बदला थीं; इन दावों की स्वतंत्र पुष्टि नहीं हो सकी। बाद में सऊदी नेतृत्व वाले गठबंधन ने कहा कि हूतियों ने जाज़ान क्षेत्र के अल-मदाया में एक बिजली वितरण स्टेशन पर हमला किया; सऊदी प्रेस एजेंसी ने ऊर्जा मंत्रालय के एक सूत्र के हवाले से कहा कि एक ट्रांसफार्मर में आग लगी और कुछ उपभोक्ताओं की बिजली थोड़ी देर के लिए बाधित हुई, आग बुझा दी गई, कोई घायल नहीं हुआ और बिजली बहाल कर दी गई। यह तीन दिनों में जाज़ान क्षेत्र की दूसरी बिजली सुविधा पर हमला था। जुलाई में लगभग चार साल का युद्धविराम टूटने के बाद से हूतियों और सऊदी-समर्थित यमनी सरकारी बलों के बीच लड़ाई तेज़ हुई है, और हूतियों ने यमन के पूरे लाल सागर तट पर नियंत्रण कर लिया है और ताइज़ को घेर लिया है।",
+          "why": "हूती अपने हमलों को सऊदी राजधानी और तेल-समृद्ध पूर्वी क्षेत्र की ऊर्जा सुविधाओं तक फैला रहे हैं, जिससे दुनिया के सबसे बड़े कच्चे तेल निर्यातक की ऊर्जा आपूर्ति और लाल सागर में नौवहन सुरक्षा को खतरा है, और यह ईरान युद्ध के संदर्भ में क्षेत्रीय स्थिति से भी जुड़ा है।",
+          "tags": [
+            "हूती",
+            "सऊदी अरब",
+            "ऊर्जा सुविधाएं",
+            "यमन संघर्ष"
+          ]
+        },
+        "es": {
+          "title": "Los hutíes de Yemen dicen haber atacado refinerías, centrales eléctricas e instalaciones de gas en Riad, Jazán y la Provincia Oriental de Arabia Saudí; Arabia Saudí confirma que fue alcanzada una estación de distribución en Jazán",
+          "location": "Yemen · Saná",
+          "summary": "El 18 de diciembre, Yahya Saree, portavoz militar de los hutíes de Yemen, aliados de Irán, dijo que el grupo había atacado instalaciones petroleras y de gas y centrales eléctricas en varias zonas de Arabia Saudí, incluidos la refinería de Riad y una central eléctrica de Riad, una refinería y una central eléctrica en Jazán, y la planta de gas de Hawiyah en la Provincia Oriental, y afirmó haber golpeado también concentraciones de fuerzas respaldadas por Arabia Saudí en las provincias de Taiz y Al Yauf. Saree dijo que las operaciones eran una represalia por los ataques aéreos saudíes contra zonas controladas por los hutíes; sus afirmaciones no pudieron verificarse de forma independiente. La coalición liderada por Arabia Saudí dijo después que los hutíes habían atacado una estación de distribución eléctrica en Al Madaya, en la región de Jazán; la agencia de prensa saudí, citando a una fuente del Ministerio de Energía, dijo que un transformador se incendió y que el suministro se interrumpió brevemente para un número limitado de clientes, y que el fuego fue extinguido, no hubo heridos y el suministro fue restablecido. Fue la segunda instalación eléctrica de la región de Jazán atacada en tres días. Desde que en julio se rompió una tregua de unos cuatro años, se han intensificado los combates entre los hutíes y las fuerzas del gobierno yemení respaldadas por Arabia Saudí, y los hutíes han tomado el control de toda la costa yemení del mar Rojo y han cercado Taiz.",
+          "why": "Los hutíes amplían sus ataques a instalaciones energéticas de la capital saudí y del este petrolero, lo que amenaza el suministro energético del mayor exportador mundial de crudo y la seguridad de la navegación en el mar Rojo, y guarda relación con la situación regional en el contexto de la guerra con Irán.",
+          "tags": [
+            "Hutíes",
+            "Arabia Saudí",
+            "Instalaciones energéticas",
+            "Conflicto de Yemen"
+          ]
+        },
+        "fr": {
+          "title": "Les Houthis du Yémen disent avoir attaqué des raffineries, des centrales électriques et des installations gazières à Riyad, Jazan et dans la Province orientale d'Arabie saoudite ; l'Arabie saoudite confirme qu'une station de distribution à Jazan a été touchée",
+          "location": "Yémen · Sanaa",
+          "summary": "Le 18 décembre, Yahya Saree, porte-parole militaire des Houthis du Yémen, alliés de l'Iran, a déclaré que le groupe avait attaqué des installations pétrolières et gazières ainsi que des centrales électriques dans plusieurs régions d'Arabie saoudite, notamment la raffinerie de Riyad et une centrale électrique de Riyad, une raffinerie et une centrale électrique à Jazan, et l'usine de gaz de Hawiyah dans la Province orientale, et a affirmé avoir également frappé des rassemblements de forces soutenues par l'Arabie saoudite dans les provinces de Taëz et d'Al-Jawf. Saree a dit que ces opérations étaient des représailles aux frappes aériennes saoudiennes sur les zones contrôlées par les Houthis ; ces affirmations n'ont pas pu être vérifiées de manière indépendante. La coalition dirigée par l'Arabie saoudite a ensuite indiqué que les Houthis avaient attaqué une station de distribution d'électricité à Al-Madaya, dans la région de Jazan ; l'agence de presse saoudienne, citant une source du ministère de l'Énergie, a indiqué qu'un transformateur avait pris feu et que l'alimentation avait été brièvement interrompue pour un nombre limité de clients, et que l'incendie avait été maîtrisé, sans blessés, et que l'électricité avait été rétablie. Il s'agit de la deuxième installation électrique de la région de Jazan attaquée en trois jours. Depuis la rupture en juillet d'une trêve d'environ quatre ans, les combats entre les Houthis et les forces du gouvernement yéménite soutenues par l'Arabie saoudite se sont intensifiés, et les Houthis ont pris le contrôle de tout le littoral yéménite de la mer Rouge et encerclé Taëz.",
+          "why": "Les Houthis étendent leurs frappes aux installations énergétiques de la capitale saoudienne et de l'est pétrolier, menaçant l'approvisionnement énergétique du premier exportateur mondial de brut et la sécurité de la navigation en mer Rouge, ce qui concerne aussi la situation régionale dans le contexte de la guerre avec l'Iran.",
+          "tags": [
+            "Houthis",
+            "Arabie saoudite",
+            "Installations énergétiques",
+            "Conflit au Yémen"
+          ]
+        },
+        "ar": {
+          "title": "الحوثيون في اليمن يقولون إنهم استهدفوا مصافي ومحطات كهرباء ومنشآت غاز في الرياض وجازان والمنطقة الشرقية بالسعودية؛ والسعودية تؤكد استهداف محطة توزيع في جازان",
+          "location": "اليمن · صنعاء",
+          "summary": "في 18 ديسمبر، قال يحيى سريع، المتحدث العسكري باسم جماعة الحوثي المتحالفة مع إيران في اليمن، إن الجماعة نفذت هجمات على منشآت النفط والغاز ومحطات الكهرباء في مناطق عدة من السعودية، مستهدفة مصفاة الرياض ومحطة كهرباء في الرياض، ومصفاة ومحطة كهرباء في جازان، ومعمل الحوية للغاز في المنطقة الشرقية، وقال إنها استهدفت أيضا تجمعات لقوات مدعومة من السعودية في محافظتي تعز والجوف. وقال سريع إن هذه العمليات جاءت ردا على الغارات الجوية السعودية على المناطق الخاضعة لسيطرة الحوثيين؛ ولم يتسن التحقق من هذه المزاعم بشكل مستقل. وقال التحالف الذي تقوده السعودية لاحقا إن الحوثيين استهدفوا محطة توزيع كهرباء في المضايا بمنطقة جازان؛ ونقلت وكالة الأنباء السعودية عن مصدر في وزارة الطاقة أن حريقا اندلع في محول وانقطعت الكهرباء لفترة وجيزة عن عدد محدود من المشتركين، وأن الحريق تمت السيطرة عليه ولم تقع إصابات وأعيد التيار الكهربائي. وهذه ثاني منشأة كهرباء في منطقة جازان تتعرض لهجوم خلال ثلاثة أيام. ومنذ انهيار هدنة استمرت نحو أربع سنوات في يوليو، اشتد القتال بين الحوثيين وقوات الحكومة اليمنية المدعومة من السعودية، وسيطر الحوثيون على كامل ساحل اليمن على البحر الأحمر وحاصروا تعز.",
+          "why": "يوسع الحوثيون نطاق ضرباتهم ليشمل منشآت الطاقة في العاصمة السعودية والمنطقة الشرقية الغنية بالنفط، ما يهدد إمدادات الطاقة لأكبر مصدر للنفط الخام في العالم وأمن الملاحة في البحر الأحمر، ويرتبط أيضا بالوضع الإقليمي في ظل الحرب مع إيران.",
+          "tags": [
+            "الحوثيون",
+            "السعودية",
+            "منشآت الطاقة",
+            "الصراع في اليمن"
+          ]
+        },
+        "ja": {
+          "title": "イエメンのフーシ派、サウジアラビアのリヤド、ジーザーン、東部州の製油所、発電所、ガス施設を攻撃したと主張、サウジはジーザーンの配電所が攻撃されたと確認",
+          "location": "イエメン・サナア",
+          "summary": "12月18日、イエメンのイランと連携するフーシ派の軍事報道官ヤヒヤ・サリー氏は、同派がサウジアラビア各地の石油・ガス施設と発電所を攻撃し、標的にはリヤドの製油所とリヤドの発電所、ジーザーンの製油所と発電所、東部州のハウィヤ・ガスプラントが含まれたと述べ、タイズ州とジャウフ州のサウジ支援部隊の集結地も攻撃したと主張した。サリー氏は、これらの作戦はフーシ派支配地域へのサウジ軍の空爆に対する報復だと述べたが、その主張は独自に確認できていない。その後、サウジ主導の連合軍は、フーシ派がジーザーン地方のマダヤにある配電所を攻撃したと発表した。サウジ通信がエネルギー省筋の話として伝えたところでは、変圧器が炎上し、少数の需要家への電力供給が一時停止したが、火災は消し止められ、負傷者はなく、電力供給は復旧した。ジーザーン地方の電力施設が攻撃されたのは3日間で2カ所目となる。約4年間続いた停戦が7月に崩壊して以降、フーシ派とサウジが支援するイエメン政府軍との戦闘は激化しており、フーシ派はイエメンの紅海沿岸全域を掌握し、タイズを包囲している。",
+          "why": "フーシ派は攻撃対象をサウジの首都や産油地帯である東部のエネルギー施設に広げており、世界最大の原油輸出国のエネルギー供給と紅海の航行の安全を脅かすとともに、イラン戦争をめぐる地域情勢にも関わる。",
+          "tags": [
+            "フーシ派",
+            "サウジアラビア",
+            "エネルギー施設",
+            "イエメン紛争"
+          ]
+        },
+        "ko": {
+          "title": "예멘 후티, 사우디아라비아 리야드·지잔·동부주의 정유시설, 발전소, 가스시설 공격 주장…사우디는 지잔의 배전소 피격 확인",
+          "location": "예멘 · 사나",
+          "summary": "12월 18일 예멘의 이란 연계 후티 반군 군사 대변인 야히야 사리아는 후티가 사우디아라비아 여러 지역의 석유·가스 시설과 발전소를 공격했으며, 표적에는 리야드 정유시설과 리야드의 한 발전소, 지잔의 정유시설과 발전소, 동부주의 하위야 가스 플랜트가 포함됐다고 밝히고, 타이즈주와 알자우프주에서 사우디가 지원하는 병력 집결지도 타격했다고 주장했다. 사리아는 이번 작전이 후티 장악 지역에 대한 사우디 공습에 대한 보복이라고 말했으나, 이 주장은 독립적으로 확인되지 않았다. 이후 사우디 주도 연합군은 후티가 지잔 지역 알마다야의 한 배전소를 공격했다고 밝혔다. 사우디 통신은 에너지부 소식통을 인용해 변압기에 불이 나 소수 고객의 전력 공급이 잠시 중단됐으며, 불은 진화됐고 부상자는 없었으며 전력 공급이 복구됐다고 전했다. 지잔 지역의 전력 시설이 공격받은 것은 사흘 사이 두 번째다. 약 4년간 이어진 휴전이 7월 붕괴된 이후 후티와 사우디가 지원하는 예멘 정부군 사이의 전투가 격화됐으며, 후티는 예멘의 홍해 연안 전체를 장악하고 타이즈를 포위했다.",
+          "why": "후티가 공격 범위를 사우디 수도와 산유 지역인 동부의 에너지 시설로 넓히면서 세계 최대 원유 수출국의 에너지 공급과 홍해 항행 안전을 위협하고 있으며, 이란 전쟁을 둘러싼 지역 정세와도 관련이 있다.",
+          "tags": [
+            "후티",
+            "사우디아라비아",
+            "에너지 시설",
+            "예멘 분쟁"
+          ]
+        },
+        "id": {
+          "title": "Houthi Yaman mengaku menyerang kilang, pembangkit listrik, dan fasilitas gas di Riyadh, Jazan, dan Provinsi Timur Arab Saudi; Arab Saudi memastikan sebuah gardu distribusi di Jazan diserang",
+          "location": "Yaman · Sanaa",
+          "summary": "Pada 18 Desember, juru bicara militer Houthi Yaman yang bersekutu dengan Iran, Yahya Saree, mengatakan kelompok itu menyerang fasilitas minyak dan gas serta pembangkit listrik di sejumlah wilayah Arab Saudi, termasuk kilang Riyadh dan sebuah pembangkit listrik di Riyadh, sebuah kilang dan pembangkit listrik di Jazan, serta pabrik gas Hawiyah di Provinsi Timur, dan mengaku juga menghantam tempat berkumpulnya pasukan yang didukung Arab Saudi di provinsi Taiz dan Al-Jawf. Saree mengatakan operasi itu merupakan balasan atas serangan udara Saudi terhadap wilayah yang dikuasai Houthi; klaim tersebut tidak dapat diverifikasi secara independen. Koalisi pimpinan Arab Saudi kemudian menyatakan Houthi menyerang sebuah gardu distribusi listrik di Al-Madaya di wilayah Jazan; kantor berita Saudi, mengutip sumber Kementerian Energi, mengatakan sebuah transformator terbakar dan pasokan listrik sempat terputus bagi sejumlah kecil pelanggan, lalu api berhasil dipadamkan, tidak ada korban luka, dan pasokan listrik dipulihkan. Ini adalah fasilitas listrik kedua di wilayah Jazan yang diserang dalam tiga hari. Sejak gencatan senjata yang berlangsung sekitar empat tahun runtuh pada Juli, pertempuran antara Houthi dan pasukan pemerintah Yaman yang didukung Arab Saudi semakin intensif, dan Houthi telah menguasai seluruh pesisir Laut Merah Yaman serta mengepung Taiz.",
+          "why": "Houthi memperluas serangan ke fasilitas energi di ibu kota Saudi dan wilayah timur yang kaya minyak, mengancam pasokan energi eksportir minyak mentah terbesar dunia dan keamanan pelayaran di Laut Merah, serta berkaitan dengan situasi kawasan di tengah perang Iran.",
+          "tags": [
+            "Houthi",
+            "Arab Saudi",
+            "Fasilitas energi",
+            "Konflik Yaman"
+          ]
+        }
+      }
+    },
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "特朗普",
+        "韩国",
+        "驻韩美军",
+        "贸易逆差"
+      ],
+      "why": "特朗普把驻韩美军去留与贸易逆差挂钩，直接影响韩美同盟和朝鲜半岛威慑格局，也关系到韩国的国防开支、对美投资和经贸谈判。",
+      "id": "2134063423675609355",
+      "title": "【美国·棕榈滩】特朗普在海湖庄园与韩国总统李在明会晤时称，若无法解决美方约900亿美元对韩贸易逆差，驻韩美军“将不得不离开”",
+      "location": "美国·棕榈滩",
+      "summary": "【美国·棕榈滩】美国总统特朗普12月18日（当地时间）在佛罗里达州海湖庄园与韩国总统李在明举行第四次韩美首脑会谈，会前对记者表示，美国对韩国存在巨额贸易逆差，同时承担韩国的防务，“我们希望能达成某种安排，如果不能，我们将不得不离开”。特朗普称美国对韩贸易逆差约为900亿美元，并称韩国多年来“基本上免费”获得美国军事保护；被问及是否指全部撤出驻韩美军时，他没有直接回答。李在明回应称，每个国家都应负责自身国防，韩国正以长期将国防开支提高到国内生产总值3.5%为目标。据韩联社报道，韩国根据有效期至2030年的防卫费分担协议，今年承担约1.52万亿韩元驻韩美军费用；韩国目前驻有约2.85万名美军。特朗普还表示，明年可能与朝鲜领导人金正恩会面。",
+      "publishedAt": "2026-12-19T08:05:00+08:00",
+      "url": "https://x.com/business/status/2134063423675609355",
+      "lat": 26.7056,
+      "lng": -80.0364,
+      "i18n": {
+        "en": {
+          "title": "Trump, meeting South Korean President Lee Jae Myung at Mar-a-Lago, says US troops in South Korea \"will have to leave\" if the roughly $90 billion US trade deficit with South Korea cannot be resolved",
+          "location": "United States · Palm Beach",
+          "summary": "On December 18 (local time), US President Donald Trump held his fourth summit with South Korean President Lee Jae Myung at his Mar-a-Lago resort in Florida, and told reporters beforehand that the United States has a huge trade deficit with South Korea while bearing the cost of its defense: \"Hopefully, we can work something out. And if we can't, we'll have to leave.\" Trump said the US trade deficit with South Korea was about $90 billion and that South Korea had received US military protection \"essentially for free\" for years; asked whether he meant withdrawing all US troops from South Korea, he did not answer directly. Lee responded that every country should be responsible for its own national defense, and that South Korea is aiming in the long term to raise defense spending to 3.5% of gross domestic product. According to Yonhap, under a defense cost-sharing agreement running through 2030, South Korea is paying about 1.52 trillion won this year toward the cost of US Forces Korea; about 28,500 US troops are currently stationed in South Korea. Trump also said he may meet North Korean leader Kim Jong Un next year.",
+          "why": "Trump's linking of the future of US troops in South Korea to the trade deficit directly affects the US-South Korea alliance and deterrence on the Korean Peninsula, as well as South Korea's defense spending, investment in the US and trade negotiations.",
+          "tags": [
+            "Trump",
+            "South Korea",
+            "US Forces Korea",
+            "Trade deficit"
+          ]
+        },
+        "hi": {
+          "title": "मार-ए-लागो में दक्षिण कोरिया के राष्ट्रपति ली जे म्युंग से मुलाकात में ट्रंप ने कहा कि यदि दक्षिण कोरिया के साथ लगभग 90 अरब डॉलर का अमेरिकी व्यापार घाटा हल नहीं हुआ तो दक्षिण कोरिया में अमेरिकी सैनिकों को \"जाना ही होगा\"",
+          "location": "अमेरिका · पाम बीच",
+          "summary": "18 दिसंबर (स्थानीय समय) को अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने फ्लोरिडा के मार-ए-लागो रिसॉर्ट में दक्षिण कोरिया के राष्ट्रपति ली जे म्युंग के साथ चौथा शिखर सम्मेलन किया और उससे पहले पत्रकारों से कहा कि अमेरिका का दक्षिण कोरिया के साथ भारी व्यापार घाटा है, जबकि वह उसकी रक्षा का खर्च उठा रहा है: \"उम्मीद है, हम कुछ तय कर पाएंगे। और अगर नहीं कर पाए, तो हमें जाना ही होगा।\" ट्रंप ने कहा कि दक्षिण कोरिया के साथ अमेरिकी व्यापार घाटा लगभग 90 अरब डॉलर है और दक्षिण कोरिया को वर्षों से \"लगभग मुफ्त\" अमेरिकी सैन्य सुरक्षा मिली है; पूछे जाने पर कि क्या उनका मतलब दक्षिण कोरिया से सभी अमेरिकी सैनिकों को हटाना है, उन्होंने सीधा जवाब नहीं दिया। ली ने जवाब दिया कि हर देश को अपनी राष्ट्रीय रक्षा के लिए खुद जिम्मेदार होना चाहिए और दक्षिण कोरिया दीर्घावधि में रक्षा खर्च को सकल घरेलू उत्पाद के 3.5% तक बढ़ाने का लक्ष्य रख रहा है। योनहाप के अनुसार, 2030 तक चलने वाले रक्षा लागत-साझाकरण समझौते के तहत दक्षिण कोरिया इस साल अमेरिकी सेना की लागत में लगभग 1.52 ट्रिलियन वॉन का योगदान कर रहा है; दक्षिण कोरिया में फिलहाल लगभग 28,500 अमेरिकी सैनिक तैनात हैं। ट्रंप ने यह भी कहा कि अगले साल उनकी उत्तर कोरिया के नेता किम जोंग उन से मुलाकात हो सकती है।",
+          "why": "ट्रंप द्वारा दक्षिण कोरिया में अमेरिकी सैनिकों के भविष्य को व्यापार घाटे से जोड़ना अमेरिका-दक्षिण कोरिया गठबंधन और कोरियाई प्रायद्वीप पर प्रतिरोधक व्यवस्था को सीधे प्रभावित करता है, साथ ही दक्षिण कोरिया के रक्षा खर्च, अमेरिका में निवेश और व्यापार वार्ता से भी जुड़ा है।",
+          "tags": [
+            "ट्रंप",
+            "दक्षिण कोरिया",
+            "दक्षिण कोरिया में अमेरिकी सेना",
+            "व्यापार घाटा"
+          ]
+        },
+        "es": {
+          "title": "Trump, al reunirse con el presidente surcoreano Lee Jae-myung en Mar-a-Lago, dice que las tropas estadounidenses en Corea del Sur \"tendrán que irse\" si no se resuelve el déficit comercial de EE.UU. con Seúl, de unos 90.000 millones de dólares",
+          "location": "Estados Unidos · Palm Beach",
+          "summary": "El 18 de diciembre (hora local), el presidente de Estados Unidos, Donald Trump, celebró su cuarta cumbre con el presidente surcoreano, Lee Jae-myung, en su complejo de Mar-a-Lago, en Florida, y dijo antes a los periodistas que Estados Unidos tiene un enorme déficit comercial con Corea del Sur mientras asume el costo de su defensa: \"Esperamos poder arreglar algo. Y si no podemos, tendremos que irnos\". Trump afirmó que el déficit comercial estadounidense con Corea del Sur ronda los 90.000 millones de dólares y que Corea del Sur ha recibido protección militar estadounidense \"prácticamente gratis\" durante años; preguntado si se refería a la retirada de todas las tropas estadounidenses de Corea del Sur, no respondió directamente. Lee respondió que cada país debe ser responsable de su propia defensa nacional y que Corea del Sur tiene como objetivo a largo plazo elevar el gasto en defensa al 3,5% del producto interior bruto. Según Yonhap, en virtud de un acuerdo de reparto de costos de defensa vigente hasta 2030, Corea del Sur aporta este año unos 1,52 billones de wones al costo de las fuerzas estadounidenses en el país; actualmente hay unos 28.500 soldados estadounidenses estacionados en Corea del Sur. Trump también dijo que podría reunirse el año próximo con el líder norcoreano, Kim Jong-un.",
+          "why": "Que Trump vincule el futuro de las tropas estadounidenses en Corea del Sur al déficit comercial afecta directamente a la alianza entre Washington y Seúl y a la disuasión en la península de Corea, así como al gasto en defensa de Corea del Sur, sus inversiones en Estados Unidos y las negociaciones comerciales.",
+          "tags": [
+            "Trump",
+            "Corea del Sur",
+            "Fuerzas de EE.UU. en Corea",
+            "Déficit comercial"
+          ]
+        },
+        "fr": {
+          "title": "Trump, lors de sa rencontre avec le président sud-coréen Lee Jae-myung à Mar-a-Lago, déclare que les troupes américaines en Corée du Sud « devront partir » si le déficit commercial américain d'environ 90 milliards de dollars avec Séoul n'est pas résolu",
+          "location": "États-Unis · Palm Beach",
+          "summary": "Le 18 décembre (heure locale), le président américain Donald Trump a tenu son quatrième sommet avec le président sud-coréen Lee Jae-myung dans son domaine de Mar-a-Lago, en Floride, et a déclaré auparavant aux journalistes que les États-Unis enregistrent un énorme déficit commercial avec la Corée du Sud tout en assumant le coût de sa défense : « Nous espérons pouvoir trouver un arrangement. Et si nous n'y parvenons pas, nous devrons partir. » Trump a affirmé que le déficit commercial américain avec la Corée du Sud était d'environ 90 milliards de dollars et que la Corée du Sud bénéficiait depuis des années d'une protection militaire américaine « pratiquement gratuite » ; interrogé sur le point de savoir s'il voulait dire le retrait de toutes les troupes américaines de Corée du Sud, il n'a pas répondu directement. Lee a répondu que chaque pays devait être responsable de sa propre défense nationale et que la Corée du Sud visait à long terme à porter ses dépenses de défense à 3,5 % du produit intérieur brut. Selon Yonhap, en vertu d'un accord de partage des coûts de défense en vigueur jusqu'en 2030, la Corée du Sud verse cette année environ 1 520 milliards de wons au titre du coût des forces américaines stationnées dans le pays ; environ 28 500 soldats américains sont actuellement stationnés en Corée du Sud. Trump a également déclaré qu'il pourrait rencontrer le dirigeant nord-coréen Kim Jong-un l'année prochaine.",
+          "why": "Le fait que Trump lie l'avenir des troupes américaines en Corée du Sud au déficit commercial touche directement l'alliance entre Washington et Séoul et la dissuasion dans la péninsule coréenne, ainsi que les dépenses de défense de la Corée du Sud, ses investissements aux États-Unis et les négociations commerciales.",
+          "tags": [
+            "Trump",
+            "Corée du Sud",
+            "Forces américaines en Corée",
+            "Déficit commercial"
+          ]
+        },
+        "ar": {
+          "title": "ترامب خلال لقائه الرئيس الكوري الجنوبي لي جاي ميونغ في مار إيه لاغو يقول إن القوات الأمريكية في كوريا الجنوبية \"سيتعين عليها المغادرة\" إذا تعذر حل العجز التجاري الأمريكي مع سيول البالغ نحو 90 مليار دولار",
+          "location": "الولايات المتحدة · بالم بيتش",
+          "summary": "في 18 ديسمبر (بالتوقيت المحلي)، عقد الرئيس الأمريكي دونالد ترامب قمته الرابعة مع الرئيس الكوري الجنوبي لي جاي ميونغ في منتجع مار إيه لاغو بولاية فلوريدا، وقال قبل ذلك للصحفيين إن الولايات المتحدة تعاني عجزا تجاريا هائلا مع كوريا الجنوبية بينما تتحمل تكاليف الدفاع عنها: \"نأمل أن نتمكن من التوصل إلى حل ما. وإذا لم نتمكن، فسيتعين علينا المغادرة\". وقال ترامب إن العجز التجاري الأمريكي مع كوريا الجنوبية يبلغ نحو 90 مليار دولار، وإن كوريا الجنوبية حصلت لسنوات على حماية عسكرية أمريكية \"مجانية تقريبا\"؛ وعندما سئل عما إذا كان يقصد سحب جميع القوات الأمريكية من كوريا الجنوبية، لم يجب بشكل مباشر. ورد لي بأن على كل دولة أن تتحمل مسؤولية دفاعها الوطني، وأن كوريا الجنوبية تستهدف على المدى الطويل رفع الإنفاق الدفاعي إلى 3.5% من الناتج المحلي الإجمالي. ووفقا لوكالة يونهاب، تدفع كوريا الجنوبية هذا العام نحو 1.52 تريليون وون من تكاليف القوات الأمريكية المتمركزة فيها بموجب اتفاقية لتقاسم تكاليف الدفاع سارية حتى عام 2030؛ ويتمركز حاليا نحو 28,500 جندي أمريكي في كوريا الجنوبية. وقال ترامب أيضا إنه قد يلتقي الزعيم الكوري الشمالي كيم جونغ أون العام المقبل.",
+          "why": "ربط ترامب مستقبل القوات الأمريكية في كوريا الجنوبية بالعجز التجاري يؤثر مباشرة على التحالف بين واشنطن وسيول وعلى الردع في شبه الجزيرة الكورية، كما يتعلق بالإنفاق الدفاعي لكوريا الجنوبية واستثماراتها في الولايات المتحدة والمفاوضات التجارية.",
+          "tags": [
+            "ترامب",
+            "كوريا الجنوبية",
+            "القوات الأمريكية في كوريا",
+            "العجز التجاري"
+          ]
+        },
+        "ja": {
+          "title": "トランプ氏、マール・ア・ラーゴで韓国の李在明大統領と会談し、対韓貿易赤字約900億ドルを解消できなければ在韓米軍は「去らなければならない」と発言",
+          "location": "アメリカ・パームビーチ",
+          "summary": "12月18日（現地時間）、トランプ米大統領はフロリダ州のマール・ア・ラーゴで韓国の李在明大統領と4回目の韓米首脳会談を行い、その前に記者団に対し、米国は韓国の防衛費を負担しながら韓国に対して巨額の貿易赤字を抱えているとして、「何とか取り決めができることを願っている。できなければ、我々は去らなければならない」と述べた。トランプ氏は対韓貿易赤字は約900億ドルで、韓国は長年にわたり米国の軍事的保護を「事実上無料で」受けてきたと主張し、在韓米軍の全面撤収を意味するのかと問われると、直接的な回答は避けた。李大統領は、どの国も自国の国防に責任を持つべきであり、韓国は長期的に国防費を国内総生産（GDP）の3.5%まで引き上げることを目標にしていると応じた。聯合ニュースによると、韓国は2030年まで有効な防衛費分担協定に基づき、今年は在韓米軍の経費として約1兆5200億ウォンを負担している。現在、韓国には約2万8500人の米軍が駐留している。トランプ氏はまた、来年、北朝鮮の金正恩総書記と会談する可能性があると述べた。",
+          "why": "トランプ氏が在韓米軍の去就を貿易赤字と結びつけたことは、米韓同盟と朝鮮半島の抑止態勢に直接影響し、韓国の国防費や対米投資、通商交渉にも関わる。",
+          "tags": [
+            "トランプ",
+            "韓国",
+            "在韓米軍",
+            "貿易赤字"
+          ]
+        },
+        "ko": {
+          "title": "트럼프, 마러라고에서 이재명 대통령과 회담하며 약 900억 달러의 대(對)한국 무역적자를 해결하지 못하면 주한미군은 \"떠날 수밖에 없다\"고 밝혀",
+          "location": "미국 · 팜비치",
+          "summary": "12월 18일(현지시간) 도널드 트럼프 미국 대통령은 플로리다주 마러라고 리조트에서 이재명 대통령과 네 번째 한미 정상회담을 열었으며, 이에 앞서 기자들에게 미국이 한국의 방위 비용을 부담하면서 한국에 막대한 무역적자를 보고 있다며 \"뭔가 해결할 수 있기를 바란다. 그렇지 못하면 우리는 떠날 수밖에 없다\"고 말했다. 트럼프는 미국의 대한국 무역적자가 약 900억 달러이며 한국이 수년간 미국의 군사적 보호를 \"사실상 공짜로\" 받아왔다고 주장했고, 주한미군 전면 철수를 의미하느냐는 질문에는 직접 답하지 않았다. 이 대통령은 모든 나라가 자국 국방을 책임져야 하며 한국은 장기적으로 국방비를 국내총생산(GDP)의 3.5%까지 늘리는 것을 목표로 하고 있다고 답했다. 연합뉴스에 따르면 한국은 2030년까지 유효한 방위비 분담 협정에 따라 올해 주한미군 비용으로 약 1조5200억 원을 부담하고 있으며, 현재 한국에는 약 2만8500명의 미군이 주둔하고 있다. 트럼프는 또한 내년 북한 지도자 김정은과 만날 수도 있다고 말했다.",
+          "why": "트럼프가 주한미군의 거취를 무역적자와 연계한 것은 한미동맹과 한반도 억지 체제에 직접 영향을 미치며, 한국의 국방비, 대미 투자, 통상 협상과도 관련이 있다.",
+          "tags": [
+            "트럼프",
+            "한국",
+            "주한미군",
+            "무역적자"
+          ]
+        },
+        "id": {
+          "title": "Trump, saat bertemu Presiden Korea Selatan Lee Jae Myung di Mar-a-Lago, mengatakan pasukan AS di Korea Selatan \"harus pergi\" jika defisit perdagangan AS dengan Korea Selatan sekitar 90 miliar dolar tidak dapat diselesaikan",
+          "location": "Amerika Serikat · Palm Beach",
+          "summary": "Pada 18 Desember (waktu setempat), Presiden AS Donald Trump menggelar pertemuan puncak keempat dengan Presiden Korea Selatan Lee Jae Myung di resor Mar-a-Lago, Florida, dan sebelumnya mengatakan kepada wartawan bahwa AS mengalami defisit perdagangan yang sangat besar dengan Korea Selatan sementara menanggung biaya pertahanannya: \"Semoga kami bisa menemukan jalan keluar. Dan jika tidak, kami harus pergi.\" Trump mengatakan defisit perdagangan AS dengan Korea Selatan sekitar 90 miliar dolar dan Korea Selatan selama bertahun-tahun mendapat perlindungan militer AS \"pada dasarnya gratis\"; ketika ditanya apakah maksudnya menarik seluruh pasukan AS dari Korea Selatan, ia tidak menjawab secara langsung. Lee menjawab bahwa setiap negara harus bertanggung jawab atas pertahanan nasionalnya sendiri, dan Korea Selatan menargetkan dalam jangka panjang untuk menaikkan belanja pertahanan menjadi 3,5% dari produk domestik bruto. Menurut Yonhap, berdasarkan perjanjian pembagian biaya pertahanan yang berlaku hingga 2030, Korea Selatan tahun ini menanggung sekitar 1,52 triliun won untuk biaya pasukan AS di Korea; saat ini sekitar 28.500 tentara AS ditempatkan di Korea Selatan. Trump juga mengatakan ia mungkin bertemu pemimpin Korea Utara Kim Jong Un tahun depan.",
+          "why": "Pengaitan masa depan pasukan AS di Korea Selatan dengan defisit perdagangan oleh Trump berdampak langsung pada aliansi AS-Korea Selatan dan daya tangkal di Semenanjung Korea, serta berkaitan dengan belanja pertahanan Korea Selatan, investasinya di AS, dan negosiasi perdagangan.",
+          "tags": [
+            "Trump",
+            "Korea Selatan",
+            "Pasukan AS di Korea",
+            "Defisit perdagangan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "罗马尼亚",
+        "黑海",
+        "无人机袭击",
+        "商船"
+      ],
+      "why": "无人机袭击已波及北约成员国罗马尼亚的领海，显示俄乌海上冲突向黑海周边国家外溢，威胁通往乌克兰和多瑙河港口的商船航运安全。",
+      "id": "2134014351426175178",
+      "title": "【罗马尼亚·苏利纳】罗马尼亚称黑海苏利纳附近三艘商船遭无人机袭击，一艘油轮起火，船长一度失踪",
+      "location": "罗马尼亚·苏利纳",
+      "summary": "【罗马尼亚·苏利纳】罗马尼亚紧急情况部门负责人、内政部副部长拉德·阿拉法特称，12月18日黑海苏利纳运河附近有三艘商船遭空中无人机袭击。最先遇袭的是巴拿马籍油品化学品船“ORIS SOFI”，船上起火，14名船员中13人获救；路透社报道搜救人员仍在寻找船长，部分罗马尼亚媒体随后报道船长已被找到并受伤送医，但已脱离危险。当晚，多哥籍杂货船“GMA Sultan”和塞浦路斯籍集装箱船“Queen B II”又先后被击中，前者发出求救信号后无法通过无线电联系，后者船员安全。三艘船均从土耳其港口出发，驶往多瑙河港口；罗马尼亚国防部称当天出动战斗机监视进入其领空的多架无人机。罗马尼亚外交部谴责袭击是“不负责任的新升级”；路透社称，自10月以来罗马尼亚和保加利亚沿海及附近海域已有18艘商船遇袭。",
+      "publishedAt": "2026-12-19T08:05:00+08:00",
+      "url": "https://x.com/business/status/2134014351426175178",
+      "lat": 45.1558,
+      "lng": 29.6536,
+      "i18n": {
+        "en": {
+          "title": "Romania says three merchant ships were hit by drones near Sulina in the Black Sea; a tanker caught fire and its captain was missing for a time",
+          "location": "Romania · Sulina",
+          "summary": "Raed Arafat, head of Romania's emergency services and a deputy interior minister, said three merchant ships were struck by aerial drones on December 18 near the Sulina Canal in the Black Sea. The first to be hit was the Panama-flagged oil and chemical tanker ORIS SOFI, which caught fire; 13 of its 14 crew members were rescued. Reuters reported that rescuers were still searching for the captain, while some Romanian media later reported that the captain had been found, injured and taken to hospital, but was out of danger. In the evening, the Togo-flagged general cargo ship GMA Sultan and the Cyprus-flagged container ship Queen B II were also hit; the former could no longer be reached by radio after sending a distress signal, while the latter's crew were safe. All three ships had sailed from Turkish ports bound for Danube river ports; Romania's defense ministry said fighter jets were scrambled that day to monitor several drones that entered its airspace. Romania's foreign ministry condemned the attacks as a \"new irresponsible escalation\"; Reuters said 18 merchant ships have been hit in and near the waters off Romania and Bulgaria since October.",
+          "why": "Drone attacks have reached the territorial waters of NATO member Romania, showing the Russia-Ukraine maritime conflict spilling over to Black Sea neighbors and threatening the safety of merchant shipping to Ukrainian and Danube ports.",
+          "tags": [
+            "Romania",
+            "Black Sea",
+            "Drone attacks",
+            "Merchant ships"
+          ]
+        },
+        "hi": {
+          "title": "रोमानिया का कहना है कि काला सागर में सुलिना के पास तीन व्यापारिक जहाज ड्रोन हमले में चपेट में आए; एक टैंकर में आग लगी और उसका कप्तान कुछ समय के लिए लापता रहा",
+          "location": "रोमानिया · सुलिना",
+          "summary": "रोमानिया की आपातकालीन सेवाओं के प्रमुख और उप गृह मंत्री राएद अराफात ने कहा कि 18 दिसंबर को काला सागर में सुलिना नहर के पास तीन व्यापारिक जहाज हवाई ड्रोन हमले में चपेट में आए। सबसे पहले पनामा ध्वज वाले तेल और रसायन टैंकर \"ORIS SOFI\" पर हमला हुआ, जिसमें आग लग गई; उसके 14 चालक दल सदस्यों में से 13 को बचा लिया गया। रॉयटर्स ने बताया कि बचावकर्मी अभी भी कप्तान की तलाश कर रहे थे, जबकि कुछ रोमानियाई मीडिया ने बाद में बताया कि कप्तान घायल अवस्था में मिल गया और उसे अस्पताल ले जाया गया, लेकिन वह खतरे से बाहर है। शाम को टोगो ध्वज वाले मालवाहक जहाज \"GMA Sultan\" और साइप्रस ध्वज वाले कंटेनर जहाज \"Queen B II\" पर भी हमला हुआ; पहले जहाज ने संकट संकेत भेजने के बाद रेडियो से संपर्क नहीं हो सका, जबकि दूसरे के चालक दल सुरक्षित थे। तीनों जहाज तुर्की के बंदरगाहों से डेन्यूब नदी के बंदरगाहों की ओर जा रहे थे; रोमानिया के रक्षा मंत्रालय ने कहा कि उस दिन उसके हवाई क्षेत्र में घुसे कई ड्रोनों पर नज़र रखने के लिए लड़ाकू विमान भेजे गए। रोमानिया के विदेश मंत्रालय ने हमलों की \"गैर-जिम्मेदाराना नई वृद्धि\" कहकर निंदा की; रॉयटर्स के अनुसार अक्टूबर से रोमानिया और बुल्गारिया के तटों के पास 18 व्यापारिक जहाजों पर हमले हुए हैं।",
+          "why": "ड्रोन हमले नाटो सदस्य रोमानिया के क्षेत्रीय जलक्षेत्र तक पहुंच गए हैं, जो दर्शाता है कि रूस-यूक्रेन समुद्री संघर्ष काला सागर के पड़ोसी देशों तक फैल रहा है और यूक्रेन तथा डेन्यूब बंदरगाहों की ओर जाने वाले व्यापारिक जहाजों की सुरक्षा को खतरे में डाल रहा है।",
+          "tags": [
+            "रोमानिया",
+            "काला सागर",
+            "ड्रोन हमले",
+            "व्यापारिक जहाज"
+          ]
+        },
+        "es": {
+          "title": "Rumanía dice que tres buques mercantes fueron alcanzados por drones cerca de Sulina, en el mar Negro; un petrolero se incendió y su capitán estuvo desaparecido durante un tiempo",
+          "location": "Rumanía · Sulina",
+          "summary": "Raed Arafat, jefe de los servicios de emergencia de Rumanía y viceministro del Interior, dijo que tres buques mercantes fueron alcanzados por drones aéreos el 18 de diciembre cerca del canal de Sulina, en el mar Negro. El primero en ser alcanzado fue el petrolero y quimiquero ORIS SOFI, de bandera panameña, que se incendió; 13 de sus 14 tripulantes fueron rescatados. Reuters informó de que los equipos de rescate seguían buscando al capitán, mientras que algunos medios rumanos informaron después de que el capitán había sido encontrado herido y trasladado al hospital, pero estaba fuera de peligro. Por la noche también fueron alcanzados el carguero GMA Sultan, de bandera togolesa, y el portacontenedores Queen B II, de bandera chipriota; con el primero no se pudo contactar por radio tras emitir una señal de socorro, mientras que la tripulación del segundo estaba a salvo. Los tres buques habían zarpado de puertos turcos con destino a puertos del Danubio; el Ministerio de Defensa rumano dijo que ese día despegaron cazas para vigilar varios drones que entraron en su espacio aéreo. El Ministerio de Exteriores rumano condenó los ataques como una \"nueva escalada irresponsable\"; según Reuters, desde octubre han sido alcanzados 18 buques mercantes en las costas de Rumanía y Bulgaria y sus cercanías.",
+          "why": "Los ataques con drones han llegado a las aguas territoriales de Rumanía, miembro de la OTAN, lo que muestra que el conflicto marítimo entre Rusia y Ucrania se extiende a los países vecinos del mar Negro y amenaza la seguridad de la navegación mercante hacia los puertos ucranianos y del Danubio.",
+          "tags": [
+            "Rumanía",
+            "Mar Negro",
+            "Ataques con drones",
+            "Buques mercantes"
+          ]
+        },
+        "fr": {
+          "title": "La Roumanie dit que trois navires marchands ont été touchés par des drones près de Sulina, en mer Noire ; un pétrolier a pris feu et son capitaine a été porté disparu pendant un temps",
+          "location": "Roumanie · Sulina",
+          "summary": "Raed Arafat, chef des services d'urgence roumains et secrétaire d'État à l'Intérieur, a déclaré que trois navires marchands avaient été touchés par des drones aériens le 18 décembre près du canal de Sulina, en mer Noire. Le premier touché a été le pétrolier-chimiquier ORIS SOFI, battant pavillon panaméen, qui a pris feu ; 13 des 14 membres d'équipage ont été secourus. Reuters a rapporté que les sauveteurs recherchaient toujours le capitaine, tandis que certains médias roumains ont ensuite indiqué que le capitaine avait été retrouvé blessé et transporté à l'hôpital, mais qu'il était hors de danger. Dans la soirée, le cargo GMA Sultan, battant pavillon togolais, et le porte-conteneurs Queen B II, battant pavillon chypriote, ont également été touchés ; le premier n'a plus pu être joint par radio après avoir lancé un signal de détresse, tandis que l'équipage du second était sain et sauf. Les trois navires avaient quitté des ports turcs à destination de ports du Danube ; le ministère roumain de la Défense a indiqué que des avions de chasse avaient décollé ce jour-là pour surveiller plusieurs drones entrés dans son espace aérien. Le ministère roumain des Affaires étrangères a condamné ces attaques comme une « nouvelle escalade irresponsable » ; selon Reuters, 18 navires marchands ont été touchés au large des côtes roumaines et bulgares et à proximité depuis octobre.",
+          "why": "Les attaques de drones ont atteint les eaux territoriales de la Roumanie, membre de l'OTAN, montrant que le conflit maritime russo-ukrainien s'étend aux pays riverains de la mer Noire et menace la sécurité de la navigation marchande vers les ports ukrainiens et danubiens.",
+          "tags": [
+            "Roumanie",
+            "Mer Noire",
+            "Attaques de drones",
+            "Navires marchands"
+          ]
+        },
+        "ar": {
+          "title": "رومانيا تقول إن ثلاث سفن تجارية تعرضت لهجمات بطائرات مسيرة قرب سولينا في البحر الأسود؛ وناقلة نفط اشتعلت فيها النيران وفُقد قبطانها لبعض الوقت",
+          "location": "رومانيا · سولينا",
+          "summary": "قال رائد عرفات، رئيس خدمات الطوارئ في رومانيا ونائب وزير الداخلية، إن ثلاث سفن تجارية تعرضت لهجمات بطائرات مسيرة جوية في 18 ديسمبر قرب قناة سولينا في البحر الأسود. وكانت أول سفينة تعرضت للهجوم ناقلة النفط والمواد الكيميائية ORIS SOFI التي ترفع علم بنما، حيث اندلع حريق على متنها؛ وتم إنقاذ 13 من أفراد طاقمها البالغ عددهم 14. وذكرت رويترز أن فرق الإنقاذ كانت لا تزال تبحث عن القبطان، بينما ذكرت بعض وسائل الإعلام الرومانية لاحقا أن القبطان عُثر عليه مصابا ونُقل إلى المستشفى، لكنه خارج دائرة الخطر. وفي المساء، تعرضت أيضا للهجوم سفينة البضائع العامة GMA Sultan التي ترفع علم توغو وسفينة الحاويات Queen B II التي ترفع علم قبرص؛ ولم يعد بالإمكان الاتصال بالأولى عبر اللاسلكي بعد أن أرسلت إشارة استغاثة، بينما كان طاقم الثانية سالما. وكانت السفن الثلاث قد أبحرت من موانئ تركية متجهة إلى موانئ على نهر الدانوب؛ وقالت وزارة الدفاع الرومانية إن طائرات مقاتلة أقلعت في ذلك اليوم لمراقبة عدة طائرات مسيرة دخلت مجالها الجوي. وأدانت وزارة الخارجية الرومانية الهجمات ووصفتها بأنها \"تصعيد جديد غير مسؤول\"؛ وقالت رويترز إن 18 سفينة تجارية تعرضت لهجمات قبالة سواحل رومانيا وبلغاريا وبالقرب منها منذ أكتوبر.",
+          "why": "وصلت هجمات الطائرات المسيرة إلى المياه الإقليمية لرومانيا العضو في حلف الناتو، ما يظهر امتداد الصراع البحري بين روسيا وأوكرانيا إلى دول البحر الأسود المجاورة ويهدد سلامة الملاحة التجارية المتجهة إلى الموانئ الأوكرانية وموانئ الدانوب.",
+          "tags": [
+            "رومانيا",
+            "البحر الأسود",
+            "هجمات الطائرات المسيرة",
+            "السفن التجارية"
+          ]
+        },
+        "ja": {
+          "title": "ルーマニア、黒海のスリナ付近で商船3隻がドローン攻撃を受けたと発表、タンカー1隻が炎上し船長が一時行方不明に",
+          "location": "ルーマニア・スリナ",
+          "summary": "ルーマニアの緊急事態庁長官で内務次官のラエド・アラファト氏は、12月18日に黒海のスリナ運河付近で商船3隻が空中ドローンによる攻撃を受けたと述べた。最初に攻撃されたのはパナマ船籍の石油・化学品タンカー「ORIS SOFI」で、船上で火災が発生し、乗組員14人のうち13人が救助された。ロイター通信は救助隊が船長の捜索を続けていると報じたが、一部のルーマニアメディアはその後、船長が負傷した状態で発見され病院に搬送されたものの、容体は安定していると報じた。夜には、トーゴ船籍の一般貨物船「GMA Sultan」とキプロス船籍のコンテナ船「Queen B II」も相次いで被弾し、前者は救難信号を発した後、無線で連絡が取れなくなり、後者の乗組員は無事だった。3隻はいずれもトルコの港を出てドナウ川の港へ向かっていた。ルーマニア国防省は、同日、領空に侵入した複数のドローンを監視するため戦闘機を緊急発進させたと述べた。ルーマニア外務省は攻撃を「無責任な新たなエスカレーション」と非難した。ロイター通信によると、10月以降、ルーマニアとブルガリアの沿岸およびその付近で18隻の商船が攻撃を受けている。",
+          "why": "ドローン攻撃がNATO加盟国ルーマニアの領海にまで及び、ロシアとウクライナの海上での衝突が黒海周辺国に波及していることを示しており、ウクライナやドナウ川の港へ向かう商船の航行の安全を脅かしている。",
+          "tags": [
+            "ルーマニア",
+            "黒海",
+            "ドローン攻撃",
+            "商船"
+          ]
+        },
+        "ko": {
+          "title": "루마니아, 흑해 술리나 인근에서 상선 3척이 드론 공격을 받았다고 밝혀…유조선 1척 화재, 선장 한때 실종",
+          "location": "루마니아 · 술리나",
+          "summary": "루마니아 비상사태국장이자 내무차관인 라에드 아라파트는 12월 18일 흑해 술리나 운하 인근에서 상선 3척이 공중 드론 공격을 받았다고 밝혔다. 처음 피격된 배는 파나마 선적의 석유·화학 운반선 ORIS SOFI로, 배에서 불이 났으며 승무원 14명 중 13명이 구조됐다. 로이터는 구조대가 여전히 선장을 찾고 있다고 보도했고, 일부 루마니아 언론은 이후 선장이 부상당한 상태로 발견돼 병원으로 옮겨졌으나 위험한 상태는 아니라고 보도했다. 저녁에는 토고 선적의 일반 화물선 GMA Sultan과 키프로스 선적의 컨테이너선 Queen B II도 잇따라 피격됐으며, 전자는 조난 신호를 보낸 뒤 무선 연락이 두절됐고 후자의 승무원은 무사했다. 세 배는 모두 튀르키예 항구에서 출발해 다뉴브강 항구로 향하고 있었다. 루마니아 국방부는 이날 영공에 들어온 여러 대의 드론을 감시하기 위해 전투기를 출격시켰다고 밝혔다. 루마니아 외교부는 이번 공격을 \"무책임한 새로운 확전\"이라고 규탄했으며, 로이터는 10월 이후 루마니아와 불가리아 연안 및 인근에서 상선 18척이 공격받았다고 전했다.",
+          "why": "드론 공격이 나토 회원국 루마니아의 영해까지 미치면서 러시아-우크라이나 해상 충돌이 흑해 주변국으로 번지고 있음을 보여주며, 우크라이나와 다뉴브강 항구로 향하는 상선 운항 안전을 위협하고 있다.",
+          "tags": [
+            "루마니아",
+            "흑해",
+            "드론 공격",
+            "상선"
+          ]
+        },
+        "id": {
+          "title": "Rumania mengatakan tiga kapal dagang terkena serangan drone di dekat Sulina di Laut Hitam; sebuah kapal tanker terbakar dan kaptennya sempat hilang",
+          "location": "Rumania · Sulina",
+          "summary": "Raed Arafat, kepala layanan darurat Rumania dan wakil menteri dalam negeri, mengatakan tiga kapal dagang terkena serangan drone udara pada 18 Desember di dekat Terusan Sulina di Laut Hitam. Yang pertama terkena adalah kapal tanker minyak dan kimia berbendera Panama ORIS SOFI, yang terbakar; 13 dari 14 awaknya berhasil diselamatkan. Reuters melaporkan tim penyelamat masih mencari kaptennya, sementara beberapa media Rumania kemudian melaporkan kapten tersebut ditemukan dalam keadaan terluka dan dibawa ke rumah sakit, tetapi sudah tidak dalam bahaya. Pada malam harinya, kapal kargo umum berbendera Togo GMA Sultan dan kapal kontainer berbendera Siprus Queen B II juga terkena serangan; kapal pertama tidak dapat lagi dihubungi melalui radio setelah mengirim sinyal darurat, sedangkan awak kapal kedua selamat. Ketiga kapal berangkat dari pelabuhan Turki menuju pelabuhan di Sungai Danube; Kementerian Pertahanan Rumania mengatakan pesawat tempur dikerahkan hari itu untuk memantau beberapa drone yang memasuki wilayah udaranya. Kementerian Luar Negeri Rumania mengecam serangan itu sebagai \"eskalasi baru yang tidak bertanggung jawab\"; Reuters menyebut 18 kapal dagang telah terkena serangan di lepas pantai Rumania dan Bulgaria serta sekitarnya sejak Oktober.",
+          "why": "Serangan drone telah menjangkau perairan teritorial Rumania yang merupakan anggota NATO, menunjukkan konflik maritim Rusia-Ukraina meluas ke negara-negara tetangga di Laut Hitam dan mengancam keselamatan pelayaran kapal dagang menuju pelabuhan Ukraina dan Danube.",
+          "tags": [
+            "Rumania",
+            "Laut Hitam",
+            "Serangan drone",
+            "Kapal dagang"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "联合国安理会",
+        "联黎部队",
+        "黎巴嫩",
+        "维和"
+      ],
+      "why": "联黎部队近五十年的部署进入收尾阶段，撤出后由谁接替其维稳职能尚无定论，关系到黎巴嫩南部安全、真主党武装问题和以色列与黎巴嫩的停火安排。",
+      "id": "2134063703561523275",
+      "title": "【美国·纽约】联合国安理会以13票赞成、俄罗斯和中国弃权通过决议，确定联黎部队在2027年分阶段撤出黎巴嫩",
+      "location": "美国·纽约",
+      "summary": "【美国·纽约】联合国安理会12月18日以13票赞成、俄罗斯和中国弃权，通过法国起草的第2844号决议，确定联合国驻黎巴嫩临时部队（联黎部队）的任务期限于12月31日结束，随后在2027年分阶段、有序撤出，清算工作最迟于2027年12月31日开始。联黎部队成立于1978年以色列入侵黎巴嫩南部之后，目前约有7500名维和人员。撤出期间，联黎部队将继续协助黎巴嫩军队在利塔尼河以南排雷和处置爆炸物，并在黎以两军之间进行避免冲突的联络。决议要求安理会在3月底前就后续多边支持安排作出决定。黎巴嫩总理纳瓦夫·萨拉姆欢迎决议，称其有助于避免安全真空；真主党则拒绝该决议，称其未要求以色列撤军或停止袭击，却为结束联合国维和任务铺路。",
+      "publishedAt": "2026-12-19T08:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2134063703561523275",
+      "lat": 40.7489,
+      "lng": -73.968,
+      "i18n": {
+        "en": {
+          "title": "UN Security Council adopts resolution by 13 votes in favor, with Russia and China abstaining, setting out a phased withdrawal of UNIFIL from Lebanon in 2027",
+          "location": "United States · New York",
+          "summary": "On December 18, the UN Security Council adopted Resolution 2844, drafted by France, by 13 votes in favor with Russia and China abstaining, confirming that the mandate of the United Nations Interim Force in Lebanon (UNIFIL) ends on December 31, after which it will withdraw in a phased and orderly manner during 2027, with liquidation to begin no later than December 31, 2027. UNIFIL was established after Israel's 1978 invasion of southern Lebanon and currently has about 7,500 peacekeepers. During the withdrawal, UNIFIL will continue to help the Lebanese army with demining and explosive-ordnance disposal south of the Litani River and liaise between the Lebanese and Israeli armies to avoid clashes. The resolution asks the Security Council to decide on future multilateral support arrangements by the end of March. Lebanese Prime Minister Nawaf Salam welcomed the resolution, saying it would help prevent a security vacuum; Hezbollah rejected it, saying it failed to demand an Israeli withdrawal or an end to Israeli attacks while paving the way for ending the UN peacekeeping mission.",
+          "why": "UNIFIL's deployment of nearly five decades is drawing to a close, and who will take over its stabilizing role after the withdrawal remains undecided, bearing on security in southern Lebanon, the issue of Hezbollah's arms and the ceasefire arrangements between Israel and Lebanon.",
+          "tags": [
+            "UN Security Council",
+            "UNIFIL",
+            "Lebanon",
+            "Peacekeeping"
+          ]
+        },
+        "hi": {
+          "title": "संयुक्त राष्ट्र सुरक्षा परिषद ने 13 मतों के पक्ष में और रूस तथा चीन के मतदान से अलग रहने के साथ प्रस्ताव अपनाया, जिसमें 2027 में लेबनान से यूनिफिल की चरणबद्ध वापसी तय की गई",
+          "location": "अमेरिका · न्यूयॉर्क",
+          "summary": "18 दिसंबर को संयुक्त राष्ट्र सुरक्षा परिषद ने फ्रांस द्वारा तैयार प्रस्ताव 2844 को 13 मतों के पक्ष में अपनाया, जबकि रूस और चीन मतदान से अलग रहे। प्रस्ताव पुष्टि करता है कि लेबनान में संयुक्त राष्ट्र अंतरिम बल (यूनिफिल) का जनादेश 31 दिसंबर को समाप्त होगा, जिसके बाद 2027 के दौरान वह चरणबद्ध और व्यवस्थित ढंग से वापस होगा, और परिसमापन 31 दिसंबर 2027 से पहले शुरू नहीं होगा। यूनिफिल की स्थापना 1978 में दक्षिणी लेबनान पर इज़राइल के आक्रमण के बाद हुई थी और इसमें फिलहाल लगभग 7,500 शांति सैनिक हैं। वापसी के दौरान यूनिफिल लितानी नदी के दक्षिण में बारूदी सुरंगें हटाने और विस्फोटक सामग्री के निपटान में लेबनानी सेना की मदद जारी रखेगा और टकराव से बचने के लिए लेबनानी और इज़राइली सेनाओं के बीच संपर्क बनाएगा। प्रस्ताव सुरक्षा परिषद से मार्च के अंत तक भविष्य की बहुपक्षीय सहायता व्यवस्था पर निर्णय लेने को कहता है। लेबनान के प्रधानमंत्री नवाफ सलाम ने प्रस्ताव का स्वागत करते हुए कहा कि इससे सुरक्षा शून्य से बचने में मदद मिलेगी; हिज़्बुल्लाह ने प्रस्ताव को अस्वीकार करते हुए कहा कि इसमें इज़राइल की वापसी या इज़राइली हमलों को रोकने की मांग नहीं की गई, जबकि यह संयुक्त राष्ट्र शांति मिशन समाप्त करने का रास्ता बनाता है।",
+          "why": "यूनिफिल की लगभग पांच दशक लंबी तैनाती समापन की ओर बढ़ रही है, और वापसी के बाद उसकी स्थिरता बनाए रखने की भूमिका कौन संभालेगा, यह अभी तय नहीं है, जो दक्षिणी लेबनान की सुरक्षा, हिज़्बुल्लाह के हथियारों के मुद्दे और इज़राइल-लेबनान युद्धविराम व्यवस्था से जुड़ा है।",
+          "tags": [
+            "संयुक्त राष्ट्र सुरक्षा परिषद",
+            "यूनिफिल",
+            "लेबनान",
+            "शांति स्थापना"
+          ]
+        },
+        "es": {
+          "title": "El Consejo de Seguridad de la ONU aprueba por 13 votos a favor, con la abstención de Rusia y China, una resolución que establece la retirada gradual de la FPNUL del Líbano en 2027",
+          "location": "Estados Unidos · Nueva York",
+          "summary": "El 18 de diciembre, el Consejo de Seguridad de la ONU aprobó la Resolución 2844, redactada por Francia, con 13 votos a favor y la abstención de Rusia y China, confirmando que el mandato de la Fuerza Provisional de las Naciones Unidas en el Líbano (FPNUL) termina el 31 de diciembre, tras lo cual se retirará de forma gradual y ordenada durante 2027, y que la liquidación comenzará a más tardar el 31 de diciembre de 2027. La FPNUL se creó tras la invasión israelí del sur del Líbano en 1978 y cuenta actualmente con unos 7.500 cascos azules. Durante la retirada, la FPNUL seguirá ayudando al ejército libanés en el desminado y la eliminación de municiones explosivas al sur del río Litani y actuará de enlace entre los ejércitos libanés e israelí para evitar enfrentamientos. La resolución pide al Consejo de Seguridad que decida antes de finales de marzo sobre los futuros mecanismos de apoyo multilateral. El primer ministro libanés, Nawaf Salam, acogió con satisfacción la resolución, diciendo que ayudaría a evitar un vacío de seguridad; Hezbolá la rechazó, afirmando que no exigía la retirada israelí ni el fin de los ataques israelíes, mientras abría el camino para poner fin a la misión de paz de la ONU.",
+          "why": "El despliegue de casi cinco décadas de la FPNUL llega a su fin, y aún no está decidido quién asumirá su función estabilizadora tras la retirada, lo que afecta a la seguridad del sur del Líbano, a la cuestión del armamento de Hezbolá y a los acuerdos de alto el fuego entre Israel y el Líbano.",
+          "tags": [
+            "Consejo de Seguridad de la ONU",
+            "FPNUL",
+            "Líbano",
+            "Mantenimiento de la paz"
+          ]
+        },
+        "fr": {
+          "title": "Le Conseil de sécurité de l'ONU adopte par 13 voix pour, avec l'abstention de la Russie et de la Chine, une résolution fixant le retrait progressif de la FINUL du Liban en 2027",
+          "location": "États-Unis · New York",
+          "summary": "Le 18 décembre, le Conseil de sécurité de l'ONU a adopté la résolution 2844, rédigée par la France, par 13 voix pour, la Russie et la Chine s'abstenant, confirmant que le mandat de la Force intérimaire des Nations unies au Liban (FINUL) prend fin le 31 décembre, après quoi elle se retirera de manière progressive et ordonnée au cours de 2027, la liquidation devant commencer au plus tard le 31 décembre 2027. La FINUL a été créée après l'invasion du sud du Liban par Israël en 1978 et compte actuellement environ 7 500 casques bleus. Pendant le retrait, la FINUL continuera d'aider l'armée libanaise au déminage et à l'élimination des munitions explosives au sud du fleuve Litani et d'assurer la liaison entre les armées libanaise et israélienne pour éviter les affrontements. La résolution demande au Conseil de sécurité de décider d'ici fin mars des futurs dispositifs de soutien multilatéral. Le Premier ministre libanais Nawaf Salam a salué la résolution, estimant qu'elle contribuerait à éviter un vide sécuritaire ; le Hezbollah l'a rejetée, affirmant qu'elle n'exigeait ni le retrait israélien ni la fin des attaques israéliennes, tout en ouvrant la voie à la fin de la mission de paix de l'ONU.",
+          "why": "Le déploiement de près de cinq décennies de la FINUL touche à sa fin, et l'on ne sait pas encore qui reprendra son rôle de stabilisation après le retrait, ce qui concerne la sécurité du sud du Liban, la question de l'armement du Hezbollah et les arrangements de cessez-le-feu entre Israël et le Liban.",
+          "tags": [
+            "Conseil de sécurité de l'ONU",
+            "FINUL",
+            "Liban",
+            "Maintien de la paix"
+          ]
+        },
+        "ar": {
+          "title": "مجلس الأمن الدولي يعتمد بأغلبية 13 صوتا وامتناع روسيا والصين عن التصويت قرارا يحدد انسحابا تدريجيا لقوة اليونيفيل من لبنان في عام 2027",
+          "location": "الولايات المتحدة · نيويورك",
+          "summary": "في 18 ديسمبر، اعتمد مجلس الأمن الدولي القرار 2844 الذي صاغته فرنسا بأغلبية 13 صوتا وامتناع روسيا والصين عن التصويت، مؤكدا انتهاء ولاية قوة الأمم المتحدة المؤقتة في لبنان (اليونيفيل) في 31 ديسمبر، على أن تنسحب بعد ذلك بشكل تدريجي ومنظم خلال عام 2027، وأن تبدأ عملية التصفية في موعد أقصاه 31 ديسمبر 2027. أُنشئت اليونيفيل بعد الغزو الإسرائيلي لجنوب لبنان عام 1978، ويبلغ عدد جنود حفظ السلام فيها حاليا نحو 7500 جندي. وخلال الانسحاب، ستواصل اليونيفيل مساعدة الجيش اللبناني في إزالة الألغام والتخلص من الذخائر المتفجرة جنوب نهر الليطاني، والتنسيق بين الجيشين اللبناني والإسرائيلي لتجنب الاشتباكات. ويطلب القرار من مجلس الأمن اتخاذ قرار بشأن ترتيبات الدعم متعدد الأطراف المستقبلية بحلول نهاية مارس. ورحب رئيس الوزراء اللبناني نواف سلام بالقرار قائلا إنه سيساعد في تجنب فراغ أمني؛ فيما رفض حزب الله القرار قائلا إنه لم يطالب بانسحاب إسرائيل أو بوقف الهجمات الإسرائيلية، بينما مهد الطريق لإنهاء مهمة حفظ السلام الأممية.",
+          "why": "يقترب انتشار اليونيفيل الذي استمر نحو خمسة عقود من نهايته، ولم يُحسم بعد من سيتولى دورها في حفظ الاستقرار بعد الانسحاب، وهو ما يتعلق بأمن جنوب لبنان وقضية سلاح حزب الله وترتيبات وقف إطلاق النار بين إسرائيل ولبنان.",
+          "tags": [
+            "مجلس الأمن الدولي",
+            "اليونيفيل",
+            "لبنان",
+            "حفظ السلام"
+          ]
+        },
+        "ja": {
+          "title": "国連安保理、ロシアと中国が棄権する中、賛成13で決議を採択し、国連レバノン暫定隊（UNIFIL）の2027年の段階的撤退を定める",
+          "location": "アメリカ・ニューヨーク",
+          "summary": "12月18日、国連安全保障理事会は、フランスが起草した決議第2844号を、ロシアと中国が棄権する中、賛成13で採択した。決議は、国連レバノン暫定隊（UNIFIL）の任務が12月31日に終了し、その後2027年中に段階的かつ秩序立って撤退すること、清算は遅くとも2027年12月31日に開始することを確認している。UNIFILは1978年のイスラエルによるレバノン南部侵攻後に設置され、現在約7500人の平和維持要員がいる。撤退期間中、UNIFILはリタニ川以南での地雷除去や爆発物処理でレバノン軍を引き続き支援し、衝突を避けるためレバノン軍とイスラエル軍の間の連絡役を務める。決議は、今後の多国間支援の枠組みについて3月末までに安保理が決定するよう求めている。レバノンのナワフ・サラーム首相は決議を歓迎し、安全保障上の空白を避けるのに役立つと述べた。一方、ヒズボラは、イスラエルの撤退やイスラエルの攻撃停止を求めないまま、国連平和維持活動の終了への道を開くものだとして決議を拒否した。",
+          "why": "約50年に及ぶUNIFILの展開が終わりに近づいており、撤退後にその安定化の役割を誰が引き継ぐかはまだ決まっておらず、レバノン南部の安全、ヒズボラの武装問題、イスラエルとレバノンの停戦の枠組みに関わる。",
+          "tags": [
+            "国連安保理",
+            "UNIFIL",
+            "レバノン",
+            "平和維持"
+          ]
+        },
+        "ko": {
+          "title": "유엔 안보리, 러시아·중국 기권 속 찬성 13표로 결의 채택…유엔 레바논 평화유지군(UNIFIL)의 2027년 단계적 철수 규정",
+          "location": "미국 · 뉴욕",
+          "summary": "12월 18일 유엔 안전보장이사회는 프랑스가 기초한 결의 제2844호를 러시아와 중국이 기권한 가운데 찬성 13표로 채택했다. 결의는 유엔 레바논 평화유지군(UNIFIL)의 임무가 12월 31일 종료되고 이후 2027년 동안 단계적이고 질서 있게 철수하며, 청산은 늦어도 2027년 12월 31일에 시작된다고 확인했다. UNIFIL은 1978년 이스라엘의 레바논 남부 침공 이후 창설됐으며 현재 약 7500명의 평화유지군이 있다. 철수 기간 동안 UNIFIL은 리타니강 이남에서 지뢰 제거와 폭발물 처리 작업을 하는 레바논군을 계속 지원하고, 충돌을 피하기 위해 레바논군과 이스라엘군 사이의 연락 역할을 맡는다. 결의는 향후 다자간 지원 방안에 대해 3월 말까지 안보리가 결정하도록 요청했다. 레바논 총리 나와프 살람은 결의를 환영하며 안보 공백을 피하는 데 도움이 될 것이라고 말했다. 반면 헤즈볼라는 이스라엘의 철수나 이스라엘 공격 중단을 요구하지 않으면서 유엔 평화유지 임무 종료의 길을 열었다며 결의를 거부했다.",
+          "why": "약 50년간 이어진 UNIFIL의 주둔이 마무리 단계에 접어들었고, 철수 이후 안정화 역할을 누가 맡을지는 아직 정해지지 않아 레바논 남부의 안보, 헤즈볼라 무장 문제, 이스라엘과 레바논의 휴전 체제와 관련이 있다.",
+          "tags": [
+            "유엔 안보리",
+            "UNIFIL",
+            "레바논",
+            "평화유지"
+          ]
+        },
+        "id": {
+          "title": "Dewan Keamanan PBB mengesahkan resolusi dengan 13 suara mendukung dan Rusia serta China abstain, menetapkan penarikan bertahap UNIFIL dari Lebanon pada 2027",
+          "location": "Amerika Serikat · New York",
+          "summary": "Pada 18 Desember, Dewan Keamanan PBB mengesahkan Resolusi 2844 yang disusun Prancis dengan 13 suara mendukung, sementara Rusia dan China abstain, yang menegaskan bahwa mandat Pasukan Sementara PBB di Lebanon (UNIFIL) berakhir pada 31 Desember, setelah itu pasukan tersebut akan menarik diri secara bertahap dan tertib selama 2027, dengan likuidasi dimulai paling lambat 31 Desember 2027. UNIFIL dibentuk setelah invasi Israel ke Lebanon selatan pada 1978 dan saat ini memiliki sekitar 7.500 pasukan penjaga perdamaian. Selama penarikan, UNIFIL akan terus membantu tentara Lebanon dalam pembersihan ranjau dan penanganan bahan peledak di selatan Sungai Litani serta menjadi penghubung antara tentara Lebanon dan Israel untuk menghindari bentrokan. Resolusi meminta Dewan Keamanan memutuskan pengaturan dukungan multilateral di masa depan paling lambat akhir Maret. Perdana Menteri Lebanon Nawaf Salam menyambut resolusi itu, mengatakan hal itu akan membantu mencegah kekosongan keamanan; Hizbullah menolaknya, mengatakan resolusi itu tidak menuntut penarikan Israel atau penghentian serangan Israel, sementara membuka jalan bagi berakhirnya misi perdamaian PBB.",
+          "why": "Penempatan UNIFIL selama hampir lima dekade memasuki tahap akhir, dan belum diputuskan siapa yang akan mengambil alih peran stabilisasinya setelah penarikan, yang berkaitan dengan keamanan Lebanon selatan, isu persenjataan Hizbullah, dan pengaturan gencatan senjata antara Israel dan Lebanon.",
+          "tags": [
+            "Dewan Keamanan PBB",
+            "UNIFIL",
+            "Lebanon",
+            "Penjaga perdamaian"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "法国",
+        "预算",
+        "勒科尔尼",
+        "公共赤字"
+      ],
+      "why": "法国结束长达数月的预算僵局，有助于缓解市场对法国债务的担忧，但依赖国民联盟弃权通过的预算也凸显法国政局分裂，并将影响2027年总统选举前的政治格局。",
+      "id": "2134028700223996179",
+      "title": "【法国·巴黎】法国2027年国家预算和社会保障预算最终通过，勒科尔尼政府挺过左翼最后四项不信任动议",
+      "location": "法国·巴黎",
+      "summary": "【法国·巴黎】法国议会12月18日最终通过2027年国家预算和社会保障预算，总理塞巴斯蒂安·勒科尔尼的政府当晚挺过左翼提出的最后四项不信任动议。由于极右翼国民联盟选择弃权，这些动议都远未达到通过所需的288票；据法新社报道，自12月11日以来左翼共提出14项不信任动议均告失败。勒科尔尼政府先后七次动用宪法第49.3条，在不经国民议会表决的情况下推动预算通过。预算目标是在2027年把公共赤字降至国内生产总值的5%，所需努力约三分之二依靠增税，军队预算明年将增加60多亿欧元；法国公共财政高级委员会认为5%的目标“有可能实现”，但法国央行预计赤字为5.4%。左翼批评这是“紧缩预算”，勒科尔尼则称预算“真诚、扎实”。",
+      "publishedAt": "2026-12-19T08:05:00+08:00",
+      "url": "https://x.com/business/status/2134028700223996179",
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "i18n": {
+        "en": {
+          "title": "France's 2027 state budget and social security budget are definitively adopted as the Lecornu government survives the left's final four no-confidence motions",
+          "location": "France · Paris",
+          "summary": "On December 18, the French parliament definitively adopted the 2027 state budget and social security budget, after Prime Minister Sébastien Lecornu's government survived the final four no-confidence motions tabled by the left that evening. Because the far-right National Rally chose to abstain, none of the motions came close to the 288 votes needed to pass; according to AFP, the left has tabled 14 no-confidence motions since December 11, all of which failed. Lecornu's government invoked Article 49.3 of the Constitution seven times to push the budgets through without a vote in the National Assembly. The budget aims to cut the public deficit to 5% of gross domestic product in 2027, with about two-thirds of the effort coming from tax increases, while the defense budget will rise by more than 6 billion euros next year; the High Council of Public Finances said the 5% target \"could be achieved\", but the Bank of France expects a deficit of 5.4%. The left criticized it as an \"austerity budget\", while Lecornu called the budget \"sincere and solid\".",
+          "why": "France has ended months of budget deadlock, which helps ease market concerns about French debt, but a budget passed thanks to National Rally abstentions also highlights France's political divisions and will shape the political landscape ahead of the 2027 presidential election.",
+          "tags": [
+            "France",
+            "Budget",
+            "Lecornu",
+            "Public deficit"
+          ]
+        },
+        "hi": {
+          "title": "फ्रांस का 2027 का राज्य बजट और सामाजिक सुरक्षा बजट अंतिम रूप से पारित, लेकोर्नू सरकार वामपंथ की अंतिम चार अविश्वास प्रस्तावों से बच निकली",
+          "location": "फ्रांस · पेरिस",
+          "summary": "18 दिसंबर को फ्रांसीसी संसद ने 2027 का राज्य बजट और सामाजिक सुरक्षा बजट अंतिम रूप से पारित किया, जब प्रधानमंत्री सेबास्टियन लेकोर्नू की सरकार उस शाम वामपंथ द्वारा पेश किए गए अंतिम चार अविश्वास प्रस्तावों से बच निकली। क्योंकि अतिदक्षिणपंथी नेशनल रैली ने मतदान से अलग रहने का फैसला किया, कोई भी प्रस्ताव पारित होने के लिए आवश्यक 288 मतों के करीब नहीं पहुंचा; एएफपी के अनुसार 11 दिसंबर से वामपंथ ने कुल 14 अविश्वास प्रस्ताव पेश किए, जो सभी विफल रहे। लेकोर्नू सरकार ने संविधान के अनुच्छेद 49.3 का सात बार इस्तेमाल कर नेशनल असेंबली में मतदान के बिना बजट पारित कराया। बजट का लक्ष्य 2027 में सार्वजनिक घाटे को सकल घरेलू उत्पाद के 5% तक लाना है, और इस प्रयास का लगभग दो-तिहाई हिस्सा कर वृद्धि से आएगा, जबकि सेना का बजट अगले साल 6 अरब यूरो से अधिक बढ़ेगा; सार्वजनिक वित्त उच्च परिषद ने कहा कि 5% का लक्ष्य \"हासिल किया जा सकता है\", लेकिन फ्रांस का केंद्रीय बैंक 5.4% घाटे का अनुमान लगा रहा है। वामपंथ ने इसे \"तपस्या बजट\" कहकर आलोचना की, जबकि लेकोर्नू ने बजट को \"ईमानदार और ठोस\" बताया।",
+          "why": "फ्रांस ने कई महीनों का बजट गतिरोध समाप्त किया है, जिससे फ्रांसीसी कर्ज को लेकर बाजार की चिंता कम होने में मदद मिलती है, लेकिन नेशनल रैली के मतदान से अलग रहने के कारण पारित बजट फ्रांस के राजनीतिक विभाजन को भी उजागर करता है और 2027 के राष्ट्रपति चुनाव से पहले के राजनीतिक परिदृश्य को प्रभावित करेगा।",
+          "tags": [
+            "फ्रांस",
+            "बजट",
+            "लेकोर्नू",
+            "सार्वजनिक घाटा"
+          ]
+        },
+        "es": {
+          "title": "Francia aprueba definitivamente los presupuestos del Estado y de la Seguridad Social para 2027, y el Gobierno de Lecornu supera las cuatro últimas mociones de censura de la izquierda",
+          "location": "Francia · París",
+          "summary": "El 18 de diciembre, el Parlamento francés aprobó definitivamente los presupuestos del Estado y de la Seguridad Social para 2027, después de que el Gobierno del primer ministro Sébastien Lecornu superara esa noche las cuatro últimas mociones de censura presentadas por la izquierda. Como la ultraderechista Agrupación Nacional optó por abstenerse, ninguna de las mociones se acercó a los 288 votos necesarios para prosperar; según AFP, desde el 11 de diciembre la izquierda ha presentado 14 mociones de censura, todas ellas rechazadas. El Gobierno de Lecornu recurrió siete veces al artículo 49.3 de la Constitución para sacar adelante los presupuestos sin votación en la Asamblea Nacional. El presupuesto pretende reducir el déficit público al 5% del producto interior bruto en 2027, y cerca de dos tercios del esfuerzo proceden de subidas de impuestos, mientras que el presupuesto de Defensa aumentará más de 6.000 millones de euros el año próximo; el Alto Consejo de Finanzas Públicas consideró que el objetivo del 5% \"podría alcanzarse\", pero el Banco de Francia prevé un déficit del 5,4%. La izquierda lo criticó como un \"presupuesto de austeridad\", mientras que Lecornu calificó el presupuesto de \"sincero y sólido\".",
+          "why": "Francia pone fin a meses de bloqueo presupuestario, lo que ayuda a aliviar la preocupación de los mercados por la deuda francesa, pero un presupuesto aprobado gracias a la abstención de Agrupación Nacional también pone de relieve la división política del país y marcará el panorama político antes de las presidenciales de 2027.",
+          "tags": [
+            "Francia",
+            "Presupuesto",
+            "Lecornu",
+            "Déficit público"
+          ]
+        },
+        "fr": {
+          "title": "Les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés en France, le gouvernement Lecornu ayant survécu aux quatre dernières motions de censure de la gauche",
+          "location": "France · Paris",
+          "summary": "Le 18 décembre, le Parlement français a définitivement adopté les budgets de l'État et de la Sécurité sociale pour 2027, après que le gouvernement du Premier ministre Sébastien Lecornu a survécu dans la soirée aux quatre dernières motions de censure déposées par la gauche. Le Rassemblement national, d'extrême droite, ayant choisi de s'abstenir, aucune motion n'a approché les 288 voix nécessaires à son adoption ; selon l'AFP, la gauche a déposé 14 motions de censure depuis le 11 décembre, toutes rejetées. Le gouvernement Lecornu a eu recours à sept reprises à l'article 49.3 de la Constitution pour faire adopter les budgets sans vote à l'Assemblée nationale. Le budget vise à ramener le déficit public à 5 % du produit intérieur brut en 2027, environ deux tiers de l'effort reposant sur des hausses d'impôts, tandis que le budget des armées augmentera de plus de 6 milliards d'euros l'an prochain ; le Haut Conseil des finances publiques a estimé que la cible de 5 % « pourrait être atteinte », mais la Banque de France table sur un déficit de 5,4 %. La gauche a dénoncé un « budget d'austérité », tandis que Lecornu a qualifié le budget de « sincère, solide ».",
+          "why": "La France met fin à plusieurs mois d'impasse budgétaire, ce qui contribue à apaiser les inquiétudes des marchés sur la dette française, mais un budget adopté grâce à l'abstention du Rassemblement national souligne aussi les divisions politiques du pays et pèsera sur le paysage politique avant la présidentielle de 2027.",
+          "tags": [
+            "France",
+            "Budget",
+            "Lecornu",
+            "Déficit public"
+          ]
+        },
+        "ar": {
+          "title": "فرنسا تعتمد بشكل نهائي ميزانية الدولة وميزانية الضمان الاجتماعي لعام 2027 بعد نجاة حكومة لوكورنو من آخر أربعة مقترحات لحجب الثقة قدمتها اليسار",
+          "location": "فرنسا · باريس",
+          "summary": "في 18 ديسمبر، اعتمد البرلمان الفرنسي بشكل نهائي ميزانية الدولة وميزانية الضمان الاجتماعي لعام 2027، بعد أن نجت حكومة رئيس الوزراء سيباستيان لوكورنو مساء ذلك اليوم من آخر أربعة مقترحات لحجب الثقة قدمها اليسار. ولأن حزب التجمع الوطني اليميني المتطرف اختار الامتناع عن التصويت، لم يقترب أي من المقترحات من 288 صوتا اللازمة لإقراره؛ ووفقا لوكالة فرانس برس، قدم اليسار منذ 11 ديسمبر 14 مقترحا لحجب الثقة فشلت جميعها. ولجأت حكومة لوكورنو سبع مرات إلى المادة 49.3 من الدستور لتمرير الميزانيات دون تصويت في الجمعية الوطنية. وتهدف الميزانية إلى خفض العجز العام إلى 5% من الناتج المحلي الإجمالي في 2027، ويأتي نحو ثلثي الجهد من زيادات ضريبية، بينما سترتفع ميزانية الجيش بأكثر من 6 مليارات يورو العام المقبل؛ ورأى المجلس الأعلى للمالية العامة أن هدف 5% \"قد يتحقق\"، لكن بنك فرنسا يتوقع عجزا بنسبة 5.4%. وانتقد اليسار الميزانية ووصفها بأنها \"ميزانية تقشف\"، بينما قال لوكورنو إنها \"صادقة ومتينة\".",
+          "why": "أنهت فرنسا أشهر من الجمود بشأن الميزانية، ما يساعد في تخفيف مخاوف الأسواق بشأن الدين الفرنسي، لكن ميزانية أُقرت بفضل امتناع التجمع الوطني عن التصويت تبرز أيضا الانقسام السياسي في فرنسا وستؤثر على المشهد السياسي قبل الانتخابات الرئاسية لعام 2027.",
+          "tags": [
+            "فرنسا",
+            "الميزانية",
+            "لوكورنو",
+            "العجز العام"
+          ]
+        },
+        "ja": {
+          "title": "フランスの2027年国家予算と社会保障予算が最終的に成立、ルコルニュ政権は左派による最後の4件の不信任案を乗り切る",
+          "location": "フランス・パリ",
+          "summary": "12月18日、フランス議会は2027年の国家予算と社会保障予算を最終的に可決した。セバスチャン・ルコルニュ首相の政権は同日夜、左派が提出した最後の4件の不信任案を乗り切った。極右の国民連合が棄権を選んだため、いずれの不信任案も可決に必要な288票には遠く及ばなかった。AFPによると、12月11日以降、左派は計14件の不信任案を提出したが、すべて否決された。ルコルニュ政権は憲法第49条3項を7回発動し、国民議会での採決なしに予算を成立させた。予算は2027年に財政赤字を国内総生産（GDP）の5%まで削減することを目標とし、その取り組みの約3分の2を増税で賄う一方、国防予算は来年60億ユーロ超増える。財政高等評議会は5%の目標は「達成できる可能性がある」としたが、フランス銀行は赤字を5.4%と予測している。左派はこれを「緊縮予算」と批判し、ルコルニュ氏は予算を「誠実で堅実」だと述べた。",
+          "why": "フランスは数カ月に及ぶ予算の行き詰まりを解消し、フランスの債務に対する市場の懸念を和らげる助けとなるが、国民連合の棄権によって成立した予算はフランスの政治的分裂も浮き彫りにしており、2027年の大統領選を前にした政治情勢に影響する。",
+          "tags": [
+            "フランス",
+            "予算",
+            "ルコルニュ",
+            "財政赤字"
+          ]
+        },
+        "ko": {
+          "title": "프랑스 2027년 국가 예산과 사회보장 예산 최종 통과…르코르뉘 정부, 좌파의 마지막 불신임안 4건 넘겨",
+          "location": "프랑스 · 파리",
+          "summary": "12월 18일 프랑스 의회는 2027년 국가 예산과 사회보장 예산을 최종 통과시켰다. 세바스티앵 르코르뉘 총리의 정부는 이날 저녁 좌파가 제출한 마지막 불신임안 4건을 넘겼다. 극우 국민연합이 기권을 선택했기 때문에 어떤 불신임안도 가결에 필요한 288표에 크게 못 미쳤다. AFP에 따르면 12월 11일 이후 좌파는 모두 14건의 불신임안을 제출했으나 모두 부결됐다. 르코르뉘 정부는 헌법 49조 3항을 일곱 차례 발동해 국민의회 표결 없이 예산을 통과시켰다. 예산은 2027년 재정적자를 국내총생산(GDP)의 5%로 줄이는 것을 목표로 하며, 그 노력의 약 3분의 2는 증세에 의존하는 한편 국방 예산은 내년 60억 유로 이상 늘어난다. 공공재정고등위원회는 5% 목표가 \"달성될 수 있다\"고 봤지만 프랑스 중앙은행은 적자를 5.4%로 예상했다. 좌파는 이를 \"긴축 예산\"이라고 비판했고, 르코르뉘는 예산이 \"진실하고 견고하다\"고 말했다.",
+          "why": "프랑스는 수개월간 이어진 예산 교착을 끝내 프랑스 부채에 대한 시장의 우려를 누그러뜨리는 데 도움이 되지만, 국민연합의 기권에 힘입어 통과된 예산은 프랑스의 정치적 분열도 드러내며 2027년 대선을 앞둔 정치 지형에 영향을 미칠 것이다.",
+          "tags": [
+            "프랑스",
+            "예산",
+            "르코르뉘",
+            "재정적자"
+          ]
+        },
+        "id": {
+          "title": "Anggaran negara dan anggaran jaminan sosial Prancis 2027 disahkan secara definitif, pemerintah Lecornu selamat dari empat mosi tidak percaya terakhir dari kubu kiri",
+          "location": "Prancis · Paris",
+          "summary": "Pada 18 Desember, parlemen Prancis secara definitif mengesahkan anggaran negara dan anggaran jaminan sosial untuk 2027, setelah pemerintah Perdana Menteri Sébastien Lecornu selamat dari empat mosi tidak percaya terakhir yang diajukan kubu kiri malam itu. Karena partai kanan jauh National Rally memilih abstain, tidak satu pun mosi mendekati 288 suara yang dibutuhkan untuk lolos; menurut AFP, sejak 11 Desember kubu kiri telah mengajukan 14 mosi tidak percaya yang semuanya gagal. Pemerintah Lecornu menggunakan Pasal 49.3 Konstitusi sebanyak tujuh kali untuk meloloskan anggaran tanpa pemungutan suara di Majelis Nasional. Anggaran itu bertujuan menurunkan defisit publik menjadi 5% dari produk domestik bruto pada 2027, dengan sekitar dua pertiga upaya berasal dari kenaikan pajak, sementara anggaran pertahanan akan naik lebih dari 6 miliar euro tahun depan; Dewan Tinggi Keuangan Publik menilai target 5% \"dapat tercapai\", tetapi Bank Prancis memperkirakan defisit sebesar 5,4%. Kubu kiri mengkritiknya sebagai \"anggaran penghematan\", sementara Lecornu menyebut anggaran itu \"jujur dan kokoh\".",
+          "why": "Prancis mengakhiri kebuntuan anggaran selama berbulan-bulan, yang membantu meredakan kekhawatiran pasar terhadap utang Prancis, tetapi anggaran yang lolos berkat abstainnya National Rally juga menyoroti perpecahan politik Prancis dan akan memengaruhi lanskap politik menjelang pemilihan presiden 2027.",
+          "tags": [
+            "Prancis",
+            "Anggaran",
+            "Lecornu",
+            "Defisit publik"
+          ]
+        }
+      }
+    },
+    {
+      "region": "全球",
+      "source": "X 热点",
+      "tags": [
+        "联合国",
+        "秘书长",
+        "看守秘书长",
+        "安理会"
+      ],
+      "why": "联合国首次面临秘书长任期结束却无继任者的局面，看守安排将影响联合国在多场战争和财政危机中的运转，也反映出安理会常任理事国之间的分歧。",
+      "id": "2134064955288686679",
+      "title": "【美国·纽约】安理会未能选出古特雷斯继任者，外交官称将挑选看守秘书长，消息人士称圭亚那籍联合国高级官员波拉德被提名",
+      "location": "美国·纽约",
+      "summary": "【美国·纽约】路透社援引一位高级外交官的话报道，联合国安理会成员未能就下一任秘书长人选达成一致，已决定推选一名看守秘书长主持联合国工作。巴拿马常驻联合国代表埃洛伊·阿尔法罗·德阿尔瓦称，成员将请示各自首都，并在周一再次开会，看能否就任命看守秘书长达成共识。三名知情人士称，会议期间，来自圭亚那的联合国高级官员凯瑟琳·波拉德被提名担任看守职务；其中一人称，波拉德的任期最初为两个月，必要时可以延长。联合国秘书长古特雷斯的任期将于12月31日结束，此前安理会已进行11轮意向投票，仍未打破僵局。报道指出，《联合国宪章》没有规定如何处理领导层空缺，此前从未有秘书长在任期结束时尚未确定继任者。",
+      "publishedAt": "2026-12-19T08:05:00+08:00",
+      "url": "https://x.com/business/status/2134064955288686679",
+      "lat": 40.7505,
+      "lng": -73.9654,
+      "i18n": {
+        "en": {
+          "title": "Security Council fails to choose Guterres's successor; diplomat says a caretaker secretary-general will be picked, and sources say senior UN official Pollard of Guyana has been nominated",
+          "location": "United States · New York",
+          "summary": "Reuters, citing a senior diplomat, reported that members of the UN Security Council had failed to agree on the next secretary-general and had decided to choose a caretaker secretary-general to run the United Nations. Panama's ambassador to the UN, Eloy Alfaro de Alba, said members would consult their capitals and meet again on Monday to see whether they could reach consensus on appointing a caretaker secretary-general. Three people familiar with the discussions said that during the meeting, Catherine Pollard, a senior UN official from Guyana, had been put forward for the caretaker role; one of them said Pollard's term would initially be two months and could be extended if necessary. UN Secretary-General António Guterres's term ends on December 31, and the Security Council has held 11 straw polls without breaking the deadlock. The report noted that the UN Charter is silent on how to handle a leadership vacancy, and no secretary-general has ever reached the end of a term without a successor.",
+          "why": "For the first time, the UN faces the end of a secretary-general's term with no successor, and the caretaker arrangement will affect how the UN functions amid several wars and a financial crisis, while reflecting divisions among the Security Council's permanent members.",
+          "tags": [
+            "United Nations",
+            "Secretary-General",
+            "Caretaker secretary-general",
+            "Security Council"
+          ]
+        },
+        "hi": {
+          "title": "सुरक्षा परिषद गुटेरेस के उत्तराधिकारी को चुनने में विफल; राजनयिक ने कहा कि कार्यवाहक महासचिव चुना जाएगा, सूत्रों के अनुसार गुयाना की वरिष्ठ संयुक्त राष्ट्र अधिकारी पोलार्ड का नाम प्रस्तावित",
+          "location": "अमेरिका · न्यूयॉर्क",
+          "summary": "रॉयटर्स ने एक वरिष्ठ राजनयिक के हवाले से बताया कि संयुक्त राष्ट्र सुरक्षा परिषद के सदस्य अगले महासचिव पर सहमत नहीं हो सके और उन्होंने संयुक्त राष्ट्र का संचालन करने के लिए एक कार्यवाहक महासचिव चुनने का फैसला किया है। संयुक्त राष्ट्र में पनामा के राजदूत एलोय अलफारो दे अल्बा ने कहा कि सदस्य अपनी-अपनी राजधानियों से परामर्श करेंगे और सोमवार को फिर मिलेंगे ताकि यह देखा जा सके कि क्या वे कार्यवाहक महासचिव की नियुक्ति पर आम सहमति बना सकते हैं। चर्चाओं से परिचित तीन लोगों ने कहा कि बैठक के दौरान गुयाना की वरिष्ठ संयुक्त राष्ट्र अधिकारी कैथरीन पोलार्ड का नाम कार्यवाहक पद के लिए प्रस्तावित किया गया था; उनमें से एक ने कहा कि पोलार्ड का कार्यकाल शुरू में दो महीने का होगा और जरूरत पड़ने पर बढ़ाया जा सकता है। संयुक्त राष्ट्र महासचिव एंतोनियो गुटेरेस का कार्यकाल 31 दिसंबर को समाप्त हो रहा है, और सुरक्षा परिषद 11 दौर के सांकेतिक मतदान के बाद भी गतिरोध नहीं तोड़ सकी है। रिपोर्ट में कहा गया कि संयुक्त राष्ट्र चार्टर में नेतृत्व की रिक्ति से कैसे निपटा जाए, इसका उल्लेख नहीं है, और पहले कभी कोई महासचिव बिना उत्तराधिकारी के अपने कार्यकाल के अंत तक नहीं पहुंचा।",
+          "why": "संयुक्त राष्ट्र पहली बार ऐसी स्थिति का सामना कर रहा है जब महासचिव का कार्यकाल समाप्त हो रहा है लेकिन उत्तराधिकारी नहीं है; कार्यवाहक व्यवस्था कई युद्धों और वित्तीय संकट के बीच संयुक्त राष्ट्र के कामकाज को प्रभावित करेगी और सुरक्षा परिषद के स्थायी सदस्यों के बीच मतभेदों को भी दर्शाती है।",
+          "tags": [
+            "संयुक्त राष्ट्र",
+            "महासचिव",
+            "कार्यवाहक महासचिव",
+            "सुरक्षा परिषद"
+          ]
+        },
+        "es": {
+          "title": "El Consejo de Seguridad no logra elegir al sucesor de Guterres; un diplomático dice que se escogerá un secretario general interino, y fuentes señalan que se propuso a la alta funcionaria de la ONU Pollard, de Guyana",
+          "location": "Estados Unidos · Nueva York",
+          "summary": "Reuters informó, citando a un alto diplomático, que los miembros del Consejo de Seguridad de la ONU no habían logrado ponerse de acuerdo sobre el próximo secretario general y habían decidido elegir a un secretario general interino para dirigir las Naciones Unidas. El embajador de Panamá ante la ONU, Eloy Alfaro de Alba, dijo que los miembros consultarían a sus capitales y volverían a reunirse el lunes para ver si podían alcanzar un consenso sobre el nombramiento de un secretario general interino. Tres personas familiarizadas con las conversaciones dijeron que durante la reunión se había propuesto a Catherine Pollard, una alta funcionaria de la ONU originaria de Guyana, para el cargo interino; una de ellas dijo que el mandato de Pollard sería inicialmente de dos meses y podría prorrogarse si fuera necesario. El mandato del secretario general de la ONU, António Guterres, termina el 31 de diciembre, y el Consejo de Seguridad ha celebrado 11 votaciones indicativas sin romper el estancamiento. El reportaje señaló que la Carta de la ONU no dice cómo manejar una vacante en el liderazgo, y que ningún secretario general ha llegado nunca al final de su mandato sin un sucesor.",
+          "why": "Por primera vez, la ONU afronta el final del mandato de un secretario general sin sucesor, y el arreglo interino afectará al funcionamiento de la ONU en medio de varias guerras y una crisis financiera, a la vez que refleja las divisiones entre los miembros permanentes del Consejo de Seguridad.",
+          "tags": [
+            "Naciones Unidas",
+            "Secretario general",
+            "Secretario general interino",
+            "Consejo de Seguridad"
+          ]
+        },
+        "fr": {
+          "title": "Le Conseil de sécurité ne parvient pas à choisir le successeur de Guterres ; un diplomate dit qu'un secrétaire général par intérim sera désigné, et des sources indiquent que la haute fonctionnaire de l'ONU Pollard, originaire du Guyana, a été proposée",
+          "location": "États-Unis · New York",
+          "summary": "Reuters, citant un haut diplomate, a rapporté que les membres du Conseil de sécurité de l'ONU n'étaient pas parvenus à s'entendre sur le prochain secrétaire général et avaient décidé de choisir un secrétaire général par intérim pour diriger les Nations unies. L'ambassadeur du Panama auprès de l'ONU, Eloy Alfaro de Alba, a déclaré que les membres consulteraient leurs capitales et se réuniraient à nouveau lundi pour voir s'ils pouvaient parvenir à un consensus sur la nomination d'un secrétaire général par intérim. Trois personnes au fait des discussions ont indiqué qu'au cours de la réunion, Catherine Pollard, une haute fonctionnaire de l'ONU originaire du Guyana, avait été proposée pour le poste intérimaire ; l'une d'elles a précisé que le mandat de Pollard serait initialement de deux mois et pourrait être prolongé si nécessaire. Le mandat du secrétaire général de l'ONU, António Guterres, prend fin le 31 décembre, et le Conseil de sécurité a tenu 11 tours de vote indicatif sans sortir de l'impasse. L'article souligne que la Charte des Nations unies ne précise pas comment gérer une vacance à la tête de l'organisation, et qu'aucun secrétaire général n'est jamais arrivé au terme de son mandat sans successeur.",
+          "why": "Pour la première fois, l'ONU fait face à la fin du mandat d'un secrétaire général sans successeur ; l'arrangement intérimaire influera sur le fonctionnement de l'ONU au milieu de plusieurs guerres et d'une crise financière, tout en reflétant les divisions entre les membres permanents du Conseil de sécurité.",
+          "tags": [
+            "Nations unies",
+            "Secrétaire général",
+            "Secrétaire général par intérim",
+            "Conseil de sécurité"
+          ]
+        },
+        "ar": {
+          "title": "مجلس الأمن يفشل في اختيار خليفة لغوتيريش؛ ودبلوماسي يقول إنه سيتم اختيار أمين عام مؤقت، ومصادر تقول إن مسؤولة الأمم المتحدة الكبيرة بولارد من غيانا رُشحت للمنصب",
+          "location": "الولايات المتحدة · نيويورك",
+          "summary": "نقلت رويترز عن دبلوماسي كبير أن أعضاء مجلس الأمن الدولي فشلوا في الاتفاق على الأمين العام المقبل وقرروا اختيار أمين عام مؤقت لإدارة الأمم المتحدة. وقال مندوب بنما لدى الأمم المتحدة إلوي ألفارو دي ألبا إن الأعضاء سيتشاورون مع عواصمهم ويجتمعون مجددا يوم الاثنين لمعرفة ما إذا كان بإمكانهم التوصل إلى توافق بشأن تعيين أمين عام مؤقت. وقال ثلاثة أشخاص مطلعين على المناقشات إنه خلال الاجتماع رُشح اسم كاثرين بولارد، وهي مسؤولة كبيرة في الأمم المتحدة من غيانا، لتولي المنصب المؤقت؛ وقال أحدهم إن ولاية بولارد ستكون في البداية شهرين ويمكن تمديدها إذا لزم الأمر. وتنتهي ولاية الأمين العام للأمم المتحدة أنطونيو غوتيريش في 31 ديسمبر، وقد أجرى مجلس الأمن 11 جولة من التصويت الاسترشادي دون كسر الجمود. وأشار التقرير إلى أن ميثاق الأمم المتحدة لا يحدد كيفية التعامل مع شغور القيادة، ولم يسبق أن وصل أمين عام إلى نهاية ولايته دون وجود خليفة.",
+          "why": "تواجه الأمم المتحدة للمرة الأولى انتهاء ولاية أمين عام دون وجود خليفة، وسيؤثر الترتيب المؤقت على عمل الأمم المتحدة في ظل حروب عدة وأزمة مالية، كما يعكس الانقسامات بين الأعضاء الدائمين في مجلس الأمن.",
+          "tags": [
+            "الأمم المتحدة",
+            "الأمين العام",
+            "الأمين العام المؤقت",
+            "مجلس الأمن"
+          ]
+        },
+        "ja": {
+          "title": "安保理、グテレス氏の後任を選べず、外交官は暫定事務総長を選ぶと表明、関係筋によるとガイアナ出身の国連高官ポラード氏が指名される",
+          "location": "アメリカ・ニューヨーク",
+          "summary": "ロイター通信は上級外交官の話として、国連安全保障理事会のメンバーが次期事務総長について合意できず、国連を運営する暫定事務総長を選ぶことを決めたと報じた。パナマの国連大使エロイ・アルファロ・デアルバ氏は、メンバーは各国政府と協議し、月曜日に再び会合を開いて暫定事務総長の任命について合意できるかどうかを見極めると述べた。協議に詳しい3人によると、会合ではガイアナ出身の国連高官キャサリン・ポラード氏が暫定職に推された。そのうち1人は、ポラード氏の任期は当初2カ月で、必要に応じて延長できると述べた。国連のグテレス事務総長の任期は12月31日に終わり、安保理はこれまで11回の意向投票を行ったが、依然として膠着状態を打開できていない。報道は、国連憲章には指導部の空席への対処方法が定められておらず、後任が決まらないまま任期満了を迎える事務総長はこれまでいなかったと指摘した。",
+          "why": "国連は初めて、事務総長の任期が終わるのに後任が決まっていない事態に直面しており、暫定体制は複数の戦争と財政危機の中での国連の運営に影響し、安保理常任理事国間の対立も映し出している。",
+          "tags": [
+            "国連",
+            "事務総長",
+            "暫定事務総長",
+            "安全保障理事会"
+          ]
+        },
+        "ko": {
+          "title": "안보리, 구테흐스 후임 선정 실패…외교관 \"임시 사무총장 선출할 것\", 소식통은 가이아나 출신 유엔 고위 관리 폴라드 지명됐다고 밝혀",
+          "location": "미국 · 뉴욕",
+          "summary": "로이터는 한 고위 외교관을 인용해 유엔 안전보장이사회 이사국들이 차기 사무총장에 합의하지 못해 유엔을 이끌 임시 사무총장을 선출하기로 했다고 보도했다. 유엔 주재 파나마 대사 엘로이 알파로 데 알바는 이사국들이 각국 정부와 협의한 뒤 월요일에 다시 만나 임시 사무총장 임명에 합의할 수 있을지 살펴볼 것이라고 말했다. 논의에 정통한 세 사람은 회의 도중 가이아나 출신의 유엔 고위 관리 캐서린 폴라드가 임시직으로 추천됐다고 전했으며, 이 중 한 사람은 폴라드의 임기가 처음에는 두 달이고 필요하면 연장할 수 있다고 말했다. 안토니우 구테흐스 유엔 사무총장의 임기는 12월 31일 끝나며, 안보리는 지금까지 11차례 의향 투표를 했지만 여전히 교착 상태를 풀지 못했다. 보도는 유엔 헌장이 지도부 공석 처리 방법을 규정하지 않고 있으며, 후임자가 정해지지 않은 채 임기 종료를 맞은 사무총장은 지금까지 없었다고 지적했다.",
+          "why": "유엔은 처음으로 사무총장 임기가 끝나는데 후임자가 없는 상황에 직면했으며, 임시 체제는 여러 전쟁과 재정 위기 속에서 유엔의 운영에 영향을 미치고 안보리 상임이사국 간의 분열도 보여준다.",
+          "tags": [
+            "유엔",
+            "사무총장",
+            "임시 사무총장",
+            "안전보장이사회"
+          ]
+        },
+        "id": {
+          "title": "Dewan Keamanan gagal memilih penerus Guterres; diplomat mengatakan sekretaris jenderal sementara akan dipilih, dan sumber menyebut pejabat senior PBB Pollard dari Guyana telah dicalonkan",
+          "location": "Amerika Serikat · New York",
+          "summary": "Reuters, mengutip seorang diplomat senior, melaporkan bahwa anggota Dewan Keamanan PBB gagal menyepakati sekretaris jenderal berikutnya dan telah memutuskan untuk memilih sekretaris jenderal sementara guna menjalankan Perserikatan Bangsa-Bangsa. Duta Besar Panama untuk PBB, Eloy Alfaro de Alba, mengatakan para anggota akan berkonsultasi dengan ibu kota masing-masing dan bertemu lagi pada hari Senin untuk melihat apakah mereka dapat mencapai konsensus mengenai penunjukan sekretaris jenderal sementara. Tiga orang yang mengetahui pembahasan mengatakan bahwa dalam pertemuan itu, Catherine Pollard, pejabat senior PBB asal Guyana, telah diajukan untuk peran sementara tersebut; salah satunya mengatakan masa jabatan Pollard awalnya dua bulan dan dapat diperpanjang jika perlu. Masa jabatan Sekretaris Jenderal PBB António Guterres berakhir pada 31 Desember, dan Dewan Keamanan telah menggelar 11 putaran pemungutan suara penjajakan tanpa mampu keluar dari kebuntuan. Laporan itu mencatat Piagam PBB tidak mengatur cara menangani kekosongan kepemimpinan, dan belum pernah ada sekretaris jenderal yang mencapai akhir masa jabatannya tanpa penerus.",
+          "why": "Untuk pertama kalinya PBB menghadapi berakhirnya masa jabatan sekretaris jenderal tanpa penerus, dan pengaturan sementara itu akan memengaruhi kerja PBB di tengah sejumlah perang dan krisis keuangan, sekaligus mencerminkan perpecahan di antara anggota tetap Dewan Keamanan.",
+          "tags": [
+            "Perserikatan Bangsa-Bangsa",
+            "Sekretaris Jenderal",
+            "Sekretaris jenderal sementara",
+            "Dewan Keamanan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "土耳其",
+        "S-400",
+        "F-35",
+        "美国"
+      ],
+      "why": "S-400问题长期阻碍土耳其与美国的防务合作，若得到解决，将改变北约内部军备格局以及土耳其与美国、俄罗斯之间的关系。",
+      "id": "2134039778404294923",
+      "title": "【土耳其·安卡拉】土耳其国防部长居莱尔称土耳其希望处置从俄罗斯购买的S-400防空系统，为采购美国F-35战机扫清障碍",
+      "location": "土耳其·安卡拉",
+      "summary": "【土耳其·安卡拉】土耳其国防部长亚沙尔·居莱尔12月18日在议会回答议员提问时表示：“我们曾需要它们，它们是在我国需要时采购的。现在，我们希望用其他需要来替换它们，也希望处置它们。”土耳其2017年从俄罗斯购买S-400，导致其2019年被美国逐出F-35项目，并于次年遭到美国制裁；只要土耳其仍持有S-400，美国法律就禁止其重返该项目或购买F-35。土耳其总统埃尔多安12月16日表示，土耳其已就S-400与印度尼西亚和俄罗斯进行接触；有媒体报道土耳其已与印度尼西亚达成出售协议，但雅加达表示没有此类计划。特朗普本周在佛罗里达州G20峰会期间告诉埃尔多安，F-35已准备好交付，因为S-400“将去另一个国家”。土耳其表示希望采购至少40架F-35。",
+      "publishedAt": "2026-12-19T08:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2134039778404294923",
+      "lat": 39.9334,
+      "lng": 32.8597,
+      "i18n": {
+        "en": {
+          "title": "Turkish Defense Minister Guler says Turkey wants to dispose of the Russian-made S-400 air defense systems it bought, clearing an obstacle to purchasing US F-35 jets",
+          "location": "Türkiye · Ankara",
+          "summary": "On December 18, Turkish Defense Minister Yasar Guler told lawmakers in parliament: \"We had a need for them, and they were acquired when our country required them. Now, we wish to replace them to address a different need, and we want to dispose of them.\" Turkey bought the S-400s from Russia in 2017, which led to its removal from the US F-35 program in 2019 and US sanctions a year later; as long as Turkey possesses the S-400s, US law bars it from rejoining the program or buying F-35s. Turkish President Erdogan said on December 16 that Turkey had held contacts with Indonesia and Russia over the S-400s; media reports said Turkey had reached a deal to sell them to Indonesia, but Jakarta said it had no such plans. During the G20 summit in Florida this week, Trump told Erdogan that the F-35s were ready for delivery because the S-400s were \"going to another country\". Turkey says it wants to buy at least 40 F-35s.",
+          "why": "The S-400 issue has long hindered defense cooperation between Turkey and the United States; resolving it would change the arms landscape within NATO and Turkey's relations with the United States and Russia.",
+          "tags": [
+            "Türkiye",
+            "S-400",
+            "F-35",
+            "United States"
+          ]
+        },
+        "hi": {
+          "title": "तुर्की के रक्षा मंत्री ग्युलेर ने कहा कि तुर्की रूस से खरीदी गई S-400 वायु रक्षा प्रणालियों से छुटकारा पाना चाहता है, ताकि अमेरिकी F-35 लड़ाकू विमान खरीदने की बाधा दूर हो",
+          "location": "तुर्की · अंकारा",
+          "summary": "18 दिसंबर को तुर्की के रक्षा मंत्री याशार ग्युलेर ने संसद में सांसदों से कहा: \"हमें उनकी जरूरत थी, और वे तब खरीदी गईं जब हमारे देश को उनकी आवश्यकता थी। अब हम एक अलग जरूरत को पूरा करने के लिए उन्हें बदलना चाहते हैं, और हम उनसे छुटकारा पाना चाहते हैं।\" तुर्की ने 2017 में रूस से S-400 खरीदीं, जिसके कारण उसे 2019 में अमेरिकी F-35 कार्यक्रम से हटा दिया गया और अगले साल उस पर अमेरिकी प्रतिबंध लगे; जब तक तुर्की के पास S-400 हैं, अमेरिकी कानून उसे कार्यक्रम में फिर से शामिल होने या F-35 खरीदने से रोकता है। तुर्की के राष्ट्रपति एर्दोगन ने 16 दिसंबर को कहा कि तुर्की ने S-400 को लेकर इंडोनेशिया और रूस से संपर्क किया है; मीडिया रिपोर्टों में कहा गया कि तुर्की ने उन्हें इंडोनेशिया को बेचने का सौदा किया है, लेकिन जकार्ता ने कहा कि उसकी ऐसी कोई योजना नहीं है। इस सप्ताह फ्लोरिडा में G20 शिखर सम्मेलन के दौरान ट्रंप ने एर्दोगन से कहा कि F-35 डिलीवरी के लिए तैयार हैं क्योंकि S-400 \"किसी दूसरे देश जा रही हैं\"। तुर्की का कहना है कि वह कम से कम 40 F-35 खरीदना चाहता है।",
+          "why": "S-400 का मुद्दा लंबे समय से तुर्की और अमेरिका के बीच रक्षा सहयोग में बाधा बना हुआ है; इसके समाधान से नाटो के भीतर हथियारों का परिदृश्य और अमेरिका तथा रूस के साथ तुर्की के संबंध बदल सकते हैं।",
+          "tags": [
+            "तुर्की",
+            "S-400",
+            "F-35",
+            "अमेरिका"
+          ]
+        },
+        "es": {
+          "title": "El ministro de Defensa turco, Güler, dice que Turquía quiere deshacerse de los sistemas antiaéreos S-400 de fabricación rusa que compró, lo que eliminaría un obstáculo para adquirir cazas F-35 de EE.UU.",
+          "location": "Turquía · Ankara",
+          "summary": "El 18 de diciembre, el ministro de Defensa turco, Yaşar Güler, dijo a los diputados en el Parlamento: \"Los necesitábamos, y se adquirieron cuando nuestro país los requería. Ahora deseamos reemplazarlos para atender una necesidad diferente, y queremos deshacernos de ellos\". Turquía compró los S-400 a Rusia en 2017, lo que provocó su expulsión del programa estadounidense F-35 en 2019 y sanciones de EE.UU. un año después; mientras Turquía posea los S-400, la ley estadounidense le impide reincorporarse al programa o comprar F-35. El presidente turco, Erdogan, dijo el 16 de diciembre que Turquía había mantenido contactos con Indonesia y Rusia sobre los S-400; según informaciones de prensa, Turquía había llegado a un acuerdo para venderlos a Indonesia, pero Yakarta dijo que no tenía tales planes. Durante la cumbre del G20 en Florida esta semana, Trump dijo a Erdogan que los F-35 estaban listos para su entrega porque los S-400 \"van a otro país\". Turquía dice que quiere comprar al menos 40 F-35.",
+          "why": "El asunto de los S-400 ha obstaculizado durante años la cooperación en defensa entre Turquía y Estados Unidos; resolverlo cambiaría el panorama armamentístico dentro de la OTAN y las relaciones de Turquía con Estados Unidos y Rusia.",
+          "tags": [
+            "Turquía",
+            "S-400",
+            "F-35",
+            "Estados Unidos"
+          ]
+        },
+        "fr": {
+          "title": "Le ministre turc de la Défense Güler dit que la Turquie veut se débarrasser des systèmes de défense aérienne S-400 de fabrication russe qu'elle a achetés, levant un obstacle à l'achat d'avions F-35 américains",
+          "location": "Turquie · Ankara",
+          "summary": "Le 18 décembre, le ministre turc de la Défense, Yaşar Güler, a déclaré aux députés au Parlement : « Nous en avions besoin, et ils ont été acquis lorsque notre pays en avait besoin. Aujourd'hui, nous souhaitons les remplacer pour répondre à un besoin différent, et nous voulons nous en débarrasser. » La Turquie a acheté les S-400 à la Russie en 2017, ce qui a entraîné son exclusion du programme américain F-35 en 2019 et des sanctions américaines un an plus tard ; tant que la Turquie possède les S-400, la loi américaine lui interdit de réintégrer le programme ou d'acheter des F-35. Le président turc Erdogan a déclaré le 16 décembre que la Turquie avait eu des contacts avec l'Indonésie et la Russie au sujet des S-400 ; selon des informations de presse, la Turquie aurait conclu un accord pour les vendre à l'Indonésie, mais Jakarta a affirmé ne pas avoir de tels projets. Lors du sommet du G20 en Floride cette semaine, Trump a dit à Erdogan que les F-35 étaient prêts à être livrés parce que les S-400 « allaient dans un autre pays ». La Turquie dit vouloir acheter au moins 40 F-35.",
+          "why": "La question des S-400 entrave depuis longtemps la coopération de défense entre la Turquie et les États-Unis ; sa résolution modifierait le paysage des armements au sein de l'OTAN ainsi que les relations de la Turquie avec les États-Unis et la Russie.",
+          "tags": [
+            "Turquie",
+            "S-400",
+            "F-35",
+            "États-Unis"
+          ]
+        },
+        "ar": {
+          "title": "وزير الدفاع التركي غولر يقول إن تركيا تريد التخلص من منظومات الدفاع الجوي الروسية الصنع S-400 التي اشترتها، لإزالة عقبة أمام شراء مقاتلات F-35 الأمريكية",
+          "location": "تركيا · أنقرة",
+          "summary": "في 18 ديسمبر، قال وزير الدفاع التركي يشار غولر للنواب في البرلمان: \"كانت لدينا حاجة إليها، وتم شراؤها عندما كانت بلادنا بحاجة إليها. والآن نرغب في استبدالها لتلبية حاجة مختلفة، ونريد التخلص منها\". اشترت تركيا منظومات S-400 من روسيا عام 2017، ما أدى إلى إخراجها من برنامج F-35 الأمريكي عام 2019 وفرض عقوبات أمريكية عليها بعد عام؛ وطالما تمتلك تركيا منظومات S-400، يمنعها القانون الأمريكي من العودة إلى البرنامج أو شراء F-35. وقال الرئيس التركي أردوغان في 16 ديسمبر إن تركيا أجرت اتصالات مع إندونيسيا وروسيا بشأن منظومات S-400؛ وذكرت تقارير إعلامية أن تركيا توصلت إلى اتفاق لبيعها لإندونيسيا، لكن جاكرتا قالت إنه لا توجد لديها مثل هذه الخطط. وخلال قمة مجموعة العشرين في فلوريدا هذا الأسبوع، قال ترامب لأردوغان إن طائرات F-35 جاهزة للتسليم لأن منظومات S-400 \"ستذهب إلى دولة أخرى\". وتقول تركيا إنها تريد شراء 40 طائرة F-35 على الأقل.",
+          "why": "أعاقت قضية S-400 لفترة طويلة التعاون الدفاعي بين تركيا والولايات المتحدة؛ وقد يؤدي حلها إلى تغيير مشهد التسلح داخل حلف الناتو وعلاقات تركيا مع الولايات المتحدة وروسيا.",
+          "tags": [
+            "تركيا",
+            "S-400",
+            "F-35",
+            "الولايات المتحدة"
+          ]
+        },
+        "ja": {
+          "title": "トルコのギュレル国防相、ロシアから購入したS-400防空システムを手放したいと発言、米国製F-35戦闘機購入への障害解消へ",
+          "location": "トルコ・アンカラ",
+          "summary": "12月18日、トルコのヤシャル・ギュレル国防相は議会で議員の質問に答え、「我々には必要があり、国が必要とした時に取得したものだ。今は別のニーズに対応するために置き換えたいと考えており、手放したい」と述べた。トルコは2017年にロシアからS-400を購入し、その結果2019年に米国のF-35計画から排除され、翌年には米国の制裁を受けた。トルコがS-400を保有している限り、米国の法律は同計画への復帰やF-35の購入を禁じている。トルコのエルドアン大統領は12月16日、S-400についてインドネシアとロシアと接触したと述べた。メディアはトルコがインドネシアへの売却で合意したと報じたが、ジャカルタはそのような計画はないと述べている。トランプ氏は今週フロリダで開かれたG20サミットの際、S-400が「別の国に行く」として、F-35は引き渡しの準備ができているとエルドアン氏に伝えた。トルコは少なくとも40機のF-35を調達したいとしている。",
+          "why": "S-400問題は長年トルコと米国の防衛協力を妨げてきた。これが解決されれば、NATO内の軍備の構図やトルコと米国・ロシアとの関係が変わる可能性がある。",
+          "tags": [
+            "トルコ",
+            "S-400",
+            "F-35",
+            "米国"
+          ]
+        },
+        "ko": {
+          "title": "튀르키예 귈레르 국방장관, 러시아에서 구매한 S-400 방공 시스템을 처분하고 싶다고 밝혀…미국 F-35 전투기 구매의 걸림돌 해소 기대",
+          "location": "튀르키예 · 앙카라",
+          "summary": "12월 18일 튀르키예 국방장관 야샤르 귈레르는 의회에서 의원들의 질문에 답하며 \"우리에게 필요가 있었고, 우리나라가 필요로 할 때 도입한 것이다. 이제는 다른 필요를 충족하기 위해 교체하고 싶고, 처분하고 싶다\"고 말했다. 튀르키예는 2017년 러시아에서 S-400을 구매했고, 이로 인해 2019년 미국의 F-35 사업에서 퇴출됐으며 이듬해 미국의 제재를 받았다. 튀르키예가 S-400을 보유하고 있는 한 미국 법률은 사업 복귀나 F-35 구매를 금지하고 있다. 에르도안 튀르키예 대통령은 12월 16일 S-400 문제와 관련해 인도네시아 및 러시아와 접촉했다고 밝혔다. 언론은 튀르키예가 인도네시아에 이를 판매하기로 합의했다고 보도했지만 자카르타는 그런 계획이 없다고 밝혔다. 트럼프는 이번 주 플로리다에서 열린 G20 정상회의 때 S-400이 \"다른 나라로 간다\"며 F-35가 인도될 준비가 됐다고 에르도안에게 말했다. 튀르키예는 최소 40대의 F-35를 구매하기를 원한다고 밝히고 있다.",
+          "why": "S-400 문제는 오랫동안 튀르키예와 미국의 방산 협력을 가로막아 왔으며, 해결될 경우 나토 내부의 무기 구도와 튀르키예와 미국·러시아 간 관계가 달라질 수 있다.",
+          "tags": [
+            "튀르키예",
+            "S-400",
+            "F-35",
+            "미국"
+          ]
+        },
+        "id": {
+          "title": "Menteri Pertahanan Turki Guler mengatakan Turki ingin melepas sistem pertahanan udara S-400 buatan Rusia yang dibelinya, menghapus hambatan untuk membeli jet tempur F-35 AS",
+          "location": "Turki · Ankara",
+          "summary": "Pada 18 Desember, Menteri Pertahanan Turki Yasar Guler mengatakan kepada para anggota parlemen: \"Kami membutuhkannya, dan sistem itu dibeli ketika negara kami memerlukannya. Kini kami ingin menggantinya untuk memenuhi kebutuhan yang berbeda, dan kami ingin melepasnya.\" Turki membeli S-400 dari Rusia pada 2017, yang menyebabkan pengeluarannya dari program F-35 AS pada 2019 dan sanksi AS setahun kemudian; selama Turki memiliki S-400, hukum AS melarangnya bergabung kembali ke program tersebut atau membeli F-35. Presiden Turki Erdogan mengatakan pada 16 Desember bahwa Turki telah melakukan kontak dengan Indonesia dan Rusia mengenai S-400; laporan media menyebut Turki telah mencapai kesepakatan untuk menjualnya ke Indonesia, tetapi Jakarta mengatakan tidak memiliki rencana seperti itu. Saat KTT G20 di Florida pekan ini, Trump mengatakan kepada Erdogan bahwa F-35 siap dikirim karena S-400 \"akan pergi ke negara lain\". Turki mengatakan ingin membeli setidaknya 40 F-35.",
+          "why": "Masalah S-400 telah lama menghambat kerja sama pertahanan antara Turki dan Amerika Serikat; penyelesaiannya akan mengubah lanskap persenjataan di dalam NATO serta hubungan Turki dengan Amerika Serikat dan Rusia.",
+          "tags": [
+            "Turki",
+            "S-400",
+            "F-35",
+            "Amerika Serikat"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "日本",
+        "地震",
+        "北海道",
+        "气象厅"
+      ],
+      "why": "日本罕见发布后续大地震注意信息，涉及北海道至关东太平洋沿岸的广大地区，关系到当地居民防灾准备和日本的灾害应对。",
+      "id": "2134043549196804589",
+      "title": "【日本·北海道】北海道以东海域发生强震，日本气象厅估计震级7.4，并发布罕见的“北海道·三陆近海后续地震注意信息”",
+      "location": "日本·北海道",
+      "summary": "【日本·北海道】据日本气象厅，12月18日晚9时54分左右，北海道以东海域发生估计震级7.4的地震，震源深度约40公里，北海道别海町观测到震度5强，根室市观测到震度5弱。气象厅表示未发现海啸造成的损失，但沿岸可能出现轻微海平面变化；路透社报道海啸警报已解除。随后，气象厅发布“北海道·三陆近海后续地震注意信息”，称未来发生大地震的可能性高于平时，这是该信息第三次发布。根据这一信息，从北海道到千叶县太平洋沿岸等地的182个市町村将在一周内保持警惕，在维持正常社会经济活动的同时做好随时迅速避难的准备。震源位于日俄存在领土争议的北方四岛之一色丹岛附近。",
+      "publishedAt": "2026-12-19T08:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2134043549196804589",
+      "lat": 43.3301,
+      "lng": 145.5828,
+      "i18n": {
+        "en": {
+          "title": "Strong earthquake strikes off eastern Hokkaido; Japan Meteorological Agency estimates magnitude 7.4 and issues rare advisory on a possible subsequent large earthquake off Hokkaido and Sanriku",
+          "location": "Japan · Hokkaido",
+          "summary": "According to the Japan Meteorological Agency, an earthquake with an estimated magnitude of 7.4 occurred off the east coast of Hokkaido at around 9:54 p.m. on December 18, at a depth of about 40 kilometers, registering upper 5 on Japan's seismic intensity scale in the town of Betsukai and lower 5 in the city of Nemuro. The agency said no tsunami damage had been detected, although slight sea level changes may occur along the coast; Reuters reported that the tsunami threat had been lifted. The agency then issued an advisory warning of a possible subsequent large earthquake off Hokkaido and the Sanriku coast, saying the likelihood of a major earthquake was higher than usual; it was the third time the advisory has been issued. Under the advisory, 182 municipalities, including those along the Pacific coast from Hokkaido to Chiba Prefecture, will be asked for a week to stay alert and be ready to evacuate quickly if needed while continuing normal social and economic activities. The focus was near Shikotan, one of the four islands at the center of a territorial dispute between Japan and Russia.",
+          "why": "Japan's rare issuance of an advisory on a possible subsequent large earthquake covers a wide area along the Pacific coast from Hokkaido to the Kanto region, bearing on disaster preparedness for local residents and Japan's disaster response.",
+          "tags": [
+            "Japan",
+            "Earthquake",
+            "Hokkaido",
+            "Meteorological Agency"
+          ]
+        },
+        "hi": {
+          "title": "होक्काइडो के पूर्व में तेज़ भूकंप; जापान मौसम एजेंसी ने 7.4 तीव्रता का अनुमान लगाया और होक्काइडो व सानरिकु के पास संभावित अगले बड़े भूकंप के लिए दुर्लभ चेतावनी जारी की",
+          "location": "जापान · होक्काइडो",
+          "summary": "जापान मौसम एजेंसी के अनुसार, 18 दिसंबर को रात लगभग 9:54 बजे होक्काइडो के पूर्वी तट के पास अनुमानित 7.4 तीव्रता का भूकंप आया, जिसका केंद्र लगभग 40 किलोमीटर गहराई पर था; जापान के भूकंपीय तीव्रता पैमाने पर बेत्सुकाई कस्बे में ऊपरी 5 और नेमुरो शहर में निचला 5 दर्ज किया गया। एजेंसी ने कहा कि सुनामी से कोई नुकसान नहीं पाया गया, हालांकि तट के साथ समुद्र के स्तर में मामूली बदलाव हो सकते हैं; रॉयटर्स ने बताया कि सुनामी का खतरा टल गया है। इसके बाद एजेंसी ने होक्काइडो और सानरिकु तट के पास संभावित अगले बड़े भूकंप के लिए चेतावनी जारी की और कहा कि बड़े भूकंप की संभावना सामान्य से अधिक है; यह चेतावनी तीसरी बार जारी की गई है। इस चेतावनी के तहत, होक्काइडो से चिबा प्रांत तक प्रशांत तट के इलाकों सहित 182 नगरपालिकाओं से एक सप्ताह तक सतर्क रहने और सामान्य सामाजिक-आर्थिक गतिविधियां जारी रखते हुए जरूरत पड़ने पर तुरंत निकासी के लिए तैयार रहने को कहा जाएगा। भूकंप का केंद्र शिकोटान के पास था, जो जापान और रूस के बीच क्षेत्रीय विवाद के केंद्र में मौजूद चार द्वीपों में से एक है।",
+          "why": "जापान द्वारा संभावित अगले बड़े भूकंप के लिए दुर्लभ चेतावनी जारी करना होक्काइडो से कांतो क्षेत्र तक प्रशांत तट के बड़े इलाके से जुड़ा है और स्थानीय निवासियों की आपदा तैयारी तथा जापान की आपदा प्रतिक्रिया से संबंधित है।",
+          "tags": [
+            "जापान",
+            "भूकंप",
+            "होक्काइडो",
+            "मौसम एजेंसी"
+          ]
+        },
+        "es": {
+          "title": "Un fuerte terremoto sacude el este de Hokkaido; la Agencia Meteorológica de Japón estima una magnitud de 7,4 y emite un aviso poco habitual sobre un posible gran terremoto posterior frente a Hokkaido y Sanriku",
+          "location": "Japón · Hokkaido",
+          "summary": "Según la Agencia Meteorológica de Japón, un terremoto de magnitud estimada 7,4 se produjo frente a la costa oriental de Hokkaido hacia las 21:54 del 18 de diciembre, a unos 40 kilómetros de profundidad, y registró una intensidad de 5 superior en la localidad de Betsukai y de 5 inferior en la ciudad de Nemuro en la escala sísmica japonesa. La agencia dijo que no se habían detectado daños por tsunami, aunque podrían producirse leves cambios del nivel del mar a lo largo de la costa; Reuters informó de que la amenaza de tsunami había sido levantada. Posteriormente, la agencia emitió un aviso sobre un posible gran terremoto posterior frente a Hokkaido y la costa de Sanriku, señalando que la probabilidad de un gran terremoto era mayor de lo habitual; es la tercera vez que se emite este aviso. En virtud del aviso, se pedirá a 182 municipios, incluidos los de la costa del Pacífico desde Hokkaido hasta la prefectura de Chiba, que durante una semana se mantengan alerta y preparados para evacuar rápidamente si es necesario, mientras continúan las actividades sociales y económicas normales. El foco se situó cerca de Shikotan, una de las cuatro islas objeto de una disputa territorial entre Japón y Rusia.",
+          "why": "La poco habitual emisión por parte de Japón de un aviso sobre un posible gran terremoto posterior abarca una amplia zona de la costa del Pacífico desde Hokkaido hasta la región de Kanto, y afecta a la preparación ante desastres de los residentes locales y a la respuesta de Japón ante catástrofes.",
+          "tags": [
+            "Japón",
+            "Terremoto",
+            "Hokkaido",
+            "Agencia Meteorológica"
+          ]
+        },
+        "fr": {
+          "title": "Un fort séisme frappe au large de l'est de Hokkaido ; l'Agence météorologique japonaise estime sa magnitude à 7,4 et émet un avis rare sur un possible grand séisme ultérieur au large de Hokkaido et de Sanriku",
+          "location": "Japon · Hokkaido",
+          "summary": "Selon l'Agence météorologique japonaise, un séisme d'une magnitude estimée à 7,4 s'est produit au large de la côte est de Hokkaido vers 21 h 54 le 18 décembre, à environ 40 kilomètres de profondeur, atteignant une intensité de 5 supérieur dans la ville de Betsukai et de 5 inférieur dans celle de Nemuro sur l'échelle sismique japonaise. L'agence a indiqué qu'aucun dégât dû à un tsunami n'avait été constaté, même si de légères variations du niveau de la mer pouvaient survenir le long de la côte ; Reuters a rapporté que la menace de tsunami avait été levée. L'agence a ensuite émis un avis sur un possible grand séisme ultérieur au large de Hokkaido et de la côte de Sanriku, indiquant que la probabilité d'un grand séisme était plus élevée que d'habitude ; c'est la troisième fois que cet avis est émis. En vertu de cet avis, 182 municipalités, dont celles du littoral pacifique de Hokkaido à la préfecture de Chiba, seront invitées pendant une semaine à rester vigilantes et prêtes à évacuer rapidement si nécessaire, tout en poursuivant leurs activités sociales et économiques normales. Le foyer se trouvait près de Chikotan, l'une des quatre îles au cœur d'un différend territorial entre le Japon et la Russie.",
+          "why": "L'émission rare par le Japon d'un avis sur un possible grand séisme ultérieur concerne une vaste zone du littoral pacifique, de Hokkaido à la région du Kanto, et touche la préparation aux catastrophes des habitants ainsi que la réponse du Japon aux catastrophes.",
+          "tags": [
+            "Japon",
+            "Séisme",
+            "Hokkaido",
+            "Agence météorologique"
+          ]
+        },
+        "ar": {
+          "title": "زلزال قوي يضرب قبالة شرق هوكايدو؛ ووكالة الأرصاد الجوية اليابانية تقدر قوته بـ7.4 درجات وتصدر تحذيرا نادرا من احتمال وقوع زلزال كبير لاحق قبالة هوكايدو وسانريكو",
+          "location": "اليابان · هوكايدو",
+          "summary": "وفقا لوكالة الأرصاد الجوية اليابانية، وقع زلزال قدرت قوته بـ7.4 درجات قبالة الساحل الشرقي لهوكايدو نحو الساعة 9:54 مساء يوم 18 ديسمبر على عمق نحو 40 كيلومترا، وسجل شدة 5 قوي في بلدة بيتسوكاي و5 ضعيف في مدينة نيمورو على مقياس الشدة الزلزالية الياباني. وقالت الوكالة إنه لم يتم رصد أضرار ناجمة عن تسونامي، رغم احتمال حدوث تغيرات طفيفة في مستوى سطح البحر على طول الساحل؛ وذكرت رويترز أن خطر التسونامي قد رُفع. وبعد ذلك أصدرت الوكالة تحذيرا من احتمال وقوع زلزال كبير لاحق قبالة هوكايدو وساحل سانريكو، قائلة إن احتمال وقوع زلزال كبير أعلى من المعتاد؛ وهذه هي المرة الثالثة التي يصدر فيها هذا التحذير. وبناء على التحذير، سيُطلب من 182 بلدية، بما فيها تلك الواقعة على ساحل المحيط الهادئ من هوكايدو حتى محافظة تشيبا، البقاء في حالة تأهب لمدة أسبوع والاستعداد للإخلاء السريع عند الحاجة مع مواصلة الأنشطة الاجتماعية والاقتصادية الطبيعية. وكان مركز الزلزال قرب جزيرة شيكوتان، إحدى الجزر الأربع التي تقع في صلب نزاع إقليمي بين اليابان وروسيا.",
+          "why": "إصدار اليابان تحذيرا نادرا من احتمال وقوع زلزال كبير لاحق يشمل منطقة واسعة على ساحل المحيط الهادئ من هوكايدو إلى منطقة كانتو، ويرتبط باستعداد السكان المحليين للكوارث واستجابة اليابان لها.",
+          "tags": [
+            "اليابان",
+            "زلزال",
+            "هوكايدو",
+            "وكالة الأرصاد الجوية"
+          ]
+        },
+        "ja": {
+          "title": "北海道東方沖で強い地震、気象庁はマグニチュード7.4と推定し、異例の「北海道・三陸沖後発地震注意情報」を発表",
+          "location": "日本・北海道",
+          "summary": "気象庁によると、12月18日午後9時54分ごろ、北海道東方沖で推定マグニチュード7.4の地震が発生し、震源の深さは約40キロ、北海道別海町で震度5強、根室市で震度5弱を観測した。気象庁は、津波による被害は確認されていないが、沿岸では若干の海面変動があるかもしれないと述べた。ロイター通信は津波の心配はなくなったと報じた。その後、気象庁は「北海道・三陸沖後発地震注意情報」を発表し、今後大きな地震が発生する可能性が平常時より高まっているとした。この情報が発表されるのは3回目となる。この情報に基づき、北海道から千葉県にかけての太平洋沿岸などを含む182市町村は、1週間、通常の社会経済活動を続けながら、巨大地震が発生した場合にすぐ避難できるよう備えることが求められる。震源は、日本とロシアの間で領土問題となっている北方四島の一つ、色丹島の近くと推定された。",
+          "why": "日本が異例の後発地震注意情報を発表したことは、北海道から関東にかけての太平洋沿岸の広い地域に関わり、地域住民の防災準備や日本の災害対応に関係する。",
+          "tags": [
+            "日本",
+            "地震",
+            "北海道",
+            "気象庁"
+          ]
+        },
+        "ko": {
+          "title": "홋카이도 동쪽 해역에서 강한 지진…일본 기상청, 규모 7.4로 추정하고 이례적인 '홋카이도·산리쿠 앞바다 후발 지진 주의 정보' 발표",
+          "location": "일본 · 홋카이도",
+          "summary": "일본 기상청에 따르면 12월 18일 오후 9시 54분께 홋카이도 동쪽 해역에서 추정 규모 7.4의 지진이 발생했으며, 진원 깊이는 약 40km였다. 일본 진도 계급으로 홋카이도 벳카이초에서 진도 5강, 네무로시에서 진도 5약이 관측됐다. 기상청은 쓰나미로 인한 피해는 확인되지 않았지만 연안에서 약간의 해수면 변동이 있을 수 있다고 밝혔으며, 로이터는 쓰나미 위험이 해제됐다고 보도했다. 이후 기상청은 '홋카이도·산리쿠 앞바다 후발 지진 주의 정보'를 발표하며 앞으로 큰 지진이 발생할 가능성이 평소보다 높아졌다고 밝혔다. 이 정보가 발표된 것은 이번이 세 번째다. 이에 따라 홋카이도에서 지바현에 이르는 태평양 연안 등을 포함한 182개 시정촌은 1주일 동안 평소의 사회경제 활동을 유지하면서 거대 지진 발생 시 즉시 대피할 수 있도록 대비해야 한다. 진원은 일본과 러시아 간 영토 분쟁의 대상인 북방 4개 섬 중 하나인 시코탄섬 인근으로 추정됐다.",
+          "why": "일본이 이례적으로 후발 지진 주의 정보를 발표한 것은 홋카이도에서 간토에 이르는 태평양 연안의 넓은 지역과 관련되며, 지역 주민의 방재 대비와 일본의 재난 대응에 영향을 미친다.",
+          "tags": [
+            "일본",
+            "지진",
+            "홋카이도",
+            "기상청"
+          ]
+        },
+        "id": {
+          "title": "Gempa kuat mengguncang lepas pantai timur Hokkaido; Badan Meteorologi Jepang memperkirakan magnitudo 7,4 dan mengeluarkan peringatan langka tentang kemungkinan gempa besar susulan di lepas pantai Hokkaido dan Sanriku",
+          "location": "Jepang · Hokkaido",
+          "summary": "Menurut Badan Meteorologi Jepang, gempa dengan perkiraan magnitudo 7,4 terjadi di lepas pantai timur Hokkaido sekitar pukul 21.54 pada 18 Desember, pada kedalaman sekitar 40 kilometer, dengan intensitas 5 atas di kota Betsukai dan 5 bawah di kota Nemuro menurut skala intensitas seismik Jepang. Badan tersebut mengatakan tidak ada kerusakan akibat tsunami yang terdeteksi, meskipun sedikit perubahan permukaan laut mungkin terjadi di sepanjang pantai; Reuters melaporkan ancaman tsunami telah dicabut. Setelah itu, badan tersebut mengeluarkan peringatan tentang kemungkinan gempa besar susulan di lepas pantai Hokkaido dan pesisir Sanriku, dengan menyatakan kemungkinan terjadinya gempa besar lebih tinggi dari biasanya; ini adalah kali ketiga peringatan tersebut dikeluarkan. Berdasarkan peringatan ini, 182 kotamadya, termasuk yang berada di pesisir Pasifik dari Hokkaido hingga Prefektur Chiba, diminta selama seminggu untuk tetap waspada dan siap mengungsi dengan cepat jika diperlukan sambil tetap menjalankan aktivitas sosial dan ekonomi seperti biasa. Pusat gempa berada di dekat Shikotan, salah satu dari empat pulau yang menjadi pusat sengketa wilayah antara Jepang dan Rusia.",
+          "why": "Dikeluarkannya peringatan langka oleh Jepang tentang kemungkinan gempa besar susulan mencakup wilayah luas di pesisir Pasifik dari Hokkaido hingga kawasan Kanto, dan berkaitan dengan kesiapsiagaan bencana penduduk setempat serta respons bencana Jepang.",
+          "tags": [
+            "Jepang",
+            "Gempa",
+            "Hokkaido",
+            "Badan Meteorologi"
+          ]
+        }
+      }
+    },
     {
       "region": "亚太",
       "source": "X 热点",
