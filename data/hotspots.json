@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-20T12:05:00+08:00",
+  "updatedAt": "2026-12-20T20:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "沙特阿拉伯",
+        "胡塞武装",
+        "也门",
+        "红海"
+      ],
+      "why": "胡塞武装把打击范围从边境地区延伸到沙特主要红海城市吉达的能源设施，意味着沙特与胡塞武装的对抗进一步升级，红海航运和地区能源安全面临更大风险。",
+      "id": "2134554427344265470",
+      "title": "【沙特阿拉伯·吉达】沙特领导的联军称胡塞武装无人机袭击吉达一家液化石油气设施，此前数小时胡塞武装刚威胁打击沙特红海港口，联军誓言坚决回应",
+      "location": "沙特阿拉伯·吉达",
+      "summary": "【沙特阿拉伯·吉达】据半岛电视台援引法新社报道，沙特领导的联军发言人图尔基·马利基12月20日在X上说，也门胡塞武装发射的一架无人机袭击了沙特红海城市吉达的哈津天然气公司，这是一处液化石油气设施，有关部门已立即处置。袭击发生在伊朗支持的胡塞武装警告将打击沙特红海港口数小时之后，胡塞方面称此举是为回应联军对也门拉斯伊萨港的打击；联军周六称打击了三艘被指为该港走私物资的船只。马利基说，胡塞武装“对平民和民用基础设施的系统性攻击将遭到坚决回应”。自7月四年停火破裂以来，双方袭击持续升级，胡塞武装已多次打击沙特油轮、能源设施和机场，并击中首都利雅得的摩天大楼。",
+      "publishedAt": "2026-12-20T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2134554427344265470",
+      "lat": 21.4858,
+      "lng": 39.1925,
+      "i18n": {
+        "en": {
+          "title": "Saudi-led coalition says a Houthi drone struck a liquefied petroleum gas facility in Jeddah hours after the Houthis threatened Saudi Red Sea ports, and vows a firm response",
+          "location": "Saudi Arabia · Jeddah",
+          "summary": "Citing AFP, Al Jazeera reported that Turki al-Malki, spokesman for the Saudi-led coalition, said on X on December 20, 2026, that a drone launched by Yemen's Houthis attacked the Khazeen gas company in the Saudi Red Sea city of Jeddah, a liquefied petroleum gas facility, and that authorities responded immediately. The attack came hours after the Iran-aligned Houthis warned they would target Saudi Red Sea ports, saying this was in response to coalition strikes on Yemen's Ras Isa port; the coalition said on Saturday it had targeted three vessels it accused of smuggling supplies to that port. Al-Malki said the Houthis' \"systematic attacks against civilians and civilian infrastructure will be met with a firm response.\" The two sides have escalated strikes since a four-year truce collapsed in July, with the Houthis repeatedly hitting Saudi tankers, energy facilities and airports, and striking skyscrapers in the capital, Riyadh.",
+          "why": "By extending their strikes from border areas to an energy facility in Jeddah, a major Saudi Red Sea city, the Houthis signal a further escalation of the confrontation with Saudi Arabia, putting Red Sea shipping and regional energy security at greater risk.",
+          "tags": [
+            "Saudi Arabia",
+            "Houthis",
+            "Yemen",
+            "Red Sea"
+          ]
+        },
+        "hi": {
+          "title": "सऊदी नेतृत्व वाले गठबंधन का कहना है कि हूती ड्रोन ने जेद्दा में तरलीकृत पेट्रोलियम गैस सुविधा पर हमला किया, जबकि कुछ घंटे पहले ही हूतियों ने सऊदी लाल सागर बंदरगाहों को निशाना बनाने की धमकी दी थी; गठबंधन ने कड़े जवाब की चेतावनी दी",
+          "location": "सऊदी अरब · जेद्दा",
+          "summary": "अल जज़ीरा ने एएफपी के हवाले से बताया कि सऊदी नेतृत्व वाले गठबंधन के प्रवक्ता तुर्की अल-मलिकी ने 20 दिसंबर 2026 को X पर कहा कि यमन के हूतियों द्वारा दागे गए एक ड्रोन ने सऊदी अरब के लाल सागर तट पर स्थित शहर जेद्दा में ख़ज़ीन गैस कंपनी पर हमला किया, जो एक तरलीकृत पेट्रोलियम गैस सुविधा है, और अधिकारियों ने तुरंत कार्रवाई की। यह हमला ईरान समर्थित हूतियों की उस चेतावनी के कुछ घंटे बाद हुआ, जिसमें उन्होंने यमन के रास ईसा बंदरगाह पर गठबंधन के हमलों के जवाब में सऊदी लाल सागर बंदरगाहों को निशाना बनाने की बात कही थी; गठबंधन ने शनिवार को कहा था कि उसने तीन जहाजों को निशाना बनाया जिन्हें उस बंदरगाह तक सामान की तस्करी का आरोपी बताया गया। अल-मलिकी ने कहा कि हूतियों के \"नागरिकों और नागरिक बुनियादी ढांचे पर व्यवस्थित हमलों का कड़ा जवाब दिया जाएगा।\" जुलाई में चार साल के युद्धविराम के टूटने के बाद से दोनों पक्षों के हमले तेज हुए हैं, और हूतियों ने बार-बार सऊदी टैंकरों, ऊर्जा सुविधाओं और हवाई अड्डों पर हमला किया है तथा राजधानी रियाद की गगनचुंबी इमारतों को भी निशाना बनाया है।",
+          "why": "सीमावर्ती इलाकों से आगे बढ़कर सऊदी अरब के प्रमुख लाल सागर शहर जेद्दा की एक ऊर्जा सुविधा तक हमले पहुंचाना दर्शाता है कि हूतियों और सऊदी अरब के बीच टकराव और बढ़ रहा है, जिससे लाल सागर में नौवहन और क्षेत्रीय ऊर्जा सुरक्षा पर खतरा बढ़ता है।",
+          "tags": [
+            "सऊदी अरब",
+            "हूती",
+            "यमन",
+            "लाल सागर"
+          ]
+        },
+        "es": {
+          "title": "La coalición liderada por Arabia Saudita dice que un dron hutí atacó una instalación de gas licuado de petróleo en Yeda horas después de que los hutíes amenazaran los puertos saudíes del mar Rojo, y promete una respuesta firme",
+          "location": "Arabia Saudita · Yeda",
+          "summary": "Citando a AFP, Al Jazeera informó que el portavoz de la coalición liderada por Arabia Saudita, Turki al-Malki, dijo en X el 20 de diciembre de 2026 que un dron lanzado por los hutíes de Yemen atacó la empresa de gas Khazeen en Yeda, ciudad saudí del mar Rojo, una instalación de gas licuado de petróleo, y que las autoridades respondieron de inmediato. El ataque se produjo horas después de que los hutíes, alineados con Irán, advirtieran que atacarían los puertos saudíes del mar Rojo en respuesta a los ataques de la coalición contra el puerto yemení de Ras Isa; la coalición dijo el sábado que había atacado tres embarcaciones a las que acusaba de contrabandear suministros hacia ese puerto. Al-Malki dijo que los \"ataques sistemáticos de la milicia terrorista hutí contra civiles e infraestructura civil recibirán una respuesta firme\". Ambos bandos han intensificado los ataques desde que una tregua de cuatro años colapsó en julio, y los hutíes han atacado repetidamente petroleros, instalaciones energéticas y aeropuertos saudíes, además de rascacielos en la capital, Riad.",
+          "why": "Al extender sus ataques desde zonas fronterizas hasta una instalación energética en Yeda, una importante ciudad saudí del mar Rojo, los hutíes muestran una mayor escalada del enfrentamiento con Arabia Saudita, lo que aumenta el riesgo para la navegación en el mar Rojo y la seguridad energética regional.",
+          "tags": [
+            "Arabia Saudita",
+            "Hutíes",
+            "Yemen",
+            "Mar Rojo"
+          ]
+        },
+        "fr": {
+          "title": "La coalition dirigée par l'Arabie saoudite affirme qu'un drone houthi a frappé une installation de gaz de pétrole liquéfié à Djeddah quelques heures après que les Houthis ont menacé les ports saoudiens de la mer Rouge, et promet une riposte ferme",
+          "location": "Arabie saoudite · Djeddah",
+          "summary": "Citant l'AFP, Al Jazeera a rapporté que le porte-parole de la coalition dirigée par l'Arabie saoudite, Turki al-Malki, a déclaré sur X le 20 décembre 2026 qu'un drone lancé par les Houthis du Yémen avait attaqué la société gazière Khazeen à Djeddah, ville saoudienne de la mer Rouge, une installation de gaz de pétrole liquéfié, et que les autorités étaient intervenues immédiatement. L'attaque est survenue quelques heures après que les Houthis, alignés sur l'Iran, ont averti qu'ils viseraient les ports saoudiens de la mer Rouge en réponse aux frappes de la coalition sur le port yéménite de Ras Issa ; la coalition avait dit samedi avoir visé trois navires accusés d'acheminer clandestinement des fournitures vers ce port. M. al-Malki a déclaré que les « attaques systématiques de la milice terroriste houthie contre les civils et les infrastructures civiles feront l'objet d'une riposte ferme ». Les deux camps ont intensifié leurs frappes depuis l'effondrement en juillet d'une trêve de quatre ans, les Houthis ayant frappé à plusieurs reprises des pétroliers, des installations énergétiques et des aéroports saoudiens, ainsi que des gratte-ciel de la capitale, Riyad.",
+          "why": "En étendant leurs frappes des zones frontalières à une installation énergétique de Djeddah, grande ville saoudienne de la mer Rouge, les Houthis marquent une nouvelle escalade de l'affrontement avec l'Arabie saoudite, ce qui accroît les risques pour la navigation en mer Rouge et la sécurité énergétique régionale.",
+          "tags": [
+            "Arabie saoudite",
+            "Houthis",
+            "Yémen",
+            "Mer Rouge"
+          ]
+        },
+        "ar": {
+          "title": "التحالف بقيادة السعودية يقول إن مسيّرة حوثية استهدفت منشأة للغاز البترولي المسال في جدة بعد ساعات من تهديد الحوثيين الموانئ السعودية على البحر الأحمر، ويتعهد برد حازم",
+          "location": "السعودية · جدة",
+          "summary": "نقلت الجزيرة عن وكالة فرانس برس أن المتحدث باسم التحالف بقيادة السعودية تركي المالكي قال على منصة إكس في 20 ديسمبر 2026 إن مسيّرة أطلقها الحوثيون في اليمن استهدفت شركة خزين للغاز في مدينة جدة السعودية المطلة على البحر الأحمر، وهي منشأة للغاز البترولي المسال، وإن الجهات المختصة تعاملت مع الحادث فوراً. وجاء الهجوم بعد ساعات من تحذير الحوثيين المتحالفين مع إيران بأنهم سيستهدفون الموانئ السعودية على البحر الأحمر رداً على ضربات التحالف على ميناء رأس عيسى اليمني؛ وقال التحالف يوم السبت إنه استهدف ثلاث سفن اتهمها بتهريب إمدادات إلى ذلك الميناء. وقال المالكي إن \"الاعتداءات الممنهجة لميليشيا الحوثي الإرهابية على المدنيين والأعيان المدنية ستقابل برد حازم\". وقد صعّد الطرفان الضربات منذ انهيار هدنة استمرت أربع سنوات في يوليو، واستهدف الحوثيون مراراً ناقلات ومنشآت طاقة ومطارات سعودية، كما أصابوا ناطحات سحاب في العاصمة الرياض.",
+          "why": "توسيع الحوثيين نطاق ضرباتهم من المناطق الحدودية إلى منشأة طاقة في جدة، إحدى كبرى المدن السعودية على البحر الأحمر، يشير إلى تصعيد جديد في المواجهة مع السعودية، ويزيد المخاطر على الملاحة في البحر الأحمر وأمن الطاقة الإقليمي.",
+          "tags": [
+            "السعودية",
+            "الحوثيون",
+            "اليمن",
+            "البحر الأحمر"
+          ]
+        },
+        "ja": {
+          "title": "サウジ主導の連合軍、フーシ派のドローンがジッダの液化石油ガス施設を攻撃したと発表。フーシ派がサウジの紅海港湾への攻撃を警告してから数時間後で、連合軍は断固たる対応を誓う",
+          "location": "サウジアラビア · ジッダ",
+          "summary": "アルジャジーラがAFPの報道を引用して伝えたところによると、サウジ主導の連合軍のトゥルキ・アル＝マルキ報道官は2026年12月20日、Xへの投稿で、イエメンのフーシ派が発射したドローンがサウジアラビアの紅海沿岸都市ジッダにあるハジーン・ガス会社を攻撃したと述べた。同社は液化石油ガス施設で、当局は直ちに対応したという。この攻撃は、イランに同調するフーシ派が、イエメンのラスイサ港に対する連合軍の攻撃への報復としてサウジの紅海港湾を標的にすると警告してから数時間後に起きた。連合軍は土曜日、同港へ物資を密輸したとして3隻の船舶を攻撃したと発表していた。アル＝マルキ氏は、フーシ派による「民間人と民間インフラへの組織的な攻撃には断固たる対応で臨む」と述べた。7月に4年間の停戦が崩壊して以降、双方の攻撃は激化しており、フーシ派はサウジのタンカー、エネルギー施設、空港を繰り返し攻撃し、首都リヤドの超高層ビルも攻撃している。",
+          "why": "フーシ派が攻撃範囲を国境地帯からサウジ有数の紅海都市ジッダのエネルギー施設に広げたことは、サウジアラビアとの対立がさらに激化していることを示し、紅海の海運と地域のエネルギー安全保障のリスクを高める。",
+          "tags": [
+            "サウジアラビア",
+            "フーシ派",
+            "イエメン",
+            "紅海"
+          ]
+        },
+        "ko": {
+          "title": "사우디 주도 연합군, 후티 드론이 제다의 액화석유가스 시설 공격했다고 밝혀…후티가 사우디 홍해 항구 공격을 위협한 지 몇 시간 만, 연합군은 단호한 대응 경고",
+          "location": "사우디아라비아 · 제다",
+          "summary": "알자지라는 AFP를 인용해 사우디 주도 연합군의 대변인 투르키 알말키가 2026년 12월 20일 X에 올린 글에서 예멘 후티가 발사한 드론이 사우디아라비아 홍해 연안 도시 제다의 하자인 가스 회사를 공격했으며, 이곳은 액화석유가스 시설이고 당국이 즉시 대응에 나섰다고 밝혔다고 보도했다. 이번 공격은 이란과 연계된 후티가 예멘 라스이사 항구에 대한 연합군의 공격에 맞서 사우디 홍해 항구를 겨냥하겠다고 경고한 지 몇 시간 뒤에 일어났다. 연합군은 토요일 이 항구로 물자를 밀반입했다고 비난한 선박 3척을 공격했다고 밝혔다. 알말키는 후티의 \"민간인과 민간 기반시설에 대한 조직적 공격은 단호한 대응을 받을 것\"이라고 말했다. 7월 4년간의 휴전이 무너진 뒤 양측의 공격은 격화됐으며, 후티는 사우디 유조선과 에너지 시설, 공항을 거듭 공격했고 수도 리야드의 고층 건물도 타격했다.",
+          "why": "후티가 공격 범위를 국경 지역에서 사우디의 주요 홍해 도시 제다의 에너지 시설로 넓힌 것은 사우디아라비아와의 대결이 한층 격화되고 있음을 보여주며, 홍해 해운과 지역 에너지 안보의 위험을 키운다.",
+          "tags": [
+            "사우디아라비아",
+            "후티",
+            "예멘",
+            "홍해"
+          ]
+        },
+        "id": {
+          "title": "Koalisi pimpinan Arab Saudi mengatakan drone Houthi menyerang fasilitas gas minyak cair di Jeddah beberapa jam setelah Houthi mengancam pelabuhan Arab Saudi di Laut Merah, dan bersumpah memberi tanggapan tegas",
+          "location": "Arab Saudi · Jeddah",
+          "summary": "Mengutip AFP, Al Jazeera melaporkan juru bicara koalisi pimpinan Arab Saudi, Turki al-Malki, mengatakan di X pada 20 Desember 2026 bahwa drone yang diluncurkan Houthi Yaman menyerang perusahaan gas Khazeen di Jeddah, kota Arab Saudi di pesisir Laut Merah, yang merupakan fasilitas gas minyak cair, dan pihak berwenang segera menangani kejadian itu. Serangan terjadi beberapa jam setelah Houthi yang bersekutu dengan Iran memperingatkan akan menyasar pelabuhan Arab Saudi di Laut Merah sebagai balasan atas serangan koalisi ke pelabuhan Ras Isa di Yaman; koalisi mengatakan pada Sabtu bahwa mereka menyerang tiga kapal yang dituduh menyelundupkan pasokan ke pelabuhan tersebut. Al-Malki mengatakan \"serangan sistematis milisi teroris Houthi terhadap warga sipil dan infrastruktur sipil akan dibalas dengan tanggapan tegas.\" Kedua pihak telah meningkatkan serangan sejak gencatan senjata empat tahun runtuh pada Juli, dan Houthi berulang kali menyerang kapal tanker, fasilitas energi, dan bandara Arab Saudi, serta menghantam gedung pencakar langit di ibu kota Riyadh.",
+          "why": "Dengan memperluas serangan dari wilayah perbatasan ke fasilitas energi di Jeddah, kota besar Arab Saudi di Laut Merah, Houthi menandai eskalasi lebih lanjut konfrontasi dengan Arab Saudi, sehingga meningkatkan risiko bagi pelayaran di Laut Merah dan keamanan energi kawasan.",
+          "tags": [
+            "Arab Saudi",
+            "Houthi",
+            "Yaman",
+            "Laut Merah"
+          ]
+        }
+      }
+    },
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "美国",
+        "国会",
+        "国防授权法案",
+        "伊朗"
+      ],
+      "why": "国防授权法案长期被视为必须通过的两党法案，因伊朗战争开支争议受阻，显示国会权力交接前两党在战争权限上的严重分歧。",
+      "id": "2134572032046064075",
+      "title": "【美国·华盛顿】美国参议院以56票对42票未能推进年度国防政策法案，60多年来首次可能无法通过该法案，同时以73票对25票临时延长FISA第702条监控授权",
+      "location": "美国·华盛顿",
+      "summary": "【美国·华盛顿】据路透社和美国有线电视新闻网报道，美国参议院在当地时间12月20日凌晨结束今年最后一轮投票，以56票对42票未能达到推进2027财年国防授权法案所需的60票。民主党要求在法案中限制政府今后对伊朗采取进攻行动的开支，经过数周谈判仍未与共和党和白宫达成一致。该法案自1961年以来每年都能获得通过，美国有线电视新闻网称这是60多年来首次很可能无法通过。参议院同时以73票对25票同意将已于去年夏天失效的《外国情报监视法》第702条延长三个月，以便继续讨论政府调取美国人信息是否需要令状；参议院还以71票对27票通过规范大学运动员姓名、形象和肖像权收益的“保护大学体育法案”。民主党将于2027年1月3日开始掌控国会。",
+      "publishedAt": "2026-12-20T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2134572032046064075",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "i18n": {
+        "en": {
+          "title": "US Senate fails 56-42 to advance the annual defense policy bill, which may fail to pass for the first time in more than 60 years, while temporarily extending FISA Section 702 surveillance authority 73-25",
+          "location": "United States · Washington",
+          "summary": "Reuters and CNN reported that the US Senate, wrapping up its final votes of the year in the early hours of December 20, 2026, local time, voted 56-42, short of the 60 votes needed to advance the fiscal 2027 National Defense Authorization Act. Democrats had demanded limits in the bill on the administration's spending on future offensive actions against Iran, and after weeks of negotiations they did not reach agreement with Republicans and the White House. The bill has passed every year since 1961, and CNN said it is highly unlikely to pass Congress for the first time in more than six decades. The Senate also agreed 73-25 to extend for three months Section 702 of the Foreign Intelligence Surveillance Act, which had lapsed last summer, to allow further debate on whether a warrant should be required to access Americans' information; it also passed 71-27 the Protect College Sports Act, which sets national standards for college athletes' earnings from their name, image and likeness. Democrats take control of Congress on January 3, 2027.",
+          "why": "The defense authorization bill has long been seen as a bipartisan must-pass measure, and its stalling over disputes about spending on the Iran war shows deep divisions between the parties over war powers ahead of the handover of congressional control.",
+          "tags": [
+            "United States",
+            "Congress",
+            "NDAA",
+            "Iran"
+          ]
+        },
+        "hi": {
+          "title": "अमेरिकी सीनेट 56-42 से वार्षिक रक्षा नीति विधेयक को आगे बढ़ाने में विफल रही, जो 60 से अधिक वर्षों में पहली बार पारित नहीं हो सकता; साथ ही FISA की धारा 702 के निगरानी अधिकार को 73-25 से अस्थायी रूप से बढ़ाया गया",
+          "location": "अमेरिका · वाशिंगटन",
+          "summary": "रॉयटर्स और सीएनएन ने बताया कि अमेरिकी सीनेट ने स्थानीय समयानुसार 20 दिसंबर 2026 की सुबह-सुबह वर्ष के अपने अंतिम मतदान पूरे करते हुए 56-42 से मतदान किया, जो वित्त वर्ष 2027 के राष्ट्रीय रक्षा प्राधिकरण अधिनियम को आगे बढ़ाने के लिए आवश्यक 60 मतों से कम था। डेमोक्रेट्स ने मांग की थी कि विधेयक में ईरान के खिलाफ भविष्य की आक्रामक कार्रवाइयों पर प्रशासन के खर्च को सीमित किया जाए, और हफ्तों की बातचीत के बाद भी वे रिपब्लिकन और व्हाइट हाउस से सहमत नहीं हो सके। यह विधेयक 1961 से हर साल पारित होता रहा है, और सीएनएन ने कहा कि छह दशकों से अधिक समय में पहली बार इसके कांग्रेस से पारित होने की संभावना बहुत कम है। सीनेट ने 73-25 से विदेशी खुफिया निगरानी अधिनियम की धारा 702 को तीन महीने के लिए बढ़ाने पर भी सहमति दी, जो पिछली गर्मियों में समाप्त हो गई थी, ताकि इस पर आगे बहस हो सके कि अमेरिकियों की जानकारी तक पहुंच के लिए वारंट जरूरी होना चाहिए या नहीं; सीनेट ने 71-27 से \"प्रोटेक्ट कॉलेज स्पोर्ट्स एक्ट\" भी पारित किया, जो कॉलेज खिलाड़ियों के नाम, छवि और समानता से होने वाली कमाई के लिए राष्ट्रीय मानक तय करता है। डेमोक्रेट 3 जनवरी 2027 को कांग्रेस का नियंत्रण संभालेंगे।",
+          "why": "रक्षा प्राधिकरण विधेयक को लंबे समय से दोनों दलों के लिए अनिवार्य रूप से पारित होने वाला माना जाता रहा है, और ईरान युद्ध के खर्च पर विवाद के कारण इसका अटक जाना कांग्रेस के नियंत्रण हस्तांतरण से पहले युद्ध संबंधी अधिकारों पर दोनों दलों के गहरे मतभेदों को दर्शाता है।",
+          "tags": [
+            "अमेरिका",
+            "कांग्रेस",
+            "रक्षा प्राधिकरण विधेयक",
+            "ईरान"
+          ]
+        },
+        "es": {
+          "title": "El Senado de EE.UU. no logra avanzar, por 56 votos contra 42, el proyecto anual de política de defensa, que podría no aprobarse por primera vez en más de 60 años, y prorroga temporalmente por 73 contra 25 la autoridad de vigilancia de la Sección 702 de la FISA",
+          "location": "Estados Unidos · Washington",
+          "summary": "Reuters y CNN informaron que el Senado de EE.UU., al concluir sus últimas votaciones del año en la madrugada del 20 de diciembre de 2026, hora local, votó 56 a 42, por debajo de los 60 votos necesarios para avanzar la Ley de Autorización de Defensa Nacional del año fiscal 2027. Los demócratas habían exigido que el proyecto limitara el gasto de la administración en futuras acciones ofensivas contra Irán, y tras semanas de negociaciones no llegaron a un acuerdo con los republicanos y la Casa Blanca. El proyecto se ha aprobado todos los años desde 1961, y CNN dijo que es muy improbable que el Congreso lo apruebe por primera vez en más de seis décadas. El Senado también acordó por 73 a 25 prorrogar tres meses la Sección 702 de la Ley de Vigilancia de Inteligencia Extranjera, que había expirado el verano pasado, para permitir un debate más amplio sobre si se debe exigir una orden judicial para acceder a información de estadounidenses; además aprobó por 71 a 27 la Ley de Protección del Deporte Universitario, que establece normas nacionales sobre los ingresos de los atletas universitarios por su nombre, imagen y semejanza. Los demócratas tomarán el control del Congreso el 3 de enero de 2027.",
+          "why": "El proyecto de autorización de defensa se ha considerado durante mucho tiempo una medida bipartidista de aprobación obligatoria, y su bloqueo por disputas sobre el gasto en la guerra con Irán muestra profundas divisiones entre los partidos sobre los poderes de guerra antes del traspaso del control del Congreso.",
+          "tags": [
+            "Estados Unidos",
+            "Congreso",
+            "Ley de Autorización de Defensa",
+            "Irán"
+          ]
+        },
+        "fr": {
+          "title": "Le Sénat américain échoue par 56 voix contre 42 à faire avancer le projet de loi annuel sur la politique de défense, qui pourrait ne pas être adopté pour la première fois en plus de 60 ans, et prolonge temporairement par 73 voix contre 25 l'autorisation de surveillance de l'article 702 de la FISA",
+          "location": "États-Unis · Washington",
+          "summary": "Reuters et CNN ont rapporté que le Sénat américain, en achevant ses derniers votes de l'année aux premières heures du 20 décembre 2026, heure locale, a voté par 56 voix contre 42, en deçà des 60 voix nécessaires pour faire avancer la loi d'autorisation de la défense nationale pour l'exercice 2027. Les démocrates avaient exigé que le texte limite les dépenses de l'administration pour de futures actions offensives contre l'Iran, et après des semaines de négociations, ils ne sont pas parvenus à un accord avec les républicains et la Maison-Blanche. Ce texte a été adopté chaque année depuis 1961, et CNN a indiqué qu'il est très peu probable qu'il soit adopté par le Congrès, pour la première fois en plus de six décennies. Le Sénat a également accepté par 73 voix contre 25 de prolonger de trois mois l'article 702 de la loi sur la surveillance du renseignement étranger, arrivé à expiration l'été dernier, afin de permettre un débat plus approfondi sur la nécessité d'un mandat pour accéder aux informations concernant des Américains ; il a aussi adopté par 71 voix contre 27 la loi sur la protection du sport universitaire, qui fixe des normes nationales pour les revenus des athlètes universitaires tirés de leur nom, de leur image et de leur notoriété. Les démocrates prendront le contrôle du Congrès le 3 janvier 2027.",
+          "why": "La loi d'autorisation de la défense est depuis longtemps considérée comme un texte bipartisan incontournable, et son blocage en raison de désaccords sur les dépenses liées à la guerre contre l'Iran montre de profondes divisions entre les partis sur les pouvoirs de guerre avant le transfert du contrôle du Congrès.",
+          "tags": [
+            "États-Unis",
+            "Congrès",
+            "Loi d'autorisation de la défense",
+            "Iran"
+          ]
+        },
+        "ar": {
+          "title": "مجلس الشيوخ الأمريكي يفشل بأغلبية 56 مقابل 42 في المضي قدماً بمشروع قانون سياسة الدفاع السنوي، الذي قد لا يُقر لأول مرة منذ أكثر من 60 عاماً، فيما يمدد مؤقتاً بأغلبية 73 مقابل 25 صلاحية المراقبة بموجب المادة 702 من قانون مراقبة الاستخبارات الأجنبية",
+          "location": "الولايات المتحدة · واشنطن",
+          "summary": "ذكرت رويترز وشبكة سي إن إن أن مجلس الشيوخ الأمريكي، في ختام آخر تصويتاته لهذا العام في الساعات الأولى من 20 ديسمبر 2026 بالتوقيت المحلي، صوت بأغلبية 56 مقابل 42، أي أقل من 60 صوتاً اللازمة للمضي قدماً في قانون تفويض الدفاع الوطني للسنة المالية 2027. وكان الديمقراطيون قد طالبوا بأن يتضمن المشروع قيوداً على إنفاق الإدارة على أعمال هجومية مستقبلية ضد إيران، وبعد أسابيع من المفاوضات لم يتوصلوا إلى اتفاق مع الجمهوريين والبيت الأبيض. وقد أُقر هذا المشروع كل عام منذ 1961، وقالت سي إن إن إنه من المستبعد جداً أن يقره الكونغرس، وذلك لأول مرة منذ أكثر من ستة عقود. كما وافق مجلس الشيوخ بأغلبية 73 مقابل 25 على تمديد المادة 702 من قانون مراقبة الاستخبارات الأجنبية لمدة ثلاثة أشهر، وكانت قد انتهت صلاحيتها في الصيف الماضي، لإتاحة مزيد من النقاش حول ما إذا كان ينبغي اشتراط أمر قضائي للاطلاع على معلومات الأمريكيين؛ وأقر أيضاً بأغلبية 71 مقابل 27 قانون حماية الرياضة الجامعية الذي يضع معايير وطنية لعائدات الرياضيين الجامعيين من أسمائهم وصورهم وشهرتهم. وسيتولى الديمقراطيون السيطرة على الكونغرس في 3 يناير 2027.",
+          "why": "طالما اعتُبر قانون تفويض الدفاع تشريعاً لا بد من إقراره بتوافق الحزبين، وتعطله بسبب الخلاف حول الإنفاق على الحرب مع إيران يُظهر انقسامات عميقة بين الحزبين بشأن صلاحيات الحرب قبيل انتقال السيطرة على الكونغرس.",
+          "tags": [
+            "الولايات المتحدة",
+            "الكونغرس",
+            "قانون تفويض الدفاع",
+            "إيران"
+          ]
+        },
+        "ja": {
+          "title": "米上院、年次国防政策法案の審議入りを56対42で否決、60年以上ぶりに成立しない可能性。あわせてFISA第702条の監視権限を73対25で暫定延長",
+          "location": "アメリカ · ワシントン",
+          "summary": "ロイターとCNNによると、米上院は現地時間2026年12月20日未明に今年最後の採決を終え、2027会計年度の国防権限法案の審議入りに必要な60票に届かず、56対42で否決した。民主党は、今後の対イラン攻撃作戦への政権の支出を法案で制限するよう求めていたが、数週間の交渉を経ても共和党やホワイトハウスと合意に至らなかった。この法案は1961年以来毎年成立しており、CNNは60年以上ぶりに連邦議会を通過しない可能性が非常に高いと伝えた。上院はまた、昨夏に失効していた外国情報監視法第702条を3カ月延長することに73対25で同意した。これは、米国人の情報にアクセスするために令状を必要とすべきかどうかについてさらに議論する時間を確保するためだ。さらに、大学アスリートが氏名、肖像、知名度から得る収益について全国的な基準を定める「大学スポーツ保護法」を71対27で可決した。民主党は2027年1月3日に連邦議会の主導権を握る。",
+          "why": "国防権限法案は長年、超党派で必ず成立させるべき法案と見なされてきたが、イラン戦争への支出をめぐる対立で停滞したことは、議会の主導権交代を前に戦争権限をめぐる両党の深刻な対立を示している。",
+          "tags": [
+            "アメリカ",
+            "連邦議会",
+            "国防権限法案",
+            "イラン"
+          ]
+        },
+        "ko": {
+          "title": "미 상원, 연례 국방정책법안 심의 개시를 56대 42로 부결…60여 년 만에 통과하지 못할 가능성, FISA 702조 감시 권한은 73대 25로 임시 연장",
+          "location": "미국 · 워싱턴",
+          "summary": "로이터와 CNN에 따르면 미 상원은 현지시간 2026년 12월 20일 새벽에 올해 마지막 표결을 마무리하면서, 2027회계연도 국방수권법안의 심의 개시에 필요한 60표에 못 미치는 56대 42로 이를 부결했다. 민주당은 향후 이란에 대한 공격 작전에 쓰이는 행정부의 지출을 법안에서 제한하도록 요구해 왔지만, 몇 주간의 협상에도 공화당 및 백악관과 합의하지 못했다. 이 법안은 1961년 이후 매년 통과됐으며, CNN은 60여 년 만에 처음으로 의회를 통과하지 못할 가능성이 매우 크다고 전했다. 상원은 또 지난해 여름 만료됐던 해외정보감시법 702조를 3개월 연장하는 데 73대 25로 동의했다. 이는 미국인의 정보에 접근할 때 영장이 필요한지를 두고 더 논의할 시간을 갖기 위한 것이다. 상원은 대학 선수들이 이름, 이미지, 초상권을 통해 얻는 수익에 대한 전국 기준을 정하는 '대학 스포츠 보호법'도 71대 27로 통과시켰다. 민주당은 2027년 1월 3일 의회를 장악하게 된다.",
+          "why": "국방수권법안은 오랫동안 초당적으로 반드시 통과시켜야 하는 법안으로 여겨져 왔는데, 이란 전쟁 지출을 둘러싼 갈등으로 막힌 것은 의회 권력 이양을 앞두고 전쟁 권한을 둘러싼 양당의 심각한 분열을 보여준다.",
+          "tags": [
+            "미국",
+            "의회",
+            "국방수권법",
+            "이란"
+          ]
+        },
+        "id": {
+          "title": "Senat AS gagal 56-42 memajukan RUU kebijakan pertahanan tahunan, yang mungkin gagal disahkan untuk pertama kalinya dalam lebih dari 60 tahun, sambil memperpanjang sementara kewenangan pengawasan Pasal 702 FISA dengan 73-25",
+          "location": "Amerika Serikat · Washington",
+          "summary": "Reuters dan CNN melaporkan bahwa Senat AS, saat menyelesaikan pemungutan suara terakhir tahun ini pada dini hari 20 Desember 2026 waktu setempat, memberikan suara 56 berbanding 42, kurang dari 60 suara yang dibutuhkan untuk memajukan Undang-Undang Otorisasi Pertahanan Nasional tahun fiskal 2027. Partai Demokrat menuntut agar RUU itu membatasi pengeluaran pemerintah untuk tindakan ofensif di masa depan terhadap Iran, dan setelah berminggu-minggu negosiasi mereka tidak mencapai kesepakatan dengan Partai Republik dan Gedung Putih. RUU ini telah disahkan setiap tahun sejak 1961, dan CNN mengatakan sangat kecil kemungkinannya untuk disahkan Kongres, untuk pertama kalinya dalam lebih dari enam dekade. Senat juga menyetujui 73 berbanding 25 untuk memperpanjang selama tiga bulan Pasal 702 Undang-Undang Pengawasan Intelijen Asing, yang telah berakhir musim panas lalu, agar ada waktu untuk diskusi lebih lanjut tentang apakah surat perintah harus diwajibkan untuk mengakses informasi warga Amerika; Senat juga mengesahkan 71 berbanding 27 Undang-Undang Perlindungan Olahraga Kampus, yang menetapkan standar nasional bagi pendapatan atlet kampus dari nama, citra, dan kemiripan mereka. Partai Demokrat akan menguasai Kongres pada 3 Januari 2027.",
+          "why": "RUU otorisasi pertahanan telah lama dianggap sebagai langkah bipartisan yang wajib disahkan, dan terhentinya RUU ini karena perselisihan soal pengeluaran untuk perang Iran menunjukkan perpecahan mendalam antarpartai mengenai kewenangan perang menjelang peralihan kendali Kongres.",
+          "tags": [
+            "Amerika Serikat",
+            "Kongres",
+            "UU Otorisasi Pertahanan",
+            "Iran"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "中国",
+        "美国",
+        "镓",
+        "出口管制"
+      ],
+      "why": "镓是芯片产业链的关键原材料，对美出口在中断三年多后恢复，是中美经贸关系的一个具体信号，也关系到全球半导体供应链。",
+      "id": "2134583353764393157",
+      "title": "【中国·北京】中国海关数据显示，中国11月向美国出口505公斤镓，为2023年6月以来首次对美出口这种关键芯片金属",
+      "location": "中国·北京",
+      "summary": "【中国·北京】据路透社报道，中国海关总署的数据显示，中国11月向美国出口505公斤未锻轧和锻轧镓，这是2023年6月以来中国首次向美国出口这种用于半导体、通信和国防设备的金属，相关数据于12月20日公布。路透社此前报道，中国有关部门大约在美国总统特朗普11月与中国国家主席习近平在深圳会面前后批准了首批对美出口。中国对美镓出口禁令目前处于暂停状态，据报暂停将持续到2027年1月27日。11月中国镓出口总量环比增长783%，达到7.509吨，为2025年12月以来单月最高。中国是全球初级镓的主要供应国。",
+      "publishedAt": "2026-12-20T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2134583353764393157",
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "i18n": {
+        "en": {
+          "title": "Chinese customs data show China exported 505 kg of gallium to the US in November, its first shipment to the US of the key chipmaking metal since June 2023",
+          "location": "China · Beijing",
+          "summary": "Reuters reported that data from China's General Administration of Customs showed China exported 505 kilograms of unwrought and wrought gallium to the United States in November, the first Chinese shipment to the US since June 2023 of the metal used in semiconductors, telecommunications and defense equipment; the data were released on December 20, 2026. Reuters had reported earlier that Chinese authorities approved the first shipment to the US around the time US President Donald Trump met Chinese President Xi Jinping in Shenzhen in November. China's ban on gallium exports to the US is currently paused, and the pause reportedly runs until January 27, 2027. China's total gallium exports in November rose 783% from the previous month to 7.509 metric tons, the highest monthly figure since December 2025. China is the world's main supplier of primary gallium.",
+          "why": "Gallium is a key raw material in the chip supply chain, and the resumption of exports to the US after more than three years of interruption is a concrete signal in US-China economic relations and matters for the global semiconductor supply chain.",
+          "tags": [
+            "China",
+            "United States",
+            "Gallium",
+            "Export controls"
+          ]
+        },
+        "hi": {
+          "title": "चीनी सीमा शुल्क आंकड़ों के अनुसार चीन ने नवंबर में अमेरिका को 505 किलोग्राम गैलियम निर्यात किया, जो जून 2023 के बाद इस महत्वपूर्ण चिप धातु की अमेरिका को पहली खेप है",
+          "location": "चीन · बीजिंग",
+          "summary": "रॉयटर्स ने बताया कि चीन के सीमा शुल्क प्रशासन के आंकड़ों के अनुसार चीन ने नवंबर में संयुक्त राज्य अमेरिका को 505 किलोग्राम अनगढ़ा और गढ़ा गैलियम निर्यात किया। सेमीकंडक्टर, दूरसंचार और रक्षा उपकरणों में इस्तेमाल होने वाली इस धातु की यह जून 2023 के बाद अमेरिका को चीन की पहली खेप थी; ये आंकड़े 20 दिसंबर 2026 को जारी हुए। रॉयटर्स ने पहले बताया था कि चीनी अधिकारियों ने अमेरिका को पहली खेप लगभग उसी समय मंजूर की जब अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप नवंबर में शेन्ज़ेन में चीनी राष्ट्रपति शी जिनपिंग से मिले थे। अमेरिका को गैलियम निर्यात पर चीन का प्रतिबंध फिलहाल स्थगित है, और बताया गया है कि यह स्थगन 27 जनवरी 2027 तक रहेगा। नवंबर में चीन का कुल गैलियम निर्यात पिछले महीने की तुलना में 783% बढ़कर 7.509 मीट्रिक टन हो गया, जो दिसंबर 2025 के बाद किसी महीने का सबसे अधिक आंकड़ा है। चीन प्राथमिक गैलियम का दुनिया का प्रमुख आपूर्तिकर्ता है।",
+          "why": "गैलियम चिप आपूर्ति श्रृंखला का एक प्रमुख कच्चा माल है, और तीन साल से अधिक के व्यवधान के बाद अमेरिका को निर्यात फिर से शुरू होना अमेरिका-चीन आर्थिक संबंधों में एक ठोस संकेत है और वैश्विक सेमीकंडक्टर आपूर्ति श्रृंखला के लिए महत्वपूर्ण है।",
+          "tags": [
+            "चीन",
+            "अमेरिका",
+            "गैलियम",
+            "निर्यात नियंत्रण"
+          ]
+        },
+        "es": {
+          "title": "Datos de aduanas chinas muestran que China exportó 505 kg de galio a EE.UU. en noviembre, su primer envío a EE.UU. de este metal clave para chips desde junio de 2023",
+          "location": "China · Pekín",
+          "summary": "Reuters informó que datos de la Administración General de Aduanas de China mostraron que China exportó 505 kilogramos de galio en bruto y labrado a Estados Unidos en noviembre, el primer envío chino a EE.UU. desde junio de 2023 de este metal utilizado en semiconductores, telecomunicaciones y equipos de defensa; los datos se publicaron el 20 de diciembre de 2026. Reuters había informado antes que las autoridades chinas aprobaron el primer envío a EE.UU. alrededor de la reunión del presidente estadounidense Donald Trump con el presidente chino Xi Jinping en Shenzhen en noviembre. La prohibición china de exportar galio a EE.UU. está suspendida actualmente, y según se informa la suspensión durará hasta el 27 de enero de 2027. Las exportaciones totales de galio de China en noviembre aumentaron un 783% respecto al mes anterior, hasta 7.509 toneladas métricas, la cifra mensual más alta desde diciembre de 2025. China es el principal proveedor mundial de galio primario.",
+          "why": "El galio es una materia prima clave en la cadena de suministro de chips, y la reanudación de las exportaciones a EE.UU. tras más de tres años de interrupción es una señal concreta en las relaciones económicas entre EE.UU. y China y es relevante para la cadena mundial de suministro de semiconductores.",
+          "tags": [
+            "China",
+            "Estados Unidos",
+            "Galio",
+            "Controles de exportación"
+          ]
+        },
+        "fr": {
+          "title": "Les données des douanes chinoises montrent que la Chine a exporté 505 kg de gallium vers les États-Unis en novembre, sa première livraison vers les États-Unis de ce métal clé pour les puces depuis juin 2023",
+          "location": "Chine · Pékin",
+          "summary": "Reuters a rapporté que, selon les données de l'Administration générale des douanes de Chine, la Chine a exporté 505 kilogrammes de gallium brut et ouvré vers les États-Unis en novembre, la première livraison chinoise vers les États-Unis depuis juin 2023 de ce métal utilisé dans les semi-conducteurs, les télécommunications et les équipements de défense ; ces données ont été publiées le 20 décembre 2026. Reuters avait précédemment rapporté que les autorités chinoises avaient approuvé la première livraison vers les États-Unis à peu près au moment où le président américain Donald Trump a rencontré le président chinois Xi Jinping à Shenzhen en novembre. L'interdiction chinoise d'exporter du gallium vers les États-Unis est actuellement suspendue, et cette suspension courrait jusqu'au 27 janvier 2027. Les exportations totales de gallium de la Chine en novembre ont augmenté de 783 % par rapport au mois précédent, pour atteindre 7,509 tonnes, le chiffre mensuel le plus élevé depuis décembre 2025. La Chine est le principal fournisseur mondial de gallium primaire.",
+          "why": "Le gallium est une matière première clé de la chaîne d'approvisionnement des puces, et la reprise des exportations vers les États-Unis après plus de trois ans d'interruption constitue un signal concret dans les relations économiques sino-américaines et compte pour la chaîne mondiale d'approvisionnement en semi-conducteurs.",
+          "tags": [
+            "Chine",
+            "États-Unis",
+            "Gallium",
+            "Contrôles à l'exportation"
+          ]
+        },
+        "ar": {
+          "title": "بيانات الجمارك الصينية تُظهر أن الصين صدّرت 505 كيلوغرامات من الغاليوم إلى الولايات المتحدة في نوفمبر، وهي أول شحنة لها إلى الولايات المتحدة من هذا المعدن الرئيسي لصناعة الرقائق منذ يونيو 2023",
+          "location": "الصين · بكين",
+          "summary": "ذكرت رويترز أن بيانات الإدارة العامة للجمارك الصينية أظهرت أن الصين صدّرت 505 كيلوغرامات من الغاليوم غير المشغول والمشغول إلى الولايات المتحدة في نوفمبر، وهي أول شحنة صينية إلى الولايات المتحدة منذ يونيو 2023 من هذا المعدن المستخدم في أشباه الموصلات والاتصالات ومعدات الدفاع؛ ونُشرت البيانات في 20 ديسمبر 2026. وكانت رويترز قد ذكرت سابقاً أن السلطات الصينية وافقت على أول شحنة إلى الولايات المتحدة في وقت قريب من لقاء الرئيس الأمريكي دونالد ترامب بالرئيس الصيني شي جين بينغ في شنجن في نوفمبر. والحظر الصيني على تصدير الغاليوم إلى الولايات المتحدة معلق حالياً، ويُذكر أن التعليق يستمر حتى 27 يناير 2027. وارتفعت صادرات الصين الإجمالية من الغاليوم في نوفمبر بنسبة 783% مقارنة بالشهر السابق لتبلغ 7.509 أطنان مترية، وهو أعلى رقم شهري منذ ديسمبر 2025. والصين هي المورد الرئيسي في العالم للغاليوم الأولي.",
+          "why": "الغاليوم مادة خام رئيسية في سلسلة توريد الرقائق، واستئناف الصادرات إلى الولايات المتحدة بعد انقطاع دام أكثر من ثلاث سنوات يمثل إشارة ملموسة في العلاقات الاقتصادية بين الولايات المتحدة والصين، ويؤثر في سلسلة توريد أشباه الموصلات العالمية.",
+          "tags": [
+            "الصين",
+            "الولايات المتحدة",
+            "الغاليوم",
+            "ضوابط التصدير"
+          ]
+        },
+        "ja": {
+          "title": "中国税関データ、中国が11月に米国へガリウム505キロを輸出、半導体向け重要金属の対米輸出は2023年6月以来初めて",
+          "location": "中国 · 北京",
+          "summary": "ロイターによると、中国税関総署のデータは、中国が11月に米国へ未加工および加工済みのガリウム505キログラムを輸出したことを示した。半導体、通信、防衛装備に使われるこの金属の対米輸出は2023年6月以来初めてで、データは2026年12月20日に公表された。ロイターは以前、中国当局が米国向けの最初の輸出を、トランプ米大統領が11月に深センで習近平国家主席と会談した頃に承認したと報じていた。中国の対米ガリウム輸出禁止は現在停止されており、この停止は2027年1月27日まで続くと報じられている。11月の中国のガリウム輸出総量は前月比783%増の7.509トンで、2025年12月以来の月間最高となった。中国は一次ガリウムの世界の主要な供給国である。",
+          "why": "ガリウムは半導体サプライチェーンの重要な原材料であり、3年以上の中断を経て対米輸出が再開されたことは、米中経済関係における具体的なシグナルであり、世界の半導体サプライチェーンにも関わる。",
+          "tags": [
+            "中国",
+            "アメリカ",
+            "ガリウム",
+            "輸出規制"
+          ]
+        },
+        "ko": {
+          "title": "중국 세관 데이터, 중국이 11월 미국에 갈륨 505kg 수출…핵심 반도체 금속의 대미 수출은 2023년 6월 이후 처음",
+          "location": "중국 · 베이징",
+          "summary": "로이터에 따르면 중국 해관총서 데이터는 중국이 11월 미국에 미가공 및 가공 갈륨 505kg을 수출한 것으로 나타났다. 반도체, 통신, 방산 장비에 쓰이는 이 금속의 대미 수출은 2023년 6월 이후 처음이며, 데이터는 2026년 12월 20일 공개됐다. 로이터는 앞서 중국 당국이 도널드 트럼프 미국 대통령이 11월 선전에서 시진핑 중국 국가주석을 만난 무렵 첫 대미 수출을 승인했다고 보도했다. 미국의 갈륨 수출에 대한 중국의 금지는 현재 유예 상태이며, 유예는 2027년 1월 27일까지 이어지는 것으로 알려졌다. 11월 중국의 갈륨 총수출은 전월 대비 783% 늘어난 7.509톤으로, 2025년 12월 이후 월간 최대치를 기록했다. 중국은 1차 갈륨의 세계 주요 공급국이다.",
+          "why": "갈륨은 반도체 공급망의 핵심 원자재이며, 3년 넘게 중단됐던 대미 수출이 재개된 것은 미중 경제관계의 구체적인 신호이자 세계 반도체 공급망과도 관련이 있다.",
+          "tags": [
+            "중국",
+            "미국",
+            "갈륨",
+            "수출 통제"
+          ]
+        },
+        "id": {
+          "title": "Data bea cukai China menunjukkan China mengekspor 505 kg galium ke AS pada November, pengiriman pertamanya ke AS untuk logam penting pembuat chip sejak Juni 2023",
+          "location": "Tiongkok · Beijing",
+          "summary": "Reuters melaporkan bahwa data Administrasi Umum Bea Cukai China menunjukkan China mengekspor 505 kilogram galium mentah dan olahan ke Amerika Serikat pada November, pengiriman China pertama ke AS sejak Juni 2023 untuk logam yang digunakan dalam semikonduktor, telekomunikasi, dan peralatan pertahanan; data tersebut dirilis pada 20 Desember 2026. Reuters sebelumnya melaporkan bahwa otoritas China menyetujui pengiriman pertama ke AS sekitar waktu Presiden AS Donald Trump bertemu Presiden China Xi Jinping di Shenzhen pada November. Larangan China atas ekspor galium ke AS saat ini ditangguhkan, dan penangguhan itu dilaporkan berlaku hingga 27 Januari 2027. Total ekspor galium China pada November naik 783% dari bulan sebelumnya menjadi 7.509 ton metrik, angka bulanan tertinggi sejak Desember 2025. China adalah pemasok utama dunia untuk galium primer.",
+          "why": "Galium adalah bahan baku penting dalam rantai pasok chip, dan dimulainya kembali ekspor ke AS setelah lebih dari tiga tahun terhenti merupakan sinyal konkret dalam hubungan ekonomi AS-China serta berpengaruh pada rantai pasok semikonduktor global.",
+          "tags": [
+            "Tiongkok",
+            "Amerika Serikat",
+            "Galium",
+            "Kontrol ekspor"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "印度",
+        "巴基斯坦",
+        "边境",
+        "外交"
+      ],
+      "why": "印度公开指责巴基斯坦方面拒绝接收被击毙闯入者的遗体，并要求调查边境部队是否与渗透有关，印巴边境紧张可能进一步上升。",
+      "id": "2134619086424297964",
+      "title": "【印度·新德里】印度外交部召见巴基斯坦驻印度高级专员公署一名高级外交官，就12月17日旁遮普费罗兹布尔边境渗透事件提出强烈交涉",
+      "location": "印度·新德里",
+      "summary": "【印度·新德里】据《印度教徒报》报道，印度外交部12月20日召见巴基斯坦驻印度高级专员公署一名高级外交官，就国际边界近期发生的跨境渗透事件提出强烈交涉。印度外交部说，12月17日在旁遮普邦费罗兹布尔穆提亚瓦拉边境哨所一带，一名武装闯入者进入印度领土180米并向印度边防部队开枪，边防部队还击，该闯入者死亡，身上携带武器、弹药和大量毒品。外交部称，尽管印度边防部队出示了死者遗物，包括4公斤海洛因、一支手枪、一枚已击发弹壳、16650巴基斯坦卢比和一张巴基斯坦身份证，巴基斯坦游骑兵仍拒绝确认其身份并拒绝接收遗体，遗体仍由印度边防部队保管。印度要求巴基斯坦调查反复出现的跨境渗透和走私网络，包括边境守卫部队是否存在共谋，并警告将采取果断措施防止类似事件再次发生。彭博社称此举加剧了两国紧张关系。",
+      "publishedAt": "2026-12-20T20:05:00+08:00",
+      "url": "https://x.com/business/status/2134619086424297964",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "i18n": {
+        "en": {
+          "title": "India's Ministry of External Affairs summons a senior diplomat from the Pakistan High Commission and lodges a strong demarche over a December 17 infiltration incident on the Punjab border at Ferozepur",
+          "location": "India · New Delhi",
+          "summary": "The Hindu reported that India's Ministry of External Affairs on December 20, 2026, summoned a senior diplomat of the Pakistan High Commission and conveyed a strong demarche over a recent cross-border infiltration incident along the international border. The ministry said that on December 17, near the Muthiawala border outpost in Ferozepur, Punjab, an armed intruder had infiltrated 180 metres into Indian territory and opened fire on the Border Security Force, which retaliated; the intruder was killed and was carrying weapons, ammunition and large quantities of narcotics. The ministry said that although the BSF shared the deceased's belongings, including 4 kilograms of heroin, one pistol, one fired cartridge, 16,650 Pakistani rupees and a Pakistani identity card, the Pakistan Rangers refused to identify him or take custody of the body, which remains with the BSF. India asked Pakistan to investigate these repeated cross-border infiltration attempts and smuggling networks, including any complicity of its border-guarding forces, and warned that definitive measures would be taken to prevent such incidents from recurring. Bloomberg said the move ratcheted up tensions between the two neighbours.",
+          "why": "India's public accusation that Pakistan refused to take custody of the killed intruder's body, and its call for an investigation into possible involvement of border forces, could further raise tensions along the India-Pakistan border.",
+          "tags": [
+            "India",
+            "Pakistan",
+            "Border",
+            "Diplomacy"
+          ]
+        },
+        "hi": {
+          "title": "भारत के विदेश मंत्रालय ने पाकिस्तान उच्चायोग के एक वरिष्ठ राजनयिक को तलब किया और 17 दिसंबर को पंजाब के फिरोजपुर सीमा पर हुई घुसपैठ की घटना पर कड़ा विरोध दर्ज कराया",
+          "location": "भारत · नई दिल्ली",
+          "summary": "द हिंदू ने बताया कि भारत के विदेश मंत्रालय ने 20 दिसंबर 2026 को पाकिस्तान उच्चायोग के एक वरिष्ठ राजनयिक को तलब किया और अंतरराष्ट्रीय सीमा पर हाल में हुई सीमा पार घुसपैठ की घटना पर कड़ा विरोध दर्ज कराया। मंत्रालय ने कहा कि 17 दिसंबर को पंजाब के फिरोजपुर में मुठियावाला सीमा चौकी के पास एक सशस्त्र घुसपैठिया भारतीय क्षेत्र में 180 मीटर तक घुस आया और सीमा सुरक्षा बल पर गोली चलाई, जिसके बाद बीएसएफ ने जवाबी कार्रवाई की; वह घुसपैठिया मारा गया और उसके पास हथियार, गोला-बारूद और बड़ी मात्रा में नशीले पदार्थ थे। मंत्रालय ने कहा कि हालांकि बीएसएफ ने मृतक का सामान सौंपा, जिसमें 4 किलोग्राम हेरोइन, एक पिस्तौल, एक दागा गया कारतूस, 16,650 पाकिस्तानी रुपये और एक पाकिस्तानी पहचान पत्र शामिल थे, पाकिस्तान रेंजर्स ने उसकी पहचान करने या शव लेने से इनकार कर दिया, और शव अब भी बीएसएफ के पास है। भारत ने पाकिस्तान से बार-बार हो रही सीमा पार घुसपैठ की कोशिशों और तस्करी नेटवर्क की जांच करने को कहा, जिसमें सीमा की रक्षा करने वाले बलों की किसी भी मिलीभगत की जांच भी शामिल है, और चेतावनी दी कि ऐसी घटनाओं की पुनरावृत्ति रोकने के लिए निर्णायक कदम उठाए जाएंगे। ब्लूमबर्ग ने कहा कि इस कदम से दोनों पड़ोसियों के बीच तनाव बढ़ गया है।",
+          "why": "भारत का यह सार्वजनिक आरोप कि पाकिस्तान ने मारे गए घुसपैठिए का शव लेने से इनकार किया, और सीमा बलों की संभावित संलिप्तता की जांच की उसकी मांग, भारत-पाकिस्तान सीमा पर तनाव और बढ़ा सकती है।",
+          "tags": [
+            "भारत",
+            "पाकिस्तान",
+            "सीमा",
+            "कूटनीति"
+          ]
+        },
+        "es": {
+          "title": "El Ministerio de Asuntos Exteriores de India convoca a un alto diplomático de la Alta Comisión de Pakistán y presenta una enérgica protesta por un incidente de infiltración del 17 de diciembre en la frontera de Punyab, en Ferozepur",
+          "location": "India · Nueva Delhi",
+          "summary": "The Hindu informó que el Ministerio de Asuntos Exteriores de India convocó el 20 de diciembre de 2026 a un alto diplomático de la Alta Comisión de Pakistán y le transmitió una enérgica protesta por un reciente incidente de infiltración transfronteriza a lo largo de la frontera internacional. El ministerio dijo que el 17 de diciembre, cerca del puesto fronterizo de Muthiawala en Ferozepur, Punyab, un intruso armado se había infiltrado 180 metros en territorio indio y había disparado contra la Fuerza de Seguridad Fronteriza, que respondió; el intruso murió y portaba armas, municiones y grandes cantidades de narcóticos. El ministerio dijo que, aunque la BSF entregó las pertenencias del fallecido, incluidos 4 kilogramos de heroína, una pistola, un cartucho disparado, 16.650 rupias pakistaníes y un documento de identidad pakistaní, los Rangers de Pakistán se negaron a identificarlo o a hacerse cargo del cuerpo, que sigue en poder de la BSF. India pidió a Pakistán que investigue estos repetidos intentos de infiltración transfronteriza y las redes de contrabando, incluida cualquier complicidad de sus fuerzas fronterizas, y advirtió que se tomarán medidas definitivas para evitar que se repitan incidentes de este tipo. Bloomberg dijo que la medida aumentó las tensiones entre los dos vecinos.",
+          "why": "La acusación pública de India de que Pakistán se negó a hacerse cargo del cuerpo del intruso abatido, y su petición de investigar una posible implicación de las fuerzas fronterizas, podrían aumentar aún más las tensiones en la frontera entre India y Pakistán.",
+          "tags": [
+            "India",
+            "Pakistán",
+            "Frontera",
+            "Diplomacia"
+          ]
+        },
+        "fr": {
+          "title": "Le ministère indien des Affaires étrangères convoque un haut diplomate du haut-commissariat du Pakistan et lui adresse une protestation ferme au sujet d'une infiltration le 17 décembre à la frontière du Pendjab, à Ferozepur",
+          "location": "Inde · New Delhi",
+          "summary": "The Hindu a rapporté que le ministère indien des Affaires étrangères a convoqué le 20 décembre 2026 un haut diplomate du haut-commissariat du Pakistan et lui a transmis une protestation ferme au sujet d'une récente infiltration transfrontalière le long de la frontière internationale. Le ministère a indiqué que le 17 décembre, près du poste frontière de Muthiawala à Ferozepur, au Pendjab, un intrus armé avait pénétré de 180 mètres en territoire indien et ouvert le feu sur la Force de sécurité des frontières, qui a riposté ; l'intrus a été tué et portait des armes, des munitions et de grandes quantités de stupéfiants. Le ministère a précisé que, bien que la BSF ait remis les effets personnels du défunt, dont 4 kilogrammes d'héroïne, un pistolet, une douille tirée, 16 650 roupies pakistanaises et une carte d'identité pakistanaise, les Rangers pakistanais ont refusé de l'identifier ou de prendre en charge le corps, qui reste aux mains de la BSF. L'Inde a demandé au Pakistan d'enquêter sur ces tentatives répétées d'infiltration transfrontalière et sur les réseaux de contrebande, y compris sur une éventuelle complicité de ses forces gardant la frontière, et a averti que des mesures décisives seraient prises pour empêcher que de tels incidents se reproduisent. Bloomberg a indiqué que cette démarche avait accru les tensions entre les deux voisins.",
+          "why": "L'accusation publique de l'Inde selon laquelle le Pakistan a refusé de prendre en charge le corps de l'intrus abattu, et sa demande d'enquête sur une éventuelle implication des forces frontalières, pourraient accroître encore les tensions le long de la frontière indo-pakistanaise.",
+          "tags": [
+            "Inde",
+            "Pakistan",
+            "Frontière",
+            "Diplomatie"
+          ]
+        },
+        "ar": {
+          "title": "وزارة الخارجية الهندية تستدعي دبلوماسياً كبيراً من المفوضية السامية الباكستانية وتقدم احتجاجاً شديداً بشأن حادث تسلل في 17 ديسمبر على حدود البنجاب في فيروزبور",
+          "location": "الهند · نيودلهي",
+          "summary": "ذكرت صحيفة \"ذا هندو\" أن وزارة الخارجية الهندية استدعت في 20 ديسمبر 2026 دبلوماسياً كبيراً من المفوضية السامية الباكستانية وأبلغته احتجاجاً شديداً بشأن حادث تسلل عبر الحدود وقع مؤخراً على طول الحدود الدولية. وقالت الوزارة إنه في 17 ديسمبر، قرب نقطة حدود موثياوالا في فيروزبور بالبنجاب، تسلل دخيل مسلح مسافة 180 متراً داخل الأراضي الهندية وأطلق النار على قوة حرس الحدود، التي ردت بإطلاق النار؛ وقُتل الدخيل وكان يحمل أسلحة وذخيرة وكميات كبيرة من المخدرات. وقالت الوزارة إنه رغم أن قوة حرس الحدود سلمت متعلقات القتيل، بما فيها 4 كيلوغرامات من الهيروين ومسدس واحد وطلقة فارغة واحدة و16,650 روبية باكستانية وبطاقة هوية باكستانية، رفض حرس الحدود الباكستاني (رينجرز) التعرف عليه أو تسلم الجثة، التي لا تزال لدى قوة حرس الحدود. وطالبت الهند باكستان بالتحقيق في محاولات التسلل عبر الحدود المتكررة وشبكات التهريب، بما في ذلك أي تواطؤ من قواتها التي تحرس الحدود، وحذرت من اتخاذ إجراءات حاسمة لمنع تكرار مثل هذه الحوادث. وقالت بلومبرغ إن هذه الخطوة زادت التوتر بين الجارين.",
+          "why": "اتهام الهند العلني لباكستان برفض تسلم جثة الدخيل الذي قُتل، ومطالبتها بالتحقيق في احتمال تورط قوات الحدود، قد يزيدان التوتر على طول الحدود بين الهند وباكستان.",
+          "tags": [
+            "الهند",
+            "باكستان",
+            "الحدود",
+            "الدبلوماسية"
+          ]
+        },
+        "ja": {
+          "title": "インド外務省、パキスタン高等弁務官事務所の上級外交官を呼び出し、12月17日にパンジャブ州フィローズプルの国境で起きた越境侵入事件について強く抗議",
+          "location": "インド · ニューデリー",
+          "summary": "ヒンドゥー紙によると、インド外務省は2026年12月20日、パキスタン高等弁務官事務所の上級外交官を呼び、国際国境沿いで最近起きた越境侵入事件について強く抗議した。同省によると、12月17日、パンジャブ州フィローズプルのムティヤワラ国境哨所付近で、武装した侵入者がインド領内に180メートル侵入し国境警備隊に発砲、国境警備隊が応戦し、侵入者は死亡した。侵入者は武器、弾薬、大量の麻薬を所持していた。同省は、国境警備隊がヘロイン4キロ、拳銃1丁、発射済み薬莢1個、パキスタン・ルピー1万6650、パキスタンの身分証明書を含む死者の所持品を提示したにもかかわらず、パキスタン・レンジャーズは身元の確認も遺体の引き取りも拒否し、遺体は依然として国境警備隊が保管していると述べた。インドはパキスタンに対し、繰り返される越境侵入の試みと密輸ネットワークについて、国境を警備する部隊の関与も含めて調査するよう求め、同様の事件の再発を防ぐため断固たる措置を取ると警告した。ブルームバーグは、この措置が両隣国間の緊張を高めたと伝えた。",
+          "why": "パキスタンが射殺された侵入者の遺体の引き取りを拒否したとインドが公に非難し、国境部隊の関与の可能性について調査を求めたことは、インド・パキスタン国境の緊張をさらに高める可能性がある。",
+          "tags": [
+            "インド",
+            "パキスタン",
+            "国境",
+            "外交"
+          ]
+        },
+        "ko": {
+          "title": "인도 외교부, 파키스탄 고등판무관 사무소의 고위 외교관 초치해 12월 17일 펀자브주 페로즈푸르 국경 침투 사건에 강력 항의",
+          "location": "인도 · 뉴델리",
+          "summary": "힌두 신문에 따르면 인도 외교부는 2026년 12월 20일 파키스탄 고등판무관 사무소의 고위 외교관을 초치해 국제 국경에서 최근 발생한 국경 침투 사건에 대해 강력히 항의했다. 외교부는 12월 17일 펀자브주 페로즈푸르의 무티야왈라 국경초소 인근에서 무장 침입자가 인도 영토 안으로 180m 침투해 국경경비대에 총을 쐈고, 국경경비대가 대응 사격에 나서 침입자가 사망했으며, 그는 무기와 탄약, 다량의 마약을 소지하고 있었다고 밝혔다. 외교부는 국경경비대가 헤로인 4kg, 권총 1정, 발사된 탄피 1개, 파키스탄 루피 16,650루피, 파키스탄 신분증 등 사망자의 소지품을 넘겼음에도 파키스탄 레인저스가 신원 확인과 시신 인수를 거부해 시신이 여전히 국경경비대에 있다고 말했다. 인도는 파키스탄에 반복되는 국경 침투 시도와 밀수 조직에 대해 국경 경비 병력의 공모 여부를 포함해 조사할 것을 요구하고, 이런 사건의 재발을 막기 위해 단호한 조치를 취하겠다고 경고했다. 블룸버그는 이번 조치로 두 이웃 국가 간 긴장이 높아졌다고 전했다.",
+          "why": "파키스탄이 사살된 침입자의 시신 인수를 거부했다고 인도가 공개적으로 비난하고 국경 병력의 연루 가능성에 대한 조사를 요구한 것은 인도-파키스탄 국경의 긴장을 더욱 높일 수 있다.",
+          "tags": [
+            "인도",
+            "파키스탄",
+            "국경",
+            "외교"
+          ]
+        },
+        "id": {
+          "title": "Kementerian Luar Negeri India memanggil diplomat senior Komisariat Tinggi Pakistan dan menyampaikan protes keras atas insiden penyusupan 17 Desember di perbatasan Punjab, Ferozepur",
+          "location": "India · New Delhi",
+          "summary": "The Hindu melaporkan bahwa Kementerian Luar Negeri India pada 20 Desember 2026 memanggil seorang diplomat senior Komisariat Tinggi Pakistan dan menyampaikan protes keras atas insiden penyusupan lintas batas baru-baru ini di sepanjang perbatasan internasional. Kementerian mengatakan bahwa pada 17 Desember, di dekat pos perbatasan Muthiawala di Ferozepur, Punjab, seorang penyusup bersenjata telah masuk sejauh 180 meter ke wilayah India dan menembaki Pasukan Keamanan Perbatasan, yang kemudian membalas; penyusup itu tewas dan membawa senjata, amunisi, serta narkotika dalam jumlah besar. Kementerian mengatakan bahwa meskipun BSF menyerahkan barang-barang milik korban, termasuk 4 kilogram heroin, satu pistol, satu selongsong peluru yang telah ditembakkan, 16.650 rupee Pakistan, dan kartu identitas Pakistan, Pakistan Rangers menolak mengidentifikasi dirinya atau menerima jenazahnya, yang masih berada di tangan BSF. India meminta Pakistan menyelidiki upaya penyusupan lintas batas yang berulang dan jaringan penyelundupan ini, termasuk kemungkinan keterlibatan pasukan penjaga perbatasannya, dan memperingatkan bahwa langkah tegas akan diambil untuk mencegah terulangnya insiden semacam itu. Bloomberg mengatakan langkah ini meningkatkan ketegangan antara kedua negara tetangga.",
+          "why": "Tuduhan terbuka India bahwa Pakistan menolak menerima jenazah penyusup yang tewas, serta permintaannya agar kemungkinan keterlibatan pasukan perbatasan diselidiki, dapat semakin meningkatkan ketegangan di perbatasan India-Pakistan.",
+          "tags": [
+            "India",
+            "Pakistan",
+            "Perbatasan",
+            "Diplomasi"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "苏丹",
+        "达尔富尔",
+        "无人机",
+        "平民伤亡"
+      ],
+      "why": "流离失所者营地的市场和儿童踢球的场地遭无人机袭击，凸显苏丹内战中无人机对平民的威胁，也给本已严峻的达尔富尔人道局势增加压力。",
+      "id": "2134594216449790346",
+      "title": "【苏丹·尼亚拉】联合国人道事务协调厅对12月19日苏丹南达尔富尔州尼亚拉的致命无人机袭击深感震惊，据报数十名平民死亡、数百人受伤",
+      "location": "苏丹·尼亚拉",
+      "summary": "【苏丹·尼亚拉】联合国人道事务协调厅苏丹办事处12月20日发表声明说，该机构对12月19日南达尔富尔州尼亚拉发生的致命无人机袭击报告深感震惊，据报这些袭击造成数十名平民死亡、数百人受伤。声明说，一架无人机袭击了德里格流离失所者营地的一处市场，另一起袭击据报造成几名正在踢足球的年轻人死亡；这些平民是在日常生活中遇袭的，许多人此前为躲避冲突来到这里寻求安全。联合国强调，苏丹各地无人机使用升级正给平民造成日益严重的伤亡，必须遵守国际人道法，保护平民和民用基础设施。权利组织“紧急律师”告诉法新社，周六苏丹军队的一次无人机袭击在尼亚拉附近的德里格流离失所者营地造成13名平民死亡，其中包括4名儿童；各方公布的死亡人数不一。",
+      "publishedAt": "2026-12-20T20:05:00+08:00",
+      "url": "https://x.com/DropSiteNews/status/2134594216449790346",
+      "lat": 12.0489,
+      "lng": 24.8807,
+      "i18n": {
+        "en": {
+          "title": "UN humanitarian office in Sudan says it is deeply alarmed by deadly drone strikes on December 19 in Nyala, South Darfur, which reportedly killed dozens of civilians and injured hundreds",
+          "location": "Sudan · Nyala",
+          "summary": "The UN Office for the Coordination of Humanitarian Affairs in Sudan said in a statement on December 20, 2026, that it was deeply alarmed by reports of deadly drone strikes on December 19 in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more. The statement said a drone strike hit a market in the Derig displacement camp, while another reportedly killed several young people playing football; these were civilians going about their daily lives, and many had sought safety there after fleeing conflict. The UN stressed that the escalating use of drones across Sudan is taking an increasingly devastating toll on civilians, and that international humanitarian law must be respected and civilians and civilian infrastructure protected. The rights group Emergency Lawyers told AFP that a Sudanese army drone strike on Saturday killed 13 civilians, including four children, at the Dreij displacement camp near Nyala; reported death tolls vary.",
+          "why": "Drone strikes on a market and a children's football area in a displacement camp highlight the threat drones pose to civilians in Sudan's civil war and add pressure to an already dire humanitarian situation in Darfur.",
+          "tags": [
+            "Sudan",
+            "Darfur",
+            "Drones",
+            "Civilian casualties"
+          ]
+        },
+        "hi": {
+          "title": "सूडान में संयुक्त राष्ट्र के मानवीय कार्यालय ने कहा कि वह 19 दिसंबर को दक्षिण दारफुर के न्याला में हुए घातक ड्रोन हमलों से गहराई से चिंतित है, जिनमें कथित तौर पर दर्जनों नागरिक मारे गए और सैकड़ों घायल हुए",
+          "location": "सूडान · न्याला",
+          "summary": "सूडान में संयुक्त राष्ट्र के मानवीय मामलों के समन्वय कार्यालय ने 20 दिसंबर 2026 को एक बयान में कहा कि वह 19 दिसंबर को दक्षिण दारफुर राज्य के न्याला में हुए घातक ड्रोन हमलों की खबरों से गहराई से चिंतित है, जिनमें कथित तौर पर दर्जनों नागरिक मारे गए और सैकड़ों अन्य घायल हुए। बयान में कहा गया कि एक ड्रोन हमले ने देरिग विस्थापित शिविर के एक बाजार को निशाना बनाया, जबकि एक अन्य हमले में कथित तौर पर फुटबॉल खेल रहे कई युवा मारे गए; ये नागरिक अपने रोजमर्रा के जीवन में लगे थे, और कई लोग संघर्ष से भागकर वहां सुरक्षा की तलाश में आए थे। संयुक्त राष्ट्र ने जोर दिया कि पूरे सूडान में ड्रोन के बढ़ते इस्तेमाल से नागरिकों को लगातार भारी नुकसान हो रहा है, और अंतरराष्ट्रीय मानवीय कानून का सम्मान किया जाना चाहिए तथा नागरिकों और नागरिक बुनियादी ढांचे की रक्षा की जानी चाहिए। अधिकार समूह \"इमरजेंसी लॉयर्स\" ने एएफपी को बताया कि शनिवार को सूडानी सेना के एक ड्रोन हमले में न्याला के पास ड्रेज विस्थापित शिविर में चार बच्चों सहित 13 नागरिक मारे गए; विभिन्न स्रोतों द्वारा बताई गई मौतों की संख्या अलग-अलग है।",
+          "why": "विस्थापित शिविर में बाजार और बच्चों के फुटबॉल खेलने की जगह पर ड्रोन हमले सूडान के गृहयुद्ध में नागरिकों के लिए ड्रोन से पैदा खतरे को उजागर करते हैं और दारफुर की पहले से गंभीर मानवीय स्थिति पर दबाव बढ़ाते हैं।",
+          "tags": [
+            "सूडान",
+            "दारफुर",
+            "ड्रोन",
+            "नागरिक हताहत"
+          ]
+        },
+        "es": {
+          "title": "La oficina humanitaria de la ONU en Sudán dice estar profundamente alarmada por los mortíferos ataques con drones del 19 de diciembre en Nyala, Darfur del Sur, que según informes mataron a decenas de civiles e hirieron a cientos",
+          "location": "Sudán · Nyala",
+          "summary": "La Oficina de Coordinación de Asuntos Humanitarios de la ONU en Sudán dijo en un comunicado el 20 de diciembre de 2026 que estaba profundamente alarmada por los informes de mortíferos ataques con drones ocurridos el 19 de diciembre en Nyala, estado de Darfur del Sur, que según informes mataron a decenas de civiles e hirieron a cientos más. El comunicado dijo que un ataque con dron alcanzó un mercado en el campamento de desplazados de Derig, mientras que otro habría matado a varios jóvenes que jugaban al fútbol; eran civiles que realizaban sus actividades cotidianas, y muchos habían buscado allí seguridad tras huir del conflicto. La ONU subrayó que el creciente uso de drones en todo Sudán está causando un costo cada vez más devastador para los civiles, y que debe respetarse el derecho internacional humanitario y protegerse a los civiles y la infraestructura civil. El grupo de derechos Emergency Lawyers dijo a AFP que un ataque con dron del ejército sudanés el sábado mató a 13 civiles, incluidos cuatro niños, en el campamento de desplazados de Dreij, cerca de Nyala; las cifras de muertos reportadas varían.",
+          "why": "Los ataques con drones contra un mercado y una zona donde jugaban niños al fútbol en un campamento de desplazados ponen de relieve la amenaza que los drones suponen para los civiles en la guerra civil de Sudán y aumentan la presión sobre una situación humanitaria ya grave en Darfur.",
+          "tags": [
+            "Sudán",
+            "Darfur",
+            "Drones",
+            "Víctimas civiles"
+          ]
+        },
+        "fr": {
+          "title": "Le bureau humanitaire de l'ONU au Soudan se dit profondément alarmé par des frappes de drones meurtrières le 19 décembre à Nyala, au Darfour-Sud, qui auraient tué des dizaines de civils et blessé des centaines d'autres",
+          "location": "Soudan · Nyala",
+          "summary": "Le Bureau de la coordination des affaires humanitaires de l'ONU au Soudan a déclaré dans un communiqué le 20 décembre 2026 qu'il était profondément alarmé par des informations faisant état de frappes de drones meurtrières le 19 décembre à Nyala, dans l'État du Darfour-Sud, qui auraient tué des dizaines de civils et blessé des centaines d'autres. Le communiqué indique qu'une frappe de drone a touché un marché dans le camp de déplacés de Derig, tandis qu'une autre aurait tué plusieurs jeunes gens qui jouaient au football ; il s'agissait de civils vaquant à leurs occupations quotidiennes, et beaucoup y avaient cherché refuge après avoir fui le conflit. L'ONU a souligné que l'utilisation croissante de drones à travers le Soudan fait payer un tribut de plus en plus lourd aux civils, et que le droit international humanitaire doit être respecté et les civils et les infrastructures civiles protégés. Le groupe de défense des droits Emergency Lawyers a déclaré à l'AFP qu'une frappe de drone de l'armée soudanaise samedi avait tué 13 civils, dont quatre enfants, dans le camp de déplacés de Dreij près de Nyala ; les bilans rapportés varient.",
+          "why": "Des frappes de drones contre un marché et un terrain où des enfants jouaient au football dans un camp de déplacés mettent en lumière la menace que les drones font peser sur les civils dans la guerre civile soudanaise et accentuent la pression sur une situation humanitaire déjà désastreuse au Darfour.",
+          "tags": [
+            "Soudan",
+            "Darfour",
+            "Drones",
+            "Victimes civiles"
+          ]
+        },
+        "ar": {
+          "title": "مكتب الأمم المتحدة للشؤون الإنسانية في السودان يعرب عن قلقه البالغ إزاء ضربات مسيّرات مميتة في 19 ديسمبر في نيالا بجنوب دارفور، أسفرت وفق تقارير عن مقتل عشرات المدنيين وإصابة مئات",
+          "location": "السودان · نيالا",
+          "summary": "قال مكتب الأمم المتحدة لتنسيق الشؤون الإنسانية في السودان في بيان صدر في 20 ديسمبر 2026 إنه يشعر بقلق بالغ إزاء تقارير عن ضربات مسيّرات مميتة وقعت في 19 ديسمبر في نيالا بولاية جنوب دارفور، أسفرت وفق التقارير عن مقتل عشرات المدنيين وإصابة مئات آخرين. وقال البيان إن ضربة مسيّرة استهدفت سوقاً في مخيم ديريج للنازحين، بينما أسفرت ضربة أخرى وفق تقارير عن مقتل عدة شبان كانوا يلعبون كرة القدم؛ وكان هؤلاء مدنيين يمارسون حياتهم اليومية، وقد لجأ كثيرون إلى هناك بحثاً عن الأمان بعد فرارهم من النزاع. وشددت الأمم المتحدة على أن الاستخدام المتصاعد للمسيّرات في أنحاء السودان يوقع خسائر متزايدة ومدمرة في صفوف المدنيين، وعلى ضرورة احترام القانون الدولي الإنساني وحماية المدنيين والأعيان المدنية. وقالت منظمة \"محامو الطوارئ\" الحقوقية لوكالة فرانس برس إن ضربة بمسيّرة نفذها الجيش السوداني يوم السبت قتلت 13 مدنياً، بينهم أربعة أطفال، في مخيم دريج للنازحين قرب نيالا؛ وتتباين حصائل القتلى المعلنة.",
+          "why": "ضربات المسيّرات على سوق ومنطقة كان أطفال يلعبون فيها كرة القدم داخل مخيم للنازحين تُبرز الخطر الذي تشكله المسيّرات على المدنيين في الحرب الأهلية السودانية، وتزيد الضغط على الوضع الإنساني المتدهور أصلاً في دارفور.",
+          "tags": [
+            "السودان",
+            "دارفور",
+            "المسيّرات",
+            "ضحايا مدنيون"
+          ]
+        },
+        "ja": {
+          "title": "国連のスーダン人道事務所、12月19日に南ダルフール州ニアラで起きた死者を伴うドローン攻撃に深い懸念、数十人の民間人が死亡し数百人が負傷したと報告",
+          "location": "スーダン · ニアラ",
+          "summary": "国連人道問題調整事務所のスーダン事務所は2026年12月20日の声明で、12月19日に南ダルフール州ニアラで起きた死者を伴うドローン攻撃の報告に深い懸念を表明した。これらの攻撃で数十人の民間人が死亡し、数百人が負傷したと報告されている。声明によると、ドローン攻撃はデリグ国内避難民キャンプの市場を直撃し、別の攻撃ではサッカーをしていた複数の若者が死亡したとされる。彼らは日常生活を送っていた民間人であり、多くの人が紛争から逃れて安全を求めてこの地に来ていた。国連は、スーダン各地でドローンの使用が拡大し、民間人への被害がますます深刻になっていると強調し、国際人道法を順守し、民間人と民間インフラを保護しなければならないと述べた。人権団体「緊急弁護士団」はAFPに対し、土曜日にスーダン軍のドローン攻撃がニアラ近郊のドライジュ国内避難民キャンプで子ども4人を含む民間人13人を殺害したと述べた。伝えられる死者数にはばらつきがある。",
+          "why": "国内避難民キャンプの市場や子どもたちがサッカーをしていた場所へのドローン攻撃は、スーダンの内戦でドローンが民間人に及ぼす脅威を浮き彫りにし、すでに深刻なダルフールの人道状況にさらなる圧力を加える。",
+          "tags": [
+            "スーダン",
+            "ダルフール",
+            "ドローン",
+            "民間人の犠牲"
+          ]
+        },
+        "ko": {
+          "title": "유엔 수단 인도지원사무소, 12월 19일 남다르푸르주 니알라에서 발생한 치명적 드론 공격에 깊은 우려 표명…수십 명의 민간인 사망, 수백 명 부상 보고",
+          "location": "수단 · 니알라",
+          "summary": "유엔 인도주의업무조정국 수단 사무소는 2026년 12월 20일 성명에서 12월 19일 남다르푸르주 니알라에서 발생한 치명적 드론 공격 보고에 깊은 우려를 표명했다. 이 공격들로 수십 명의 민간인이 사망하고 수백 명이 부상한 것으로 보고됐다. 성명에 따르면 드론 공격이 데리그 국내 실향민 캠프의 시장을 강타했고, 또 다른 공격은 축구를 하던 여러 젊은이의 목숨을 앗아간 것으로 전해졌다. 이들은 일상생활을 하던 민간인이었으며, 많은 사람이 분쟁을 피해 안전을 찾아 이곳에 온 사람들이었다. 유엔은 수단 전역에서 드론 사용이 확대되면서 민간인 피해가 갈수록 참혹해지고 있다고 강조하며, 국제인도법을 준수하고 민간인과 민간 기반시설을 보호해야 한다고 밝혔다. 인권단체 '긴급 변호사단'은 AFP에 토요일 수단군의 드론 공격으로 니알라 인근 드레이지 국내 실향민 캠프에서 어린이 4명을 포함해 민간인 13명이 숨졌다고 말했다. 발표된 사망자 수는 출처마다 다르다.",
+          "why": "국내 실향민 캠프의 시장과 어린이들이 축구를 하던 곳에 가해진 드론 공격은 수단 내전에서 드론이 민간인에게 가하는 위협을 보여주며, 이미 심각한 다르푸르의 인도적 상황에 부담을 더한다.",
+          "tags": [
+            "수단",
+            "다르푸르",
+            "드론",
+            "민간인 피해"
+          ]
+        },
+        "id": {
+          "title": "Kantor kemanusiaan PBB di Sudan menyatakan sangat prihatin atas serangan drone mematikan pada 19 Desember di Nyala, Darfur Selatan, yang dilaporkan menewaskan puluhan warga sipil dan melukai ratusan orang",
+          "location": "Sudan · Nyala",
+          "summary": "Kantor Koordinasi Urusan Kemanusiaan PBB di Sudan mengatakan dalam pernyataan pada 20 Desember 2026 bahwa pihaknya sangat prihatin atas laporan serangan drone mematikan pada 19 Desember di Nyala, Negara Bagian Darfur Selatan, yang dilaporkan menewaskan puluhan warga sipil dan melukai ratusan lainnya. Pernyataan itu mengatakan sebuah serangan drone menghantam pasar di kamp pengungsi internal Derig, sementara serangan lain dilaporkan menewaskan beberapa anak muda yang sedang bermain sepak bola; mereka adalah warga sipil yang menjalani kehidupan sehari-hari, dan banyak yang mencari keselamatan di sana setelah melarikan diri dari konflik. PBB menegaskan bahwa meningkatnya penggunaan drone di seluruh Sudan menimbulkan korban yang semakin dahsyat di kalangan warga sipil, dan bahwa hukum humaniter internasional harus dihormati serta warga sipil dan infrastruktur sipil harus dilindungi. Kelompok hak asasi Emergency Lawyers mengatakan kepada AFP bahwa serangan drone tentara Sudan pada hari Sabtu menewaskan 13 warga sipil, termasuk empat anak, di kamp pengungsi internal Dreij dekat Nyala; jumlah korban tewas yang dilaporkan berbeda-beda.",
+          "why": "Serangan drone terhadap pasar dan area tempat anak-anak bermain sepak bola di kamp pengungsi internal menyoroti ancaman drone terhadap warga sipil dalam perang saudara Sudan dan menambah tekanan pada situasi kemanusiaan Darfur yang sudah sangat buruk.",
+          "tags": [
+            "Sudan",
+            "Darfur",
+            "Drone",
+            "Korban sipil"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "黎巴嫩",
+        "真主党",
+        "抗议",
+        "解除武装"
+      ],
+      "why": "真主党把抗议推向政府所在地，关系到黎巴嫩落实解除真主党武装的安排，以及政府与真主党之间的权力斗争会否进一步升级。",
+      "id": "2134616610673668351",
+      "title": "【黎巴嫩·贝鲁特】真主党支持者在贝鲁特市中心政府总部附近的利亚德·苏尔赫广场集会，等待秘书长纳伊姆·卡西姆发表电视讲话，针对政府的抗议进入第三周",
+      "location": "黎巴嫩·贝鲁特",
+      "summary": "【黎巴嫩·贝鲁特】据半岛电视台报道，真主党支持者12月20日开始聚集在贝鲁特市中心政府总部附近的利亚德·苏尔赫广场，等待该组织秘书长纳伊姆·卡西姆发表电视讲话。真主党组织巴士从黎巴嫩南部和东部接送支持者。此次集会延续了近三周的抗议，起因是政府12月1日决定将一起查获半吨走私炸药的案件移交审理危害国家安全罪的最高法院。真主党称这些炸药用于对抗以色列，要求释放涉案被拘人员，并取消政府3月实施的对其军事和安全活动的禁令；抗议者曾封锁包括通往贝鲁特唯一商业机场道路在内的主要道路，部分抗议中的暴力冲突造成150多名士兵和安全部队人员受伤。总理纳瓦夫·萨拉姆本周表示希望避免对抗，愿意在宪法机构内对话，但不会改变决定，称这些决定对重建国家至关重要。",
+      "publishedAt": "2026-12-20T20:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2134616610673668351",
+      "lat": 33.8938,
+      "lng": 35.5018,
+      "i18n": {
+        "en": {
+          "title": "Hezbollah supporters gather in Riad al-Solh Square near government headquarters in central Beirut ahead of a televised speech by Secretary-General Naim Qassem, as protests against the government enter their third week",
+          "location": "Lebanon · Beirut",
+          "summary": "Al Jazeera reported that Hezbollah supporters began gathering on December 20, 2026, in Riad al-Solh Square near government headquarters in central Beirut, ahead of a televised address by the group's Secretary-General Naim Qassem. Hezbollah organized buses to bring supporters from southern and eastern Lebanon. The rally continues nearly three weeks of protests sparked by a December 1 government decision to refer a case involving the seizure of half a tonne of smuggled explosives to the country's highest court for national security crimes. Hezbollah says the explosives were meant for its fight against Israel, and is demanding the release of those detained in the case and the lifting of a ban on its military and security activities that the government imposed in March; protesters have blocked major roads, including the main road to Beirut's only commercial airport, and violence at some protests has wounded more than 150 soldiers and members of the security forces. Prime Minister Nawaf Salam said this week that he wanted to avoid a confrontation and was open to dialogue within Lebanon's constitutional institutions, but would not change course, saying the decisions are essential to rebuilding the state.",
+          "why": "Hezbollah's decision to bring its protests to the seat of government bears on Lebanon's implementation of arrangements to disarm the group and on whether the power struggle between the government and Hezbollah will escalate further.",
+          "tags": [
+            "Lebanon",
+            "Hezbollah",
+            "Protests",
+            "Disarmament"
+          ]
+        },
+        "hi": {
+          "title": "बेरूत के केंद्र में सरकारी मुख्यालय के पास रियाद अल-सोल्ह चौक में हिजबुल्लाह समर्थक जमा हुए, महासचिव नईम कासिम के टेलीविजन भाषण का इंतजार; सरकार के खिलाफ विरोध प्रदर्शन तीसरे सप्ताह में",
+          "location": "लेबनान · बेरूत",
+          "summary": "अल जज़ीरा ने बताया कि हिजबुल्लाह समर्थक 20 दिसंबर 2026 को बेरूत के केंद्र में सरकारी मुख्यालय के पास रियाद अल-सोल्ह चौक में जमा होने लगे, जहां संगठन के महासचिव नईम कासिम के टेलीविजन संबोधन की प्रतीक्षा थी। हिजबुल्लाह ने दक्षिण और पूर्वी लेबनान से समर्थकों को लाने के लिए बसों की व्यवस्था की। यह रैली लगभग तीन सप्ताह से चल रहे विरोध प्रदर्शनों की कड़ी है, जो 1 दिसंबर को सरकार के उस फैसले से शुरू हुए थे जिसमें आधा टन तस्करी किए गए विस्फोटकों की जब्ती से जुड़े मामले को राष्ट्रीय सुरक्षा अपराधों के लिए देश के सर्वोच्च न्यायालय को सौंपने का निर्णय लिया गया। हिजबुल्लाह का कहना है कि ये विस्फोटक इजराइल के खिलाफ उसकी लड़ाई के लिए थे, और वह इस मामले में हिरासत में लिए गए लोगों की रिहाई तथा मार्च में सरकार द्वारा उसकी सैन्य और सुरक्षा गतिविधियों पर लगाए गए प्रतिबंध को हटाने की मांग कर रहा है; प्रदर्शनकारियों ने बेरूत के एकमात्र वाणिज्यिक हवाई अड्डे की मुख्य सड़क सहित प्रमुख सड़कों को अवरुद्ध किया है, और कुछ प्रदर्शनों में हुई हिंसा में 150 से अधिक सैनिक और सुरक्षा बल के सदस्य घायल हुए हैं। प्रधानमंत्री नवाफ सलाम ने इस सप्ताह कहा कि वे टकराव से बचना चाहते हैं और लेबनान के संवैधानिक संस्थानों के भीतर बातचीत के लिए तैयार हैं, लेकिन अपने फैसले नहीं बदलेंगे, क्योंकि ये फैसले राज्य के पुनर्निर्माण के लिए आवश्यक हैं।",
+          "why": "हिजबुल्लाह द्वारा अपने विरोध प्रदर्शनों को सरकार के मुख्यालय तक ले जाना लेबनान में संगठन को निरस्त्र करने की व्यवस्थाओं के क्रियान्वयन और सरकार तथा हिजबुल्लाह के बीच सत्ता संघर्ष के और बढ़ने की संभावना से जुड़ा है।",
+          "tags": [
+            "लेबनान",
+            "हिजबुल्लाह",
+            "विरोध प्रदर्शन",
+            "निरस्त्रीकरण"
+          ]
+        },
+        "es": {
+          "title": "Simpatizantes de Hezbolá se congregan en la plaza Riad al Solh, cerca de la sede del Gobierno en el centro de Beirut, antes de un discurso televisado del secretario general Naim Qassem, mientras las protestas contra el Gobierno entran en su tercera semana",
+          "location": "Líbano · Beirut",
+          "summary": "Al Jazeera informó que simpatizantes de Hezbolá comenzaron a congregarse el 20 de diciembre de 2026 en la plaza Riad al Solh, cerca de la sede del Gobierno en el centro de Beirut, antes de un discurso televisado del secretario general del grupo, Naim Qassem. Hezbolá organizó autobuses para llevar a simpatizantes desde el sur y el este del Líbano. La concentración continúa casi tres semanas de protestas provocadas por la decisión del Gobierno, el 1 de diciembre, de remitir al tribunal supremo del país para delitos contra la seguridad nacional un caso relacionado con la incautación de media tonelada de explosivos de contrabando. Hezbolá afirma que los explosivos estaban destinados a su lucha contra Israel, y exige la liberación de los detenidos en el caso y el levantamiento de la prohibición de sus actividades militares y de seguridad que el Gobierno impuso en marzo; los manifestantes han bloqueado carreteras principales, incluida la vía principal hacia el único aeropuerto comercial de Beirut, y la violencia en algunas protestas ha dejado heridos a más de 150 soldados y miembros de las fuerzas de seguridad. El primer ministro Nawaf Salam dijo esta semana que quería evitar una confrontación y estaba abierto al diálogo dentro de las instituciones constitucionales del Líbano, pero que no cambiaría de rumbo, porque esas decisiones son esenciales para reconstruir el Estado.",
+          "why": "La decisión de Hezbolá de llevar sus protestas a la sede del Gobierno afecta a la aplicación en Líbano de los acuerdos para desarmar al grupo y a si la lucha de poder entre el Gobierno y Hezbolá se intensificará aún más.",
+          "tags": [
+            "Líbano",
+            "Hezbolá",
+            "Protestas",
+            "Desarme"
+          ]
+        },
+        "fr": {
+          "title": "Des partisans du Hezbollah se rassemblent sur la place Riad el-Solh, près du siège du gouvernement au centre de Beyrouth, avant un discours télévisé du secrétaire général Naïm Qassem, alors que les protestations contre le gouvernement entrent dans leur troisième semaine",
+          "location": "Liban · Beyrouth",
+          "summary": "Al Jazeera a rapporté que des partisans du Hezbollah ont commencé à se rassembler le 20 décembre 2026 sur la place Riad el-Solh, près du siège du gouvernement au centre de Beyrouth, avant une allocution télévisée du secrétaire général du groupe, Naïm Qassem. Le Hezbollah a organisé des bus pour acheminer des partisans du sud et de l'est du Liban. Le rassemblement s'inscrit dans près de trois semaines de protestations déclenchées par la décision du gouvernement, le 1er décembre, de renvoyer devant la plus haute juridiction du pays compétente pour les crimes contre la sécurité nationale une affaire liée à la saisie d'une demi-tonne d'explosifs de contrebande. Le Hezbollah affirme que ces explosifs étaient destinés à son combat contre Israël, et réclame la libération des personnes détenues dans cette affaire ainsi que la levée de l'interdiction de ses activités militaires et sécuritaires imposée par le gouvernement en mars ; les manifestants ont bloqué de grands axes, dont la route principale menant au seul aéroport commercial de Beyrouth, et des violences lors de certaines manifestations ont blessé plus de 150 soldats et membres des forces de sécurité. Le Premier ministre Nawaf Salam a déclaré cette semaine qu'il souhaitait éviter une confrontation et était ouvert au dialogue au sein des institutions constitutionnelles libanaises, mais qu'il ne reviendrait pas sur ces décisions, essentielles selon lui à la reconstruction de l'État.",
+          "why": "La décision du Hezbollah de porter ses protestations jusqu'au siège du gouvernement concerne la mise en œuvre au Liban des arrangements visant à désarmer le groupe, et la question de savoir si la lutte de pouvoir entre le gouvernement et le Hezbollah va encore s'intensifier.",
+          "tags": [
+            "Liban",
+            "Hezbollah",
+            "Manifestations",
+            "Désarmement"
+          ]
+        },
+        "ar": {
+          "title": "أنصار حزب الله يتجمعون في ساحة رياض الصلح قرب مقر الحكومة في وسط بيروت قبل خطاب متلفز للأمين العام نعيم قاسم، مع دخول الاحتجاجات على الحكومة أسبوعها الثالث",
+          "location": "لبنان · بيروت",
+          "summary": "ذكرت الجزيرة أن أنصار حزب الله بدأوا في 20 ديسمبر 2026 بالتجمع في ساحة رياض الصلح قرب مقر الحكومة في وسط بيروت، قبل خطاب متلفز للأمين العام للحزب نعيم قاسم. ونظّم حزب الله حافلات لنقل أنصاره من جنوب لبنان وشرقه. ويأتي التجمع استمراراً لاحتجاجات استمرت قرابة ثلاثة أسابيع، اندلعت بعد قرار الحكومة في 1 ديسمبر إحالة قضية ضبط نصف طن من المتفجرات المهرّبة إلى أعلى محكمة في البلاد المختصة بجرائم أمن الدولة. ويقول حزب الله إن المتفجرات كانت مخصصة لمواجهته مع إسرائيل، ويطالب بالإفراج عن الموقوفين في القضية وبرفع الحظر الذي فرضته الحكومة في مارس على أنشطته العسكرية والأمنية؛ وقد قطع المحتجون طرقاً رئيسية، بينها الطريق الرئيسي المؤدي إلى المطار التجاري الوحيد في بيروت، وأسفرت أعمال عنف في بعض الاحتجاجات عن إصابة أكثر من 150 جندياً وعنصراً من القوى الأمنية. وقال رئيس الوزراء نواف سلام هذا الأسبوع إنه يريد تجنب المواجهة وإنه منفتح على الحوار ضمن المؤسسات الدستورية اللبنانية، لكنه لن يتراجع عن القرارات لأنها أساسية لإعادة بناء الدولة.",
+          "why": "نقل حزب الله احتجاجاته إلى مقر الحكومة يرتبط بتنفيذ لبنان الترتيبات المتعلقة بنزع سلاح الحزب، وبما إذا كان صراع السلطة بين الحكومة وحزب الله سيتصاعد أكثر.",
+          "tags": [
+            "لبنان",
+            "حزب الله",
+            "احتجاجات",
+            "نزع السلاح"
+          ]
+        },
+        "ja": {
+          "title": "ヒズボラ支持者、ベイルート中心部の政府庁舎近くのリヤド・ソルフ広場に集結し、カシム書記長のテレビ演説を待つ。政府への抗議は3週目に",
+          "location": "レバノン · ベイルート",
+          "summary": "アルジャジーラによると、ヒズボラ支持者は2026年12月20日、ベイルート中心部の政府庁舎近くのリヤド・ソルフ広場に集まり始め、同組織のナイム・カシム書記長によるテレビ演説を待った。ヒズボラはレバノン南部と東部から支持者を運ぶバスを手配した。この集会は、政府が12月1日に密輸された爆発物半トンの押収に関する事件を国家安全保障犯罪を扱う国内最高裁判所に付託すると決定したことをきっかけに始まった、約3週間にわたる抗議の延長線上にある。ヒズボラはこれらの爆発物はイスラエルとの戦いのためのものだったと主張し、事件で拘束された人々の解放と、政府が3月に科した同組織の軍事・治安活動への禁止措置の解除を求めている。抗議参加者はベイルート唯一の商業空港へ向かう主要道路を含む幹線道路を封鎖し、一部の抗議での暴力により兵士や治安部隊員150人以上が負傷した。ナワフ・サラム首相は今週、対立を避けたいとし、レバノンの憲法上の機関の枠内での対話には応じるが、これらの決定は国家再建に不可欠だとして方針を変えないと述べた。",
+          "why": "ヒズボラが抗議を政府の所在地に持ち込んだことは、レバノンにおける同組織の武装解除に関する取り決めの実施や、政府とヒズボラの権力闘争がさらに激化するかどうかに関わる。",
+          "tags": [
+            "レバノン",
+            "ヒズボラ",
+            "抗議",
+            "武装解除"
+          ]
+        },
+        "ko": {
+          "title": "헤즈볼라 지지자들, 베이루트 중심가 정부 청사 인근 리야드 알솔흐 광장에 모여 나임 카셈 사무총장의 텔레비전 연설 대기…정부 상대 시위 3주째",
+          "location": "레바논 · 베이루트",
+          "summary": "알자지라에 따르면 헤즈볼라 지지자들은 2026년 12월 20일 베이루트 중심가 정부 청사 인근 리야드 알솔흐 광장에 모이기 시작하며 이 단체의 나임 카셈 사무총장의 텔레비전 연설을 기다렸다. 헤즈볼라는 레바논 남부와 동부에서 지지자들을 실어 나르기 위해 버스를 동원했다. 이번 집회는 정부가 12월 1일 밀수 폭발물 0.5톤 압수 사건을 국가안보 범죄를 다루는 최고 법원에 회부하기로 결정한 데 반발해 약 3주간 이어진 시위의 연장선에 있다. 헤즈볼라는 이 폭발물이 이스라엘과의 싸움을 위한 것이었다고 주장하며, 이 사건으로 구금된 사람들의 석방과 정부가 3월에 내린 헤즈볼라의 군사·안보 활동 금지 조치 해제를 요구하고 있다. 시위대는 베이루트의 유일한 상업 공항으로 가는 주요 도로를 포함한 간선도로를 봉쇄했으며, 일부 시위에서 벌어진 폭력으로 군인 및 보안군 150명 이상이 다쳤다. 나와프 살람 총리는 이번 주 대결을 피하고 싶고 레바논 헌법 기관 내에서의 대화에는 열려 있지만, 이 결정들은 국가 재건에 필수적이라며 방침을 바꾸지 않겠다고 말했다.",
+          "why": "헤즈볼라가 시위를 정부가 있는 곳까지 끌고 온 것은 레바논의 헤즈볼라 무장해제 관련 합의 이행과, 정부와 헤즈볼라 간 권력 투쟁이 더 격화될지 여부와 관련이 있다.",
+          "tags": [
+            "레바논",
+            "헤즈볼라",
+            "시위",
+            "무장해제"
+          ]
+        },
+        "id": {
+          "title": "Pendukung Hizbullah berkumpul di Lapangan Riad al-Solh dekat kantor pusat pemerintah di pusat Beirut menjelang pidato televisi Sekretaris Jenderal Naim Qassem, saat protes terhadap pemerintah memasuki minggu ketiga",
+          "location": "Lebanon · Beirut",
+          "summary": "Al Jazeera melaporkan bahwa pendukung Hizbullah mulai berkumpul pada 20 Desember 2026 di Lapangan Riad al-Solh dekat kantor pusat pemerintah di pusat Beirut, menjelang pidato televisi Sekretaris Jenderal kelompok itu, Naim Qassem. Hizbullah menyiapkan bus untuk membawa pendukung dari Lebanon selatan dan timur. Aksi ini melanjutkan protes hampir tiga minggu yang dipicu keputusan pemerintah pada 1 Desember untuk menyerahkan kasus penyitaan setengah ton bahan peledak selundupan ke pengadilan tertinggi negara itu untuk kejahatan keamanan nasional. Hizbullah mengatakan bahan peledak itu ditujukan untuk perjuangannya melawan Israel, dan menuntut pembebasan orang-orang yang ditahan dalam kasus tersebut serta pencabutan larangan atas kegiatan militer dan keamanannya yang diberlakukan pemerintah pada Maret; para pengunjuk rasa telah memblokir jalan-jalan utama, termasuk jalan utama menuju satu-satunya bandara komersial Beirut, dan kekerasan dalam beberapa protes melukai lebih dari 150 tentara dan anggota pasukan keamanan. Perdana Menteri Nawaf Salam mengatakan pekan ini bahwa ia ingin menghindari konfrontasi dan terbuka untuk dialog dalam lembaga-lembaga konstitusional Lebanon, tetapi tidak akan mengubah keputusan karena keputusan itu penting untuk membangun kembali negara.",
+          "why": "Keputusan Hizbullah membawa protesnya ke pusat pemerintahan berkaitan dengan pelaksanaan kesepakatan pelucutan senjata kelompok itu di Lebanon dan apakah perebutan kekuasaan antara pemerintah dan Hizbullah akan semakin meningkat.",
+          "tags": [
+            "Lebanon",
+            "Hizbullah",
+            "Protes",
+            "Pelucutan senjata"
+          ]
+        }
+      }
+    },
+    {
+      "region": "拉美",
+      "source": "X 热点",
+      "tags": [
+        "巴西",
+        "博索纳罗",
+        "最高法院",
+        "量刑"
+      ],
+      "why": "量刑规则调整可能影响博索纳罗及其他政变相关案件被告的服刑时间，是巴西政治和法律争议的焦点。",
+      "id": "2134502804567859646",
+      "title": "【巴西·巴西利亚】巴西最高法院法官亚历山大·德莫赖斯依据新的量刑规则，下调数十名2023年1月8日政变相关案件被告的刑期，博索纳罗的辩护律师也请求重算其27年刑期",
+      "location": "巴西·巴西利亚",
+      "summary": "【巴西·巴西利亚】据巴西通讯社报道，巴西联邦最高法院法官亚历山大·德莫赖斯12月18日下令重新计算另外30名因2023年1月8日政变相关行为被定罪者的刑期。当天，前总统雅伊尔·博索纳罗的支持者闯入并破坏巴西利亚三权机关所在地。莫赖斯办公室说，重算从17日的37起案件开始，优先处理在押人员和刑期较短者，至此已完成67起重新计算。新计算依据最高法院全体会议12月15日结束的判决，该判决部分确认了“量刑法”的新规则，例如同一犯罪行为触犯多项罪名时只适用最重的一项刑罚。巴西通讯社说，这一决定可能直接惠及454名因1月8日事件被定罪的人，以及另外28名因政变阴谋被定罪的人，其中包括博索纳罗本人。博索纳罗的辩护律师已请求将他27年3个月的刑期减为22年1个月零10天；他目前因医疗人道原因在家服刑。半岛电视台12月20日报道了这一进展，并指出此举也可能缩短博索纳罗的刑期。",
+      "publishedAt": "2026-12-20T20:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2134502804567859646",
+      "lat": -15.7939,
+      "lng": -47.8828,
+      "i18n": {
+        "en": {
+          "title": "Brazilian Supreme Court Justice Alexandre de Moraes reduces sentences of dozens convicted over the January 8, 2023 coup-related events under new sentencing rules, as Bolsonaro's lawyers also seek a recalculation of his 27-year sentence",
+          "location": "Brazil · Brasília",
+          "summary": "Brazil's state news agency Agência Brasil reported that Supreme Federal Court Justice Alexandre de Moraes on December 18, 2026, ordered the recalculation of the sentences of another 30 people convicted over the coup-related events of January 8, 2023, when supporters of former President Jair Bolsonaro stormed and vandalized the seats of the three branches of government in Brasília. Moraes's office said the review began on the 17th with 37 cases, prioritizing imprisoned convicts and those with the shortest sentences, bringing the total recalculated to 67. The new calculation follows a ruling concluded by the full court on December 15 that partially upheld the new rules of the sentencing law, for example applying only the penalty for the most serious crime when several crimes arise from the same criminal act. Agência Brasil said the decision could directly benefit 454 people convicted over the January 8 events and another 28 convicted over the coup plot, including Bolsonaro himself. Bolsonaro's lawyers have asked that his sentence of 27 years and 3 months be reduced to 22 years, 1 month and 10 days; he is currently serving his sentence at home for medical and humanitarian reasons. Al Jazeera reported the development on December 20, noting that it could also shorten Bolsonaro's sentence.",
+          "why": "The change in sentencing rules could affect how long Bolsonaro and others convicted in coup-related cases serve, making it a focal point of political and legal controversy in Brazil.",
+          "tags": [
+            "Brazil",
+            "Bolsonaro",
+            "Supreme Court",
+            "Sentencing"
+          ]
+        },
+        "hi": {
+          "title": "ब्राजील के सुप्रीम कोर्ट के न्यायाधीश अलेक्जेंड्रे दे मोराएस ने नए सजा नियमों के तहत 8 जनवरी 2023 की तख्तापलट संबंधी घटनाओं में दोषी दर्जनों लोगों की सजा घटाई, बोल्सोनारो के वकीलों ने भी उनकी 27 साल की सजा की पुनर्गणना मांगी",
+          "location": "ब्राजील · ब्रासीलिया",
+          "summary": "ब्राजील की सरकारी समाचार एजेंसी अजेंसिया ब्रासील ने बताया कि संघीय सर्वोच्च न्यायालय के न्यायाधीश अलेक्जेंड्रे दे मोराएस ने 18 दिसंबर 2026 को 8 जनवरी 2023 की तख्तापलट संबंधी घटनाओं में दोषी ठहराए गए 30 और लोगों की सजा की पुनर्गणना का आदेश दिया। उस दिन पूर्व राष्ट्रपति जायर बोल्सोनारो के समर्थकों ने ब्रासीलिया में तीनों सरकारी अंगों के मुख्यालयों में घुसकर तोड़फोड़ की थी। मोराएस के कार्यालय ने कहा कि समीक्षा 17 तारीख को 37 मामलों से शुरू हुई, जिसमें जेल में बंद दोषियों और कम सजा वाले लोगों को प्राथमिकता दी गई, और अब तक कुल 67 पुनर्गणनाएं पूरी हो चुकी हैं। नई गणना पूर्ण न्यायालय द्वारा 15 दिसंबर को पूरे किए गए फैसले पर आधारित है, जिसने सजा कानून के नए नियमों को आंशिक रूप से बरकरार रखा, उदाहरण के लिए जब एक ही आपराधिक कृत्य से कई अपराध बनते हों तो केवल सबसे गंभीर अपराध की सजा लागू होगी। अजेंसिया ब्रासील ने कहा कि यह निर्णय 8 जनवरी की घटनाओं में दोषी 454 लोगों और तख्तापलट की साजिश में दोषी 28 अन्य लोगों को सीधे लाभ पहुंचा सकता है, जिनमें स्वयं बोल्सोनारो भी शामिल हैं। बोल्सोनारो के वकीलों ने उनकी 27 साल 3 महीने की सजा घटाकर 22 साल 1 महीना और 10 दिन करने का अनुरोध किया है; वे फिलहाल चिकित्सा और मानवीय कारणों से घर में सजा काट रहे हैं। अल जज़ीरा ने 20 दिसंबर को इस घटनाक्रम की खबर दी और बताया कि इससे बोल्सोनारो की सजा भी कम हो सकती है।",
+          "why": "सजा नियमों में बदलाव से बोल्सोनारो और तख्तापलट संबंधी मामलों में दोषी अन्य लोगों की सजा की अवधि प्रभावित हो सकती है, जिससे यह ब्राजील में राजनीतिक और कानूनी विवाद का केंद्र बन गया है।",
+          "tags": [
+            "ब्राजील",
+            "बोल्सोनारो",
+            "सर्वोच्च न्यायालय",
+            "सजा निर्धारण"
+          ]
+        },
+        "es": {
+          "title": "El juez del Supremo de Brasil Alexandre de Moraes reduce las penas de decenas de condenados por los hechos golpistas del 8 de enero de 2023 según nuevas reglas de dosimetría, mientras los abogados de Bolsonaro también piden recalcular su condena de 27 años",
+          "location": "Brasil · Brasilia",
+          "summary": "La agencia estatal brasileña Agência Brasil informó que el juez del Supremo Tribunal Federal Alexandre de Moraes ordenó el 18 de diciembre de 2026 recalcular las penas de otros 30 condenados por los actos golpistas del 8 de enero de 2023, cuando simpatizantes del expresidente Jair Bolsonaro invadieron y vandalizaron las sedes de los tres poderes en Brasilia. El gabinete de Moraes dijo que la revisión comenzó el día 17 con 37 procesos, dando prioridad a los condenados presos y a quienes tenían las penas menores, con lo que ya suman 67 los recálculos. El nuevo cálculo se basa en una sentencia concluida por el pleno el 15 de diciembre que validó parcialmente las nuevas reglas de la Ley de Dosimetría, por ejemplo aplicando solo la pena del delito más grave cuando varios delitos derivan de un mismo acto criminal. Agência Brasil dijo que la decisión podría beneficiar directamente a 454 condenados por los hechos del 8 de enero y a otros 28 condenados por la trama golpista, incluido el propio Bolsonaro. Los abogados de Bolsonaro han pedido que su pena de 27 años y 3 meses se reduzca a 22 años, 1 mes y 10 días; actualmente cumple la pena en casa por razones médico-humanitarias. Al Jazeera informó del avance el 20 de diciembre, señalando que también podría acortar la condena de Bolsonaro.",
+          "why": "El cambio en las reglas de dosimetría podría afectar cuánto tiempo cumplen Bolsonaro y otros condenados en casos relacionados con el golpe, lo que lo convierte en un foco de controversia política y jurídica en Brasil.",
+          "tags": [
+            "Brasil",
+            "Bolsonaro",
+            "Supremo Tribunal",
+            "Dosimetría de penas"
+          ]
+        },
+        "fr": {
+          "title": "Le juge de la Cour suprême brésilienne Alexandre de Moraes réduit les peines de dizaines de personnes condamnées pour les faits liés au coup d'État du 8 janvier 2023 en vertu de nouvelles règles de calcul, tandis que les avocats de Bolsonaro demandent aussi un recalcul de sa peine de 27 ans",
+          "location": "Brésil · Brasília",
+          "summary": "L'agence de presse publique brésilienne Agência Brasil a rapporté que le juge de la Cour suprême fédérale Alexandre de Moraes a ordonné le 18 décembre 2026 le recalcul des peines de 30 autres personnes condamnées pour les actes liés au coup d'État du 8 janvier 2023, lorsque des partisans de l'ancien président Jair Bolsonaro avaient envahi et saccagé les sièges des trois pouvoirs à Brasília. Le cabinet de Moraes a indiqué que l'examen avait commencé le 17 avec 37 dossiers, en donnant la priorité aux condamnés incarcérés et à ceux ayant les peines les plus courtes, portant à 67 le nombre total de recalculs. Le nouveau calcul se fonde sur une décision conclue par l'assemblée plénière le 15 décembre, qui a validé en partie les nouvelles règles de la loi sur le calcul des peines, par exemple en n'appliquant que la peine du crime le plus grave lorsque plusieurs crimes découlent d'un même acte criminel. Agência Brasil a indiqué que cette décision pourrait bénéficier directement à 454 personnes condamnées pour les faits du 8 janvier et à 28 autres condamnées pour le complot de coup d'État, dont Bolsonaro lui-même. Les avocats de Bolsonaro ont demandé que sa peine de 27 ans et 3 mois soit ramenée à 22 ans, 1 mois et 10 jours ; il purge actuellement sa peine à domicile pour des raisons médicales et humanitaires. Al Jazeera a rapporté cette évolution le 20 décembre, notant qu'elle pourrait aussi raccourcir la peine de Bolsonaro.",
+          "why": "Le changement des règles de calcul des peines pourrait influer sur la durée d'incarcération de Bolsonaro et d'autres personnes condamnées dans des affaires liées au coup d'État, ce qui en fait un point central de controverse politique et juridique au Brésil.",
+          "tags": [
+            "Brésil",
+            "Bolsonaro",
+            "Cour suprême",
+            "Calcul des peines"
+          ]
+        },
+        "ar": {
+          "title": "قاضي المحكمة العليا البرازيلية ألكسندر دي مورايس يخفف أحكام عشرات المدانين في الأحداث المرتبطة بمحاولة الانقلاب في 8 يناير 2023 وفق قواعد جديدة لتحديد العقوبات، ومحامو بولسونارو يطلبون أيضاً إعادة احتساب حكمه البالغ 27 عاماً",
+          "location": "البرازيل · برازيليا",
+          "summary": "ذكرت وكالة الأنباء البرازيلية الرسمية \"أجنسيا برازيل\" أن قاضي المحكمة الاتحادية العليا ألكسندر دي مورايس أمر في 18 ديسمبر 2026 بإعادة احتساب أحكام 30 شخصاً آخرين أدينوا في الأحداث المرتبطة بمحاولة الانقلاب في 8 يناير 2023، عندما اقتحم أنصار الرئيس السابق جايير بولسونارو مقار السلطات الثلاث في برازيليا وخرّبوها. وقال مكتب مورايس إن المراجعة بدأت في اليوم السابع عشر بـ37 قضية، مع إعطاء الأولوية للمدانين المسجونين وأصحاب الأحكام الأقصر، ليصل إجمالي الأحكام المعاد احتسابها إلى 67. ويستند الحساب الجديد إلى حكم أنهته الهيئة الكاملة للمحكمة في 15 ديسمبر وأقرت فيه جزئياً القواعد الجديدة لقانون تحديد العقوبات، مثل تطبيق عقوبة الجريمة الأشد فقط عندما تنشأ عدة جرائم عن فعل إجرامي واحد. وقالت أجنسيا برازيل إن القرار قد يفيد مباشرة 454 شخصاً أدينوا في أحداث 8 يناير و28 آخرين أدينوا في مؤامرة الانقلاب، بمن فيهم بولسونارو نفسه. وطلب محامو بولسونارو تخفيف حكمه البالغ 27 عاماً و3 أشهر إلى 22 عاماً وشهر واحد و10 أيام؛ وهو يقضي حالياً عقوبته في منزله لأسباب طبية وإنسانية. ونقلت الجزيرة هذا التطور في 20 ديسمبر، مشيرة إلى أنه قد يؤدي أيضاً إلى تقليص حكم بولسونارو.",
+          "why": "قد يؤثر تغيير قواعد تحديد العقوبات في مدة قضاء بولسونارو وآخرين أدينوا في قضايا مرتبطة بالانقلاب لأحكامهم، مما يجعله محور جدل سياسي وقانوني في البرازيل.",
+          "tags": [
+            "البرازيل",
+            "بولسونارو",
+            "المحكمة العليا",
+            "تحديد العقوبات"
+          ]
+        },
+        "ja": {
+          "title": "ブラジル最高裁のモラエス判事、新たな量刑規則に基づき2023年1月8日のクーデター関連事件で有罪となった数十人の刑を軽減、ボルソナロ氏の弁護団も27年の刑の再計算を請求",
+          "location": "ブラジル · ブラジリア",
+          "summary": "ブラジルの国営通信アジェンシア・ブラジルによると、連邦最高裁判所のアレシャンドレ・デ・モラエス判事は2026年12月18日、2023年1月8日のクーデター関連行為で有罪となったさらに30人の刑の再計算を命じた。この日、ジャイール・ボルソナロ前大統領の支持者らがブラジリアの三権の庁舎に侵入し、破壊行為を行った。モラエス判事の事務所は、見直しは17日に37件から始まり、服役中の受刑者と刑の短い者を優先し、これまでに計67件の再計算が終わったと述べた。新たな計算は、12月15日に大法廷が結論を出した判決に基づく。この判決は量刑法の新規則を一部認め、例えば同一の犯罪行為から複数の罪が生じた場合には最も重い罪の刑のみを適用するとしている。アジェンシア・ブラジルは、この決定が1月8日の事件で有罪となった454人と、クーデター計画で有罪となった別の28人に直接恩恵をもたらす可能性があり、ボルソナロ氏本人も含まれると伝えた。ボルソナロ氏の弁護団は、27年3カ月の刑を22年1カ月10日に減じるよう求めている。同氏は現在、医療上・人道上の理由で自宅で刑に服している。アルジャジーラは12月20日にこの動きを伝え、ボルソナロ氏の刑も短縮される可能性があると指摘した。",
+          "why": "量刑規則の変更は、ボルソナロ氏やクーデター関連事件で有罪となった他の人々の服役期間に影響する可能性があり、ブラジルの政治的・法的論争の焦点となっている。",
+          "tags": [
+            "ブラジル",
+            "ボルソナロ",
+            "最高裁",
+            "量刑"
+          ]
+        },
+        "ko": {
+          "title": "브라질 대법원 모라에스 판사, 새 양형 규정에 따라 2023년 1월 8일 쿠데타 관련 사건으로 유죄 판결을 받은 수십 명의 형량 감경…보우소나루 측 변호인도 27년형 재산정 요청",
+          "location": "브라질 · 브라질리아",
+          "summary": "브라질 국영 통신사 아젠시아 브라질에 따르면 연방대법원 알레샨드리 지 모라에스 판사는 2026년 12월 18일 2023년 1월 8일 쿠데타 관련 행위로 유죄 판결을 받은 30명의 형량을 추가로 재산정하도록 명령했다. 이날 자이르 보우소나루 전 대통령의 지지자들은 브라질리아의 삼권 청사에 난입해 기물을 파괴했다. 모라에스 판사실 측은 검토가 17일 37건으로 시작됐으며 수감 중인 유죄 판결자와 형량이 짧은 사람들을 우선했고, 지금까지 총 67건의 재산정이 이뤄졌다고 밝혔다. 새 계산은 12월 15일 전원합의체가 마무리한 판결에 근거한다. 이 판결은 양형법의 새 규정을 부분적으로 인정했으며, 예를 들어 하나의 범죄 행위에서 여러 범죄가 발생한 경우 가장 무거운 범죄의 형만 적용한다. 아젠시아 브라질은 이 결정이 1월 8일 사건으로 유죄 판결을 받은 454명과 쿠데타 모의로 유죄 판결을 받은 28명에게 직접 혜택을 줄 수 있으며, 보우소나루 본인도 포함된다고 전했다. 보우소나루 측 변호인단은 그의 27년 3개월 형을 22년 1개월 10일로 줄여 달라고 요청했다. 그는 현재 의료·인도적 사유로 자택에서 형을 살고 있다. 알자지라는 12월 20일 이 소식을 전하며 보우소나루의 형량도 줄어들 수 있다고 지적했다.",
+          "why": "양형 규정 변경은 보우소나루와 쿠데타 관련 사건으로 유죄 판결을 받은 다른 사람들의 복역 기간에 영향을 줄 수 있어 브라질 정치·법적 논란의 초점이 되고 있다.",
+          "tags": [
+            "브라질",
+            "보우소나루",
+            "대법원",
+            "양형"
+          ]
+        },
+        "id": {
+          "title": "Hakim Mahkamah Agung Brasil Alexandre de Moraes mengurangi hukuman puluhan terpidana peristiwa terkait kudeta 8 Januari 2023 berdasarkan aturan pemidanaan baru, sementara pengacara Bolsonaro juga meminta penghitungan ulang hukumannya yang 27 tahun",
+          "location": "Brasil · Brasília",
+          "summary": "Kantor berita pemerintah Brasil Agência Brasil melaporkan bahwa Hakim Mahkamah Agung Federal Alexandre de Moraes pada 18 Desember 2026 memerintahkan penghitungan ulang hukuman 30 orang lagi yang dinyatakan bersalah atas tindakan terkait kudeta pada 8 Januari 2023, ketika pendukung mantan Presiden Jair Bolsonaro menyerbu dan merusak gedung tiga lembaga negara di Brasília. Kantor Moraes mengatakan peninjauan dimulai pada tanggal 17 dengan 37 perkara, memprioritaskan terpidana yang dipenjara dan mereka yang hukumannya paling pendek, sehingga total penghitungan ulang mencapai 67. Penghitungan baru didasarkan pada putusan yang diselesaikan sidang pleno pada 15 Desember, yang sebagian mengesahkan aturan baru undang-undang pemidanaan, misalnya hanya menerapkan hukuman untuk kejahatan terberat ketika beberapa kejahatan timbul dari satu perbuatan pidana yang sama. Agência Brasil mengatakan keputusan itu dapat langsung menguntungkan 454 orang yang dihukum atas peristiwa 8 Januari dan 28 orang lain yang dihukum atas plot kudeta, termasuk Bolsonaro sendiri. Pengacara Bolsonaro telah meminta agar hukumannya yang 27 tahun 3 bulan dikurangi menjadi 22 tahun 1 bulan 10 hari; ia saat ini menjalani hukuman di rumah karena alasan medis dan kemanusiaan. Al Jazeera memberitakan perkembangan ini pada 20 Desember, mencatat bahwa hal itu juga dapat memperpendek hukuman Bolsonaro.",
+          "why": "Perubahan aturan pemidanaan dapat memengaruhi lama hukuman yang dijalani Bolsonaro dan orang lain yang dihukum dalam kasus terkait kudeta, sehingga menjadi fokus kontroversi politik dan hukum di Brasil.",
+          "tags": [
+            "Brasil",
+            "Bolsonaro",
+            "Mahkamah Agung",
+            "Pemidanaan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "乌克兰",
+        "俄罗斯",
+        "克里米亚大桥",
+        "停火"
+      ],
+      "why": "在节日停火即将生效前，连接俄罗斯与克里米亚的关键通道再次遇袭，可能影响停火能否落实，也关系到克里米亚的后勤补给。",
+      "id": "2134554914428715296",
+      "title": "【乌克兰·克里米亚】俄罗斯称乌克兰军队数日内第二次袭击连接俄罗斯与克里米亚半岛的大桥，克里米亚负责人阿克肖诺夫称对方动用了200多架无人机和导弹，距临时节日停火不到一周",
+      "location": "乌克兰·克里米亚",
+      "summary": "【乌克兰·克里米亚】据彭博社报道，俄罗斯方面称，乌克兰军队数日内第二次袭击连接俄罗斯本土与克里米亚半岛的大桥，此时距一项临时节日停火生效不到一周。俄罗斯任命的克里米亚负责人谢尔盖·阿克肖诺夫说，乌方再次用200多架无人机和导弹袭击克里米亚大桥。该桥在12月18日已遭袭击，当时公路和铁路交通一度中断。此次袭击造成的损坏程度尚未得到独立核实。",
+      "publishedAt": "2026-12-20T20:05:00+08:00",
+      "url": "https://x.com/business/status/2134554914428715296",
+      "lat": 45.3,
+      "lng": 36.6,
+      "i18n": {
+        "en": {
+          "title": "Russia says Ukrainian forces attacked the bridge linking Russia to the Crimean peninsula for the second time in days, with Crimea's head Aksyonov saying more than 200 drones and missiles were used, less than a week before a temporary holiday ceasefire",
+          "location": "Ukraine · Crimea",
+          "summary": "Bloomberg reported that Russia said Ukrainian forces attacked the bridge linking mainland Russia to the Crimean peninsula for the second time in days, less than a week before a temporary holiday ceasefire takes hold. Sergey Aksyonov, the Russian-installed head of Crimea, said Ukraine again attacked the Crimean Bridge with more than 200 drones and missiles. The bridge had already been attacked on December 18, when road and rail traffic was temporarily disrupted. The extent of damage from the latest attack has not been independently verified.",
+          "why": "Another attack on the key link between Russia and Crimea just before a holiday ceasefire is due to take effect could affect whether the ceasefire holds, and bears on Crimea's logistics and supplies.",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "Crimean Bridge",
+            "Ceasefire"
+          ]
+        },
+        "hi": {
+          "title": "रूस का कहना है कि यूक्रेनी सेना ने कुछ ही दिनों में दूसरी बार रूस को क्रीमिया प्रायद्वीप से जोड़ने वाले पुल पर हमला किया; क्रीमिया प्रमुख अक्स्योनोव के अनुसार 200 से अधिक ड्रोन और मिसाइलें इस्तेमाल की गईं, अस्थायी छुट्टियों के युद्धविराम से एक सप्ताह से भी कम समय पहले",
+          "location": "यूक्रेन · क्रीमिया",
+          "summary": "ब्लूमबर्ग ने बताया कि रूस ने कहा कि यूक्रेनी सेना ने कुछ ही दिनों में दूसरी बार मुख्य भूमि रूस को क्रीमिया प्रायद्वीप से जोड़ने वाले पुल पर हमला किया, और यह एक अस्थायी छुट्टियों के युद्धविराम के लागू होने से एक सप्ताह से भी कम समय पहले हुआ। रूस द्वारा नियुक्त क्रीमिया प्रमुख सर्गेई अक्स्योनोव ने कहा कि यूक्रेन ने फिर से 200 से अधिक ड्रोन और मिसाइलों से क्रीमिया पुल पर हमला किया। इस पुल पर 18 दिसंबर को भी हमला हुआ था, जब सड़क और रेल यातायात कुछ समय के लिए बाधित हुआ था। नवीनतम हमले से हुए नुकसान की सीमा की स्वतंत्र रूप से पुष्टि नहीं हुई है।",
+          "why": "छुट्टियों के युद्धविराम के लागू होने से ठीक पहले रूस और क्रीमिया के बीच महत्वपूर्ण संपर्क पर एक और हमला इस बात को प्रभावित कर सकता है कि युद्धविराम टिकता है या नहीं, और यह क्रीमिया की रसद और आपूर्ति से भी जुड़ा है।",
+          "tags": [
+            "यूक्रेन",
+            "रूस",
+            "क्रीमिया पुल",
+            "युद्धविराम"
+          ]
+        },
+        "es": {
+          "title": "Rusia dice que las fuerzas ucranianas atacaron por segunda vez en pocos días el puente que une Rusia con la península de Crimea; el jefe de Crimea, Aksiónov, afirma que se usaron más de 200 drones y misiles, menos de una semana antes de un alto el fuego temporal navideño",
+          "location": "Ucrania · Crimea",
+          "summary": "Bloomberg informó que Rusia dijo que las fuerzas ucranianas atacaron por segunda vez en pocos días el puente que une la Rusia continental con la península de Crimea, menos de una semana antes de que entre en vigor un alto el fuego temporal navideño. Serguéi Aksiónov, el jefe de Crimea instalado por Rusia, dijo que Ucrania volvió a atacar el puente de Crimea con más de 200 drones y misiles. El puente ya había sido atacado el 18 de diciembre, cuando el tráfico por carretera y ferrocarril se interrumpió temporalmente. El alcance de los daños del último ataque no ha sido verificado de forma independiente.",
+          "why": "Otro ataque contra el enlace clave entre Rusia y Crimea justo antes de que entre en vigor un alto el fuego navideño podría afectar a si el alto el fuego se mantiene, y afecta a la logística y el suministro de Crimea.",
+          "tags": [
+            "Ucrania",
+            "Rusia",
+            "Puente de Crimea",
+            "Alto el fuego"
+          ]
+        },
+        "fr": {
+          "title": "La Russie affirme que les forces ukrainiennes ont attaqué pour la deuxième fois en quelques jours le pont reliant la Russie à la péninsule de Crimée ; le chef de la Crimée, Aksionov, dit que plus de 200 drones et missiles ont été utilisés, moins d'une semaine avant un cessez-le-feu temporaire pour les fêtes",
+          "location": "Ukraine · Crimée",
+          "summary": "Bloomberg a rapporté que la Russie a déclaré que les forces ukrainiennes avaient attaqué pour la deuxième fois en quelques jours le pont reliant la Russie continentale à la péninsule de Crimée, moins d'une semaine avant l'entrée en vigueur d'un cessez-le-feu temporaire pour les fêtes. Sergueï Aksionov, le chef de la Crimée installé par la Russie, a déclaré que l'Ukraine avait de nouveau attaqué le pont de Crimée avec plus de 200 drones et missiles. Le pont avait déjà été attaqué le 18 décembre, lorsque la circulation routière et ferroviaire avait été temporairement interrompue. L'ampleur des dégâts causés par la dernière attaque n'a pas été vérifiée de manière indépendante.",
+          "why": "Une nouvelle attaque contre la liaison clé entre la Russie et la Crimée juste avant l'entrée en vigueur d'un cessez-le-feu pour les fêtes pourrait influer sur le respect de ce cessez-le-feu, et concerne la logistique et l'approvisionnement de la Crimée.",
+          "tags": [
+            "Ukraine",
+            "Russie",
+            "Pont de Crimée",
+            "Cessez-le-feu"
+          ]
+        },
+        "ar": {
+          "title": "روسيا تقول إن القوات الأوكرانية هاجمت الجسر الذي يربط روسيا بشبه جزيرة القرم للمرة الثانية خلال أيام، ورئيس القرم أكسيونوف يقول إن أكثر من 200 مسيّرة وصاروخ استُخدمت، قبل أقل من أسبوع من هدنة مؤقتة بمناسبة الأعياد",
+          "location": "أوكرانيا · القرم",
+          "summary": "ذكرت بلومبرغ أن روسيا قالت إن القوات الأوكرانية هاجمت الجسر الذي يربط البر الروسي الرئيسي بشبه جزيرة القرم للمرة الثانية خلال أيام، قبل أقل من أسبوع من دخول هدنة مؤقتة بمناسبة الأعياد حيز التنفيذ. وقال سيرغي أكسيونوف، رئيس القرم المعيّن من روسيا، إن أوكرانيا هاجمت جسر القرم مجدداً بأكثر من 200 مسيّرة وصاروخ. وكان الجسر قد تعرض لهجوم في 18 ديسمبر، حين تعطلت حركة المرور على الطرق والسكك الحديدية مؤقتاً. ولم يتم التحقق بشكل مستقل من حجم الأضرار الناجمة عن الهجوم الأخير.",
+          "why": "هجوم آخر على الرابط الرئيسي بين روسيا والقرم قبل دخول هدنة الأعياد حيز التنفيذ مباشرة قد يؤثر في صمود الهدنة، ويرتبط بالإمداد والتموين في القرم.",
+          "tags": [
+            "أوكرانيا",
+            "روسيا",
+            "جسر القرم",
+            "هدنة"
+          ]
+        },
+        "ja": {
+          "title": "ロシア、ウクライナ軍が数日のうちに2度目となるロシア本土とクリミア半島を結ぶ橋への攻撃を行ったと発表。クリミアのトップ、アクショーノフ氏は200以上のドローンとミサイルが使われたと述べ、一時的な祝日期間の停戦まで1週間を切る",
+          "location": "ウクライナ · クリミア",
+          "summary": "ブルームバーグによると、ロシアは、ウクライナ軍が数日のうちに2度目となるロシア本土とクリミア半島を結ぶ橋への攻撃を行ったと述べた。一時的な祝日期間の停戦が発効するまで1週間を切っている。ロシアが任命したクリミアのトップ、セルゲイ・アクショーノフ氏は、ウクライナが再び200以上のドローンとミサイルでクリミア大橋を攻撃したと述べた。この橋は12月18日にも攻撃を受け、道路と鉄道の交通が一時中断した。今回の攻撃による被害の程度は独立して検証されていない。",
+          "why": "祝日期間の停戦が発効する直前に、ロシアとクリミアを結ぶ重要な通路が再び攻撃されたことは、停戦が守られるかどうかに影響する可能性があり、クリミアの兵站や補給にも関わる。",
+          "tags": [
+            "ウクライナ",
+            "ロシア",
+            "クリミア大橋",
+            "停戦"
+          ]
+        },
+        "ko": {
+          "title": "러시아, 우크라이나군이 며칠 사이 두 번째로 러시아와 크림반도를 잇는 다리 공격했다고 밝혀…크림 수장 악쇼노프는 드론·미사일 200여 발 동원됐다고 말해, 임시 연휴 휴전 일주일도 안 남아",
+          "location": "우크라이나 · 크림반도",
+          "summary": "블룸버그에 따르면 러시아는 우크라이나군이 며칠 사이 두 번째로 러시아 본토와 크림반도를 잇는 다리를 공격했다고 밝혔다. 임시 연휴 휴전이 발효되기까지 일주일이 채 남지 않은 시점이었다. 러시아가 임명한 크림 수장 세르게이 악쇼노프는 우크라이나가 다시 드론과 미사일 200여 발로 크림대교를 공격했다고 말했다. 이 다리는 12월 18일에도 공격을 받아 도로와 철도 교통이 일시 중단됐다. 이번 공격으로 인한 피해 규모는 독립적으로 확인되지 않았다.",
+          "why": "연휴 휴전 발효를 앞두고 러시아와 크림반도를 잇는 핵심 통로가 다시 공격받은 것은 휴전 이행 여부에 영향을 줄 수 있으며, 크림반도의 군수와 보급과도 관련이 있다.",
+          "tags": [
+            "우크라이나",
+            "러시아",
+            "크림대교",
+            "휴전"
+          ]
+        },
+        "id": {
+          "title": "Rusia mengatakan pasukan Ukraina menyerang jembatan yang menghubungkan Rusia dengan semenanjung Krimea untuk kedua kalinya dalam beberapa hari; kepala Krimea Aksyonov mengatakan lebih dari 200 drone dan rudal digunakan, kurang dari seminggu sebelum gencatan senjata sementara saat liburan",
+          "location": "Ukraina · Krimea",
+          "summary": "Bloomberg melaporkan bahwa Rusia mengatakan pasukan Ukraina menyerang jembatan yang menghubungkan daratan Rusia dengan semenanjung Krimea untuk kedua kalinya dalam beberapa hari, kurang dari seminggu sebelum gencatan senjata sementara saat liburan mulai berlaku. Sergei Aksyonov, kepala Krimea yang diangkat Rusia, mengatakan Ukraina kembali menyerang Jembatan Krimea dengan lebih dari 200 drone dan rudal. Jembatan itu sudah diserang pada 18 Desember, ketika lalu lintas jalan dan kereta api sempat terganggu. Tingkat kerusakan akibat serangan terbaru belum diverifikasi secara independen.",
+          "why": "Serangan lain terhadap penghubung utama antara Rusia dan Krimea tepat sebelum gencatan senjata liburan mulai berlaku dapat memengaruhi apakah gencatan senjata itu bertahan, dan berkaitan dengan logistik serta pasokan Krimea.",
+          "tags": [
+            "Ukraina",
+            "Rusia",
+            "Jembatan Krimea",
+            "Gencatan senjata"
+          ]
+        }
+      }
+    },
     {
       "region": "中东",
       "source": "X 热点",
