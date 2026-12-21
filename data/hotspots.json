@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-21T08:05:00+08:00",
+  "updatedAt": "2026-12-21T12:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "马来西亚",
+        "安瓦尔",
+        "国民阵线",
+        "团结政府"
+      ],
+      "why": "国民阵线退出将改变马来西亚团结政府的执政格局，若局势进一步恶化可能提前大选，影响东南亚主要经济体的政策连续性。",
+      "id": "2134834253724623256",
+      "title": "【马来西亚·吉隆坡】马来西亚国民阵线（巫统主导的政党联盟）宣布撤回对首相安瓦尔·易卜拉欣团结政府的支持，国民阵线所有部长和副部长将辞职",
+      "location": "马来西亚·吉隆坡",
+      "summary": "【马来西亚·吉隆坡】《海峡时报》报道，由巫统主导的国民阵线（BN）12月21日宣布撤回对首相安瓦尔·易卜拉欣团结政府的支持；国民阵线主席、巫统主席扎希德·哈米迪在声明中表示，国民阵线所有部长和副部长均已同意辞去政府职务。扎希德称，安瓦尔涉嫌试图让另一名巫统高级领袖取代扎希德本人出任副首相，并称该领袖接到安瓦尔电话，被告知将建议国家元首任命其为副首相、宣誓仪式定于12月22日，但他未提供证据；扎希德称此举“极不负责任”，违反2022年11月国民阵线与希望联盟签署的团结政府组建协议。尽管国民阵线30名议员撤回支持，安瓦尔预计仍掌握国会多数，在219名现任议员中获得126人支持，砂拉越执政联盟砂拉越政党联盟也已承诺支持政府完成现届任期。此事发生在安瓦尔数日前称有人企图推翻其政府之后，扎希德当时曾否认巫统有退出政府的打算；扎希德表示国民阵线希望通过大选让人民重新授权。",
+      "url": "https://x.com/business/status/2134834253724623256",
+      "lat": 3.139,
+      "lng": 101.6869,
+      "publishedAt": "2026-12-21T12:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Malaysia's Barisan Nasional (the UMNO-led coalition) withdraws support for Prime Minister Anwar Ibrahim's unity government; all Barisan Nasional ministers and deputy ministers will resign",
+          "location": "Malaysia · Kuala Lumpur",
+          "summary": "The Straits Times reported that Barisan Nasional (BN), the coalition led by UMNO, announced on December 21 that it was withdrawing support for Prime Minister Anwar Ibrahim's unity government; BN chairman and UMNO president Zahid Hamidi said in a statement that all BN ministers and deputy ministers had agreed to resign from their government posts. Zahid said Anwar had allegedly tried to replace Zahid himself as deputy prime minister with another senior UMNO leader, and that the leader had received a phone call from Anwar saying he would advise the King to appoint them deputy prime minister, with the swearing-in scheduled for December 22, but he offered no proof; Zahid called the move \"highly irresponsible\" and a violation of the November 2022 agreement on forming a unity government between BN and Pakatan Harapan. Despite BN's 30 lawmakers withdrawing support, Anwar is still expected to command a parliamentary majority, backed by 126 of the 219 sitting MPs, and Sarawak's ruling coalition Gabungan Parti Sarawak has pledged support for the government to complete its current term. The move came days after Anwar said there had been an attempt to topple his government, when Zahid had denied UMNO planned to leave; Zahid said BN wanted a fresh mandate from the people through a general election.",
+          "why": "BN's exit changes the governing balance of Malaysia's unity government and, if the situation worsens, could bring an early election, affecting policy continuity in a major Southeast Asian economy.",
+          "tags": [
+            "Malaysia",
+            "Anwar",
+            "Barisan Nasional",
+            "Unity government"
+          ]
+        },
+        "ja": {
+          "title": "マレーシアの国民戦線（UMNO主導の政党連合）がアンワル・イブラヒム首相の連立政権への支持撤回を表明、国民戦線の全閣僚と副大臣が辞任へ",
+          "location": "マレーシア · クアラルンプール",
+          "summary": "ストレーツ・タイムズによると、UMNOが主導する国民戦線（BN）は12月21日、アンワル・イブラヒム首相の連立政権への支持を撤回すると発表した。国民戦線議長でUMNO総裁のザヒド・ハミディ氏は声明で、国民戦線のすべての閣僚と副大臣が政府の役職を辞任することに同意したと述べた。ザヒド氏は、アンワル首相がザヒド氏本人に代わって別のUMNO幹部を副首相に就けようとした疑いがあると主張し、その幹部がアンワル首相から電話を受け、国王に副首相任命を上奏するつもりで、宣誓式は12月22日に予定されていると告げられたと述べたが、証拠は示さなかった。ザヒド氏はこの動きを「極めて無責任」とし、2022年11月に国民戦線と希望連盟が結んだ連立政権樹立合意に違反すると述べた。国民戦線の議員30人が支持を撤回しても、アンワル首相は現職議員219人中126人の支持を得て議会の過半数を維持するとみられ、サラワク州の与党連合であるサラワク政党連合も現任期を全うするまで政権を支持すると約束している。この動きは、アンワル首相が数日前に政権打倒の試みがあったと述べた後に起きており、ザヒド氏はその時点ではUMNOが政権を離脱する計画を否定していた。ザヒド氏は、国民戦線は総選挙を通じて国民から新たな信任を得たいと述べた。",
+          "why": "国民戦線の離脱はマレーシア連立政権の与党構成を変え、情勢がさらに悪化すれば前倒しの総選挙につながる可能性があり、東南アジアの主要経済国の政策の継続性に影響する。",
+          "tags": [
+            "マレーシア",
+            "アンワル",
+            "国民戦線",
+            "連立政権"
+          ]
+        },
+        "es": {
+          "title": "El Barisan Nasional de Malasia (la coalición liderada por la UMNO) retira su apoyo al gobierno de unidad del primer ministro Anwar Ibrahim; todos los ministros y viceministros del Barisan Nasional dimitirán",
+          "location": "Malasia · Kuala Lumpur",
+          "summary": "The Straits Times informó de que el Barisan Nasional (BN), la coalición liderada por la UMNO, anunció el 21 de diciembre que retiraba su apoyo al gobierno de unidad del primer ministro Anwar Ibrahim; el presidente del BN y de la UMNO, Zahid Hamidi, dijo en un comunicado que todos los ministros y viceministros del BN habían acordado dimitir de sus cargos en el gobierno. Zahid afirmó que Anwar supuestamente intentó sustituirlo a él mismo como vice primer ministro por otro dirigente veterano de la UMNO, y que ese dirigente recibió una llamada de Anwar en la que le decía que aconsejaría al rey que lo nombrara vice primer ministro, con la ceremonia de juramento prevista para el 22 de diciembre, pero no aportó pruebas; Zahid calificó la acción de \"altamente irresponsable\" y de violación del acuerdo de noviembre de 2022 para formar un gobierno de unidad entre el BN y el Pakatan Harapan. Pese a que los 30 parlamentarios del BN retiraron su apoyo, se espera que Anwar siga contando con mayoría parlamentaria, con el respaldo de 126 de los 219 diputados en ejercicio, y la coalición gobernante de Sarawak, Gabungan Parti Sarawak, se ha comprometido a apoyar al gobierno para que complete su actual mandato. La decisión llegó días después de que Anwar dijera que había habido un intento de derribar su gobierno, momento en que Zahid había negado que la UMNO pensara abandonarlo; Zahid dijo que el BN quiere un nuevo mandato del pueblo mediante unas elecciones generales.",
+          "why": "La salida del BN cambia el equilibrio de gobierno de la coalición de unidad de Malasia y, si la situación empeora, podría adelantar unas elecciones, lo que afectaría a la continuidad de las políticas de una de las principales economías del Sudeste Asiático.",
+          "tags": [
+            "Malasia",
+            "Anwar",
+            "Barisan Nasional",
+            "Gobierno de unidad"
+          ]
+        },
+        "fr": {
+          "title": "Le Barisan Nasional malaisien (coalition dirigée par l'UMNO) retire son soutien au gouvernement d'union du Premier ministre Anwar Ibrahim ; tous les ministres et vice-ministres du Barisan Nasional démissionneront",
+          "location": "Malaisie · Kuala Lumpur",
+          "summary": "Selon le Straits Times, le Barisan Nasional (BN), coalition dirigée par l'UMNO, a annoncé le 21 décembre qu'il retirait son soutien au gouvernement d'union du Premier ministre Anwar Ibrahim ; le président du BN et de l'UMNO, Zahid Hamidi, a déclaré dans un communiqué que tous les ministres et vice-ministres du BN avaient accepté de démissionner de leurs fonctions gouvernementales. Zahid a affirmé qu'Anwar aurait tenté de le remplacer lui-même au poste de vice-Premier ministre par un autre dirigeant de haut rang de l'UMNO, et que ce dirigeant aurait reçu un appel d'Anwar lui annonçant qu'il conseillerait au roi de le nommer vice-Premier ministre, la cérémonie de prestation de serment étant prévue le 22 décembre, mais il n'a fourni aucune preuve ; Zahid a qualifié cette démarche de \"hautement irresponsable\" et de violation de l'accord de novembre 2022 sur la formation d'un gouvernement d'union entre le BN et le Pakatan Harapan. Malgré le retrait du soutien des 30 députés du BN, Anwar devrait conserver une majorité parlementaire, avec l'appui de 126 des 219 députés en exercice, et la coalition au pouvoir au Sarawak, Gabungan Parti Sarawak, s'est engagée à soutenir le gouvernement jusqu'à la fin de son mandat actuel. Cette décision intervient quelques jours après qu'Anwar a affirmé qu'une tentative de renverser son gouvernement avait eu lieu, alors que Zahid avait nié que l'UMNO envisageait de le quitter ; Zahid a déclaré que le BN souhaitait obtenir un nouveau mandat du peuple par des élections générales.",
+          "why": "Le départ du BN modifie l'équilibre de la majorité du gouvernement d'union malaisien et, si la situation se dégrade, pourrait conduire à des élections anticipées, ce qui affecterait la continuité des politiques d'une grande économie d'Asie du Sud-Est.",
+          "tags": [
+            "Malaisie",
+            "Anwar",
+            "Barisan Nasional",
+            "Gouvernement d'union"
+          ]
+        },
+        "hi": {
+          "title": "मलेशिया के बारीसान नासियोनाल (यूएमएनओ के नेतृत्व वाला गठबंधन) ने प्रधानमंत्री अनवर इब्राहिम की एकता सरकार से समर्थन वापस लिया; बारीसान नासियोनाल के सभी मंत्री और उपमंत्री इस्तीफा देंगे",
+          "location": "मलेशिया · कुआलालंपुर",
+          "summary": "स्ट्रेट्स टाइम्स ने बताया कि यूएमएनओ के नेतृत्व वाले गठबंधन बारीसान नासियोनाल (बीएन) ने 21 दिसंबर को घोषणा की कि वह प्रधानमंत्री अनवर इब्राहिम की एकता सरकार से अपना समर्थन वापस ले रहा है; बीएन के अध्यक्ष और यूएमएनओ के अध्यक्ष ज़ाहिद हामिदी ने एक बयान में कहा कि बीएन के सभी मंत्री और उपमंत्री अपने सरकारी पदों से इस्तीफा देने पर सहमत हो गए हैं। ज़ाहिद ने कहा कि अनवर ने कथित तौर पर उप प्रधानमंत्री के पद पर ज़ाहिद के स्थान पर यूएमएनओ के किसी अन्य वरिष्ठ नेता को लाने की कोशिश की थी, और उस नेता को अनवर का फोन आया था जिसमें कहा गया था कि वे राजा को उसे उप प्रधानमंत्री नियुक्त करने की सलाह देंगे और शपथ ग्रहण समारोह 22 दिसंबर को निर्धारित था, लेकिन उन्होंने कोई सबूत नहीं दिया; ज़ाहिद ने इस कदम को \"बेहद गैर-ज़िम्मेदाराना\" और नवंबर 2022 में बीएन और पाकातन हरापन के बीच एकता सरकार बनाने के समझौते का उल्लंघन बताया। बीएन के 30 सांसदों के समर्थन वापस लेने के बावजूद, अनवर के पास संसद में बहुमत बने रहने की उम्मीद है, क्योंकि 219 मौजूदा सांसदों में से 126 का समर्थन उन्हें प्राप्त है, और सारावाक का सत्तारूढ़ गठबंधन गबुंगन पार्टी सारावाक सरकार को मौजूदा कार्यकाल पूरा करने में समर्थन देने का वचन दे चुका है। यह कदम अनवर द्वारा कुछ दिन पहले यह कहने के बाद आया कि उनकी सरकार गिराने की कोशिश हुई थी, जबकि उस समय ज़ाहिद ने इस बात से इनकार किया था कि यूएमएनओ सरकार छोड़ने की योजना बना रही है; ज़ाहिद ने कहा कि बीएन आम चुनाव के ज़रिए जनता से नया जनादेश चाहता है।",
+          "why": "बीएन के बाहर होने से मलेशिया की एकता सरकार का सत्ता संतुलन बदल जाता है और स्थिति और बिगड़ने पर समय से पहले चुनाव हो सकते हैं, जिससे दक्षिण-पूर्व एशिया की एक प्रमुख अर्थव्यवस्था की नीतिगत निरंतरता प्रभावित होगी।",
+          "tags": [
+            "मलेशिया",
+            "अनवर",
+            "बारीसान नासियोनाल",
+            "एकता सरकार"
+          ]
+        },
+        "ar": {
+          "title": "الجبهة الوطنية الماليزية (التحالف الذي تقوده منظمة الملايو المتحدة) تعلن سحب دعمها لحكومة الوحدة برئاسة رئيس الوزراء أنور إبراهيم، وجميع وزراء الجبهة ونوابهم سيستقيلون",
+          "location": "ماليزيا · كوالالمبور",
+          "summary": "ذكرت صحيفة ستريتس تايمز أن الجبهة الوطنية (BN)، التحالف الذي تقوده منظمة الملايو المتحدة (UMNO)، أعلنت في 21 ديسمبر سحب دعمها لحكومة الوحدة برئاسة رئيس الوزراء أنور إبراهيم؛ وقال رئيس الجبهة الوطنية ورئيس المنظمة أحمد زاهد حميدي في بيان إن جميع وزراء الجبهة ونواب الوزراء وافقوا على الاستقالة من مناصبهم الحكومية. وقال زاهد إن أنور حاول على ما يُزعم استبدال زاهد نفسه في منصب نائب رئيس الوزراء بقيادي آخر رفيع في المنظمة، وإن ذلك القيادي تلقى مكالمة من أنور أبلغه فيها بأنه سينصح الملك بتعيينه نائباً لرئيس الوزراء، على أن يُقام حفل أداء اليمين في 22 ديسمبر، لكنه لم يقدم دليلاً؛ ووصف زاهد هذه الخطوة بأنها \"غير مسؤولة للغاية\" ومخالفة لاتفاق نوفمبر 2022 بشأن تشكيل حكومة وحدة بين الجبهة الوطنية وتحالف الأمل. ورغم سحب نواب الجبهة الوطنية الثلاثين دعمهم، لا يزال من المتوقع أن يحتفظ أنور بأغلبية برلمانية بدعم 126 من أصل 219 نائباً حالياً، كما تعهد التحالف الحاكم في ساراواك، تحالف أحزاب ساراواك، بدعم الحكومة لإكمال ولايتها الحالية. وجاءت هذه الخطوة بعد أيام من قول أنور إن هناك محاولة للإطاحة بحكومته، وكان زاهد قد نفى حينها أن المنظمة تخطط للانسحاب من الحكومة؛ وقال زاهد إن الجبهة الوطنية تريد تفويضاً جديداً من الشعب عبر انتخابات عامة.",
+          "why": "انسحاب الجبهة الوطنية يغير توازن الحكم في حكومة الوحدة الماليزية، وقد يؤدي إذا تدهور الوضع إلى انتخابات مبكرة، بما يؤثر على استمرارية السياسات في أحد أبرز اقتصادات جنوب شرق آسيا.",
+          "tags": [
+            "ماليزيا",
+            "أنور",
+            "الجبهة الوطنية",
+            "حكومة الوحدة"
+          ]
+        },
+        "ko": {
+          "title": "말레이시아 국민전선(통합말레이국민조직 UMNO이 주도하는 정당 연합)이 안와르 이브라힘 총리의 통합정부에 대한 지지를 철회한다고 발표, 국민전선 소속 모든 장관과 부장관이 사임할 예정",
+          "location": "말레이시아 · 쿠알라룸푸르",
+          "summary": "스트레이츠 타임스는 UMNO이 주도하는 국민전선(BN)이 12월 21일 안와르 이브라힘 총리의 통합정부에 대한 지지를 철회한다고 발표했다고 보도했다. 국민전선 의장이자 UMNO 총재인 아흐마드 자히드 하미디는 성명에서 국민전선 소속 모든 장관과 부장관이 정부 직에서 사임하기로 합의했다고 밝혔다. 자히드는 안와르가 자신 대신 UMNO의 다른 고위 지도자를 부총리로 앉히려 했다고 주장하며, 그 지도자가 안와르로부터 국왕에게 부총리 임명을 건의할 예정이고 취임 선서식은 12월 22일로 예정되어 있다는 전화를 받았다고 말했지만 증거는 제시하지 않았다. 자히드는 이 조치를 \"매우 무책임하다\"고 하며 2022년 11월 국민전선과 희망연대가 체결한 통합정부 구성 합의를 위반한 것이라고 말했다. 국민전선 소속 의원 30명이 지지를 철회했음에도 안와르는 현직 의원 219명 중 126명의 지지를 받아 의회 과반을 유지할 것으로 예상되며, 사라왁주의 집권 연합인 사라왁정당연합도 정부가 현 임기를 마칠 때까지 지지하겠다고 약속했다. 이번 조치는 안와르가 며칠 전 자신의 정부를 무너뜨리려는 시도가 있었다고 말한 뒤 나왔으며, 당시 자히드는 UMNO이 정부를 떠날 계획이 있다고 부인했었다. 자히드는 국민전선이 총선을 통해 국민으로부터 새로운 신임을 받기를 원한다고 밝혔다.",
+          "why": "국민전선의 이탈은 말레이시아 통합정부의 집권 구도를 바꾸며, 상황이 더 악화되면 조기 총선으로 이어질 수 있어 동남아시아 주요 경제국의 정책 연속성에 영향을 준다.",
+          "tags": [
+            "말레이시아",
+            "안와르",
+            "국민전선",
+            "통합정부"
+          ]
+        },
+        "id": {
+          "title": "Barisan Nasional Malaysia (koalisi pimpinan UMNO) menarik dukungan dari pemerintahan persatuan Perdana Menteri Anwar Ibrahim; semua menteri dan wakil menteri Barisan Nasional akan mengundurkan diri",
+          "location": "Malaysia · Kuala Lumpur",
+          "summary": "The Straits Times melaporkan bahwa Barisan Nasional (BN), koalisi yang dipimpin UMNO, pada 21 Desember mengumumkan penarikan dukungannya terhadap pemerintahan persatuan Perdana Menteri Anwar Ibrahim; ketua BN sekaligus presiden UMNO Zahid Hamidi mengatakan dalam sebuah pernyataan bahwa semua menteri dan wakil menteri BN telah sepakat untuk mengundurkan diri dari jabatan pemerintahan mereka. Zahid mengatakan Anwar diduga berupaya menggantikan dirinya sebagai wakil perdana menteri dengan pemimpin senior UMNO lainnya, dan bahwa pemimpin tersebut menerima telepon dari Anwar yang memberitahukan bahwa ia akan menyarankan Yang di-Pertuan Agong untuk mengangkatnya sebagai wakil perdana menteri, dengan upacara pengambilan sumpah dijadwalkan pada 22 Desember, tetapi ia tidak memberikan bukti; Zahid menyebut langkah itu \"sangat tidak bertanggung jawab\" dan melanggar perjanjian November 2022 tentang pembentukan pemerintahan persatuan antara BN dan Pakatan Harapan. Meskipun 30 anggota parlemen BN menarik dukungan, Anwar diperkirakan masih menguasai mayoritas parlemen dengan dukungan 126 dari 219 anggota parlemen yang menjabat, dan koalisi penguasa Sarawak Gabungan Parti Sarawak telah berjanji mendukung pemerintah untuk menyelesaikan masa jabatan saat ini. Langkah ini terjadi beberapa hari setelah Anwar mengatakan ada upaya untuk menggulingkan pemerintahannya, saat Zahid membantah bahwa UMNO berencana meninggalkan pemerintah; Zahid mengatakan BN menginginkan mandat baru dari rakyat melalui pemilihan umum.",
+          "why": "Keluarnya BN mengubah keseimbangan kekuasaan di pemerintahan persatuan Malaysia dan, jika situasi memburuk, dapat memicu pemilu lebih awal, yang akan memengaruhi kesinambungan kebijakan salah satu ekonomi utama Asia Tenggara.",
+          "tags": [
+            "Malaysia",
+            "Anwar",
+            "Barisan Nasional",
+            "Pemerintahan persatuan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "菲律宾",
+        "马科斯",
+        "索托",
+        "副总统"
+      ],
+      "why": "这是莎拉·杜特尔特被免职后的副总统继任安排，关系到马科斯与杜特尔特两大政治家族之间的权力格局，以及菲律宾政局的稳定。",
+      "id": "2134852258617798698",
+      "title": "【菲律宾·马尼拉】菲律宾总统小费迪南德·马科斯提名参议院临时议长维森特·“蒂托”索托三世接任副总统，接替四天前被弹劾定罪免职的莎拉·杜特尔特",
+      "location": "菲律宾·马尼拉",
+      "summary": "【菲律宾·马尼拉】Rappler报道，菲律宾总统小费迪南德·马科斯12月21日宣布，提名参议院临时议长维森特·“蒂托”索托三世接替莎拉·杜特尔特出任副总统。四天前的12月17日，参议院弹劾法庭以15票赞成、4票反对、1票弃权，认定杜特尔特背叛公众信任并违反宪法，理由是其财产申报存在问题，并将其免职。马科斯在视频讲话中称赞索托在地方政府和参议院经验丰富，称他是菲律宾历史上任期最长的参议员之一，曾五次非连续当选参议员，并在2018年至2022年担任参议长；索托本人也是投票认定杜特尔特有罪的15名参议员之一。根据1987年宪法，副总统职位空缺时，总统应从参议员和众议员中提名继任者，提名须经国会两院分别以多数票确认；若获确认，索托将完成杜特尔特截至2028年6月30日的任期。马科斯还呼吁民众在圣诞季团结一致，尤其是在杜特尔特被免职引发激烈争议之后。",
+      "url": "https://x.com/AJEnglish/status/2134852258617798698",
+      "lat": 14.5995,
+      "lng": 120.9842,
+      "publishedAt": "2026-12-21T12:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Philippine President Ferdinand Marcos Jr. nominates Senate President Pro Tempore Vicente \"Tito\" Sotto III as vice president, replacing Sara Duterte, who was removed after an impeachment conviction four days earlier",
+          "location": "Philippines · Manila",
+          "summary": "Rappler reported that Philippine President Ferdinand Marcos Jr. announced on December 21 that he was nominating Senate President Pro Tempore Vicente \"Tito\" Sotto III to succeed Sara Duterte as vice president. Four days earlier, on December 17, the Senate impeachment court voted 15-4, with one abstention, to convict Duterte of betrayal of public trust and culpable violation of the Constitution over problems with her financial disclosures, removing her from office. In a video message, Marcos praised Sotto's extensive experience in local government and the Senate, saying he is among the longest-serving senators in Philippine history, having served five nonconsecutive terms and having been Senate president from 2018 to 2022; Sotto himself was one of the 15 senators who voted to convict Duterte. Under the 1987 Constitution, when the vice presidency is vacant the president nominates a successor from among the members of the Senate and the House of Representatives, and the nomination must be confirmed by a majority vote of both houses of Congress, voting separately; if confirmed, Sotto will serve the remainder of Duterte's term, which runs until June 30, 2028. Marcos also called for unity this Christmas season, particularly after the highly contentious ouster of Duterte.",
+          "why": "This is the vice-presidential succession arrangement after Sara Duterte's removal, bearing on the balance of power between the Marcos and Duterte political families and on political stability in the Philippines.",
+          "tags": [
+            "Philippines",
+            "Marcos",
+            "Sotto",
+            "Vice president"
+          ]
+        },
+        "ja": {
+          "title": "フィリピンのマルコス大統領、上院仮議長ビセンテ・「ティト」・ソット3世を副大統領に指名、4日前に弾劾で有罪となり罷免されたサラ・ドゥテルテの後任",
+          "location": "フィリピン · マニラ",
+          "summary": "Rapplerによると、フィリピンのフェルディナンド・マルコス・ジュニア大統領は12月21日、上院仮議長のビセンテ・「ティト」・ソット3世をサラ・ドゥテルテの後任の副大統領に指名すると発表した。その4日前の12月17日、上院の弾劾裁判所は賛成15、反対4、棄権1で、財産公開に関する問題を理由にドゥテルテ氏が国民の信頼を裏切り憲法に違反したと認定し、同氏を罷免した。マルコス大統領はビデオメッセージで、ソット氏が地方行政と上院で豊富な経験を持つと評価し、非連続で5期上院議員を務め、2018年から2022年まで上院議長を務めた、フィリピン史上最も長く在任した上院議員の一人だと述べた。ソット氏自身もドゥテルテ氏を有罪とする投票をした15人の上院議員の一人だった。1987年憲法では、副大統領が空席となった場合、大統領は上院議員と下院議員の中から後任を指名し、指名は上下両院がそれぞれ過半数の賛成で承認しなければならない。承認されれば、ソット氏は2028年6月30日までのドゥテルテ氏の残任期間を務める。マルコス大統領はまた、特にドゥテルテ氏の罷免が激しい論争を呼んだ後のクリスマスシーズンに、国民の団結を呼びかけた。",
+          "why": "これはサラ・ドゥテルテ罷免後の副大統領継承の人事であり、マルコス家とドゥテルテ家という二大政治一族の力関係やフィリピン政局の安定に関わる。",
+          "tags": [
+            "フィリピン",
+            "マルコス",
+            "ソット",
+            "副大統領"
+          ]
+        },
+        "es": {
+          "title": "El presidente filipino Ferdinand Marcos Jr. nomina al presidente pro tempore del Senado, Vicente \"Tito\" Sotto III, como vicepresidente, en sustitución de Sara Duterte, destituida tras ser condenada en un juicio político cuatro días antes",
+          "location": "Filipinas · Manila",
+          "summary": "Rappler informó de que el presidente filipino Ferdinand Marcos Jr. anunció el 21 de diciembre que nominaba al presidente pro tempore del Senado, Vicente \"Tito\" Sotto III, para suceder a Sara Duterte como vicepresidente. Cuatro días antes, el 17 de diciembre, el tribunal de juicio político del Senado votó 15 a 4, con una abstención, para declarar culpable a Duterte de traición a la confianza pública y de violación culpable de la Constitución por irregularidades en sus declaraciones de bienes, lo que supuso su destitución. En un mensaje en vídeo, Marcos elogió la amplia experiencia de Sotto en el gobierno local y en el Senado, y dijo que es uno de los senadores con más años de servicio en la historia de Filipinas, tras cinco mandatos no consecutivos y haber sido presidente del Senado de 2018 a 2022; el propio Sotto fue uno de los 15 senadores que votaron para condenar a Duterte. Según la Constitución de 1987, cuando queda vacante la vicepresidencia, el presidente nomina a un sucesor de entre los miembros del Senado y de la Cámara de Representantes, y la nominación debe ser confirmada por mayoría de votos de ambas cámaras del Congreso, votando por separado; si es confirmado, Sotto completará el resto del mandato de Duterte, que termina el 30 de junio de 2028. Marcos también pidió unidad en esta temporada navideña, especialmente después de la muy polémica destitución de Duterte.",
+          "why": "Es la designación del sucesor en la vicepresidencia tras la destitución de Sara Duterte, y afecta al equilibrio de poder entre las familias políticas Marcos y Duterte y a la estabilidad política de Filipinas.",
+          "tags": [
+            "Filipinas",
+            "Marcos",
+            "Sotto",
+            "Vicepresidente"
+          ]
+        },
+        "fr": {
+          "title": "Le président philippin Ferdinand Marcos Jr nomme le président pro tempore du Sénat, Vicente \"Tito\" Sotto III, vice-président, pour remplacer Sara Duterte, destituée après une condamnation en destitution quatre jours plus tôt",
+          "location": "Philippines · Manille",
+          "summary": "Selon Rappler, le président philippin Ferdinand Marcos Jr a annoncé le 21 décembre qu'il nommait le président pro tempore du Sénat, Vicente \"Tito\" Sotto III, pour succéder à Sara Duterte au poste de vice-président. Quatre jours plus tôt, le 17 décembre, la cour de destitution du Sénat avait voté par 15 voix contre 4, avec une abstention, pour déclarer Duterte coupable de trahison de la confiance publique et de violation coupable de la Constitution en raison d'irrégularités dans ses déclarations de patrimoine, entraînant sa destitution. Dans un message vidéo, Marcos a salué la vaste expérience de Sotto dans l'administration locale et au Sénat, soulignant qu'il est l'un des sénateurs ayant siégé le plus longtemps dans l'histoire des Philippines, avec cinq mandats non consécutifs, et qu'il a été président du Sénat de 2018 à 2022 ; Sotto lui-même faisait partie des 15 sénateurs qui ont voté la condamnation de Duterte. Selon la Constitution de 1987, en cas de vacance de la vice-présidence, le président nomme un successeur parmi les membres du Sénat et de la Chambre des représentants, et cette nomination doit être confirmée à la majorité des voix des deux chambres du Congrès, votant séparément ; s'il est confirmé, Sotto achèvera le mandat de Duterte, qui court jusqu'au 30 juin 2028. Marcos a également appelé à l'unité en cette période de Noël, en particulier après la destitution très controversée de Duterte.",
+          "why": "Il s'agit de la succession à la vice-présidence après la destitution de Sara Duterte, qui touche à l'équilibre des pouvoirs entre les familles politiques Marcos et Duterte et à la stabilité politique des Philippines.",
+          "tags": [
+            "Philippines",
+            "Marcos",
+            "Sotto",
+            "Vice-président"
+          ]
+        },
+        "hi": {
+          "title": "फिलीपींस के राष्ट्रपति फर्डिनेंड मार्कोस जूनियर ने सीनेट के कार्यवाहक अध्यक्ष विसेंटे \"टीटो\" सोटो तृतीय को उपराष्ट्रपति पद के लिए नामित किया, जो चार दिन पहले महाभियोग में दोषी ठहराए जाने के बाद पद से हटाई गई सारा दुतेर्ते की जगह लेंगे",
+          "location": "फिलीपींस · मनीला",
+          "summary": "रैपलर ने बताया कि फिलीपींस के राष्ट्रपति फर्डिनेंड मार्कोस जूनियर ने 21 दिसंबर को घोषणा की कि वे सीनेट के कार्यवाहक अध्यक्ष विसेंटे \"टीटो\" सोटो तृतीय को सारा दुतेर्ते के उत्तराधिकारी के रूप में उपराष्ट्रपति पद के लिए नामित कर रहे हैं। इससे चार दिन पहले, 17 दिसंबर को, सीनेट की महाभियोग अदालत ने 15 के मुकाबले 4 मतों से, एक सदस्य के मतदान से अलग रहने के साथ, दुतेर्ते को उनकी संपत्ति के ब्योरे में गड़बड़ियों के कारण जनता के विश्वास से विश्वासघात और संविधान के दोषपूर्ण उल्लंघन का दोषी ठहराया, जिसके चलते उन्हें पद से हटा दिया गया। एक वीडियो संदेश में मार्कोस ने स्थानीय सरकार और सीनेट में सोटो के व्यापक अनुभव की सराहना की और कहा कि वे फिलीपींस के इतिहास में सबसे लंबे समय तक सेवा देने वाले सीनेटरों में से एक हैं, उन्होंने पांच गैर-लगातार कार्यकाल पूरे किए हैं और 2018 से 2022 तक सीनेट के अध्यक्ष रहे; सोटो स्वयं उन 15 सीनेटरों में से एक थे जिन्होंने दुतेर्ते को दोषी ठहराने के पक्ष में मत दिया। 1987 के संविधान के अनुसार, उपराष्ट्रपति पद रिक्त होने पर राष्ट्रपति सीनेट और प्रतिनिधि सभा के सदस्यों में से उत्तराधिकारी नामित करता है, और नामांकन को कांग्रेस के दोनों सदनों द्वारा अलग-अलग मतदान में बहुमत से पुष्टि की जानी चाहिए; पुष्टि होने पर सोटो दुतेर्ते का शेष कार्यकाल पूरा करेंगे, जो 30 जून 2028 तक है। मार्कोस ने इस क्रिसमस सीज़न में एकता की भी अपील की, खासकर दुतेर्ते को पद से हटाए जाने के बेहद विवादित घटनाक्रम के बाद।",
+          "why": "यह सारा दुतेर्ते को पद से हटाए जाने के बाद उपराष्ट्रपति पद के उत्तराधिकार की व्यवस्था है, जो मार्कोस और दुतेर्ते राजनीतिक परिवारों के बीच सत्ता संतुलन और फिलीपींस की राजनीतिक स्थिरता से जुड़ी है।",
+          "tags": [
+            "फिलीपींस",
+            "मार्कोस",
+            "सोटो",
+            "उपराष्ट्रपति"
+          ]
+        },
+        "ar": {
+          "title": "الرئيس الفلبيني فرديناند ماركوس الابن يرشح رئيس مجلس الشيوخ المؤقت فيسنتي \"تيتو\" سوتو الثالث نائباً للرئيس خلفاً لسارة دوتيرتي التي أُقيلت بعد إدانتها في محاكمة عزل قبل أربعة أيام",
+          "location": "الفلبين · مانيلا",
+          "summary": "ذكر موقع رابلر أن الرئيس الفلبيني فرديناند ماركوس الابن أعلن في 21 ديسمبر ترشيح رئيس مجلس الشيوخ المؤقت فيسنتي \"تيتو\" سوتو الثالث لخلافة سارة دوتيرتي في منصب نائب الرئيس. وقبل ذلك بأربعة أيام، في 17 ديسمبر، صوتت محكمة العزل في مجلس الشيوخ بأغلبية 15 صوتاً مقابل 4 وامتناع عضو واحد عن التصويت لإدانة دوتيرتي بخيانة الثقة العامة والانتهاك المتعمد للدستور بسبب مخالفات في إقراراتها المالية، مما أدى إلى إقالتها من منصبها. وفي رسالة مصورة، أشاد ماركوس بخبرة سوتو الواسعة في الحكم المحلي ومجلس الشيوخ، وقال إنه من أطول أعضاء مجلس الشيوخ خدمة في تاريخ الفلبين، إذ شغل خمس ولايات غير متتالية وكان رئيساً لمجلس الشيوخ من 2018 إلى 2022؛ وكان سوتو نفسه أحد أعضاء مجلس الشيوخ الخمسة عشر الذين صوتوا لإدانة دوتيرتي. ووفقاً لدستور 1987، في حال شغور منصب نائب الرئيس يرشح الرئيس خلفاً من بين أعضاء مجلس الشيوخ ومجلس النواب، ويجب أن يوافق على الترشيح أغلبية أعضاء مجلسي الكونغرس، على أن يصوت كل منهما على حدة؛ وإذا تمت الموافقة، سيكمل سوتو ما تبقى من ولاية دوتيرتي التي تمتد حتى 30 يونيو 2028. كما دعا ماركوس إلى الوحدة في موسم عيد الميلاد هذا، خاصة بعد إقالة دوتيرتي المثيرة للجدل الشديد.",
+          "why": "هذا هو ترتيب خلافة منصب نائب الرئيس بعد إقالة سارة دوتيرتي، وهو يرتبط بتوازن القوى بين عائلتي ماركوس ودوتيرتي السياسيتين وباستقرار الوضع السياسي في الفلبين.",
+          "tags": [
+            "الفلبين",
+            "ماركوس",
+            "سوتو",
+            "نائب الرئيس"
+          ]
+        },
+        "ko": {
+          "title": "필리핀 페르디난드 마르코스 주니어 대통령, 상원 임시의장 비센테 '티토' 소토 3세를 부통령으로 지명, 나흘 전 탄핵으로 유죄 판결을 받고 파면된 사라 두테르테의 후임",
+          "location": "필리핀 · 마닐라",
+          "summary": "래플러는 필리핀의 페르디난드 마르코스 주니어 대통령이 12월 21일 상원 임시의장인 비센테 '티토' 소토 3세를 사라 두테르테의 후임 부통령으로 지명한다고 발표했다고 보도했다. 나흘 전인 12월 17일 상원 탄핵심판부는 찬성 15표, 반대 4표, 기권 1표로 두테르테가 재산 신고의 문제로 인해 국민의 신뢰를 저버리고 헌법을 중대하게 위반했다고 판단해 그를 파면했다. 마르코스 대통령은 영상 메시지에서 소토가 지방정부와 상원에서 풍부한 경험을 쌓았다고 평가하며, 그가 비연속으로 다섯 차례 상원의원을 지냈고 2018년부터 2022년까지 상원의장을 역임한 필리핀 역사상 가장 오래 재임한 상원의원 중 한 명이라고 말했다. 소토 본인도 두테르테에게 유죄 표를 던진 상원의원 15명 중 한 명이었다. 1987년 헌법에 따르면 부통령직이 공석이 되면 대통령이 상원의원과 하원의원 중에서 후임자를 지명하며, 지명은 의회 양원이 각각 따로 표결해 과반의 찬성으로 인준해야 한다. 인준되면 소토는 2028년 6월 30일까지인 두테르테의 잔여 임기를 수행하게 된다. 마르코스 대통령은 특히 두테르테 파면이 큰 논란을 일으킨 뒤의 크리스마스 시즌을 맞아 국민 통합도 촉구했다.",
+          "why": "이는 사라 두테르테 파면 이후의 부통령 승계 인선으로, 마르코스 가문과 두테르테 가문이라는 두 정치 명문 사이의 권력 구도와 필리핀 정국의 안정에 관련된다.",
+          "tags": [
+            "필리핀",
+            "마르코스",
+            "소토",
+            "부통령"
+          ]
+        },
+        "id": {
+          "title": "Presiden Filipina Ferdinand Marcos Jr. mencalonkan Presiden Pro Tempore Senat Vicente \"Tito\" Sotto III sebagai wakil presiden, menggantikan Sara Duterte yang dicopot setelah divonis bersalah dalam pemakzulan empat hari sebelumnya",
+          "location": "Filipina · Manila",
+          "summary": "Rappler melaporkan bahwa Presiden Filipina Ferdinand Marcos Jr. pada 21 Desember mengumumkan pencalonan Presiden Pro Tempore Senat Vicente \"Tito\" Sotto III untuk menggantikan Sara Duterte sebagai wakil presiden. Empat hari sebelumnya, pada 17 Desember, pengadilan pemakzulan Senat memutuskan dengan 15 suara berbanding 4 dan satu abstain bahwa Duterte bersalah atas pengkhianatan terhadap kepercayaan publik dan pelanggaran konstitusi yang disengaja karena masalah dalam laporan kekayaannya, sehingga ia dicopot dari jabatannya. Dalam pesan video, Marcos memuji pengalaman luas Sotto di pemerintahan daerah dan Senat, menyebutnya salah satu senator dengan masa jabatan terlama dalam sejarah Filipina, setelah menjabat lima periode tidak berturut-turut dan menjadi presiden Senat dari 2018 hingga 2022; Sotto sendiri termasuk salah satu dari 15 senator yang memilih untuk menghukum Duterte. Menurut Konstitusi 1987, jika jabatan wakil presiden kosong, presiden mencalonkan pengganti dari kalangan anggota Senat dan Dewan Perwakilan Rakyat, dan pencalonan itu harus disetujui oleh suara mayoritas kedua kamar Kongres yang memberikan suara secara terpisah; jika disetujui, Sotto akan menyelesaikan sisa masa jabatan Duterte yang berakhir pada 30 Juni 2028. Marcos juga menyerukan persatuan pada musim Natal ini, terutama setelah pencopotan Duterte yang sangat kontroversial.",
+          "why": "Ini adalah pengaturan suksesi wakil presiden setelah pencopotan Sara Duterte, yang berkaitan dengan keseimbangan kekuasaan antara keluarga politik Marcos dan Duterte serta stabilitas politik Filipina.",
+          "tags": [
+            "Filipina",
+            "Marcos",
+            "Sotto",
+            "Wakil presiden"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "沙特阿拉伯",
+        "胡塞武装",
+        "吉赞",
+        "红海"
+      ],
+      "why": "吉赞港口再次遇袭，表明胡塞武装与沙特的冲突正向沙特红海港口和工业设施扩大，可能威胁红海航运和地区能源供应。",
+      "id": "2134851372583399664",
+      "title": "【沙特阿拉伯·吉赞】沙特领导的联军称也门胡塞武装袭击沙特南部吉赞基础与转化工业城港口的一座码头，联军发言人称对平民目标的袭击将遭到回应",
+      "location": "沙特阿拉伯·吉赞",
+      "summary": "【沙特阿拉伯·吉赞】《阿拉伯新闻》报道，沙特领导的“恢复也门合法性联盟”12月21日凌晨称，与伊朗结盟的也门胡塞武装袭击了沙特南部吉赞基础与转化工业城港口的一座码头。报道称，约两小时前沙特民防部门曾向吉赞发布预警。联军发言人图尔基·马利基少将表示，胡塞武装对平民和平民目标的袭击将遭到回应。该红海港口年处理能力超过100万标准箱，此前也曾遭袭；上个月一枚胡塞抛射物击中该港，同一天该组织还袭击了吉达的一个港口，两起事件均无人员死亡或受伤。胡塞武装一直试图封锁沙特在红海的能源运输并袭击沙特能源设施，此前一天联军刚称胡塞武装无人机袭击了吉达一家液化石油气设施。",
+      "url": "https://x.com/Reuters/status/2134851372583399664",
+      "lat": 16.8892,
+      "lng": 42.5511,
+      "publishedAt": "2026-12-21T12:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "The Saudi-led coalition says Yemen's Houthis attacked a pier at the port of Jazan City for Basic and Transformation Industries in southern Saudi Arabia; the coalition spokesman says attacks on civilian targets will be met with a response",
+          "location": "Saudi Arabia · Jazan",
+          "summary": "Arab News reported that the Saudi-led Coalition to Restore Legitimacy in Yemen said early on December 21 that Yemen's Iran-aligned Houthi rebels had attacked a pier at the port of Jazan City for Basic and Transformation Industries in southern Saudi Arabia. The report said Saudi Civil Defense had issued an early warning alert for Jazan about two hours earlier. Coalition spokesman Maj. Gen. Turki Al-Maliki said Houthi attacks on civilians and civilian objects would be met with a response. The Red Sea port, with an annual handling capacity exceeding 1 million standard containers, has been attacked before; last month a Houthi projectile struck the port on the same day the group targeted a port in Jeddah, and there were no deaths or injuries in either incident. The Houthis have been trying to blockade Saudi energy shipments in the Red Sea and attacking Saudi energy facilities, and a day earlier the coalition had said a Houthi drone struck a liquefied petroleum gas facility in Jeddah.",
+          "why": "Another attack on Jazan's port shows the conflict between the Houthis and Saudi Arabia expanding toward Saudi Red Sea ports and industrial facilities, potentially threatening Red Sea shipping and regional energy supplies.",
+          "tags": [
+            "Saudi Arabia",
+            "Houthis",
+            "Jazan",
+            "Red Sea"
+          ]
+        },
+        "ja": {
+          "title": "サウジ主導の有志連合、イエメンのフーシ派がサウジ南部ジザン基礎・転換産業都市港の桟橋を攻撃したと発表、連合報道官は民間目標への攻撃には報復すると表明",
+          "location": "サウジアラビア · ジザン",
+          "summary": "アラブ・ニュースによると、サウジ主導の「イエメン正統性回復連合」は12月21日未明、イランと連携するイエメンのフーシ派がサウジアラビア南部のジザン基礎・転換産業都市港の桟橋を攻撃したと発表した。報道によると、その約2時間前にサウジ民間防衛当局がジザンに早期警戒警報を出していた。連合報道官のトゥルキ・アルマリキ少将は、フーシ派による市民や民間施設への攻撃には報復すると述べた。年間取扱能力が標準コンテナ100万個を超えるこの紅海の港は以前にも攻撃を受けており、先月にはフーシ派の飛翔体がこの港に命中し、同じ日に同派はジッダの港も攻撃したが、いずれの事案でも死者や負傷者は出なかった。フーシ派は紅海でのサウジのエネルギー輸送の封鎖を試み、サウジのエネルギー施設を攻撃しており、その前日には連合がフーシ派のドローンがジッダの液化石油ガス施設を攻撃したと発表したばかりだった。",
+          "why": "ジザン港が再び攻撃されたことは、フーシ派とサウジアラビアの衝突がサウジの紅海沿岸の港湾や産業施設へ広がっていることを示し、紅海の海運や地域のエネルギー供給を脅かす可能性がある。",
+          "tags": [
+            "サウジアラビア",
+            "フーシ派",
+            "ジザン",
+            "紅海"
+          ]
+        },
+        "es": {
+          "title": "La coalición liderada por Arabia Saudí dice que los hutíes de Yemen atacaron un muelle del puerto de la Ciudad de Jazan para las Industrias Básicas y de Transformación, en el sur del país; el portavoz de la coalición afirma que los ataques contra objetivos civiles tendrán respuesta",
+          "location": "Arabia Saudí · Jazan",
+          "summary": "Arab News informó de que la coalición liderada por Arabia Saudí para restaurar la legitimidad en Yemen dijo la madrugada del 21 de diciembre que los rebeldes hutíes de Yemen, alineados con Irán, habían atacado un muelle del puerto de la Ciudad de Jazan para las Industrias Básicas y de Transformación, en el sur de Arabia Saudí. Según el medio, unas dos horas antes la Defensa Civil saudí había emitido una alerta temprana para Jazan. El portavoz de la coalición, el general de división Turki al-Maliki, dijo que los ataques hutíes contra civiles y bienes civiles tendrán respuesta. El puerto del mar Rojo, con una capacidad anual de más de un millón de contenedores estándar, ya había sido atacado antes; el mes pasado, un proyectil hutí alcanzó el puerto el mismo día en que el grupo atacó un puerto de Yeda, y en ambos incidentes no hubo muertos ni heridos. Los hutíes han intentado bloquear los envíos energéticos saudíes en el mar Rojo y han atacado instalaciones energéticas saudíes, y un día antes la coalición había dicho que un dron hutí había atacado una instalación de gas licuado de petróleo en Yeda.",
+          "why": "Un nuevo ataque contra el puerto de Jazan muestra que el conflicto entre los hutíes y Arabia Saudí se extiende hacia los puertos e instalaciones industriales saudíes del mar Rojo, lo que podría amenazar la navegación en el mar Rojo y el suministro energético regional.",
+          "tags": [
+            "Arabia Saudí",
+            "Hutíes",
+            "Jazan",
+            "Mar Rojo"
+          ]
+        },
+        "fr": {
+          "title": "La coalition dirigée par l'Arabie saoudite affirme que les Houthis du Yémen ont attaqué un quai du port de la cité industrielle de Jazan pour les industries de base et de transformation, dans le sud du pays ; le porte-parole de la coalition dit que les attaques contre des cibles civiles entraîneront une riposte",
+          "location": "Arabie saoudite · Jazan",
+          "summary": "Selon Arab News, la coalition dirigée par l'Arabie saoudite pour le rétablissement de la légitimité au Yémen a déclaré tôt le 21 décembre que les rebelles houthis du Yémen, alignés sur l'Iran, avaient attaqué un quai du port de la cité de Jazan pour les industries de base et de transformation, dans le sud de l'Arabie saoudite. Selon le journal, la Défense civile saoudienne avait émis une alerte précoce pour Jazan environ deux heures plus tôt. Le porte-parole de la coalition, le général de division Turki al-Maliki, a déclaré que les attaques houthies contre les civils et les biens civils entraîneraient une riposte. Ce port de la mer Rouge, dont la capacité annuelle dépasse un million de conteneurs standards, a déjà été attaqué auparavant ; le mois dernier, un projectile houthi a frappé le port le jour même où le groupe visait un port de Djeddah, et aucun des deux incidents n'a fait de morts ni de blessés. Les Houthis tentent de bloquer les exportations énergétiques saoudiennes en mer Rouge et ont attaqué des infrastructures énergétiques saoudiennes ; la veille, la coalition avait annoncé qu'un drone houthi avait frappé une installation de gaz de pétrole liquéfié à Djeddah.",
+          "why": "Une nouvelle attaque contre le port de Jazan montre que le conflit entre les Houthis et l'Arabie saoudite s'étend aux ports et installations industrielles saoudiens de la mer Rouge, ce qui pourrait menacer la navigation en mer Rouge et l'approvisionnement énergétique régional.",
+          "tags": [
+            "Arabie saoudite",
+            "Houthis",
+            "Jazan",
+            "Mer Rouge"
+          ]
+        },
+        "hi": {
+          "title": "सऊदी नेतृत्व वाले गठबंधन ने कहा कि यमन के हूतियों ने दक्षिणी सऊदी अरब के जाज़ान सिटी फॉर बेसिक एंड ट्रांसफॉर्मेशन इंडस्ट्रीज़ बंदरगाह के एक घाट पर हमला किया; गठबंधन के प्रवक्ता ने कहा कि नागरिक ठिकानों पर हमलों का जवाब दिया जाएगा",
+          "location": "सऊदी अरब · जाज़ान",
+          "summary": "अरब न्यूज़ ने बताया कि यमन में वैधता बहाल करने के लिए बने सऊदी नेतृत्व वाले गठबंधन ने 21 दिसंबर की सुबह-सुबह कहा कि ईरान के सहयोगी यमन के हूती विद्रोहियों ने दक्षिणी सऊदी अरब के जाज़ान सिटी फॉर बेसिक एंड ट्रांसफॉर्मेशन इंडस्ट्रीज़ बंदरगाह के एक घाट पर हमला किया। रिपोर्ट के अनुसार, इससे लगभग दो घंटे पहले सऊदी नागरिक सुरक्षा विभाग ने जाज़ान के लिए पूर्व चेतावनी अलर्ट जारी किया था। गठबंधन के प्रवक्ता मेजर जनरल तुर्की अल-मलिकी ने कहा कि नागरिकों और नागरिक ठिकानों पर हूती हमलों का जवाब दिया जाएगा। लाल सागर का यह बंदरगाह, जिसकी वार्षिक क्षमता 10 लाख से अधिक मानक कंटेनर है, पहले भी हमले का शिकार हो चुका है; पिछले महीने एक हूती प्रक्षेप्य इसी बंदरगाह से टकराया था, उसी दिन इस समूह ने जेद्दा के एक बंदरगाह को भी निशाना बनाया था, और दोनों घटनाओं में कोई हताहत नहीं हुआ था। हूती लाल सागर में सऊदी ऊर्जा ढुलाई की नाकेबंदी करने की कोशिश करते रहे हैं और सऊदी ऊर्जा सुविधाओं पर हमले करते रहे हैं, और इससे एक दिन पहले गठबंधन ने कहा था कि हूती ड्रोन ने जेद्दा में एक तरलीकृत पेट्रोलियम गैस सुविधा पर हमला किया।",
+          "why": "जाज़ान बंदरगाह पर एक और हमला दर्शाता है कि हूतियों और सऊदी अरब के बीच संघर्ष सऊदी अरब के लाल सागर बंदरगाहों और औद्योगिक सुविधाओं की ओर फैल रहा है, जिससे लाल सागर में नौवहन और क्षेत्रीय ऊर्जा आपूर्ति को खतरा हो सकता है।",
+          "tags": [
+            "सऊदी अरब",
+            "हूती",
+            "जाज़ान",
+            "लाल सागर"
+          ]
+        },
+        "ar": {
+          "title": "التحالف الذي تقوده السعودية يقول إن الحوثيين في اليمن هاجموا رصيفاً في ميناء مدينة جازان للصناعات الأساسية والتحويلية جنوب المملكة، والمتحدث باسم التحالف يؤكد أن الاعتداءات على الأهداف المدنية ستواجه بالرد",
+          "location": "السعودية · جازان",
+          "summary": "ذكرت صحيفة عرب نيوز أن تحالف دعم الشرعية في اليمن الذي تقوده السعودية قال فجر 21 ديسمبر إن جماعة الحوثي اليمنية المتحالفة مع إيران هاجمت رصيفاً في ميناء مدينة جازان للصناعات الأساسية والتحويلية جنوب السعودية. وذكرت الصحيفة أن الدفاع المدني السعودي كان قد أصدر قبل ذلك بنحو ساعتين إنذاراً مبكراً لجازان. وقال المتحدث باسم التحالف اللواء تركي المالكي إن اعتداءات الحوثيين على المدنيين والأعيان المدنية ستواجه بالرد. وقد تعرض هذا الميناء المطل على البحر الأحمر، الذي تتجاوز طاقته السنوية مليون حاوية نمطية، لهجمات من قبل؛ ففي الشهر الماضي أصاب مقذوف حوثي الميناء في اليوم نفسه الذي استهدفت فيه الجماعة ميناءً في جدة، ولم تسفر الحادثتان عن وفيات أو إصابات. ويحاول الحوثيون فرض حصار على شحنات الطاقة السعودية في البحر الأحمر وهاجموا منشآت طاقة سعودية، وكان التحالف قد قال قبل يوم واحد إن مسيّرة حوثية أصابت منشأة للغاز البترولي المسال في جدة.",
+          "why": "هجوم جديد على ميناء جازان يظهر أن الصراع بين الحوثيين والسعودية يتوسع نحو موانئ المملكة ومنشآتها الصناعية على البحر الأحمر، بما قد يهدد الملاحة في البحر الأحمر وإمدادات الطاقة الإقليمية.",
+          "tags": [
+            "السعودية",
+            "الحوثيون",
+            "جازان",
+            "البحر الأحمر"
+          ]
+        },
+        "ko": {
+          "title": "사우디 주도 연합군, 예멘 후티 반군이 사우디 남부 자잔 기초·전환산업도시 항구의 부두를 공격했다고 발표, 연합군 대변인은 민간 목표물 공격에 대응하겠다고 밝혀",
+          "location": "사우디아라비아 · 자잔",
+          "summary": "아랍 뉴스는 사우디가 주도하는 '예멘 정통성 회복 연합군'이 12월 21일 이른 아침 이란과 연계된 예멘 후티 반군이 사우디아라비아 남부의 자잔 기초·전환산업도시 항구 부두를 공격했다고 밝혔다고 보도했다. 보도에 따르면 약 두 시간 전 사우디 민방위가 자잔에 조기 경보를 발령했다. 연합군 대변인 투르키 알말리키 소장은 민간인과 민간 시설에 대한 후티의 공격에 대응하겠다고 말했다. 연간 처리 능력이 표준 컨테이너 100만 개를 넘는 이 홍해 항구는 이전에도 공격을 받은 적이 있으며, 지난달 후티의 발사체가 이 항구에 명중했고 같은 날 후티는 제다의 한 항구도 공격했지만 두 사건 모두 사망자나 부상자는 없었다. 후티는 홍해에서 사우디의 에너지 수송을 봉쇄하려 하고 사우디 에너지 시설을 공격해 왔으며, 하루 전 연합군은 후티 드론이 제다의 액화석유가스 시설을 공격했다고 밝힌 바 있다.",
+          "why": "자잔 항구가 다시 공격받은 것은 후티와 사우디아라비아의 충돌이 사우디의 홍해 항구와 산업 시설로 확대되고 있음을 보여주며, 홍해 해운과 지역 에너지 공급을 위협할 수 있다.",
+          "tags": [
+            "사우디아라비아",
+            "후티",
+            "자잔",
+            "홍해"
+          ]
+        },
+        "id": {
+          "title": "Koalisi pimpinan Arab Saudi mengatakan Houthi Yaman menyerang dermaga di pelabuhan Kota Jazan untuk Industri Dasar dan Transformasi di selatan Arab Saudi; juru bicara koalisi mengatakan serangan terhadap sasaran sipil akan dibalas",
+          "location": "Arab Saudi · Jazan",
+          "summary": "Arab News melaporkan bahwa Koalisi untuk Mendukung Legitimasi di Yaman yang dipimpin Arab Saudi pada dini hari 21 Desember mengatakan pemberontak Houthi Yaman yang bersekutu dengan Iran telah menyerang sebuah dermaga di pelabuhan Kota Jazan untuk Industri Dasar dan Transformasi di selatan Arab Saudi. Laporan itu menyebutkan bahwa Pertahanan Sipil Saudi telah mengeluarkan peringatan dini untuk Jazan sekitar dua jam sebelumnya. Juru bicara koalisi Mayor Jenderal Turki al-Maliki mengatakan serangan Houthi terhadap warga sipil dan objek sipil akan dibalas. Pelabuhan Laut Merah ini, dengan kapasitas penanganan tahunan lebih dari 1 juta kontainer standar, pernah diserang sebelumnya; bulan lalu sebuah proyektil Houthi menghantam pelabuhan tersebut pada hari yang sama ketika kelompok itu menyerang sebuah pelabuhan di Jeddah, dan tidak ada korban tewas atau luka dalam kedua insiden itu. Houthi berupaya memblokade pengiriman energi Saudi di Laut Merah dan telah menyerang fasilitas energi Saudi, dan sehari sebelumnya koalisi mengatakan drone Houthi menghantam fasilitas gas minyak cair di Jeddah.",
+          "why": "Serangan lain terhadap pelabuhan Jazan menunjukkan konflik antara Houthi dan Arab Saudi meluas ke pelabuhan dan fasilitas industri Saudi di Laut Merah, yang berpotensi mengancam pelayaran di Laut Merah dan pasokan energi regional.",
+          "tags": [
+            "Arab Saudi",
+            "Houthi",
+            "Jazan",
+            "Laut Merah"
+          ]
+        }
+      }
+    },
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "美国",
+        "参议院",
+        "特朗普",
+        "人事任命"
+      ],
+      "why": "共和党在失去参议院多数前集中确认大批提名人，将影响特朗普政府未来两年的人事布局，也预示民主党明年接管国会后的提名确认可能更加困难。",
+      "id": "2134836250892976626",
+      "title": "【美国·华盛顿】美国参议院以50票对47票一次性确认特朗普总统100多名行政部门提名人，其中大部分包含在一个由103人组成的打包名单中，共和党赶在民主党明年接管国会前填补职位",
+      "location": "美国·华盛顿",
+      "summary": "【美国·华盛顿】美联社报道，美国参议院周日（美国东部时间12月20日午夜刚过）以50票对47票确认了特朗普总统100多名行政部门提名人，其中大部分包含在一个由103名提名人组成的打包名单中。这批人选大多争议较小，包括消费者金融保护局新负责人、两名证券交易委员会成员、五名联邦检察官，以及内阁各部门的助理部长和副部长、约二十多名大使和一名新的国家反恐中心主任。共和党希望在明年年初失去国会多数之前尽可能多地填补职位；参议院多数党领袖约翰·图恩本月早些时候表示，共和党自2025年初以来已确认600多名特朗普文职提名人。此次集中确认得益于共和党2025年9月修改的规则，允许以简单多数一次推进多名较低级别的非司法提名，但不适用于司法提名和高级内阁职位。参议院民主党领袖查克·舒默11月曾对美联社表示，民主党掌权后“不会允许任何糟糕的提名人”获得确认。",
+      "url": "https://x.com/AJEnglish/status/2134836250892976626",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "publishedAt": "2026-12-21T12:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "The US Senate votes 50-47 to confirm more than 100 of President Trump's executive branch nominees at once, most of them in a single package of 103, as Republicans race to fill positions before Democrats take control of Congress next year",
+          "location": "United States · Washington",
+          "summary": "The Associated Press reported that the Senate on Sunday (just after midnight Eastern Time on December 20) confirmed more than 100 of President Donald Trump's executive branch nominees on a 50-47 vote, most of them part of a large batch of 103 nominees included in one package. The largely noncontroversial nominees included a new head of the Consumer Financial Protection Bureau, two members of the Securities and Exchange Commission, five U.S. attorneys, assistant secretaries and undersecretaries across Cabinet agencies, about two dozen ambassadors and a new director of the National Counterterrorism Center. Republicans are trying to fill as many positions as possible before they lose power at the beginning of next year; Senate Majority Leader John Thune said earlier this month that the Republican Senate has confirmed more than 600 of Trump's civilian nominees since the beginning of 2025. The mass confirmation was possible under rules Republicans changed in September 2025, which allow multiple lower-level, nonjudicial nominations to be moved with a simple majority vote but do not apply to judicial nominations or high-level Cabinet posts. Senate Democratic leader Chuck Schumer told the AP in November that his majority is \"not going to allow any crappy nominees.\"",
+          "why": "Republicans confirming a large batch of nominees before losing their Senate majority will shape staffing in the Trump administration over the next two years and signals that confirmations may become harder once Democrats take control of Congress next year.",
+          "tags": [
+            "United States",
+            "Senate",
+            "Trump",
+            "Appointments"
+          ]
+        },
+        "ja": {
+          "title": "米上院、トランプ大統領の行政府人事案100件超を50対47で一括承認、大部分は103人の一括リストに含まれる、共和党は来年民主党が議会を掌握する前にポストを埋めようと急ぐ",
+          "location": "アメリカ · ワシントン",
+          "summary": "AP通信によると、米上院は日曜日（米国東部時間12月20日午前0時過ぎ）に50対47でドナルド・トランプ大統領の行政府人事案100件余りを承認し、その大部分は103人の指名者をまとめた一括リストに含まれていた。この人事案はおおむね異論の少ないもので、消費者金融保護局の新長官、証券取引委員会の委員2人、連邦検事5人のほか、各省庁の次官補や次官、約20数人の大使、国家テロ対策センターの新長官が含まれていた。共和党は来年初めに議会の多数派を失う前にできるだけ多くのポストを埋めようとしており、上院多数党院内総務のジョン・スーン氏は今月初め、共和党が2025年初め以降にトランプ氏の文民指名者600人余りを承認したと述べた。今回の一括承認は、共和党が2025年9月に変更した規則によって可能になったもので、比較的下位の非司法職の複数の指名を単純多数で一括して進められるが、司法職の指名や閣僚級の要職には適用されない。上院民主党トップのチャック・シューマー氏は11月、AP通信に対し、民主党が多数派になれば「ひどい指名者は一切認めない」と述べていた。",
+          "why": "共和党が上院の多数派を失う前に大量の指名者を一括承認したことは、今後2年間のトランプ政権の人事に影響し、来年民主党が議会を掌握した後は指名承認がより難しくなる可能性を示している。",
+          "tags": [
+            "アメリカ",
+            "上院",
+            "トランプ",
+            "人事"
+          ]
+        },
+        "es": {
+          "title": "El Senado de EE. UU. confirma por 50 votos a 47 de una sola vez a más de 100 nominados del presidente Trump para el poder ejecutivo, la mayoría en un paquete de 103, mientras los republicanos se apresuran a cubrir puestos antes de que los demócratas tomen el control del Congreso el próximo año",
+          "location": "Estados Unidos · Washington",
+          "summary": "La agencia Associated Press informó de que el Senado confirmó el domingo (justo después de la medianoche, hora del Este, del 20 de diciembre), por 50 votos a 47, a más de 100 nominados del presidente Donald Trump para el poder ejecutivo, la mayoría de ellos incluidos en un gran paquete de 103 nominados. Los nominados, en su mayoría poco controvertidos, incluían a un nuevo director de la Oficina de Protección Financiera del Consumidor, dos miembros de la Comisión de Bolsa y Valores, cinco fiscales federales, subsecretarios y vicesecretarios de distintos departamentos del gabinete, unas dos docenas de embajadores y un nuevo director del Centro Nacional de Contraterrorismo. Los republicanos intentan cubrir el mayor número posible de puestos antes de perder el poder a comienzos del próximo año; el líder de la mayoría en el Senado, John Thune, dijo a principios de este mes que el Senado republicano ha confirmado a más de 600 nominados civiles de Trump desde comienzos de 2025. La confirmación masiva fue posible gracias a las reglas que los republicanos cambiaron en septiembre de 2025, que permiten avanzar varias nominaciones de menor rango y no judiciales con mayoría simple, pero no se aplican a las nominaciones judiciales ni a los altos cargos del gabinete. El líder demócrata del Senado, Chuck Schumer, dijo a AP en noviembre que su mayoría \"no va a permitir ningún nominado pésimo\".",
+          "why": "Que los republicanos confirmen un gran paquete de nominados antes de perder su mayoría en el Senado influirá en la composición del Gobierno de Trump durante los próximos dos años, y anticipa que las confirmaciones podrían ser más difíciles cuando los demócratas tomen el control del Congreso el próximo año.",
+          "tags": [
+            "Estados Unidos",
+            "Senado",
+            "Trump",
+            "Nombramientos"
+          ]
+        },
+        "fr": {
+          "title": "Le Sénat américain confirme par 50 voix contre 47, en une seule fois, plus de 100 candidats du président Trump à des postes de l'exécutif, dont la plupart figuraient dans un lot de 103, alors que les républicains s'empressent de pourvoir des postes avant que les démocrates ne prennent le contrôle du Congrès l'an prochain",
+          "location": "États-Unis · Washington",
+          "summary": "Selon l'Associated Press, le Sénat a confirmé dimanche (peu après minuit, heure de l'Est, le 20 décembre), par 50 voix contre 47, plus de 100 candidats du président Donald Trump à des postes de l'exécutif, dont la plupart faisaient partie d'un grand lot de 103 candidats regroupés. Ces candidats, pour la plupart peu controversés, comprenaient un nouveau directeur du Bureau de protection financière des consommateurs, deux membres de la Securities and Exchange Commission, cinq procureurs fédéraux, des secrétaires adjoints et sous-secrétaires dans plusieurs ministères, environ deux douzaines d'ambassadeurs et un nouveau directeur du Centre national de lutte contre le terrorisme. Les républicains cherchent à pourvoir autant de postes que possible avant de perdre le pouvoir au début de l'année prochaine ; le chef de la majorité au Sénat, John Thune, a déclaré au début du mois que le Sénat républicain avait confirmé plus de 600 candidats civils de Trump depuis le début de 2025. Cette confirmation groupée a été rendue possible par les règles modifiées par les républicains en septembre 2025, qui permettent de faire avancer plusieurs nominations de rang inférieur, non judiciaires, à la majorité simple, mais ne s'appliquent ni aux nominations judiciaires ni aux postes ministériels de haut niveau. Le chef des démocrates au Sénat, Chuck Schumer, avait déclaré à l'AP en novembre que sa majorité \"n'autorisera aucun candidat minable\".",
+          "why": "La confirmation groupée d'un grand nombre de candidats par les républicains avant de perdre leur majorité au Sénat façonnera les nominations de l'administration Trump pour les deux prochaines années et laisse présager que les confirmations pourraient devenir plus difficiles lorsque les démocrates prendront le contrôle du Congrès l'an prochain.",
+          "tags": [
+            "États-Unis",
+            "Sénat",
+            "Trump",
+            "Nominations"
+          ]
+        },
+        "hi": {
+          "title": "अमेरिकी सीनेट ने 50-47 मतों से राष्ट्रपति ट्रंप के कार्यकारी शाखा के 100 से अधिक नामित उम्मीदवारों को एक साथ पुष्टि दी, जिनमें से अधिकांश 103 लोगों की एक सामूहिक सूची में थे, जबकि रिपब्लिकन अगले साल डेमोक्रेट्स के कांग्रेस पर नियंत्रण से पहले पद भरने की जल्दी में हैं",
+          "location": "अमेरिका · वॉशिंगटन",
+          "summary": "एसोसिएटेड प्रेस ने बताया कि सीनेट ने रविवार (पूर्वी समयानुसार 20 दिसंबर को आधी रात के ठीक बाद) 50-47 मतों से राष्ट्रपति डोनाल्ड ट्रंप के कार्यकारी शाखा के 100 से अधिक नामित उम्मीदवारों की पुष्टि की, जिनमें से अधिकांश 103 नामित उम्मीदवारों के एक बड़े समूह का हिस्सा थे। ये नामित उम्मीदवार अधिकतर कम विवादित थे, जिनमें उपभोक्ता वित्तीय संरक्षण ब्यूरो के नए प्रमुख, प्रतिभूति और विनिमय आयोग के दो सदस्य, पांच अमेरिकी अटॉर्नी, विभिन्न कैबिनेट विभागों के सहायक सचिव और अवर सचिव, लगभग दो दर्जन राजदूत और राष्ट्रीय आतंकवाद-रोधी केंद्र के नए निदेशक शामिल थे। रिपब्लिकन अगले साल की शुरुआत में सत्ता खोने से पहले जितने हो सके उतने पद भरने की कोशिश कर रहे हैं; सीनेट में बहुमत के नेता जॉन थ्यून ने इस महीने की शुरुआत में कहा था कि रिपब्लिकन सीनेट ने 2025 की शुरुआत से ट्रंप के 600 से अधिक नागरिक नामित उम्मीदवारों की पुष्टि की है। यह सामूहिक पुष्टि उन नियमों के कारण संभव हुई जिन्हें रिपब्लिकन ने सितंबर 2025 में बदला था, जो निचले स्तर के कई गैर-न्यायिक नामांकनों को साधारण बहुमत से आगे बढ़ाने की अनुमति देते हैं, लेकिन न्यायिक नामांकनों या उच्च कैबिनेट पदों पर लागू नहीं होते। सीनेट में डेमोक्रेटिक नेता चक शूमर ने नवंबर में एपी से कहा था कि उनका बहुमत \"किसी भी घटिया नामित उम्मीदवार को अनुमति नहीं देगा\"।",
+          "why": "सीनेट में बहुमत खोने से पहले रिपब्लिकन द्वारा बड़ी संख्या में नामित उम्मीदवारों की पुष्टि अगले दो वर्षों में ट्रंप प्रशासन की नियुक्तियों को आकार देगी, और संकेत देती है कि अगले साल डेमोक्रेट्स के कांग्रेस पर नियंत्रण के बाद पुष्टि प्रक्रिया कठिन हो सकती है।",
+          "tags": [
+            "अमेरिका",
+            "सीनेट",
+            "ट्रंप",
+            "नियुक्तियां"
+          ]
+        },
+        "ar": {
+          "title": "مجلس الشيوخ الأمريكي يصادق بأغلبية 50 مقابل 47 دفعة واحدة على أكثر من 100 من مرشحي الرئيس ترامب لمناصب في السلطة التنفيذية، معظمهم ضمن حزمة من 103 مرشحين، فيما يسارع الجمهوريون لملء المناصب قبل سيطرة الديمقراطيين على الكونغرس العام المقبل",
+          "location": "الولايات المتحدة · واشنطن",
+          "summary": "ذكرت وكالة أسوشيتد برس أن مجلس الشيوخ صادق يوم الأحد (بعد منتصف الليل مباشرة بتوقيت شرق الولايات المتحدة في 20 ديسمبر) بأغلبية 50 صوتاً مقابل 47 على أكثر من 100 من مرشحي الرئيس دونالد ترامب لمناصب في السلطة التنفيذية، وكان معظمهم ضمن حزمة كبيرة تضم 103 مرشحين. وكان معظم هؤلاء المرشحين غير مثيرين للجدل، وشملوا رئيساً جديداً لمكتب حماية المستهلك المالية، وعضوين في هيئة الأوراق المالية والبورصات، وخمسة مدعين عامين فيدراليين، ومساعدين ووكلاء لوزراء في وزارات مختلفة، ونحو عشرين سفيراً، ومديراً جديداً للمركز الوطني لمكافحة الإرهاب. ويسعى الجمهوريون إلى ملء أكبر عدد ممكن من المناصب قبل أن يفقدوا السلطة في بداية العام المقبل؛ وقال زعيم الأغلبية في مجلس الشيوخ جون ثون في وقت سابق من هذا الشهر إن مجلس الشيوخ الجمهوري صادق على أكثر من 600 من مرشحي ترامب المدنيين منذ بداية 2025. وأصبحت هذه المصادقة الجماعية ممكنة بفضل قواعد غيّرها الجمهوريون في سبتمبر 2025، تسمح بالمضي قدماً في عدة ترشيحات أدنى مستوى وغير قضائية بأغلبية بسيطة، لكنها لا تنطبق على الترشيحات القضائية أو المناصب الوزارية العليا. وكان زعيم الديمقراطيين في مجلس الشيوخ تشاك شومر قد قال لوكالة أسوشيتد برس في نوفمبر إن أغلبيته \"لن تسمح بأي مرشحين سيئين\".",
+          "why": "مصادقة الجمهوريين على حزمة كبيرة من المرشحين قبل فقدان أغلبيتهم في مجلس الشيوخ ستشكل تعيينات إدارة ترامب خلال العامين المقبلين، وتشير إلى أن المصادقات قد تصبح أصعب عندما يسيطر الديمقراطيون على الكونغرس العام المقبل.",
+          "tags": [
+            "الولايات المتحدة",
+            "مجلس الشيوخ",
+            "ترامب",
+            "التعيينات"
+          ]
+        },
+        "ko": {
+          "title": "미국 상원, 50대 47로 트럼프 대통령의 행정부 지명자 100여 명을 한꺼번에 인준, 대부분은 103명으로 구성된 일괄 명단에 포함, 공화당은 내년 민주당이 의회를 장악하기 전에 자리를 채우려 서둘러",
+          "location": "미국 · 워싱턴",
+          "summary": "AP통신은 상원이 일요일(미국 동부시간 12월 20일 자정 직후) 50대 47로 도널드 트럼프 대통령의 행정부 지명자 100여 명을 인준했으며, 대부분은 103명의 지명자를 묶은 대규모 일괄 명단에 포함되어 있었다고 보도했다. 대체로 논란이 적은 이 지명자들에는 소비자금융보호국 신임 국장, 증권거래위원회 위원 2명, 연방검사 5명, 각 부처의 차관보와 차관, 약 20여 명의 대사, 국가대테러센터 신임 국장이 포함됐다. 공화당은 내년 초 권력을 잃기 전에 가능한 한 많은 자리를 채우려 하고 있으며, 상원 다수당 원내대표 존 분은 이달 초 공화당 상원이 2025년 초 이후 트럼프의 민간 지명자 600여 명을 인준했다고 말했다. 이번 일괄 인준은 공화당이 2025년 9월 바꾼 규칙 덕분에 가능해졌는데, 이 규칙은 하위직 비사법 지명 여러 건을 단순 과반으로 함께 처리할 수 있게 하지만 사법부 지명이나 고위 내각 직에는 적용되지 않는다. 상원 민주당 원내대표 척 슈머는 11월 AP통신에 민주당이 다수당이 되면 \"형편없는 지명자는 절대 허용하지 않을 것\"이라고 말했다.",
+          "why": "공화당이 상원 다수당 지위를 잃기 전에 대규모 지명자를 일괄 인준한 것은 향후 2년간 트럼프 행정부의 인사 구성에 영향을 주며, 내년 민주당이 의회를 장악한 뒤에는 인준이 더 어려워질 수 있음을 시사한다.",
+          "tags": [
+            "미국",
+            "상원",
+            "트럼프",
+            "인사"
+          ]
+        },
+        "id": {
+          "title": "Senat AS dengan suara 50-47 mengonfirmasi sekaligus lebih dari 100 nominasi Presiden Trump untuk cabang eksekutif, sebagian besar dalam satu paket berisi 103 orang, saat Partai Republik bergegas mengisi jabatan sebelum Partai Demokrat mengambil kendali Kongres tahun depan",
+          "location": "Amerika Serikat · Washington",
+          "summary": "Associated Press melaporkan bahwa Senat pada hari Minggu (tepat setelah tengah malam Waktu Timur pada 20 Desember) mengonfirmasi lebih dari 100 nominasi Presiden Donald Trump untuk cabang eksekutif dengan suara 50-47, sebagian besar merupakan bagian dari paket besar berisi 103 nominasi. Para nominasi yang sebagian besar tidak kontroversial itu mencakup kepala baru Biro Perlindungan Keuangan Konsumen, dua anggota Komisi Sekuritas dan Bursa, lima jaksa federal, asisten menteri dan wakil menteri di berbagai kementerian, sekitar dua lusin duta besar, dan direktur baru Pusat Kontra-terorisme Nasional. Partai Republik berupaya mengisi sebanyak mungkin jabatan sebelum kehilangan kekuasaan pada awal tahun depan; pemimpin mayoritas Senat John Thune mengatakan awal bulan ini bahwa Senat yang dikuasai Republik telah mengonfirmasi lebih dari 600 nominasi sipil Trump sejak awal 2025. Konfirmasi massal ini dimungkinkan oleh aturan yang diubah Partai Republik pada September 2025, yang memungkinkan beberapa nominasi tingkat lebih rendah dan non-yudisial dimajukan dengan suara mayoritas sederhana, tetapi tidak berlaku untuk nominasi yudisial atau jabatan kabinet tingkat tinggi. Pemimpin Demokrat Senat Chuck Schumer mengatakan kepada AP pada November bahwa mayoritasnya \"tidak akan mengizinkan nominasi yang buruk\".",
+          "why": "Konfirmasi paket besar nominasi oleh Partai Republik sebelum kehilangan mayoritas di Senat akan membentuk susunan personel pemerintahan Trump selama dua tahun ke depan, dan menandakan bahwa konfirmasi mungkin menjadi lebih sulit setelah Partai Demokrat mengambil kendali Kongres tahun depan.",
+          "tags": [
+            "Amerika Serikat",
+            "Senat",
+            "Trump",
+            "Penunjukan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "尼日尔",
+        "尼日利亚",
+        "马哈米德阿拉伯人",
+        "难民"
+      ],
+      "why": "大规模驱逐可能制造新的难民和无国籍危机，加剧萨赫勒地区的族群紧张和人道主义压力，并考验尼日尔与尼日利亚、乍得等邻国的关系。",
+      "id": "2134816124873109980",
+      "title": "【尼日尔·尼亚美】近1.3万名马哈米德阿拉伯人在尼日尔军政府要求该族群12月31日前离境后逃往尼日利亚东北部，联合国难民署警告大规模驱逐可能造成无国籍问题",
+      "location": "尼日尔·尼亚美",
+      "summary": "【尼日尔·尼亚美】半岛电视台报道，近1.3万名马哈米德阿拉伯人在尼日尔军方政府上个月下令该族群于12月31日前离开尼日尔后，已抵达尼日利亚东北部约贝州。尼日尔当局指控部分社区成员支持武装组织，该族群否认这些指控。联合国难民署警告，大规模驱逐以及护照和身份证被收回，可能使数千名马哈米德阿拉伯人成为无国籍者，法新社12月17日报道了这一警告；联合国难民署初步数据显示，自最新驱逐令以来，至少有14759名马哈米德阿拉伯人逃往尼日利亚和乍得。马哈米德阿拉伯人是传统上游牧的牲畜饲养者，与乍得和苏丹有历史联系，许多人在上世纪七八十年代因干旱和武装冲突离开乍得后定居尼日尔东南部迪法地区。这不是该族群第一次面临驱逐：2006年10月，时任总统坦贾的政府曾宣布计划将数千名该族群成员驱逐至乍得，后在邻国干预下暂停。",
+      "url": "https://x.com/AJEnglish/status/2134816124873109980",
+      "lat": 13.5116,
+      "lng": 2.1254,
+      "publishedAt": "2026-12-21T12:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Nearly 13,000 Mahamid Arabs have fled to northeastern Nigeria after Niger's military government ordered the community to leave by December 31; UNHCR warns the mass expulsion could leave people stateless",
+          "location": "Niger · Niamey",
+          "summary": "Al Jazeera reported that nearly 13,000 Mahamid Arabs have arrived in Yobe State in northeastern Nigeria after the military government in neighboring Niger ordered members of the ethnic minority last month to leave the country by December 31. Nigerien authorities have accused some members of the community of supporting armed groups, allegations the community denies. The United Nations refugee agency has warned that the mass expulsion and the withdrawal of passports and identity cards threaten to leave thousands of Mahamid Arabs stateless, the AFP news agency reported on December 17; according to preliminary UNHCR figures, at least 14,759 Mahamid Arabs have fled to Nigeria and Chad since the latest expulsion order. The Mahamid Arabs are traditionally nomadic livestock herders with historical ties to Chad and Sudan, and many began settling in Niger's southeastern Diffa region in the 1970s and 1980s after fleeing drought and armed conflict in Chad. This is not the first time the community has faced expulsion: in October 2006, the government of then-President Mamadou Tandja announced plans to deport thousands of its members to Chad, but later suspended the operation after neighboring countries intervened.",
+          "why": "The mass expulsion could create a new refugee and statelessness crisis, deepen ethnic tensions and humanitarian pressure in the Sahel, and test Niger's relations with neighbors such as Nigeria and Chad.",
+          "tags": [
+            "Niger",
+            "Nigeria",
+            "Mahamid Arabs",
+            "Refugees"
+          ]
+        },
+        "ja": {
+          "title": "ニジェール軍事政権が12月31日までの出国を命じたことを受け、マハーミド・アラブ人約1万3000人がナイジェリア北東部へ避難、国連難民高等弁務官事務所は大量追放が無国籍状態を招きうると警告",
+          "location": "ニジェール · ニアメ",
+          "summary": "アルジャジーラによると、隣国ニジェールの軍事政権が先月、少数民族であるマハーミド・アラブ人に12月31日までに国外へ出るよう命じたことを受け、約1万3000人がナイジェリア北東部のヨベ州に到着した。ニジェール当局は共同体の一部のメンバーが武装勢力を支援していると非難しているが、共同体はこれを否定している。国連難民高等弁務官事務所（UNHCR）は、大量追放とパスポートや身分証明書の取り上げによって数千人のマハーミド・アラブ人が無国籍になる恐れがあると警告しており、フランス通信が12月17日にこの警告を報じた。UNHCRの暫定集計では、最新の追放命令以降、少なくとも1万4759人のマハーミド・アラブ人がナイジェリアとチャドに逃れている。マハーミド・アラブ人は伝統的に遊牧で家畜を飼育する民族で、チャドやスーダンと歴史的なつながりがあり、多くは1970年代から80年代にチャドの干ばつや武力紛争を逃れてニジェール南東部のディファ地方に定住し始めた。この共同体が追放に直面するのは初めてではなく、2006年10月には当時のタンジャ大統領の政権が数千人をチャドへ強制送還する計画を発表したが、その後周辺国の介入を受けて作戦を停止した。",
+          "why": "大量追放は新たな難民・無国籍問題を生み、サヘル地域の民族間の緊張と人道的圧力を高め、ニジェールとナイジェリアやチャドなど周辺国との関係を試す可能性がある。",
+          "tags": [
+            "ニジェール",
+            "ナイジェリア",
+            "マハーミド・アラブ人",
+            "難民"
+          ]
+        },
+        "es": {
+          "title": "Cerca de 13.000 árabes mahamid han huido al noreste de Nigeria después de que el gobierno militar de Níger ordenara a la comunidad abandonar el país antes del 31 de diciembre; ACNUR advierte de que la expulsión masiva podría dejarlos apátridas",
+          "location": "Níger · Niamey",
+          "summary": "Al Jazeera informó de que cerca de 13.000 árabes mahamid han llegado al estado de Yobe, en el noreste de Nigeria, después de que el gobierno militar del vecino Níger ordenara el mes pasado a los miembros de esta minoría étnica abandonar el país antes del 31 de diciembre. Las autoridades nigerinas han acusado a algunos miembros de la comunidad de apoyar a grupos armados, acusaciones que la comunidad niega. La agencia de la ONU para los refugiados ha advertido de que la expulsión masiva y la retirada de pasaportes y documentos de identidad amenazan con dejar apátridas a miles de árabes mahamid, según informó la agencia AFP el 17 de diciembre; según cifras preliminares de ACNUR, al menos 14.759 árabes mahamid han huido a Nigeria y Chad desde la última orden de expulsión. Los árabes mahamid son ganaderos tradicionalmente nómadas con vínculos históricos con Chad y Sudán, y muchos empezaron a asentarse en la región suroriental de Diffa, en Níger, en las décadas de 1970 y 1980 tras huir de la sequía y los conflictos armados en Chad. No es la primera vez que la comunidad se enfrenta a una expulsión: en octubre de 2006, el gobierno del entonces presidente Mamadou Tandja anunció planes para deportar a miles de sus miembros a Chad, pero después suspendió la operación tras la intervención de países vecinos.",
+          "why": "La expulsión masiva podría crear una nueva crisis de refugiados y apatridia, agravar las tensiones étnicas y la presión humanitaria en el Sahel y poner a prueba las relaciones de Níger con vecinos como Nigeria y Chad.",
+          "tags": [
+            "Níger",
+            "Nigeria",
+            "Árabes mahamid",
+            "Refugiados"
+          ]
+        },
+        "fr": {
+          "title": "Près de 13 000 Arabes mahamid ont fui vers le nord-est du Nigeria après que le gouvernement militaire du Niger a ordonné à la communauté de quitter le pays avant le 31 décembre ; le HCR avertit que l'expulsion massive pourrait les rendre apatrides",
+          "location": "Niger · Niamey",
+          "summary": "Selon Al Jazeera, près de 13 000 Arabes mahamid sont arrivés dans l'État de Yobe, dans le nord-est du Nigeria, après que le gouvernement militaire du Niger voisin a ordonné le mois dernier aux membres de cette minorité ethnique de quitter le pays avant le 31 décembre. Les autorités nigériennes ont accusé certains membres de la communauté de soutenir des groupes armés, des accusations que la communauté nie. L'agence des Nations unies pour les réfugiés a averti que l'expulsion massive et le retrait des passeports et cartes d'identité risquent de rendre apatrides des milliers d'Arabes mahamid, a rapporté l'AFP le 17 décembre ; selon des chiffres préliminaires du HCR, au moins 14 759 Arabes mahamid ont fui vers le Nigeria et le Tchad depuis le dernier ordre d'expulsion. Les Arabes mahamid sont des éleveurs traditionnellement nomades ayant des liens historiques avec le Tchad et le Soudan, et beaucoup ont commencé à s'installer dans la région de Diffa, dans le sud-est du Niger, dans les années 1970 et 1980 après avoir fui la sécheresse et les conflits armés au Tchad. Ce n'est pas la première fois que la communauté est confrontée à une expulsion : en octobre 2006, le gouvernement du président de l'époque, Mamadou Tandja, avait annoncé un projet d'expulsion de milliers de ses membres vers le Tchad, avant de suspendre l'opération après l'intervention de pays voisins.",
+          "why": "L'expulsion massive pourrait créer une nouvelle crise de réfugiés et d'apatridie, aggraver les tensions ethniques et la pression humanitaire au Sahel, et mettre à l'épreuve les relations du Niger avec ses voisins comme le Nigeria et le Tchad.",
+          "tags": [
+            "Niger",
+            "Nigeria",
+            "Arabes mahamid",
+            "Réfugiés"
+          ]
+        },
+        "hi": {
+          "title": "नाइजर की सैन्य सरकार द्वारा 31 दिसंबर तक देश छोड़ने का आदेश दिए जाने के बाद लगभग 13,000 महामिद अरब उत्तर-पूर्वी नाइजीरिया भाग गए; संयुक्त राष्ट्र शरणार्थी एजेंसी ने चेतावनी दी कि बड़े पैमाने पर निष्कासन से वे राज्यविहीन हो सकते हैं",
+          "location": "नाइजर · नियामे",
+          "summary": "अल जज़ीरा ने बताया कि पड़ोसी नाइजर की सैन्य सरकार द्वारा पिछले महीने इस जातीय अल्पसंख्यक समुदाय के सदस्यों को 31 दिसंबर तक देश छोड़ने का आदेश दिए जाने के बाद लगभग 13,000 महामिद अरब उत्तर-पूर्वी नाइजीरिया के योबे राज्य पहुंच चुके हैं। नाइजर के अधिकारियों ने समुदाय के कुछ सदस्यों पर सशस्त्र समूहों का समर्थन करने का आरोप लगाया है, जिसे समुदाय नकारता है। संयुक्त राष्ट्र शरणार्थी एजेंसी ने चेतावनी दी है कि बड़े पैमाने पर निष्कासन और पासपोर्ट व पहचान पत्र जब्त किए जाने से हज़ारों महामिद अरब राज्यविहीन हो सकते हैं, जैसा कि एएफपी समाचार एजेंसी ने 17 दिसंबर को बताया; यूएनएचसीआर के प्रारंभिक आंकड़ों के अनुसार, नवीनतम निष्कासन आदेश के बाद से कम से कम 14,759 महामिद अरब नाइजीरिया और चाड भाग चुके हैं। महामिद अरब पारंपरिक रूप से खानाबदोश पशुपालक हैं जिनके चाड और सूडान से ऐतिहासिक संबंध हैं, और कई लोग 1970 और 1980 के दशक में चाड में सूखे और सशस्त्र संघर्ष से भागकर नाइजर के दक्षिण-पूर्वी डिफा क्षेत्र में बसने लगे थे। यह पहली बार नहीं है जब यह समुदाय निष्कासन का सामना कर रहा है: अक्टूबर 2006 में तत्कालीन राष्ट्रपति मामादौ तांजा की सरकार ने इसके हज़ारों सदस्यों को चाड निर्वासित करने की योजना की घोषणा की थी, लेकिन बाद में पड़ोसी देशों के हस्तक्षेप के बाद अभियान निलंबित कर दिया था।",
+          "why": "बड़े पैमाने पर निष्कासन से शरणार्थियों और राज्यविहीनता का नया संकट पैदा हो सकता है, साहेल क्षेत्र में जातीय तनाव और मानवीय दबाव बढ़ सकता है, और नाइजीरिया व चाड जैसे पड़ोसियों के साथ नाइजर के संबंधों की परीक्षा हो सकती है।",
+          "tags": [
+            "नाइजर",
+            "नाइजीरिया",
+            "महामिद अरब",
+            "शरणार्थी"
+          ]
+        },
+        "ar": {
+          "title": "نحو 13 ألف من عرب المحاميد فروا إلى شمال شرق نيجيريا بعد أن أمرت الحكومة العسكرية في النيجر المجتمع بالمغادرة قبل 31 ديسمبر، والمفوضية السامية للأمم المتحدة لشؤون اللاجئين تحذر من أن الطرد الجماعي قد يجعلهم عديمي الجنسية",
+          "location": "النيجر · نيامي",
+          "summary": "ذكرت الجزيرة أن نحو 13 ألف من عرب المحاميد وصلوا إلى ولاية يوبي في شمال شرق نيجيريا بعد أن أمرت الحكومة العسكرية في النيجر المجاورة الشهر الماضي أفراد هذه الأقلية العرقية بمغادرة البلاد قبل 31 ديسمبر. واتهمت سلطات النيجر بعض أفراد المجتمع بدعم جماعات مسلحة، وهي اتهامات ينفيها المجتمع. وحذرت وكالة الأمم المتحدة لشؤون اللاجئين من أن الطرد الجماعي وسحب جوازات السفر وبطاقات الهوية يهددان بجعل آلاف من عرب المحاميد عديمي الجنسية، حسبما أفادت وكالة فرانس برس في 17 ديسمبر؛ ووفقاً لأرقام أولية للمفوضية، فر ما لا يقل عن 14,759 من عرب المحاميد إلى نيجيريا وتشاد منذ أمر الطرد الأخير. وعرب المحاميد رعاة ماشية رُحّل تقليدياً لهم روابط تاريخية بتشاد والسودان، وبدأ كثيرون منهم الاستقرار في منطقة ديفا جنوب شرق النيجر في سبعينيات وثمانينيات القرن الماضي بعد فرارهم من الجفاف والنزاعات المسلحة في تشاد. وليست هذه المرة الأولى التي يواجه فيها المجتمع الطرد: ففي أكتوبر 2006 أعلنت حكومة الرئيس آنذاك مامادو تانجا خططاً لترحيل آلاف من أفراده إلى تشاد، لكنها علّقت العملية لاحقاً بعد تدخل دول مجاورة.",
+          "why": "قد يؤدي الطرد الجماعي إلى أزمة جديدة للاجئين وانعدام الجنسية، ويفاقم التوترات العرقية والضغوط الإنسانية في منطقة الساحل، ويختبر علاقات النيجر مع جيرانها مثل نيجيريا وتشاد.",
+          "tags": [
+            "النيجر",
+            "نيجيريا",
+            "عرب المحاميد",
+            "اللاجئون"
+          ]
+        },
+        "ko": {
+          "title": "니제르 군정이 마하미드 아랍인 공동체에 12월 31일까지 출국하라고 명령한 뒤 약 1만 3천 명이 나이지리아 북동부로 피난, 유엔난민기구는 대규모 추방이 무국적 상태를 초래할 수 있다고 경고",
+          "location": "니제르 · 니아메",
+          "summary": "알자지라는 이웃 나라 니제르의 군정이 지난달 소수 민족인 마하미드 아랍인들에게 12월 31일까지 나라를 떠나라고 명령한 뒤 약 1만 3천 명이 나이지리아 북동부 요베주에 도착했다고 보도했다. 니제르 당국은 공동체 일부 구성원이 무장 단체를 지원했다고 비난했으며, 공동체는 이를 부인하고 있다. 유엔난민기구는 대규모 추방과 여권 및 신분증 회수로 수천 명의 마하미드 아랍인이 무국적자가 될 위험이 있다고 경고했으며, 프랑스통신이 12월 17일 이 경고를 보도했다. 유엔난민기구의 잠정 집계에 따르면 이번 추방 명령 이후 최소 1만 4759명의 마하미드 아랍인이 나이지리아와 차드로 피난했다. 마하미드 아랍인은 전통적으로 유목 생활을 하는 목축민으로 차드, 수단과 역사적 연고가 있으며, 많은 이들이 1970~80년대 차드의 가뭄과 무력 충돌을 피해 니제르 남동부 디파 지역에 정착하기 시작했다. 이 공동체가 추방에 직면한 것은 이번이 처음이 아니며, 2006년 10월 당시 마마두 탄자 대통령 정부는 공동체 구성원 수천 명을 차드로 추방하는 계획을 발표했다가 이후 이웃 나라들의 개입으로 작전을 중단했다.",
+          "why": "대규모 추방은 새로운 난민·무국적 위기를 낳고 사헬 지역의 민족 갈등과 인도주의적 압박을 심화시킬 수 있으며, 나이지리아와 차드 등 이웃 나라와 니제르의 관계를 시험할 수 있다.",
+          "tags": [
+            "니제르",
+            "나이지리아",
+            "마하미드 아랍인",
+            "난민"
+          ]
+        },
+        "id": {
+          "title": "Hampir 13.000 Arab Mahamid melarikan diri ke timur laut Nigeria setelah pemerintah militer Niger memerintahkan komunitas itu meninggalkan negara sebelum 31 Desember; UNHCR memperingatkan pengusiran massal dapat membuat mereka tanpa kewarganegaraan",
+          "location": "Niger · Niamey",
+          "summary": "Al Jazeera melaporkan bahwa hampir 13.000 Arab Mahamid telah tiba di Negara Bagian Yobe di timur laut Nigeria setelah pemerintah militer Niger, negara tetangga, bulan lalu memerintahkan anggota kelompok minoritas etnis itu meninggalkan negara sebelum 31 Desember. Otoritas Niger menuduh sebagian anggota komunitas mendukung kelompok bersenjata, tuduhan yang dibantah oleh komunitas tersebut. Badan pengungsi PBB memperingatkan bahwa pengusiran massal serta pencabutan paspor dan kartu identitas berisiko membuat ribuan Arab Mahamid tanpa kewarganegaraan, demikian dilaporkan kantor berita AFP pada 17 Desember; menurut angka awal UNHCR, setidaknya 14.759 Arab Mahamid telah melarikan diri ke Nigeria dan Chad sejak perintah pengusiran terbaru. Arab Mahamid adalah peternak yang secara tradisional nomaden dengan ikatan historis dengan Chad dan Sudan, dan banyak yang mulai menetap di wilayah Diffa di tenggara Niger pada 1970-an dan 1980-an setelah melarikan diri dari kekeringan dan konflik bersenjata di Chad. Ini bukan pertama kalinya komunitas tersebut menghadapi pengusiran: pada Oktober 2006, pemerintah presiden saat itu Mamadou Tandja mengumumkan rencana mendeportasi ribuan anggotanya ke Chad, tetapi kemudian menangguhkan operasi itu setelah intervensi negara-negara tetangga.",
+          "why": "Pengusiran massal dapat menimbulkan krisis pengungsi dan ketiadaan kewarganegaraan baru, memperparah ketegangan etnis dan tekanan kemanusiaan di Sahel, serta menguji hubungan Niger dengan tetangga seperti Nigeria dan Chad.",
+          "tags": [
+            "Niger",
+            "Nigeria",
+            "Arab Mahamid",
+            "Pengungsi"
+          ]
+        }
+      }
+    },
+    {
+      "region": "拉美",
+      "source": "X 热点",
+      "tags": [
+        "巴西",
+        "卢拉",
+        "外交部长",
+        "内阁"
+      ],
+      "why": "外长更替发生在卢拉新任期开始前，外界将关注巴西下一阶段在对美关系、拉美区域合作和全球南方议题上的外交方向。",
+      "id": "2134801029636256138",
+      "title": "【巴西·巴西利亚】巴西总统卢拉提名总统特别顾问处副顾问、大使奥杜·阿劳若·法莱罗出任下届政府外交部长，接替毛罗·维埃拉",
+      "location": "巴西·巴西利亚",
+      "summary": "【巴西·巴西利亚】巴西国家通讯社巴西通讯社报道，巴西总统卢拉12月20日宣布，提名现任总统特别顾问处副顾问、大使奥杜·阿劳若·法莱罗出任下一届政府外交部长，接替现任外长、同为大使的毛罗·维埃拉。卢拉在YouTube直播中说：“我和毛罗·维埃拉谈过，我提名奥杜担任我的外交部长”，并称法莱罗是“年轻、很有素质的同伴”，保守派部长绝不会邀请他担任这一职务。法莱罗1996年进入外交界，现年61岁，毕业于巴拉那联邦大学农学专业，曾在巴西驻巴黎大使馆任公使衔参赞，并在委内瑞拉、厄瓜多尔以及巴西驻日内瓦国际组织代表团任职，目前协助特别顾问处处长、前外长塞尔索·阿莫林处理外交政策和主权等战略议题。卢拉同一天还确认公共管理与创新部长埃斯特·德韦克、劳动与就业部长路易斯·马里尼奥和文化部长玛格蕾特·梅内塞斯留任；此前他还宣布银行家路易斯·卡洛斯·特拉布科将执掌财政部。卢拉的新任期将于2027年1月5日开始。",
+      "url": "https://x.com/AJEnglish/status/2134801029636256138",
+      "lat": -15.8267,
+      "lng": -47.9218,
+      "publishedAt": "2026-12-21T12:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Brazilian President Lula nominates ambassador Audo Araújo Faleiro, deputy head of the presidential special advisory office, as foreign minister in his next government, replacing Mauro Vieira",
+          "location": "Brazil · Brasília",
+          "summary": "Brazil's national news agency Agência Brasil reported that President Luiz Inácio Lula da Silva announced on December 20 that he was nominating ambassador Audo Araújo Faleiro, currently deputy head of the Special Advisory Office of the President, as foreign minister in his next government, replacing the current foreign minister, ambassador Mauro Vieira. In a YouTube livestream Lula said, \"I spoke with Mauro Vieira and I am nominating Audo to be my foreign minister,\" and described Faleiro as a \"young companion of great quality\" who would never have been invited to the post by a conservative minister. Faleiro has been a diplomat since 1996 and is 61; he graduated in agronomy from the Federal University of Paraná, served as minister-counselor at the embassy in Paris and was posted to Venezuela, Ecuador and Brazil's mission to international organizations in Geneva, and now assists the office's chief, former foreign minister Celso Amorim, on strategic issues of foreign policy and sovereignty. The same day Lula confirmed that Esther Dweck (management and innovation in public services), Luiz Marinho (labor and employment) and Margareth Menezes (culture) would stay in their posts; he had earlier announced that banker Luiz Carlos Trabuco would lead the Finance Ministry. Lula's new term begins on January 5, 2027.",
+          "why": "The change of foreign minister comes just before Lula's new term begins, and observers will watch the direction of Brazil's diplomacy on relations with the US, regional cooperation in Latin America and Global South issues.",
+          "tags": [
+            "Brazil",
+            "Lula",
+            "Foreign minister",
+            "Cabinet"
+          ]
+        },
+        "ja": {
+          "title": "ブラジルのルラ大統領、大統領特別顧問室の副顧問を務めるアウド・アラウジョ・ファレイロ大使を次期政権の外相に指名、マウロ・ビエイラ氏の後任",
+          "location": "ブラジル · ブラジリア",
+          "summary": "ブラジルの国営通信ブラジル通信によると、ルイス・イナシオ・ルラ・ダ・シルバ大統領は12月20日、現在大統領特別顧問室の副顧問を務めるアウド・アラウジョ・ファレイロ大使を次期政権の外相に指名し、同じく大使の現外相マウロ・ビエイラ氏の後任とすると発表した。ルラ大統領はYouTubeのライブ配信で「マウロ・ビエイラと話し、アウドを私の外相に指名する」と述べ、ファレイロ氏を「若く、非常に優秀な仲間」で、保守的な大臣なら決してこの職に招かなかっただろうと評した。ファレイロ氏は1996年から外交官を務める61歳で、パラナ連邦大学の農学を卒業し、パリ大使館で公使参事官を務め、ベネズエラ、エクアドル、ジュネーブの国際機関駐在ブラジル代表部にも勤務し、現在は特別顧問室のトップで元外相のセルソ・アモリン氏を補佐して外交政策や主権に関する戦略的課題を担当している。ルラ大統領は同日、エステル・ドウェッキ氏（公共サービス管理・イノベーション）、ルイス・マリーニョ氏（労働・雇用）、マルガレッティ・メネゼス氏（文化）の留任も確認し、これに先立ち銀行家のルイス・カルロス・トラブコ氏が財務省を率いると発表していた。ルラ大統領の新任期は2027年1月5日に始まる。",
+          "why": "外相の交代はルラ大統領の新任期開始直前に行われ、対米関係、ラテンアメリカの地域協力、グローバルサウスの課題におけるブラジル外交の今後の方向が注目される。",
+          "tags": [
+            "ブラジル",
+            "ルラ",
+            "外相",
+            "内閣"
+          ]
+        },
+        "es": {
+          "title": "El presidente brasileño Lula nomina al embajador Audo Araújo Faleiro, subjefe de la asesoría especial de la Presidencia, como ministro de Asuntos Exteriores de su próximo gobierno, en sustitución de Mauro Vieira",
+          "location": "Brasil · Brasilia",
+          "summary": "La agencia nacional brasileña Agência Brasil informó de que el presidente Luiz Inácio Lula da Silva anunció el 20 de diciembre que nominaba al embajador Audo Araújo Faleiro, actual asesor adjunto de la Asesoría Especial del Presidente de la República, como ministro de Asuntos Exteriores de su próximo gobierno, en sustitución del actual canciller, el también embajador Mauro Vieira. En una transmisión en directo por YouTube, Lula dijo: \"Hablé con Mauro Vieira y estoy indicando a Audo para que sea mi ministro de Asuntos Exteriores\", y describió a Faleiro como un \"compañero joven, de mucha calidad\" que nunca habría sido invitado al cargo por un ministro conservador. Faleiro es diplomático desde 1996 y tiene 61 años; se graduó en agronomía en la Universidad Federal de Paraná, fue ministro consejero en la embajada en París y prestó servicio en Venezuela, Ecuador y en la misión de Brasil ante los organismos internacionales en Ginebra, y ahora asiste al jefe de la asesoría, el exministro de Exteriores Celso Amorim, en temas estratégicos de política exterior y soberanía. El mismo día, Lula confirmó que Esther Dweck (Gestión e Innovación en los Servicios Públicos), Luiz Marinho (Trabajo y Empleo) y Margareth Menezes (Cultura) seguirán en sus cargos; antes había anunciado que el banquero Luiz Carlos Trabuco dirigiría el Ministerio de Hacienda. El nuevo mandato de Lula comienza el 5 de enero de 2027.",
+          "why": "El cambio de canciller se produce justo antes del inicio del nuevo mandato de Lula, y se observará la orientación de la diplomacia brasileña en las relaciones con EE. UU., la cooperación regional en América Latina y los temas del Sur Global.",
+          "tags": [
+            "Brasil",
+            "Lula",
+            "Ministro de Exteriores",
+            "Gabinete"
+          ]
+        },
+        "fr": {
+          "title": "Le président brésilien Lula nomme l'ambassadeur Audo Araújo Faleiro, adjoint du conseiller spécial de la présidence, ministre des Affaires étrangères de son prochain gouvernement, en remplacement de Mauro Vieira",
+          "location": "Brésil · Brasília",
+          "summary": "Selon l'agence nationale brésilienne Agência Brasil, le président Luiz Inácio Lula da Silva a annoncé le 20 décembre qu'il nommait l'ambassadeur Audo Araújo Faleiro, actuellement conseiller adjoint au sein du Conseil spécial du président de la République, ministre des Affaires étrangères de son prochain gouvernement, en remplacement du ministre actuel, l'ambassadeur Mauro Vieira. Lors d'une diffusion en direct sur YouTube, Lula a déclaré : \"J'ai parlé avec Mauro Vieira et je désigne Audo pour être mon ministre des Affaires étrangères\", et a décrit Faleiro comme un \"compagnon jeune, de grande qualité\" qui n'aurait jamais été invité à ce poste par un ministre conservateur. Faleiro est diplomate depuis 1996 et a 61 ans ; diplômé en agronomie de l'Université fédérale du Paraná, il a été ministre-conseiller à l'ambassade à Paris et a servi au Venezuela, en Équateur et à la mission du Brésil auprès des organisations internationales à Genève, et il assiste aujourd'hui le chef du Conseil spécial, l'ancien ministre des Affaires étrangères Celso Amorim, sur les questions stratégiques de politique étrangère et de souveraineté. Le même jour, Lula a confirmé qu'Esther Dweck (Gestion et Innovation des services publics), Luiz Marinho (Travail et Emploi) et Margareth Menezes (Culture) resteraient à leurs postes ; il avait auparavant annoncé que le banquier Luiz Carlos Trabuco prendrait la tête du ministère des Finances. Le nouveau mandat de Lula commence le 5 janvier 2027.",
+          "why": "Le changement de ministre des Affaires étrangères intervient juste avant le début du nouveau mandat de Lula, et l'on suivra l'orientation de la diplomatie brésilienne sur les relations avec les États-Unis, la coopération régionale en Amérique latine et les questions du Sud global.",
+          "tags": [
+            "Brésil",
+            "Lula",
+            "Ministre des Affaires étrangères",
+            "Gouvernement"
+          ]
+        },
+        "hi": {
+          "title": "ब्राज़ील के राष्ट्रपति लूला ने राष्ट्रपति के विशेष सलाहकार कार्यालय के उप प्रमुख राजदूत औदो आराउजो फलेइरो को अपनी अगली सरकार में विदेश मंत्री के रूप में नामित किया, जो माउरो विएइरा की जगह लेंगे",
+          "location": "ब्राज़ील · ब्रासीलिया",
+          "summary": "ब्राज़ील की राष्ट्रीय समाचार एजेंसी अजेंसिया ब्राज़ील ने बताया कि राष्ट्रपति लुइज़ इनासियो लूला दा सिल्वा ने 20 दिसंबर को घोषणा की कि वे राजदूत औदो आराउजो फलेइरो, जो वर्तमान में गणतंत्र के राष्ट्रपति के विशेष सलाहकार कार्यालय में सहायक सलाहकार हैं, को अपनी अगली सरकार का विदेश मंत्री नामित कर रहे हैं, जो वर्तमान विदेश मंत्री और राजदूत माउरो विएइरा की जगह लेंगे। यूट्यूब पर एक लाइव प्रसारण में लूला ने कहा, \"मैंने माउरो विएइरा से बात की है और मैं औदो को अपना विदेश मंत्री बनाने का प्रस्ताव रख रहा हूं\", और फलेइरो को \"युवा, बहुत ही योग्य साथी\" बताया, जिसे कोई रूढ़िवादी मंत्री कभी इस पद के लिए आमंत्रित नहीं करता। फलेइरो 1996 से राजनयिक हैं और 61 वर्ष के हैं; उन्होंने पाराना संघीय विश्वविद्यालय से कृषि विज्ञान में स्नातक किया, पेरिस स्थित दूतावास में मंत्री-पार्षद रहे और वेनेज़ुएला, इक्वाडोर तथा जिनेवा में अंतरराष्ट्रीय संगठनों के पास ब्राज़ील के मिशन में सेवा दी, और अब वे विशेष सलाहकार कार्यालय के प्रमुख और पूर्व विदेश मंत्री सेल्सो अमोरिम की विदेश नीति और संप्रभुता से जुड़े रणनीतिक मुद्दों में सहायता करते हैं। उसी दिन लूला ने पुष्टि की कि एस्तेर द्वेक (सार्वजनिक सेवा प्रबंधन और नवाचार), लुइज़ मारिन्हो (श्रम और रोजगार) और मार्गारेथ मेनेज़ेस (संस्कृति) अपने पदों पर बने रहेंगे; इससे पहले उन्होंने घोषणा की थी कि बैंकर लुइज़ कार्लोस त्राबुको वित्त मंत्रालय का नेतृत्व करेंगे। लूला का नया कार्यकाल 5 जनवरी 2027 को शुरू होगा।",
+          "why": "विदेश मंत्री का बदलाव लूला के नए कार्यकाल की शुरुआत से ठीक पहले हुआ है, और अमेरिका के साथ संबंधों, लैटिन अमेरिका में क्षेत्रीय सहयोग और वैश्विक दक्षिण के मुद्दों पर ब्राज़ील की कूटनीति की दिशा पर नज़र रहेगी।",
+          "tags": [
+            "ब्राज़ील",
+            "लूला",
+            "विदेश मंत्री",
+            "मंत्रिमंडल"
+          ]
+        },
+        "ar": {
+          "title": "الرئيس البرازيلي لولا يرشح السفير أودو أراوجو فالييرو، نائب رئيس المكتب الاستشاري الخاص للرئاسة، وزيراً للخارجية في حكومته المقبلة خلفاً لماورو فييرا",
+          "location": "البرازيل · برازيليا",
+          "summary": "ذكرت وكالة الأنباء البرازيلية الوطنية أن الرئيس لويس إيناسيو لولا دا سيلفا أعلن في 20 ديسمبر ترشيح السفير أودو أراوجو فالييرو، المستشار المساعد حالياً في المكتب الاستشاري الخاص لرئيس الجمهورية، وزيراً للخارجية في حكومته المقبلة، خلفاً لوزير الخارجية الحالي السفير ماورو فييرا. وقال لولا في بث مباشر على يوتيوب: \"تحدثت مع ماورو فييرا وأنا أرشح أودو ليكون وزير خارجيتي\"، ووصف فالييرو بأنه \"رفيق شاب ذو كفاءة عالية\" لم يكن أي وزير محافظ ليدعوه إلى هذا المنصب. وفالييرو دبلوماسي منذ 1996 ويبلغ 61 عاماً؛ وتخرج في الهندسة الزراعية من جامعة بارانا الاتحادية، وشغل منصب وزير مستشار في السفارة في باريس، وعمل في فنزويلا والإكوادور وفي بعثة البرازيل لدى المنظمات الدولية في جنيف، ويساعد حالياً رئيس المكتب الاستشاري وزير الخارجية السابق سيلسو أموريم في القضايا الاستراتيجية المتعلقة بالسياسة الخارجية والسيادة. وفي اليوم نفسه أكد لولا بقاء إستر دويك (الإدارة والابتكار في الخدمات العامة) ولويس مارينيو (العمل والتوظيف) ومارغاريت مينيزيس (الثقافة) في مناصبهم؛ وكان قد أعلن قبل ذلك أن المصرفي لويس كارلوس ترابوكو سيتولى وزارة المالية. وتبدأ ولاية لولا الجديدة في 5 يناير 2027.",
+          "why": "يأتي تغيير وزير الخارجية قبيل بدء ولاية لولا الجديدة مباشرة، وسيُراقب اتجاه الدبلوماسية البرازيلية في العلاقات مع الولايات المتحدة والتعاون الإقليمي في أمريكا اللاتينية وقضايا الجنوب العالمي.",
+          "tags": [
+            "البرازيل",
+            "لولا",
+            "وزير الخارجية",
+            "الحكومة"
+          ]
+        },
+        "ko": {
+          "title": "브라질 룰라 대통령, 대통령 특별보좌실 부보좌관인 아우두 아라우조 팔레이루 대사를 차기 정부 외무장관으로 지명, 마우루 비에이라의 후임",
+          "location": "브라질 · 브라질리아",
+          "summary": "브라질 국영 통신사 아젠시아 브라질은 루이스 이나시우 룰라 다 시우바 대통령이 12월 20일 현재 공화국 대통령 특별보좌실의 부보좌관인 아우두 아라우조 팔레이루 대사를 차기 정부 외무장관으로 지명해 현 외무장관이자 대사인 마우루 비에이라의 후임으로 삼는다고 발표했다고 보도했다. 룰라 대통령은 유튜브 생중계에서 \"마우루 비에이라와 이야기했고, 아우두를 나의 외무장관으로 지명한다\"고 말했으며, 팔레이루를 \"젊고 매우 유능한 동지\"라며 보수적인 장관이라면 결코 이 자리에 초청하지 않았을 인물이라고 평가했다. 팔레이루는 1996년부터 외교관으로 활동해 온 61세로, 파라나 연방대학에서 농학을 전공했고 파리 대사관에서 공사참사관을 지냈으며 베네수엘라, 에콰도르, 제네바 국제기구 주재 브라질 대표부에서도 근무했고, 현재 특별보좌실 책임자이자 전 외무장관인 셀수 아모링을 보좌해 외교 정책과 주권 관련 전략 사안을 맡고 있다. 같은 날 룰라 대통령은 에스테르 드베크(공공서비스 관리·혁신), 루이스 마리뉴(노동·고용), 마르게치 메네지스(문화) 장관의 유임도 확인했으며, 이에 앞서 은행가 루이스 카를루스 트라부쿠가 재무부를 이끌 것이라고 발표한 바 있다. 룰라 대통령의 새 임기는 2027년 1월 5일 시작된다.",
+          "why": "외무장관 교체는 룰라 대통령의 새 임기 시작 직전에 이뤄졌으며, 대미 관계, 라틴아메리카 지역 협력, 글로벌 사우스 의제에서 브라질 외교의 향후 방향이 주목된다.",
+          "tags": [
+            "브라질",
+            "룰라",
+            "외무장관",
+            "내각"
+          ]
+        },
+        "id": {
+          "title": "Presiden Brasil Lula mencalonkan duta besar Audo Araújo Faleiro, wakil kepala kantor penasihat khusus kepresidenan, sebagai menteri luar negeri di pemerintahan berikutnya, menggantikan Mauro Vieira",
+          "location": "Brasil · Brasília",
+          "summary": "Kantor berita nasional Brasil Agência Brasil melaporkan bahwa Presiden Luiz Inácio Lula da Silva pada 20 Desember mengumumkan pencalonan duta besar Audo Araújo Faleiro, yang saat ini menjabat penasihat pendamping di Kantor Penasihat Khusus Presiden Republik, sebagai menteri luar negeri di pemerintahan berikutnya, menggantikan menteri luar negeri saat ini, duta besar Mauro Vieira. Dalam siaran langsung di YouTube, Lula mengatakan, \"Saya sudah berbicara dengan Mauro Vieira dan saya menunjuk Audo untuk menjadi menteri luar negeri saya,\" dan menggambarkan Faleiro sebagai \"kawan muda yang sangat berkualitas\" yang tidak akan pernah diundang ke jabatan itu oleh seorang menteri konservatif. Faleiro telah menjadi diplomat sejak 1996 dan berusia 61 tahun; ia lulus agronomi dari Universitas Federal Paraná, pernah menjadi menteri konselor di kedutaan di Paris, dan bertugas di Venezuela, Ekuador, serta misi Brasil untuk organisasi internasional di Jenewa, dan kini membantu kepala kantor penasihat, mantan menteri luar negeri Celso Amorim, dalam isu-isu strategis kebijakan luar negeri dan kedaulatan. Pada hari yang sama Lula memastikan Esther Dweck (pengelolaan dan inovasi layanan publik), Luiz Marinho (ketenagakerjaan), dan Margareth Menezes (kebudayaan) tetap di jabatan mereka; sebelumnya ia mengumumkan bankir Luiz Carlos Trabuco akan memimpin Kementerian Keuangan. Masa jabatan baru Lula dimulai pada 5 Januari 2027.",
+          "why": "Pergantian menteri luar negeri terjadi tepat sebelum masa jabatan baru Lula dimulai, dan arah diplomasi Brasil dalam hubungan dengan AS, kerja sama regional di Amerika Latin, dan isu-isu Global South akan menjadi perhatian.",
+          "tags": [
+            "Brasil",
+            "Lula",
+            "Menteri luar negeri",
+            "Kabinet"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "新加坡",
+        "Megaspeed",
+        "芯片走私",
+        "英伟达"
+      ],
+      "why": "新加坡加大对Megaspeed的调查力度，显示美中芯片出口管制争议正外溢到第三地的监管和执法，也关系到新加坡作为区域商业中心的合规声誉。",
+      "id": "2134836517818216839",
+      "title": "【新加坡】新加坡根据《公司法》任命检查员，调查涉嫌芯片走私的Megaspeed及另外三家涉及芯片业务的关联公司，称此事涉及国家公共利益",
+      "location": "新加坡·新加坡",
+      "summary": "【新加坡·新加坡】《海峡时报》报道，新加坡财政部12月21日宣布，已根据《公司法》任命检查员，调查总部位于新加坡的Megaspeed以及另外三家涉及芯片业务的公司，政府认为此事涉及新加坡的国家公共利益。财政部第二部长英兰妮·拉贾12月20日任命企业重组专家陈玉光（Nicky Tan Ng Kuang）为检查员，他是nTan Corporate Advisory首席执行官。高级部长尚穆根表示，检查员拥有广泛调查权，调查范围将“远远超出刑事调查”，包括查阅账目，并且“根据查明的事实，可能提出刑事指控”。财政部称，该公司提交给会计与企业管理局的财务报表显示其2025财年收入和资产大幅增加，令人质疑其业务及相关实体的规模；另外三家被调查公司为Monster Investment、Aurica和Luxuriate Your Life。新加坡总检察署也可能根据警方对Megaspeed涉嫌虚假申报的调查结果，在未来几天采取进一步行动；Megaspeed和美国怀疑为中国间谍的其前高管受到新加坡和美国当局调查，涉嫌将受限制的英伟达芯片转运至中国。",
+      "url": "https://x.com/business/status/2134836517818216839",
+      "lat": 1.3521,
+      "lng": 103.8198,
+      "publishedAt": "2026-12-21T12:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Singapore appoints an inspector under the Companies Act to investigate Megaspeed, suspected of chip smuggling, and three other related companies involved in the chips business, calling it a matter of national public interest",
+          "location": "Singapore · Singapore",
+          "summary": "The Straits Times reported that Singapore's Ministry of Finance said on December 21 that an inspector had been appointed under the Companies Act to investigate Megaspeed, which is headquartered in Singapore, and three other companies involved in the chips business, as the government decided it was a matter of Singapore's national public interest. Second Minister for Finance Indranee Rajah appointed corporate restructuring specialist Nicky Tan Ng Kuang, chief executive of nTan Corporate Advisory, as the inspector on December 20. Senior Minister K. Shanmugam said the inspector would have broad powers and that the investigations would go \"well beyond what a criminal investigation will do,\" including looking into its accounts, and that \"criminal charges could potentially arise based on the facts that have been found.\" The ministry said financial statements the firm filed with the Accounting and Corporate Regulatory Authority showed a substantial increase in its revenue and assets in the 2025 financial year, raising questions about the scope and scale of its activities and those of related entities; the three other companies under investigation are Monster Investment, Aurica and Luxuriate Your Life. The Attorney-General's Chambers could also take further action against Megaspeed in the coming days based on findings from police investigations into the firm for potential false declarations; Megaspeed and its former top executive, whom the US suspects of being a Chinese spy, have been under investigation by Singapore and US authorities over suspected smuggling of restricted Nvidia chips to China.",
+          "why": "Singapore stepping up its investigation into Megaspeed shows the US-China dispute over chip export controls spilling into regulation and enforcement in third countries, and bears on Singapore's compliance reputation as a regional business hub.",
+          "tags": [
+            "Singapore",
+            "Megaspeed",
+            "Chip smuggling",
+            "Nvidia"
+          ]
+        },
+        "ja": {
+          "title": "シンガポール、会社法に基づき検査官を任命し、半導体密輸の疑いがあるメガスピードと半導体事業に関わる関連3社を調査、国家の公益に関わる問題と説明",
+          "location": "シンガポール · シンガポール",
+          "summary": "ストレーツ・タイムズによると、シンガポール財務省は12月21日、会社法に基づき検査官を任命し、シンガポールに本社を置くメガスピードと半導体事業に関わる他の3社を調査すると発表し、政府はこれをシンガポールの国家の公益に関わる問題と判断した。財務担当第2相のインドラニー・ラジャ氏は12月20日、企業再生の専門家でnTan Corporate Advisoryの最高経営責任者であるニッキー・タン・ング・クアン氏を検査官に任命した。シャンムガム上級相は、検査官は広範な権限を持ち、調査は会計の確認を含め「刑事捜査が行う範囲をはるかに超える」とし、「判明した事実に基づいて刑事訴追につながる可能性がある」と述べた。財務省は、同社が会計企業規制庁に提出した財務諸表で2025会計年度の売上高と資産が大幅に増えており、同社と関連事業体の活動の範囲と規模に疑問が生じていると述べた。調査対象の他の3社はMonster Investment、Aurica、Luxuriate Your Lifeである。シンガポール検察庁も、虚偽申告の可能性を巡る警察の捜査結果に基づき、今後数日中にメガスピードに対してさらなる措置を取る可能性がある。メガスピードと、米国が中国のスパイだと疑っている元幹部は、規制対象のエヌビディア製半導体を中国へ密輸した疑いでシンガポールと米国の当局の捜査を受けている。",
+          "why": "シンガポールがメガスピードへの調査を強めたことは、半導体輸出規制を巡る米中対立が第三国の規制や法執行に波及していることを示し、地域のビジネス拠点としてのシンガポールのコンプライアンス上の評判にも関わる。",
+          "tags": [
+            "シンガポール",
+            "メガスピード",
+            "半導体密輸",
+            "エヌビディア"
+          ]
+        },
+        "es": {
+          "title": "Singapur nombra a un inspector en virtud de la Ley de Sociedades para investigar a Megaspeed, sospechosa de contrabando de chips, y a otras tres empresas relacionadas del sector de los chips, y lo considera un asunto de interés público nacional",
+          "location": "Singapur · Singapur",
+          "summary": "The Straits Times informó de que el Ministerio de Finanzas de Singapur anunció el 21 de diciembre que se había nombrado a un inspector en virtud de la Ley de Sociedades para investigar a Megaspeed, con sede en Singapur, y a otras tres empresas del sector de los chips, ya que el gobierno decidió que se trata de un asunto de interés público nacional de Singapur. La segunda ministra de Finanzas, Indranee Rajah, nombró inspector el 20 de diciembre al especialista en reestructuración empresarial Nicky Tan Ng Kuang, director ejecutivo de nTan Corporate Advisory. El ministro principal K. Shanmugam dijo que el inspector tendrá amplios poderes y que las investigaciones irán \"mucho más allá de lo que haría una investigación penal\", incluido el examen de sus cuentas, y que \"podrían derivarse cargos penales a partir de los hechos que se descubran\". El ministerio dijo que los estados financieros presentados por la empresa ante la Autoridad Reguladora de Contabilidad y Sociedades mostraban un aumento sustancial de sus ingresos y activos en el ejercicio 2025, lo que plantea preguntas sobre el alcance y la escala de sus actividades y las de entidades relacionadas; las otras tres empresas investigadas son Monster Investment, Aurica y Luxuriate Your Life. La Fiscalía General también podría tomar nuevas medidas contra Megaspeed en los próximos días a partir de los resultados de las investigaciones policiales sobre la empresa por posibles declaraciones falsas; Megaspeed y su antigua alta ejecutiva, a quien EE. UU. sospecha de ser espía china, han sido investigadas por las autoridades de Singapur y EE. UU. por el presunto contrabando a China de chips restringidos de Nvidia.",
+          "why": "El endurecimiento de la investigación de Singapur sobre Megaspeed muestra que la disputa entre EE. UU. y China sobre los controles a la exportación de chips se extiende a la regulación y la aplicación de la ley en terceros países, y afecta a la reputación de Singapur como centro regional de negocios en materia de cumplimiento.",
+          "tags": [
+            "Singapur",
+            "Megaspeed",
+            "Contrabando de chips",
+            "Nvidia"
+          ]
+        },
+        "fr": {
+          "title": "Singapour nomme un inspecteur en vertu de la loi sur les sociétés pour enquêter sur Megaspeed, soupçonnée de contrebande de puces, et trois autres sociétés liées actives dans le secteur des puces, jugeant qu'il s'agit d'une question d'intérêt public national",
+          "location": "Singapour · Singapour",
+          "summary": "Selon le Straits Times, le ministère des Finances de Singapour a annoncé le 21 décembre qu'un inspecteur avait été nommé en vertu de la loi sur les sociétés pour enquêter sur Megaspeed, dont le siège est à Singapour, et trois autres sociétés actives dans le secteur des puces, le gouvernement ayant décidé qu'il s'agissait d'une question d'intérêt public national pour Singapour. La deuxième ministre des Finances, Indranee Rajah, a nommé le 20 décembre comme inspecteur le spécialiste de la restructuration d'entreprises Nicky Tan Ng Kuang, directeur général de nTan Corporate Advisory. Le ministre principal K. Shanmugam a déclaré que l'inspecteur disposerait de larges pouvoirs et que les enquêtes iraient \"bien au-delà de ce que ferait une enquête pénale\", notamment en examinant ses comptes, et que \"des poursuites pénales pourraient découler des faits établis\". Le ministère a indiqué que les états financiers déposés par l'entreprise auprès de l'Autorité de réglementation comptable et des sociétés faisaient apparaître une hausse substantielle de son chiffre d'affaires et de ses actifs lors de l'exercice 2025, ce qui soulève des questions sur la portée et l'ampleur de ses activités et de celles d'entités liées ; les trois autres sociétés visées sont Monster Investment, Aurica et Luxuriate Your Life. Le parquet pourrait également prendre de nouvelles mesures contre Megaspeed dans les prochains jours sur la base des conclusions des enquêtes de police sur l'entreprise pour de possibles fausses déclarations ; Megaspeed et son ancienne dirigeante, que les États-Unis soupçonnent d'être une espionne chinoise, font l'objet d'enquêtes des autorités singapouriennes et américaines pour un trafic présumé vers la Chine de puces Nvidia soumises à restrictions.",
+          "why": "Le renforcement de l'enquête de Singapour sur Megaspeed montre que le différend sino-américain sur les contrôles à l'exportation de puces s'étend à la réglementation et à l'application de la loi dans des pays tiers, et touche à la réputation de conformité de Singapour en tant que centre d'affaires régional.",
+          "tags": [
+            "Singapour",
+            "Megaspeed",
+            "Contrebande de puces",
+            "Nvidia"
+          ]
+        },
+        "hi": {
+          "title": "सिंगापुर ने कंपनी अधिनियम के तहत एक निरीक्षक नियुक्त किया, जो चिप तस्करी के संदेह वाली मेगास्पीड और चिप कारोबार से जुड़ी तीन अन्य संबंधित कंपनियों की जांच करेगा, और इसे राष्ट्रीय जनहित का मामला बताया",
+          "location": "सिंगापुर · सिंगापुर",
+          "summary": "स्ट्रेट्स टाइम्स ने बताया कि सिंगापुर के वित्त मंत्रालय ने 21 दिसंबर को घोषणा की कि कंपनी अधिनियम के तहत एक निरीक्षक नियुक्त किया गया है, जो सिंगापुर में मुख्यालय वाली मेगास्पीड और चिप कारोबार से जुड़ी तीन अन्य कंपनियों की जांच करेगा, क्योंकि सरकार ने इसे सिंगापुर के राष्ट्रीय जनहित का मामला माना। वित्त की दूसरी मंत्री इंद्रानी राजाह ने 20 दिसंबर को कॉर्पोरेट पुनर्गठन विशेषज्ञ निकी टैन एन कुआंग को निरीक्षक नियुक्त किया, जो nTan Corporate Advisory के मुख्य कार्यकारी हैं। वरिष्ठ मंत्री के. षणमुगम ने कहा कि निरीक्षक के पास व्यापक अधिकार होंगे और जांच \"आपराधिक जांच की सीमा से कहीं आगे जाएगी\", जिसमें उसके खातों की जांच भी शामिल है, और \"सामने आए तथ्यों के आधार पर आपराधिक आरोप लग सकते हैं\"। मंत्रालय ने कहा कि कंपनी द्वारा लेखा और कॉर्पोरेट नियामक प्राधिकरण को दाखिल वित्तीय विवरणों में वित्त वर्ष 2025 में उसकी आय और संपत्ति में उल्लेखनीय वृद्धि दिखी, जिससे उसकी गतिविधियों और संबंधित संस्थाओं के दायरे और पैमाने पर सवाल उठते हैं; जांच के दायरे में तीन अन्य कंपनियां मॉन्स्टर इन्वेस्टमेंट, औरिका और लक्ज़ुरिएट योर लाइफ हैं। सिंगापुर का अटॉर्नी-जनरल चैंबर भी संभावित झूठी घोषणाओं को लेकर कंपनी की चल रही पुलिस जांच के निष्कर्षों के आधार पर आने वाले दिनों में मेगास्पीड के खिलाफ आगे कार्रवाई कर सकता है; मेगास्पीड और उसकी पूर्व शीर्ष अधिकारी, जिसे अमेरिका चीनी जासूस होने का संदेह करता है, प्रतिबंधित एनवीडिया चिप्स को चीन भेजने की कथित तस्करी को लेकर सिंगापुर और अमेरिकी अधिकारियों की जांच के दायरे में हैं।",
+          "why": "मेगास्पीड की जांच में सिंगापुर की सख्ती दिखाती है कि चिप निर्यात नियंत्रण पर अमेरिका-चीन विवाद तीसरे देशों के नियमन और कानून प्रवर्तन तक फैल रहा है, और यह क्षेत्रीय कारोबारी केंद्र के रूप में सिंगापुर की अनुपालन प्रतिष्ठा से भी जुड़ा है।",
+          "tags": [
+            "सिंगापुर",
+            "मेगास्पीड",
+            "चिप तस्करी",
+            "एनवीडिया"
+          ]
+        },
+        "ar": {
+          "title": "سنغافورة تعيّن مفتشاً بموجب قانون الشركات للتحقيق في شركة ميغاسبيد المشتبه في تورطها بتهريب الرقائق وثلاث شركات أخرى مرتبطة بها تعمل في مجال الرقائق، وتعتبر الأمر مسألة مصلحة وطنية عامة",
+          "location": "سنغافورة · سنغافورة",
+          "summary": "ذكرت صحيفة ستريتس تايمز أن وزارة المالية السنغافورية أعلنت في 21 ديسمبر تعيين مفتش بموجب قانون الشركات للتحقيق في شركة ميغاسبيد التي تتخذ من سنغافورة مقراً لها وثلاث شركات أخرى تعمل في مجال الرقائق، بعد أن قررت الحكومة أن الأمر يمثل مسألة مصلحة وطنية عامة لسنغافورة. وعيّنت وزيرة المالية الثانية إندراني راجا في 20 ديسمبر المتخصص في إعادة هيكلة الشركات نيكي تان نغ كوانغ، الرئيس التنفيذي لشركة nTan Corporate Advisory، مفتشاً. وقال الوزير الأول ك. شانموغام إن المفتش سيتملك صلاحيات واسعة وإن التحقيقات \"ستتجاوز بكثير ما يقوم به التحقيق الجنائي\"، بما في ذلك الاطلاع على حساباتها، وإن \"توجيه اتهامات جنائية قد ينشأ بناءً على الوقائع التي يتم التوصل إليها\". وقالت الوزارة إن البيانات المالية التي قدمتها الشركة إلى هيئة تنظيم المحاسبة والشركات أظهرت زيادة كبيرة في إيراداتها وأصولها في السنة المالية 2025، مما يثير تساؤلات حول نطاق وحجم أنشطتها وأنشطة الكيانات المرتبطة بها؛ والشركات الثلاث الأخرى قيد التحقيق هي مونستر إنفستمنت وأوريكا ولاكشورييت يور لايف. وقد تتخذ النيابة العامة السنغافورية أيضاً إجراءات إضافية ضد ميغاسبيد في الأيام المقبلة بناءً على نتائج تحقيقات الشرطة الجارية مع الشركة بشأن إقرارات كاذبة محتملة؛ وتخضع ميغاسبيد ومسؤولتها التنفيذية السابقة، التي تشك الولايات المتحدة في كونها جاسوسة صينية، لتحقيقات من السلطات السنغافورية والأمريكية بشأن تهريب مزعوم لرقائق إنفيديا المقيدة إلى الصين.",
+          "why": "تشديد سنغافورة التحقيق مع ميغاسبيد يظهر أن الخلاف الأمريكي الصيني حول ضوابط تصدير الرقائق يمتد إلى التنظيم وإنفاذ القانون في دول ثالثة، ويرتبط بسمعة سنغافورة في مجال الامتثال كمركز أعمال إقليمي.",
+          "tags": [
+            "سنغافورة",
+            "ميغاسبيد",
+            "تهريب الرقائق",
+            "إنفيديا"
+          ]
+        },
+        "ko": {
+          "title": "싱가포르, 회사법에 따라 검사관을 임명해 반도체 밀수 의혹을 받는 메가스피드와 반도체 사업 관련 다른 3개 회사를 조사, 국가 공익에 관한 사안이라고 밝혀",
+          "location": "싱가포르 · 싱가포르",
+          "summary": "스트레이츠 타임스는 싱가포르 재무부가 12월 21일 회사법에 따라 검사관을 임명해 싱가포르에 본사를 둔 메가스피드와 반도체 사업에 관련된 다른 3개 회사를 조사한다고 발표했으며, 정부가 이를 싱가포르의 국가 공익에 관한 사안으로 판단했다고 보도했다. 재무부 제2장관 인드라니 라자는 12월 20일 기업 구조조정 전문가이자 nTan Corporate Advisory 최고경영자인 니키 탄 응 쿠앙을 검사관으로 임명했다. 샨무감 선임장관은 검사관이 광범위한 권한을 가지며 회계 장부 확인을 포함해 조사가 \"형사 수사가 하는 범위를 훨씬 넘어설 것\"이고 \"밝혀진 사실에 따라 형사 기소가 이뤄질 수도 있다\"고 말했다. 재무부는 이 회사가 회계기업규제청에 제출한 재무제표에서 2025 회계연도 매출과 자산이 크게 늘어 회사와 관련 법인의 활동 범위와 규모에 의문이 제기된다고 밝혔으며, 조사 대상인 다른 3개 회사는 몬스터 인베스트먼트, 아우리카, 럭셔리에이트 유어 라이프다. 싱가포르 검찰청도 허위 신고 가능성에 대한 경찰의 수사 결과를 토대로 앞으로 며칠 안에 메가스피드에 추가 조치를 취할 수 있다. 메가스피드와 미국이 중국 스파이로 의심하는 전 고위 임원은 제한 대상인 엔비디아 반도체를 중국으로 밀수한 혐의로 싱가포르와 미국 당국의 조사를 받아 왔다.",
+          "why": "싱가포르가 메가스피드 조사를 강화한 것은 반도체 수출 통제를 둘러싼 미중 갈등이 제3국의 규제와 법 집행으로 번지고 있음을 보여주며, 지역 비즈니스 허브로서 싱가포르의 컴플라이언스 평판과도 관련된다.",
+          "tags": [
+            "싱가포르",
+            "메가스피드",
+            "반도체 밀수",
+            "엔비디아"
+          ]
+        },
+        "id": {
+          "title": "Singapura menunjuk inspektur berdasarkan Undang-Undang Perseroan untuk menyelidiki Megaspeed, yang diduga terlibat penyelundupan chip, dan tiga perusahaan terkait lain yang bergerak di bisnis chip, menyebutnya sebagai persoalan kepentingan publik nasional",
+          "location": "Singapura · Singapura",
+          "summary": "The Straits Times melaporkan bahwa Kementerian Keuangan Singapura pada 21 Desember mengumumkan penunjukan seorang inspektur berdasarkan Undang-Undang Perseroan untuk menyelidiki Megaspeed, yang berkantor pusat di Singapura, dan tiga perusahaan lain yang bergerak di bisnis chip, karena pemerintah memutuskan bahwa hal itu merupakan persoalan kepentingan publik nasional Singapura. Menteri Keuangan Kedua Indranee Rajah pada 20 Desember menunjuk spesialis restrukturisasi perusahaan Nicky Tan Ng Kuang, CEO nTan Corporate Advisory, sebagai inspektur. Menteri Senior K. Shanmugam mengatakan inspektur akan memiliki wewenang luas dan penyelidikan akan \"jauh melampaui apa yang dilakukan penyelidikan pidana\", termasuk memeriksa pembukuannya, serta bahwa \"dakwaan pidana berpotensi muncul berdasarkan fakta yang ditemukan\". Kementerian mengatakan laporan keuangan yang diajukan perusahaan kepada Otoritas Pengatur Akuntansi dan Perusahaan menunjukkan peningkatan substansial pada pendapatan dan asetnya di tahun keuangan 2025, sehingga menimbulkan pertanyaan tentang cakupan dan skala kegiatannya serta entitas terkait; tiga perusahaan lain yang diselidiki adalah Monster Investment, Aurica, dan Luxuriate Your Life. Kejaksaan Agung Singapura juga dapat mengambil tindakan lebih lanjut terhadap Megaspeed dalam beberapa hari mendatang berdasarkan temuan penyelidikan polisi yang sedang berlangsung terhadap perusahaan itu atas kemungkinan pernyataan palsu; Megaspeed dan mantan eksekutif puncaknya, yang dicurigai AS sebagai mata-mata China, telah diselidiki oleh otoritas Singapura dan AS atas dugaan penyelundupan chip Nvidia yang dibatasi ke China.",
+          "why": "Penguatan penyelidikan Singapura terhadap Megaspeed menunjukkan sengketa AS-China soal kontrol ekspor chip meluas ke regulasi dan penegakan hukum di negara ketiga, serta berkaitan dengan reputasi kepatuhan Singapura sebagai pusat bisnis regional.",
+          "tags": [
+            "Singapura",
+            "Megaspeed",
+            "Penyelundupan chip",
+            "Nvidia"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "巴基斯坦",
+        "伊朗",
+        "锡斯坦-俾路支斯坦",
+        "袭击"
+      ],
+      "why": "巴基斯坦公民在伊朗东南部边境地区再次遇袭身亡，凸显巴伊边境安全问题，可能影响两国在反恐和边境管控上的合作。",
+      "id": "2134740699056603593",
+      "title": "【伊朗·锡斯坦-俾路支斯坦】巴基斯坦外交部称四名巴基斯坦公民在伊朗东南部锡斯坦-俾路支斯坦省的一次袭击中死亡、两人受伤，要求伊朗彻查并将肇事者绳之以法",
+      "location": "伊朗·锡斯坦-俾路支斯坦",
+      "summary": "【伊朗·锡斯坦-俾路支斯坦】巴基斯坦《黎明报》报道，巴基斯坦外交部12月20日表示，四名巴基斯坦人在伊朗锡斯坦-俾路支斯坦省的一次袭击中死亡，另有两人受伤。外交部发言人萨贾德·海德尔·汗告诉《黎明报》，袭击发生在12月19日，但未公布更多细节。巴基斯坦外交部声明强烈谴责这起“怯懦的袭击”，称巴基斯坦驻伊朗外交机构正与伊朗当局联系，已要求领事探视伤者，并协调伤者治疗以及遇难者遗体遣返。声明表示，巴基斯坦期待伊朗当局全力配合这些工作，并要求彻底调查，将肇事者绳之以法，同时向遇难者家属表示慰问。去年4月，身份不明的武装人员曾在该省杀害八名来自巴哈瓦尔布尔的巴基斯坦工人。",
+      "url": "https://x.com/Reuters/status/2134740699056603593",
+      "lat": 29.4963,
+      "lng": 60.8629,
+      "publishedAt": "2026-12-21T12:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Pakistan's Foreign Office says four Pakistani nationals were killed and two injured in an attack in Iran's southeastern Sistan-Baluchestan province, and calls on Iran to investigate thoroughly and bring the perpetrators to justice",
+          "location": "Iran · Sistan-Baluchestan",
+          "summary": "Pakistan's Dawn newspaper reported that the Foreign Office said on December 20 that four Pakistanis had been killed and two others injured in an attack in Iran's Sistan-Baluchestan province. Foreign Office spokesperson Sajjad Haider Khan told Dawn that the attack took place on December 19 but did not share further details. A Foreign Office statement said Pakistan \"strongly condemns the cowardly attack,\" adding that Pakistan's diplomatic mission in Iran was in contact with Iranian authorities, had sought consular access to the injured, and was coordinating their treatment as well as the repatriation of the victims' mortal remains. The statement said Pakistan expects the full cooperation of the Iranian authorities in these efforts and calls for a thorough investigation to bring the perpetrators to justice, and extended condolences to the bereaved families. In April last year, unidentified armed men killed eight Pakistani workers from Bahawalpur in the same province.",
+          "why": "Pakistani nationals being killed again in an attack in Iran's southeastern border region highlights security problems along the Pakistan-Iran border and could affect cooperation between the two countries on counterterrorism and border control.",
+          "tags": [
+            "Pakistan",
+            "Iran",
+            "Sistan-Baluchestan",
+            "Attack"
+          ]
+        },
+        "ja": {
+          "title": "パキスタン外務省、イラン南東部スィースターン・バルーチェスターン州での襲撃でパキスタン人4人が死亡、2人が負傷と発表、イランに徹底捜査と犯人の処罰を要求",
+          "location": "イラン · スィースターン・バルーチェスターン",
+          "summary": "パキスタンのドーン紙によると、パキスタン外務省は12月20日、イランのスィースターン・バルーチェスターン州での襲撃でパキスタン人4人が死亡し、2人が負傷したと発表した。外務省報道官のサジャド・ハイダル・カーン氏はドーン紙に、襲撃は12月19日に起きたと語ったが、詳細は明らかにしなかった。外務省の声明は、パキスタンはこの「卑劣な襲撃」を「強く非難する」とし、駐イランのパキスタン外交使節団がイラン当局と連絡を取り、負傷者への領事面会を求め、負傷者の治療と犠牲者の遺体の本国送還を調整していると述べた。声明は、パキスタンはこれらの取り組みでイラン当局の全面的な協力を期待し、犯人を処罰するための徹底した捜査を求めると述べ、遺族に哀悼の意を表した。昨年4月には、身元不明の武装集団が同じ州でバハーワルプル出身のパキスタン人労働者8人を殺害していた。",
+          "why": "イラン南東部の国境地帯でパキスタン人が再び襲撃で死亡したことは、パキスタンとイランの国境の治安問題を浮き彫りにし、テロ対策や国境管理での両国の協力に影響する可能性がある。",
+          "tags": [
+            "パキスタン",
+            "イラン",
+            "スィースターン・バルーチェスターン",
+            "襲撃"
+          ]
+        },
+        "es": {
+          "title": "El Ministerio de Asuntos Exteriores de Pakistán dice que cuatro ciudadanos pakistaníes murieron y dos resultaron heridos en un ataque en la provincia suroriental iraní de Sistán-Baluchistán, y pide a Irán una investigación exhaustiva para llevar a los responsables ante la justicia",
+          "location": "Irán · Sistán-Baluchistán",
+          "summary": "El diario pakistaní Dawn informó de que el Ministerio de Asuntos Exteriores dijo el 20 de diciembre que cuatro pakistaníes habían muerto y otros dos habían resultado heridos en un ataque en la provincia iraní de Sistán-Baluchistán. El portavoz del ministerio, Sajjad Haider Khan, dijo a Dawn que el ataque ocurrió el 19 de diciembre, pero no dio más detalles. Un comunicado del ministerio dijo que Pakistán \"condena enérgicamente el cobarde ataque\", y añadió que la misión diplomática de Pakistán en Irán estaba en contacto con las autoridades iraníes, había solicitado acceso consular a los heridos y estaba coordinando su tratamiento, así como la repatriación de los restos mortales de las víctimas. El comunicado dijo que Pakistán espera la plena cooperación de las autoridades iraníes en estos esfuerzos y pide una investigación exhaustiva para llevar a los responsables ante la justicia, y expresó sus condolencias a las familias de las víctimas. En abril del año pasado, hombres armados no identificados mataron a ocho trabajadores pakistaníes de Bahawalpur en la misma provincia.",
+          "why": "Que ciudadanos pakistaníes vuelvan a morir en un ataque en la región fronteriza del sureste de Irán pone de relieve los problemas de seguridad en la frontera entre Pakistán e Irán y podría afectar a la cooperación entre ambos países en la lucha antiterrorista y el control fronterizo.",
+          "tags": [
+            "Pakistán",
+            "Irán",
+            "Sistán-Baluchistán",
+            "Ataque"
+          ]
+        },
+        "fr": {
+          "title": "Le ministère pakistanais des Affaires étrangères annonce que quatre ressortissants pakistanais ont été tués et deux blessés dans une attaque dans la province iranienne du Sistan-Baloutchistan, dans le sud-est du pays, et demande à l'Iran une enquête approfondie pour traduire les auteurs en justice",
+          "location": "Iran · Sistan-Baloutchistan",
+          "summary": "Selon le quotidien pakistanais Dawn, le ministère des Affaires étrangères a déclaré le 20 décembre que quatre Pakistanais avaient été tués et deux autres blessés dans une attaque dans la province iranienne du Sistan-Baloutchistan. Le porte-parole du ministère, Sajjad Haider Khan, a déclaré à Dawn que l'attaque avait eu lieu le 19 décembre, sans donner plus de détails. Un communiqué du ministère indique que le Pakistan \"condamne fermement cette attaque lâche\", ajoutant que la mission diplomatique du Pakistan en Iran était en contact avec les autorités iraniennes, avait demandé un accès consulaire aux blessés et coordonnait leur prise en charge ainsi que le rapatriement des dépouilles des victimes. Le communiqué précise que le Pakistan attend la pleine coopération des autorités iraniennes dans ces efforts et demande une enquête approfondie pour traduire les auteurs en justice, et présente ses condoléances aux familles endeuillées. En avril de l'année dernière, des hommes armés non identifiés avaient tué huit travailleurs pakistanais originaires de Bahawalpur dans la même province.",
+          "why": "Le fait que des ressortissants pakistanais soient à nouveau tués dans une attaque dans la région frontalière du sud-est de l'Iran met en lumière les problèmes de sécurité à la frontière entre le Pakistan et l'Iran et pourrait affecter la coopération entre les deux pays en matière de lutte antiterroriste et de contrôle des frontières.",
+          "tags": [
+            "Pakistan",
+            "Iran",
+            "Sistan-Baloutchistan",
+            "Attaque"
+          ]
+        },
+        "hi": {
+          "title": "पाकिस्तान के विदेश मंत्रालय ने कहा कि ईरान के दक्षिण-पूर्वी प्रांत सिस्तान-बलूचिस्तान में एक हमले में चार पाकिस्तानी नागरिक मारे गए और दो घायल हुए, और ईरान से गहन जांच कर दोषियों को न्याय के कटघरे में लाने की मांग की",
+          "location": "ईरान · सिस्तान-बलूचिस्तान",
+          "summary": "पाकिस्तान के अखबार डॉन ने बताया कि विदेश मंत्रालय ने 20 दिसंबर को कहा कि ईरान के सिस्तान-बलूचिस्तान प्रांत में एक हमले में चार पाकिस्तानी मारे गए और दो अन्य घायल हुए। विदेश मंत्रालय के प्रवक्ता सज्जाद हैदर खान ने डॉन को बताया कि हमला 19 दिसंबर को हुआ था, लेकिन आगे कोई विवरण नहीं दिया। मंत्रालय के एक बयान में कहा गया कि पाकिस्तान \"इस कायराना हमले की कड़ी निंदा करता है\", और कहा गया कि ईरान में पाकिस्तान का राजनयिक मिशन ईरानी अधिकारियों के संपर्क में है, उसने घायलों तक कांसुलर पहुंच की मांग की है, और उनके इलाज के साथ-साथ मृतकों के शवों को स्वदेश लाने का समन्वय कर रहा है। बयान में कहा गया कि पाकिस्तान इन प्रयासों में ईरानी अधिकारियों से पूर्ण सहयोग की अपेक्षा करता है और दोषियों को न्याय के कटघरे में लाने के लिए गहन जांच की मांग करता है, और शोक संतप्त परिवारों के प्रति संवेदना व्यक्त की गई। पिछले साल अप्रैल में अज्ञात बंदूकधारियों ने इसी प्रांत में बहावलपुर के आठ पाकिस्तानी मज़दूरों की हत्या की थी।",
+          "why": "ईरान के दक्षिण-पूर्वी सीमा क्षेत्र में पाकिस्तानी नागरिकों का फिर से हमले में मारा जाना पाकिस्तान-ईरान सीमा पर सुरक्षा समस्याओं को उजागर करता है और आतंकवाद-रोधी कार्रवाई व सीमा नियंत्रण में दोनों देशों के सहयोग को प्रभावित कर सकता है।",
+          "tags": [
+            "पाकिस्तान",
+            "ईरान",
+            "सिस्तान-बलूचिस्तान",
+            "हमला"
+          ]
+        },
+        "ar": {
+          "title": "الخارجية الباكستانية تقول إن أربعة مواطنين باكستانيين قُتلوا وأصيب اثنان في هجوم في محافظة سيستان وبلوشستان جنوب شرق إيران، وتطالب إيران بتحقيق شامل لتقديم الجناة إلى العدالة",
+          "location": "إيران · سيستان وبلوشستان",
+          "summary": "ذكرت صحيفة داون الباكستانية أن وزارة الخارجية قالت في 20 ديسمبر إن أربعة باكستانيين قُتلوا وأصيب اثنان آخران في هجوم في محافظة سيستان وبلوشستان الإيرانية. وقال المتحدث باسم الوزارة سجاد حيدر خان لصحيفة داون إن الهجوم وقع في 19 ديسمبر، لكنه لم يذكر مزيداً من التفاصيل. وقال بيان للوزارة إن باكستان \"تدين بشدة هذا الهجوم الجبان\"، مضيفاً أن البعثة الدبلوماسية الباكستانية في إيران على اتصال بالسلطات الإيرانية، وطلبت الوصول القنصلي إلى المصابين، وتنسق علاجهم وكذلك إعادة جثامين الضحايا إلى الوطن. وأضاف البيان أن باكستان تتوقع التعاون الكامل من السلطات الإيرانية في هذه الجهود وتدعو إلى تحقيق شامل لتقديم الجناة إلى العدالة، وقدم التعازي لأسر الضحايا. وفي أبريل من العام الماضي، قتل مسلحون مجهولون ثمانية عمال باكستانيين من بهاولبور في المحافظة نفسها.",
+          "why": "مقتل مواطنين باكستانيين مجدداً في هجوم في المنطقة الحدودية جنوب شرق إيران يسلط الضوء على المشكلات الأمنية على الحدود بين باكستان وإيران، وقد يؤثر على التعاون بين البلدين في مكافحة الإرهاب وضبط الحدود.",
+          "tags": [
+            "باكستان",
+            "إيران",
+            "سيستان وبلوشستان",
+            "هجوم"
+          ]
+        },
+        "ko": {
+          "title": "파키스탄 외교부, 이란 남동부 시스탄발루치스탄주에서 발생한 공격으로 파키스탄 국민 4명이 숨지고 2명이 다쳤다고 발표, 이란에 철저한 수사와 가해자 처벌을 요구",
+          "location": "이란 · 시스탄발루치스탄",
+          "summary": "파키스탄 일간 던은 외교부가 12월 20일 이란 시스탄발루치스탄주에서 발생한 공격으로 파키스탄인 4명이 숨지고 2명이 다쳤다고 밝혔다고 보도했다. 외교부 대변인 사자드 하이데르 칸은 던에 공격이 12월 19일에 일어났다고 말했지만 자세한 내용은 밝히지 않았다. 외교부 성명은 파키스탄이 이 \"비겁한 공격\"을 \"강력히 규탄한다\"고 밝히고, 이란 주재 파키스탄 외교 공관이 이란 당국과 연락하며 부상자들에 대한 영사 접견을 요청했고 부상자들의 치료와 희생자 유해의 본국 송환을 조율하고 있다고 전했다. 성명은 파키스탄이 이러한 노력에서 이란 당국의 전적인 협조를 기대하며 가해자를 처벌하기 위한 철저한 수사를 촉구한다고 밝히고 유가족에게 위로를 전했다. 지난해 4월에는 신원을 알 수 없는 무장 괴한들이 같은 주에서 바하왈푸르 출신 파키스탄 노동자 8명을 살해한 바 있다.",
+          "why": "이란 남동부 국경 지역에서 파키스탄 국민이 다시 공격으로 숨진 것은 파키스탄과 이란 국경의 치안 문제를 드러내며, 테러 대응과 국경 관리에서 양국의 협력에 영향을 줄 수 있다.",
+          "tags": [
+            "파키스탄",
+            "이란",
+            "시스탄발루치스탄",
+            "공격"
+          ]
+        },
+        "id": {
+          "title": "Kementerian Luar Negeri Pakistan mengatakan empat warga negara Pakistan tewas dan dua terluka dalam serangan di Provinsi Sistan-Baluchestan, tenggara Iran, dan mendesak Iran menyelidiki secara menyeluruh serta membawa pelaku ke pengadilan",
+          "location": "Iran · Sistan-Baluchestan",
+          "summary": "Surat kabar Pakistan Dawn melaporkan bahwa Kementerian Luar Negeri pada 20 Desember mengatakan empat warga Pakistan tewas dan dua lainnya terluka dalam serangan di Provinsi Sistan-Baluchestan, Iran. Juru bicara kementerian Sajjad Haider Khan mengatakan kepada Dawn bahwa serangan itu terjadi pada 19 Desember, tetapi tidak memberikan rincian lebih lanjut. Pernyataan kementerian mengatakan Pakistan \"mengutuk keras serangan pengecut\" tersebut, menambahkan bahwa misi diplomatik Pakistan di Iran sedang berhubungan dengan otoritas Iran, telah meminta akses konsuler kepada para korban luka, dan mengoordinasikan perawatan mereka serta pemulangan jenazah para korban. Pernyataan itu mengatakan Pakistan mengharapkan kerja sama penuh dari otoritas Iran dalam upaya ini dan menyerukan penyelidikan menyeluruh untuk membawa pelaku ke pengadilan, serta menyampaikan belasungkawa kepada keluarga korban. Pada April tahun lalu, pria bersenjata tak dikenal membunuh delapan pekerja Pakistan dari Bahawalpur di provinsi yang sama.",
+          "why": "Warga negara Pakistan yang kembali tewas dalam serangan di wilayah perbatasan tenggara Iran menyoroti masalah keamanan di perbatasan Pakistan-Iran dan dapat memengaruhi kerja sama kedua negara dalam pemberantasan terorisme dan pengendalian perbatasan.",
+          "tags": [
+            "Pakistan",
+            "Iran",
+            "Sistan-Baluchestan",
+            "Serangan"
+          ]
+        }
+      }
+    },
     {
       "region": "中东",
       "source": "X 热点",
