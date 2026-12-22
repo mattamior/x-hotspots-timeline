@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-22T12:05:00+08:00",
+  "updatedAt": "2026-12-22T20:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊朗",
+        "暗杀",
+        "化学武器",
+        "以色列"
+      ],
+      "why": "这起暗杀发生在美国与伊朗战争持续、伊拉克南部无人机袭击造成伊朗人员死亡之后，伊朗安全高官公开威胁报复，围绕伊朗化学武器问题的对抗可能从公开打击转向暗杀，地区升级风险值得关注。",
+      "id": "2135195566908772513",
+      "title": "【伊朗·萨法达什特】伊朗化学研究人员礼萨·沙拉比·法拉哈尼周日在德黑兰以西的萨法达什特遭汽车炸弹袭击身亡，Axios援引三名知情人士称他领导伊朗化学武器项目，尚无任何国家或组织宣称负责",
+      "location": "伊朗·萨法达什特",
+      "summary": "据Axios报道，化学研究人员、佩曼·帕茹赫·西纳化学工业公司首席执行官礼萨·沙拉比·法拉哈尼12月20日（周日）在德黑兰以西约30英里（约48公里）的萨法达什特乘车经过时遭遇爆炸，他与司机一同身亡；马拉德县县长对伊朗媒体表示，调查认定法拉哈尼遭暗杀。Axios记者巴拉克·拉维德援引三名直接知情人士称，法拉哈尼领导伊朗的化学武器项目；据伊朗反对派电视台“伊朗国际”报道，他的公司曾宣传自己生产亚硫酰氯，这种化学品有民用用途，也可用于制造神经毒剂。目前没有国家或组织宣称负责，以色列政府拒绝置评，但伊朗评论人士指以色列是主要嫌疑对象；Axios分析称，如果确系以色列所为，可能意味着以色列从过去两年的公开军事打击转向以往用于阻止伊朗发展大规模杀伤性武器的秘密手段。以色列近几个月声称伊朗加大了生产化学武器的力度，以色列情报机构摩萨德负责人罗曼·戈夫曼11月曾向特朗普政府介绍相关情报，但Axios称特朗普对此持怀疑态度。伊朗最高国家安全委员会秘书穆赫辛·礼萨伊随后表示，敌人在战场和经济上受挫后转而采取“仓促暗杀”，等待他们的将是“痛苦的报复”。",
+      "url": "https://x.com/axios/status/2135195566908772513",
+      "lat": 35.6917,
+      "lng": 51.0231,
+      "publishedAt": "2026-12-22T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Iranian chemistry researcher Reza Shahrabi Farahani was killed along with his driver in a car bomb attack in Safadasht, west of Tehran, on Sunday; Axios, citing three sources with direct knowledge, says he led Iran's chemical weapons project, and no country or organization has claimed responsibility",
+          "location": "Iran · Safadasht",
+          "summary": "According to Axios, Reza Shahrabi Farahani, a chemistry researcher and CEO of Peyman Pajhoh Sina Chemical Industries, was killed along with his driver in an explosion as his car passed through Safadasht, about 30 miles (about 48 kilometers) west of Tehran, on Sunday, December 20; the governor of Malard county told Iranian media that an investigation determined Farahani had been assassinated. Axios reporter Barak Ravid, citing three sources with direct knowledge, said Farahani was leading Iran's chemical weapons project; according to Iran International, an Iranian opposition television channel, his company had advertised itself as a manufacturer of thionyl chloride, a chemical with civilian uses that can also be used to produce nerve agents. No country or organization has claimed responsibility and the Israeli government declined to comment, but Iranian commentators have pointed to Israel as the key suspect; Axios noted that if Israel was indeed behind it, it could signal a shift from the overt military strikes of the past two years to the covert methods Israel previously used to prevent Iran from developing weapons of mass destruction. Israel has claimed in recent months that Iran has stepped up efforts to produce chemical weapons, and Mossad director Roman Gofman briefed the Trump administration on related intelligence in November, but Axios said Trump was skeptical. Mohsen Rezaei, secretary of Iran's Supreme National Security Council, later said that enemies, after setbacks on the battlefield and in the economy, had turned to \"hasty assassinations\" and that \"a painful revenge awaits them.\"",
+          "why": "The assassination comes as the war between the United States and Iran continues and a drone strike in southern Iraq killed Iranian personnel; a senior Iranian security official has openly threatened revenge, and the confrontation over Iran's chemical weapons may be shifting from overt strikes to assassinations, making the risk of regional escalation worth watching.",
+          "tags": [
+            "Iran",
+            "Assassination",
+            "Chemical weapons",
+            "Israel"
+          ]
+        },
+        "es": {
+          "title": "El investigador químico iraní Reza Shahrabi Farahani murió junto con su conductor en un atentado con coche bomba en Safadasht, al oeste de Teherán, el domingo; Axios, citando a tres fuentes con conocimiento directo, afirma que dirigía el proyecto de armas químicas de Irán, y ningún país u organización ha reivindicado la autoría",
+          "location": "Irán · Safadasht",
+          "summary": "Según Axios, Reza Shahrabi Farahani, investigador químico y director ejecutivo de Peyman Pajhoh Sina Chemical Industries, murió junto con su conductor en una explosión cuando su coche pasaba por Safadasht, a unos 30 millas (unos 48 kilómetros) al oeste de Teherán, el domingo 20 de diciembre; el gobernador del condado de Malard dijo a medios iraníes que una investigación determinó que Farahani fue asesinado. El reportero de Axios Barak Ravid, citando a tres fuentes con conocimiento directo, afirmó que Farahani dirigía el proyecto de armas químicas de Irán; según Iran International, un canal de televisión de la oposición iraní, su empresa se había anunciado como fabricante de cloruro de tionilo, una sustancia química con usos civiles que también puede emplearse para producir agentes nerviosos. Ningún país u organización ha reivindicado la autoría y el Gobierno israelí declinó comentar, pero comentaristas iraníes han señalado a Israel como el principal sospechoso; Axios señaló que, si Israel estuviera efectivamente detrás, podría indicar un cambio de los ataques militares abiertos de los últimos dos años hacia los métodos encubiertos que Israel empleó anteriormente para impedir que Irán desarrollara armas de destrucción masiva. Israel ha afirmado en los últimos meses que Irán ha intensificado sus esfuerzos para producir armas químicas, y el director del Mossad, Roman Gofman, informó en noviembre a la administración Trump sobre la inteligencia relacionada, pero Axios dijo que Trump se mostró escéptico. Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional de Irán, dijo después que los enemigos, tras sufrir reveses en el campo de batalla y en la economía, habían recurrido a \"asesinatos precipitados\" y que \"les espera una dolorosa venganza\".",
+          "why": "El asesinato se produce mientras continúa la guerra entre Estados Unidos e Irán y un ataque con drones en el sur de Irak mató a personal iraní; un alto funcionario de seguridad iraní ha amenazado abiertamente con represalias, y el enfrentamiento sobre las armas químicas de Irán podría estar pasando de ataques abiertos a asesinatos, por lo que merece atención el riesgo de escalada regional.",
+          "tags": [
+            "Irán",
+            "Asesinato",
+            "Armas químicas",
+            "Israel"
+          ]
+        },
+        "fr": {
+          "title": "Le chercheur en chimie iranien Reza Shahrabi Farahani a été tué avec son chauffeur dans un attentat à la voiture piégée à Safadasht, à l'ouest de Téhéran, dimanche ; Axios, citant trois sources ayant une connaissance directe du dossier, affirme qu'il dirigeait le projet d'armes chimiques de l'Iran, et aucun pays ni aucune organisation n'a revendiqué l'attaque",
+          "location": "Iran · Safadasht",
+          "summary": "Selon Axios, Reza Shahrabi Farahani, chercheur en chimie et directeur général de Peyman Pajhoh Sina Chemical Industries, a été tué avec son chauffeur dans une explosion alors que sa voiture passait à Safadasht, à environ 30 miles (environ 48 kilomètres) à l'ouest de Téhéran, le dimanche 20 décembre ; le gouverneur du comté de Malard a déclaré aux médias iraniens qu'une enquête avait établi que Farahani avait été assassiné. Le journaliste d'Axios Barak Ravid, citant trois sources ayant une connaissance directe du dossier, a affirmé que Farahani dirigeait le projet d'armes chimiques de l'Iran ; selon Iran International, une chaîne de télévision de l'opposition iranienne, son entreprise s'était présentée comme fabricant de chlorure de thionyle, un produit chimique aux usages civils qui peut aussi servir à produire des agents neurotoxiques. Aucun pays ni aucune organisation n'a revendiqué l'attaque et le gouvernement israélien a refusé de commenter, mais des commentateurs iraniens ont désigné Israël comme principal suspect ; Axios a relevé que si Israël en était effectivement responsable, cela pourrait indiquer un passage des frappes militaires ouvertes des deux dernières années aux méthodes clandestines qu'Israël utilisait auparavant pour empêcher l'Iran de développer des armes de destruction massive. Israël affirme depuis plusieurs mois que l'Iran a intensifié ses efforts pour produire des armes chimiques, et le directeur du Mossad, Roman Gofman, a présenté en novembre à l'administration Trump les renseignements correspondants, mais Axios indique que Trump s'est montré sceptique. Mohsen Rezaei, secrétaire du Conseil suprême de sécurité nationale iranien, a ensuite déclaré que les ennemis, après des revers sur le champ de bataille et dans l'économie, s'étaient tournés vers des « assassinats précipités » et qu'« une vengeance douloureuse les attend ».",
+          "why": "Cet assassinat intervient alors que la guerre entre les États-Unis et l'Iran se poursuit et qu'une frappe de drone dans le sud de l'Irak a tué des membres du personnel iranien ; un haut responsable iranien de la sécurité a ouvertement menacé de représailles, et la confrontation autour des armes chimiques iraniennes pourrait passer des frappes ouvertes aux assassinats, ce qui rend le risque d'escalade régionale digne d'attention.",
+          "tags": [
+            "Iran",
+            "Assassinat",
+            "Armes chimiques",
+            "Israël"
+          ]
+        },
+        "ja": {
+          "title": "イランの化学研究者レザ・シャフラービー・ファラハニ氏が日曜日、テヘラン西方のサファダシュトで自動車爆弾による攻撃を受け、運転手とともに死亡した。アクシオスは直接事情に詳しい3人の情報筋の話として、同氏がイランの化学兵器計画を率いていたと報じており、犯行声明を出した国や組織はない",
+          "location": "イラン · サファダシュト",
+          "summary": "アクシオスによると、化学研究者でペイマン・パジュフ・シーナー化学工業の最高経営責任者（CEO）であるレザ・シャフラービー・ファラハニ氏は、12月20日（日曜日）、テヘランの西約30マイル（約48キロ）にあるサファダシュトを車で通りかかった際に爆発に巻き込まれ、運転手とともに死亡した。マラード郡の知事はイランメディアに対し、調査の結果、ファラハニ氏は暗殺されたと判断されたと述べた。アクシオスの記者バラク・ラビド氏は、直接事情に詳しい3人の情報筋の話として、ファラハニ氏がイランの化学兵器計画を率いていたと伝えた。イランの反体制派テレビ局「イラン・インターナショナル」によると、同氏の会社は、民生用途がある一方で神経剤の製造にも使われ得る化学物質である塩化チオニルの製造業者として自社を宣伝していた。犯行声明を出した国や組織はなく、イスラエル政府はコメントを控えたが、イランの評論家らはイスラエルを主要な容疑先として挙げている。アクシオスは、もし本当にイスラエルによるものであれば、過去2年間の公然たる軍事攻撃から、イスラエルがかつてイランの大量破壊兵器開発を阻止するために用いた秘密工作へと転換した可能性を示すものになり得ると指摘した。イスラエルはここ数カ月、イランが化学兵器の生産に向けた取り組みを強化していると主張しており、イスラエル情報機関モサドのロマン・ゴフマン長官は11月、関連情報についてトランプ政権に説明したが、アクシオスはトランプ氏がこの情報に懐疑的だったと伝えている。イランの最高国家安全保障会議のモフセン・レザーイー書記はその後、敵は戦場と経済で失敗した後に「性急な暗殺」に頼るようになったとし、「痛ましい報復が彼らを待っている」と述べた。",
+          "why": "この暗殺は、米国とイランの戦争が続く中、イラク南部でのドローン攻撃でイラン関係者が死亡した後に起きた。イランの安全保障当局高官が公然と報復を警告しており、イランの化学兵器をめぐる対立が公然たる攻撃から暗殺へと移る可能性があり、地域のエスカレーションのリスクに注目する必要がある。",
+          "tags": [
+            "イラン",
+            "暗殺",
+            "化学兵器",
+            "イスラエル"
+          ]
+        },
+        "ko": {
+          "title": "이란 화학 연구자 레자 샤흐라비 파라하니가 일요일 테헤란 서쪽 사파다슈트에서 차량 폭탄 공격을 받아 운전사와 함께 숨졌다. 악시오스는 직접 알고 있는 소식통 3명을 인용해 그가 이란의 화학무기 프로젝트를 이끌었다고 보도했으며, 어떤 국가나 조직도 범행을 주장하지 않았다",
+          "location": "이란 · 사파다슈트",
+          "summary": "악시오스에 따르면 화학 연구자이자 페이만 파주흐 시나 화학공업 최고경영자(CEO)인 레자 샤흐라비 파라하니는 12월 20일(일요일) 테헤란 서쪽 약 30마일(약 48km)에 있는 사파다슈트를 차량으로 지나던 중 폭발에 휘말려 운전사와 함께 숨졌다. 말라르드 군수는 이란 언론에 조사 결과 파라하니가 암살된 것으로 판단됐다고 말했다. 악시오스 기자 바라크 라비드는 직접 알고 있는 소식통 3명을 인용해 파라하니가 이란의 화학무기 프로젝트를 이끌고 있었다고 전했다. 이란 반정부 방송 '이란 인터내셔널'에 따르면 그의 회사는 민간 용도가 있으면서 신경작용제 제조에도 사용될 수 있는 화학물질인 염화티오닐 제조업체로 자사를 홍보해 왔다. 어떤 국가나 조직도 범행을 주장하지 않았고 이스라엘 정부는 논평을 거부했지만, 이란 논평가들은 이스라엘을 주요 용의자로 지목했다. 악시오스는 만약 실제로 이스라엘의 소행이라면, 지난 2년간의 공개적인 군사 공격에서 이스라엘이 과거 이란의 대량살상무기 개발을 막기 위해 사용했던 은밀한 방식으로 전환했음을 시사할 수 있다고 분석했다. 이스라엘은 최근 몇 달간 이란이 화학무기 생산 노력을 강화했다고 주장해 왔으며, 이스라엘 정보기관 모사드의 로만 고프만 국장은 11월 관련 정보를 트럼프 행정부에 설명했지만, 악시오스는 트럼프가 이에 회의적이었다고 전했다. 이란 최고국가안보회의 모흐센 레자이 서기는 이후 적들이 전장과 경제에서 실패한 뒤 '성급한 암살'에 의존하게 됐다며 '고통스러운 복수가 그들을 기다리고 있다'고 말했다.",
+          "why": "이번 암살은 미국과 이란 간 전쟁이 계속되는 가운데 이라크 남부에서 드론 공격으로 이란 측 인사가 숨진 뒤 발생했다. 이란 안보 고위 당국자가 공개적으로 보복을 경고했으며, 이란 화학무기를 둘러싼 대립이 공개 공격에서 암살로 옮겨갈 가능성이 있어 역내 확전 위험에 주목할 필요가 있다.",
+          "tags": [
+            "이란",
+            "암살",
+            "화학무기",
+            "이스라엘"
+          ]
+        },
+        "id": {
+          "title": "Peneliti kimia Iran Reza Shahrabi Farahani tewas bersama sopirnya dalam serangan bom mobil di Safadasht, sebelah barat Teheran, pada hari Minggu; Axios, mengutip tiga sumber yang mengetahui langsung, mengatakan ia memimpin proyek senjata kimia Iran, dan belum ada negara atau organisasi yang mengklaim bertanggung jawab",
+          "location": "Iran · Safadasht",
+          "summary": "Menurut Axios, Reza Shahrabi Farahani, seorang peneliti kimia dan CEO Peyman Pajhoh Sina Chemical Industries, tewas bersama sopirnya dalam sebuah ledakan ketika mobilnya melintas di Safadasht, sekitar 30 mil (sekitar 48 kilometer) di sebelah barat Teheran, pada hari Minggu, 20 Desember; gubernur Kabupaten Malard mengatakan kepada media Iran bahwa penyelidikan menyimpulkan Farahani telah dibunuh. Jurnalis Axios Barak Ravid, mengutip tiga sumber yang mengetahui langsung, mengatakan Farahani memimpin proyek senjata kimia Iran; menurut Iran International, saluran televisi oposisi Iran, perusahaannya pernah mengiklankan diri sebagai produsen tionil klorida, bahan kimia yang memiliki kegunaan sipil tetapi juga dapat digunakan untuk memproduksi agen saraf. Belum ada negara atau organisasi yang mengklaim bertanggung jawab dan pemerintah Israel menolak berkomentar, tetapi para komentator Iran menunjuk Israel sebagai tersangka utama; Axios mencatat bahwa jika Israel memang berada di balik serangan itu, hal tersebut dapat menandakan pergeseran dari serangan militer terbuka selama dua tahun terakhir ke metode terselubung yang sebelumnya digunakan Israel untuk mencegah Iran mengembangkan senjata pemusnah massal. Israel dalam beberapa bulan terakhir mengklaim Iran telah meningkatkan upayanya memproduksi senjata kimia, dan direktur Mossad Roman Gofman pada November memberi pengarahan kepada pemerintahan Trump tentang intelijen terkait, tetapi Axios mengatakan Trump bersikap skeptis. Mohsen Rezaei, sekretaris Dewan Keamanan Nasional Tertinggi Iran, kemudian mengatakan bahwa musuh, setelah mengalami kegagalan di medan perang dan ekonomi, beralih ke \"pembunuhan tergesa-gesa\" dan bahwa \"pembalasan yang menyakitkan menanti mereka\".",
+          "why": "Pembunuhan ini terjadi saat perang antara Amerika Serikat dan Iran masih berlangsung dan serangan drone di Irak selatan menewaskan personel Iran; seorang pejabat keamanan senior Iran secara terbuka mengancam pembalasan, dan konfrontasi seputar senjata kimia Iran mungkin bergeser dari serangan terbuka ke pembunuhan, sehingga risiko eskalasi kawasan perlu dicermati.",
+          "tags": [
+            "Iran",
+            "Pembunuhan",
+            "Senjata kimia",
+            "Israel"
+          ]
+        },
+        "hi": {
+          "title": "ईरानी रसायन शोधकर्ता रेज़ा शहराबी फराहानी रविवार को तेहरान के पश्चिम में सफादश्त में कार बम हमले में अपने ड्राइवर के साथ मारे गए; एक्सियोस ने प्रत्यक्ष जानकारी रखने वाले तीन सूत्रों के हवाले से कहा कि वे ईरान की रासायनिक हथियार परियोजना का नेतृत्व कर रहे थे, और किसी देश या संगठन ने जिम्मेदारी नहीं ली है",
+          "location": "ईरान · सफादश्त",
+          "summary": "एक्सियोस के अनुसार, रसायन शोधकर्ता और पेमान पजुह सीना केमिकल इंडस्ट्रीज के मुख्य कार्यकारी अधिकारी रेज़ा शहराबी फराहानी 20 दिसंबर (रविवार) को तेहरान से लगभग 30 मील (लगभग 48 किलोमीटर) पश्चिम स्थित सफादश्त से अपनी कार में गुजरते समय हुए विस्फोट में अपने ड्राइवर के साथ मारे गए; मलार्ड काउंटी के गवर्नर ने ईरानी मीडिया को बताया कि जांच में फराहानी की हत्या किए जाने की पुष्टि हुई। एक्सियोस के पत्रकार बरक रविद ने प्रत्यक्ष जानकारी रखने वाले तीन सूत्रों के हवाले से कहा कि फराहानी ईरान की रासायनिक हथियार परियोजना का नेतृत्व कर रहे थे; ईरानी विपक्षी टेलीविजन चैनल 'ईरान इंटरनेशनल' की रिपोर्ट के अनुसार, उनकी कंपनी ने खुद को थायोनिल क्लोराइड का निर्माता बताया था, यह ऐसा रसायन है जिसके नागरिक उपयोग हैं, लेकिन इसका इस्तेमाल तंत्रिका एजेंट बनाने में भी हो सकता है। किसी देश या संगठन ने जिम्मेदारी नहीं ली है और इजरायल सरकार ने टिप्पणी से इनकार किया, लेकिन ईरानी टिप्पणीकारों ने इजरायल को मुख्य संदिग्ध बताया है; एक्सियोस ने कहा कि यदि इसके पीछे वास्तव में इजरायल है, तो यह पिछले दो वर्षों के खुले सैन्य हमलों से उन गुप्त तरीकों की ओर बदलाव का संकेत हो सकता है, जिनका इस्तेमाल इजरायल पहले ईरान को सामूहिक विनाश के हथियार विकसित करने से रोकने के लिए करता था। इजरायल ने हाल के महीनों में दावा किया है कि ईरान ने रासायनिक हथियार बनाने के प्रयास तेज कर दिए हैं, और इजरायली खुफिया एजेंसी मोसाद के निदेशक रोमन गोफमैन ने नवंबर में ट्रंप प्रशासन को संबंधित खुफिया जानकारी से अवगत कराया था, लेकिन एक्सियोस के अनुसार ट्रंप इस पर संशय में थे। ईरान की सर्वोच्च राष्ट्रीय सुरक्षा परिषद के सचिव मोहसिन रेजाई ने बाद में कहा कि दुश्मनों ने युद्धक्षेत्र और अर्थव्यवस्था में विफलताओं के बाद 'जल्दबाजी वाली हत्याओं' का सहारा लिया है और 'दर्दनाक प्रतिशोध उनका इंतजार कर रहा है'।",
+          "why": "यह हत्या ऐसे समय हुई है जब अमेरिका और ईरान के बीच युद्ध जारी है और दक्षिणी इराक में ड्रोन हमले में ईरानी कर्मी मारे गए; ईरान के एक वरिष्ठ सुरक्षा अधिकारी ने खुलेआम प्रतिशोध की धमकी दी है, और ईरान के रासायनिक हथियारों को लेकर टकराव खुले हमलों से हत्याओं की ओर बढ़ सकता है, इसलिए क्षेत्रीय तनाव बढ़ने के जोखिम पर नजर रखना जरूरी है।",
+          "tags": [
+            "ईरान",
+            "हत्या",
+            "रासायनिक हथियार",
+            "इजरायल"
+          ]
+        },
+        "ar": {
+          "title": "الباحث الكيميائي الإيراني رضا شهرابي فراهاني قُتل مع سائقه في هجوم بسيارة مفخخة في صفادشت غرب طهران يوم الأحد؛ وأفادت أكسيوس نقلا عن ثلاثة مصادر مطلعة مباشرة بأنه كان يقود مشروع الأسلحة الكيميائية الإيراني، ولم تعلن أي دولة أو جهة مسؤوليتها",
+          "location": "إيران · صفادشت",
+          "summary": "بحسب أكسيوس، قُتل الباحث الكيميائي والرئيس التنفيذي لشركة بيمان بزوه سينا للصناعات الكيميائية رضا شهرابي فراهاني مع سائقه في انفجار وقع أثناء مرور سيارته في صفادشت، على بعد نحو 30 ميلا (نحو 48 كيلومترا) غرب طهران، يوم الأحد 20 ديسمبر؛ وقال حاكم مقاطعة ملارد لوسائل إعلام إيرانية إن التحقيق خلص إلى أن فراهاني تعرض للاغتيال. وقال مراسل أكسيوس باراك رافيد، نقلا عن ثلاثة مصادر مطلعة مباشرة، إن فراهاني كان يقود مشروع الأسلحة الكيميائية الإيراني؛ وبحسب قناة \"إيران إنترناشيونال\" التلفزيونية المعارضة، أعلنت شركته عن نفسها كمصنّعة لكلوريد الثيونيل، وهي مادة كيميائية لها استخدامات مدنية لكن يمكن استخدامها أيضا لإنتاج عوامل الأعصاب. ولم تعلن أي دولة أو جهة مسؤوليتها ورفضت الحكومة الإسرائيلية التعليق، لكن معلقين إيرانيين أشاروا إلى إسرائيل باعتبارها المشتبه به الرئيسي؛ وأشارت أكسيوس إلى أنه إذا كانت إسرائيل فعلا وراء العملية، فقد يدل ذلك على تحول من الضربات العسكرية العلنية خلال العامين الماضيين إلى الأساليب السرية التي استخدمتها إسرائيل سابقا لمنع إيران من تطوير أسلحة دمار شامل. وزعمت إسرائيل في الأشهر الأخيرة أن إيران كثفت جهودها لإنتاج أسلحة كيميائية، وأطلع مدير جهاز الموساد رومان غوفمان إدارة ترامب في نوفمبر على المعلومات الاستخباراتية ذات الصلة، لكن أكسيوس قالت إن ترامب كان متشككا. وقال محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، لاحقا إن الأعداء، بعد إخفاقاتهم في ساحة المعركة والاقتصاد، لجأوا إلى \"اغتيالات متسرعة\" وإن \"انتقاما مؤلما ينتظرهم\".",
+          "why": "وقع هذا الاغتيال فيما تستمر الحرب بين الولايات المتحدة وإيران وبعد مقتل عناصر إيرانيين في هجوم بطائرة مسيرة في جنوب العراق؛ وقد هدد مسؤول أمني إيراني رفيع بالانتقام علنا، وقد تتحول المواجهة بشأن الأسلحة الكيميائية الإيرانية من الضربات العلنية إلى الاغتيالات، ما يستدعي متابعة خطر التصعيد الإقليمي.",
+          "tags": [
+            "إيران",
+            "اغتيال",
+            "أسلحة كيميائية",
+            "إسرائيل"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "乌克兰",
+        "泽连斯基",
+        "FP-7",
+        "弹道导弹"
+      ],
+      "why": "国产弹道导弹形成可验证的实战打击能力，有助于乌克兰减少对外国远程武器供应的依赖，并提升其打击俄占区纵深军事目标的能力，对俄乌战争走向和停火谈判都有影响。",
+      "id": "2135303694971207781",
+      "title": "【乌克兰·基辅】乌克兰总统泽连斯基称乌克兰国产FP-7弹道导弹当天成功打击一个俄罗斯军事目标，称这是乌克兰国产弹道导弹首次实现“百分之百有效”打击",
+      "location": "乌克兰·基辅",
+      "summary": "乌克兰总统泽连斯基12月22日在X上表示：“乌克兰的FP-7——我们的弹道导弹——今天被用于打击一个俄罗斯军事目标。成功了。”他称这是“我们自己的弹道导弹首次百分之百有效打击”，并感谢研发人员、生产商和作战人员，但没有说明具体目标。乌克兰独立新闻社援引乌克兰开源情报项目Cyber Boroshno称，导弹击中了俄占赫尔松州拉祖尔涅与普里莫尔斯克之间“波塞冬”和“塔夫里亚”两处休养中心内的俄军驻地，距前线约50公里；另一开源项目“第聂伯OSINT”援引卫星图像称，这至少是FP-7第二次打击该地点。泽连斯基当天在记者会上表示，如果有机会达成并维持停火，乌克兰会支持，“但与此同时，我们必须强大”；他还说乌克兰正继续研制FP-9弹道导弹，其载荷最多800公斤、射程最远850公里。FP-7由乌克兰国防企业Fire Point制造，宣称射程最远250公里、战斗部重200公斤；泽连斯基10月1日曾说乌军首次在实战中使用FP-7，但当时未说明目标或打击效果。",
+      "url": "https://x.com/KyivIndependent/status/2135303694971207781",
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "publishedAt": "2026-12-22T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Ukrainian President Zelensky says Ukraine's domestically produced FP-7 ballistic missile successfully struck a Russian military target that day, calling it the first \"100% effective\" strike by a Ukrainian-made ballistic missile",
+          "location": "Ukraine · Kyiv",
+          "summary": "Ukrainian President Volodymyr Zelensky said on X on December 22: \"Ukraine's FP-7 — our ballistic missile — was used against a Russian military target today. Successfully.\" He called it \"the first 100% effective strike with our own ballistic missile\" and thanked the developers, manufacturers and soldiers, but did not specify the target. The Kyiv Independent, citing the Ukrainian open-source intelligence project Cyber Boroshno, said the missile struck a Russian troop deployment at the Poseidon and Tavriia recreation centers between the settlements of Lazurne and Prymorske in the Russian-occupied part of Kherson Oblast, about 50 kilometers from the front line; another open-source project, Dnipro OSINT, citing satellite imagery, said this was at least the second FP-7 strike on the site. At a press briefing that day, Zelensky said that if there was an opportunity to agree to a ceasefire and maintain it, Ukraine would support it, \"but at the same time, we must be strong\"; he also said Ukraine was continuing work on the FP-9 ballistic missile, designed to carry a payload of up to 800 kilograms and strike at ranges of up to 850 kilometers. The FP-7 is manufactured by the Ukrainian defense company Fire Point and is designed with a claimed range of up to 250 kilometers and a 200-kilogram warhead; on October 1, Zelensky said Ukrainian forces had used the FP-7 in combat for the first time, but did not identify the target or say how successful it had been.",
+          "why": "A domestically produced ballistic missile demonstrating verifiable combat effectiveness would help Ukraine reduce its dependence on foreign long-range weapons supplies and improve its ability to hit military targets deep in Russian-occupied territory, with implications for the course of the Russia-Ukraine war and ceasefire talks.",
+          "tags": [
+            "Ukraine",
+            "Zelensky",
+            "FP-7",
+            "Ballistic missile"
+          ]
+        },
+        "es": {
+          "title": "El presidente ucraniano Zelenski afirma que el misil balístico FP-7 de fabricación nacional de Ucrania alcanzó con éxito ese día un objetivo militar ruso, y lo califica como el primer ataque \"100% eficaz\" de un misil balístico fabricado en Ucrania",
+          "location": "Ucrania · Kiev",
+          "summary": "El presidente ucraniano Volodímir Zelenski dijo en X el 22 de diciembre: \"El FP-7 de Ucrania, nuestro misil balístico, fue utilizado hoy contra un objetivo militar ruso. Con éxito\". Lo calificó como \"el primer ataque 100% eficaz con nuestro propio misil balístico\" y agradeció a los desarrolladores, fabricantes y soldados, pero no especificó el objetivo. El Kyiv Independent, citando el proyecto ucraniano de inteligencia de fuentes abiertas Cyber Boroshno, dijo que el misil alcanzó un despliegue de tropas rusas en los centros recreativos Poseidón y Tavriia, entre las localidades de Lazurne y Prymorske, en la parte de la región de Jersón ocupada por Rusia, a unos 50 kilómetros del frente; otro proyecto de fuentes abiertas, Dnipro OSINT, citando imágenes satelitales, dijo que se trataba al menos del segundo ataque del FP-7 contra ese lugar. En una rueda de prensa ese día, Zelenski dijo que, si hubiera oportunidad de acordar un alto el fuego y mantenerlo, Ucrania lo apoyaría, \"pero al mismo tiempo debemos ser fuertes\"; también dijo que Ucrania seguía trabajando en el misil balístico FP-9, diseñado para llevar una carga de hasta 800 kilogramos y alcanzar distancias de hasta 850 kilómetros. El FP-7 es fabricado por la empresa de defensa ucraniana Fire Point y está diseñado con un alcance declarado de hasta 250 kilómetros y una ojiva de 200 kilogramos; el 1 de octubre, Zelenski dijo que las fuerzas ucranianas habían usado el FP-7 en combate por primera vez, pero no identificó el objetivo ni dijo cuán exitoso había sido.",
+          "why": "Que un misil balístico de fabricación nacional demuestre una eficacia de combate verificable ayudaría a Ucrania a reducir su dependencia de los suministros extranjeros de armas de largo alcance y a mejorar su capacidad para atacar objetivos militares en la retaguardia del territorio ocupado por Rusia, con implicaciones para el curso de la guerra ruso-ucraniana y las negociaciones de alto el fuego.",
+          "tags": [
+            "Ucrania",
+            "Zelenski",
+            "FP-7",
+            "Misil balístico"
+          ]
+        },
+        "fr": {
+          "title": "Le président ukrainien Zelensky affirme que le missile balistique FP-7 de fabrication ukrainienne a frappé avec succès ce jour-là une cible militaire russe, et le qualifie de première frappe « efficace à 100 % » d'un missile balistique fabriqué en Ukraine",
+          "location": "Ukraine · Kiev",
+          "summary": "Le président ukrainien Volodymyr Zelensky a déclaré sur X le 22 décembre : « Le FP-7 ukrainien — notre missile balistique — a été utilisé aujourd'hui contre une cible militaire russe. Avec succès. » Il a parlé de « la première frappe efficace à 100 % avec notre propre missile balistique » et a remercié les concepteurs, les fabricants et les soldats, sans préciser la cible. Le Kyiv Independent, citant le projet ukrainien de renseignement en sources ouvertes Cyber Boroshno, a indiqué que le missile avait frappé un déploiement de troupes russes dans les centres de loisirs Poseidon et Tavriia, entre les localités de Lazurne et Prymorske, dans la partie de la région de Kherson occupée par la Russie, à environ 50 kilomètres du front ; un autre projet en sources ouvertes, Dnipro OSINT, citant des images satellites, a indiqué qu'il s'agissait d'au moins la deuxième frappe du FP-7 sur ce site. Lors d'un point de presse ce jour-là, Zelensky a déclaré que s'il y avait une possibilité de conclure un cessez-le-feu et de le maintenir, l'Ukraine le soutiendrait, « mais en même temps, nous devons être forts » ; il a aussi dit que l'Ukraine poursuivait le développement du missile balistique FP-9, conçu pour emporter une charge allant jusqu'à 800 kilogrammes et frapper à des distances allant jusqu'à 850 kilomètres. Le FP-7 est fabriqué par l'entreprise de défense ukrainienne Fire Point et affiche une portée annoncée allant jusqu'à 250 kilomètres et une ogive de 200 kilogrammes ; le 1er octobre, Zelensky avait dit que les forces ukrainiennes avaient utilisé le FP-7 au combat pour la première fois, sans identifier la cible ni préciser l'efficacité de la frappe.",
+          "why": "Un missile balistique de fabrication nationale démontrant une efficacité au combat vérifiable aiderait l'Ukraine à réduire sa dépendance aux fournitures étrangères d'armes à longue portée et à renforcer sa capacité à frapper des cibles militaires en profondeur dans les territoires occupés par la Russie, avec des implications pour le cours de la guerre russo-ukrainienne et les négociations de cessez-le-feu.",
+          "tags": [
+            "Ukraine",
+            "Zelensky",
+            "FP-7",
+            "Missile balistique"
+          ]
+        },
+        "ja": {
+          "title": "ウクライナのゼレンスキー大統領は、ウクライナ国産のFP-7弾道ミサイルが同日、ロシアの軍事目標を攻撃することに成功したと述べ、ウクライナ製弾道ミサイルによる初の「100％効果的な」攻撃だと語った",
+          "location": "ウクライナ · キーウ",
+          "summary": "ウクライナのウォロディミル・ゼレンスキー大統領は12月22日、Xで「ウクライナのFP-7――我々の弾道ミサイル――が本日、ロシアの軍事目標に対して使用された。成功した」と述べた。同大統領はこれを「我々自身の弾道ミサイルによる初の100％効果的な攻撃」と呼び、開発者、製造者、兵士に感謝したが、具体的な目標は明らかにしなかった。キーウ・インディペンデント紙は、ウクライナのオープンソース情報プロジェクト「サイバー・ボロシノ」の分析を引用し、ミサイルはロシアが占領するヘルソン州のラズールネとプリモルスケの間にある保養施設「ポセイドン」と「タウリヤ」内のロシア軍駐屯地を攻撃したとし、前線から約50キロの地点だと伝えた。別のオープンソースプロジェクト「ドニプロOSINT」は衛星画像を引用し、これは同地点へのFP-7による少なくとも2回目の攻撃だと述べた。ゼレンスキー氏は同日の記者会見で、停戦に合意しそれを維持する機会があればウクライナは支持するが、「同時に、我々は強くなければならない」と述べた。また、最大800キロの弾頭を搭載し最大850キロの射程を持つ弾道ミサイルFP-9の開発を続けているとも述べた。FP-7はウクライナの防衛企業ファイア・ポイントが製造し、最大射程250キロ、弾頭重量200キロとされる。ゼレンスキー氏は10月1日、ウクライナ軍が初めてFP-7を実戦で使用したと述べたが、当時は目標や攻撃の成果を明らかにしなかった。",
+          "why": "国産弾道ミサイルが検証可能な実戦能力を示したことは、ウクライナが外国からの長距離兵器供給への依存を減らし、ロシア占領地域の奥深くにある軍事目標を攻撃する能力を高める助けとなり、ロシア・ウクライナ戦争の行方や停戦交渉にも影響し得る。",
+          "tags": [
+            "ウクライナ",
+            "ゼレンスキー",
+            "FP-7",
+            "弾道ミサイル"
+          ]
+        },
+        "ko": {
+          "title": "젤렌스키 우크라이나 대통령은 우크라이나 국산 FP-7 탄도미사일이 이날 러시아 군사 목표물을 성공적으로 타격했다고 밝히며, 우크라이나산 탄도미사일에 의한 첫 '100% 효과적인' 타격이라고 말했다",
+          "location": "우크라이나 · 키이우",
+          "summary": "볼로디미르 젤렌스키 우크라이나 대통령은 12월 22일 X에서 \"우크라이나의 FP-7, 우리의 탄도미사일이 오늘 러시아 군사 목표물에 사용됐다. 성공적이었다\"고 말했다. 그는 이를 \"우리 자체 탄도미사일에 의한 첫 100% 효과적인 타격\"이라고 부르며 개발자, 제조사, 장병들에게 감사를 표했지만 구체적인 목표물은 밝히지 않았다. 키이우 인디펜던트는 우크라이나 공개정보 분석 프로젝트 '사이버 보로슈노'를 인용해, 미사일이 러시아가 점령한 헤르손주 라주르네와 프리모르스케 사이에 있는 '포세이돈'과 '타우리야' 휴양시설 내 러시아군 주둔지를 타격했으며 전선에서 약 50km 떨어진 곳이라고 전했다. 또 다른 공개정보 프로젝트 '드니프로 OSINT'는 위성 이미지를 인용해 이번이 해당 지점에 대한 FP-7의 최소 두 번째 타격이라고 밝혔다. 젤렌스키는 이날 기자회견에서 휴전을 합의하고 유지할 기회가 있다면 우크라이나는 이를 지지하겠지만 \"동시에 우리는 강해야 한다\"고 말했다. 그는 또 우크라이나가 최대 800kg의 탄두를 싣고 최대 850km 거리를 타격하도록 설계된 FP-9 탄도미사일 개발을 계속하고 있다고 말했다. FP-7은 우크라이나 방산기업 파이어 포인트가 제조하며, 최대 사거리 250km, 탄두 중량 200kg으로 알려져 있다. 젤렌스키는 10월 1일 우크라이나군이 FP-7을 처음으로 실전에 사용했다고 밝혔지만 당시 목표물이나 타격 성과는 밝히지 않았다.",
+          "why": "국산 탄도미사일이 검증 가능한 실전 능력을 보여주면 우크라이나가 외국의 장거리 무기 공급에 대한 의존을 줄이고 러시아 점령지 깊숙한 군사 목표물을 타격하는 능력을 높이는 데 도움이 되며, 러시아-우크라이나 전쟁의 향방과 휴전 협상에도 영향을 줄 수 있다.",
+          "tags": [
+            "우크라이나",
+            "젤렌스키",
+            "FP-7",
+            "탄도미사일"
+          ]
+        },
+        "id": {
+          "title": "Presiden Ukraina Zelensky mengatakan rudal balistik FP-7 buatan dalam negeri Ukraina berhasil menghantam sasaran militer Rusia hari itu, dan menyebutnya serangan \"100% efektif\" pertama oleh rudal balistik buatan Ukraina",
+          "location": "Ukraina · Kyiv",
+          "summary": "Presiden Ukraina Volodymyr Zelensky mengatakan di X pada 22 Desember: \"FP-7 Ukraina — rudal balistik kami — digunakan terhadap sasaran militer Rusia hari ini. Berhasil.\" Ia menyebutnya \"serangan 100% efektif pertama dengan rudal balistik kami sendiri\" dan berterima kasih kepada para pengembang, produsen, dan prajurit, tetapi tidak menyebutkan sasaran secara spesifik. The Kyiv Independent, mengutip proyek intelijen sumber terbuka Ukraina Cyber Boroshno, mengatakan rudal itu menghantam tempat pasukan Rusia bermarkas di pusat rekreasi Poseidon dan Tavriia di antara permukiman Lazurne dan Prymorske di bagian wilayah Kherson yang diduduki Rusia, sekitar 50 kilometer dari garis depan; proyek sumber terbuka lain, Dnipro OSINT, mengutip citra satelit, mengatakan ini setidaknya serangan FP-7 kedua ke lokasi tersebut. Dalam konferensi pers hari itu, Zelensky mengatakan jika ada peluang untuk menyepakati gencatan senjata dan mempertahankannya, Ukraina akan mendukungnya, \"tetapi pada saat yang sama, kami harus kuat\"; ia juga mengatakan Ukraina terus mengerjakan rudal balistik FP-9, yang dirancang untuk membawa muatan hingga 800 kilogram dan menghantam sasaran hingga jarak 850 kilometer. FP-7 diproduksi oleh perusahaan pertahanan Ukraina Fire Point dan dirancang dengan klaim jangkauan hingga 250 kilometer serta hulu ledak seberat 200 kilogram; pada 1 Oktober, Zelensky mengatakan pasukan Ukraina telah menggunakan FP-7 dalam pertempuran untuk pertama kalinya, tetapi tidak menyebutkan sasarannya atau seberapa berhasil serangan itu.",
+          "why": "Rudal balistik buatan dalam negeri yang menunjukkan efektivitas tempur yang dapat diverifikasi akan membantu Ukraina mengurangi ketergantungan pada pasokan senjata jarak jauh dari luar negeri dan meningkatkan kemampuannya menghantam sasaran militer jauh di wilayah pendudukan Rusia, dengan implikasi bagi jalannya perang Rusia-Ukraina dan perundingan gencatan senjata.",
+          "tags": [
+            "Ukraina",
+            "Zelensky",
+            "FP-7",
+            "Rudal balistik"
+          ]
+        },
+        "hi": {
+          "title": "यूक्रेन के राष्ट्रपति जेलेंस्की ने कहा कि यूक्रेन की स्वदेश निर्मित FP-7 बैलिस्टिक मिसाइल ने उस दिन एक रूसी सैन्य लक्ष्य पर सफलतापूर्वक हमला किया, और इसे यूक्रेन निर्मित बैलिस्टिक मिसाइल का पहला '100% प्रभावी' हमला बताया",
+          "location": "यूक्रेन · कीव",
+          "summary": "यूक्रेन के राष्ट्रपति वोलोदिमिर जेलेंस्की ने 22 दिसंबर को X पर कहा: \"यूक्रेन की FP-7 — हमारी बैलिस्टिक मिसाइल — का आज एक रूसी सैन्य लक्ष्य के खिलाफ इस्तेमाल किया गया। सफलतापूर्वक।\" उन्होंने इसे \"हमारी अपनी बैलिस्टिक मिसाइल से पहला 100% प्रभावी हमला\" बताया और डेवलपर्स, निर्माताओं और सैनिकों को धन्यवाद दिया, लेकिन लक्ष्य का उल्लेख नहीं किया। कीव इंडिपेंडेंट ने यूक्रेनी ओपन-सोर्स इंटेलिजेंस प्रोजेक्ट साइबर बोरोश्नो के हवाले से कहा कि मिसाइल ने रूस के कब्जे वाले खेरसॉन क्षेत्र में लाजुर्ने और प्रिमोर्स्के बस्तियों के बीच 'पोसीडॉन' और 'तावरिया' मनोरंजन केंद्रों में तैनात रूसी सैनिकों पर हमला किया, जो मोर्चे से लगभग 50 किलोमीटर दूर है; एक अन्य ओपन-सोर्स प्रोजेक्ट 'द्निप्रो OSINT' ने उपग्रह तस्वीरों के हवाले से कहा कि यह उस स्थल पर FP-7 का कम से कम दूसरा हमला था। उसी दिन एक प्रेस ब्रीफिंग में जेलेंस्की ने कहा कि अगर युद्धविराम पर सहमत होने और उसे बनाए रखने का अवसर मिला, तो यूक्रेन उसका समर्थन करेगा, \"लेकिन साथ ही हमें मजबूत होना होगा\"; उन्होंने यह भी कहा कि यूक्रेन FP-9 बैलिस्टिक मिसाइल पर काम जारी रखे हुए है, जिसे 800 किलोग्राम तक का पेलोड ले जाने और 850 किलोमीटर तक की दूरी पर हमला करने के लिए डिजाइन किया गया है। FP-7 का निर्माण यूक्रेनी रक्षा कंपनी फायर पॉइंट करती है और इसकी दावा की गई मारक क्षमता 250 किलोमीटर तक तथा वारहेड 200 किलोग्राम का है; 1 अक्टूबर को जेलेंस्की ने कहा था कि यूक्रेनी सेना ने पहली बार FP-7 का युद्ध में इस्तेमाल किया, लेकिन तब लक्ष्य या हमले की सफलता के बारे में नहीं बताया था।",
+          "why": "स्वदेश निर्मित बैलिस्टिक मिसाइल की सत्यापन योग्य युद्धक क्षमता यूक्रेन को विदेशी लंबी दूरी के हथियारों की आपूर्ति पर निर्भरता घटाने और रूसी कब्जे वाले क्षेत्र के अंदरूनी सैन्य लक्ष्यों पर हमला करने की क्षमता बढ़ाने में मदद कर सकती है, जिसका रूस-यूक्रेन युद्ध की दिशा और युद्धविराम वार्ता पर असर पड़ सकता है।",
+          "tags": [
+            "यूक्रेन",
+            "जेलेंस्की",
+            "FP-7",
+            "बैलिस्टिक मिसाइल"
+          ]
+        },
+        "ar": {
+          "title": "الرئيس الأوكراني زيلينسكي يقول إن صاروخ FP-7 الباليستي الأوكراني الصنع أصاب بنجاح هدفا عسكريا روسيا في ذلك اليوم، ويصفه بأنه أول ضربة \"فعالة بنسبة 100%\" بصاروخ باليستي أوكراني الصنع",
+          "location": "أوكرانيا · كييف",
+          "summary": "قال الرئيس الأوكراني فولوديمير زيلينسكي على منصة إكس في 22 ديسمبر: \"صاروخ FP-7 الأوكراني، صاروخنا الباليستي، استُخدم اليوم ضد هدف عسكري روسي. بنجاح\". ووصفه بأنه \"أول ضربة فعالة بنسبة 100% بصاروخنا الباليستي\"، وشكر المطورين والمصنعين والجنود، لكنه لم يحدد الهدف. وقالت صحيفة كييف إندبندنت، نقلا عن مشروع الاستخبارات مفتوحة المصدر الأوكراني \"سايبر بوروشنو\"، إن الصاروخ أصاب موقعا لقوات روسية في مركزي الاستجمام \"بوسيدون\" و\"تافريا\" بين بلدتي لازورنه وبريمورسكه في الجزء الذي تحتله روسيا من منطقة خيرسون، على بعد نحو 50 كيلومترا من خط الجبهة؛ وقال مشروع آخر مفتوح المصدر، \"دنيبرو OSINT\"، نقلا عن صور الأقمار الصناعية، إن هذه كانت على الأقل الضربة الثانية بصاروخ FP-7 على ذلك الموقع. وقال زيلينسكي في مؤتمر صحفي في اليوم نفسه إنه إذا سنحت فرصة للاتفاق على وقف لإطلاق النار والحفاظ عليه فإن أوكرانيا ستدعم ذلك، \"لكن في الوقت نفسه يجب أن نكون أقوياء\"؛ كما قال إن أوكرانيا تواصل العمل على الصاروخ الباليستي FP-9، المصمم لحمل حمولة تصل إلى 800 كيلوغرام وإصابة أهداف على مدى يصل إلى 850 كيلومترا. وتصنع شركة الدفاع الأوكرانية \"فاير بوينت\" صاروخ FP-7، ويبلغ مداه المعلن حتى 250 كيلومترا ورأسه الحربي 200 كيلوغرام؛ وفي 1 أكتوبر قال زيلينسكي إن القوات الأوكرانية استخدمت FP-7 في القتال لأول مرة، لكنه لم يحدد الهدف آنذاك أو مدى نجاح الضربة.",
+          "why": "إن إثبات صاروخ باليستي محلي الصنع فعالية قتالية يمكن التحقق منها سيساعد أوكرانيا على تقليل اعتمادها على إمدادات الأسلحة بعيدة المدى الأجنبية وتعزيز قدرتها على ضرب أهداف عسكرية في عمق الأراضي التي تحتلها روسيا، بما لذلك من تأثير على مسار الحرب الروسية الأوكرانية ومفاوضات وقف إطلاق النار.",
+          "tags": [
+            "أوكرانيا",
+            "زيلينسكي",
+            "FP-7",
+            "صاروخ باليستي"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "塞尔维亚",
+        "沙皮奇",
+        "反腐",
+        "贝尔格莱德市长"
+      ],
+      "why": "在10月选举中学生名单赢得议会多数、塞尔维亚进步党失去执政地位而新政府尚未组成之际，现任首都市长被拘留，显示针对前执政势力的反腐调查正在扩大，塞尔维亚政治过渡值得关注。",
+      "id": "2135320298950123970",
+      "title": "【塞尔维亚·贝尔格莱德】塞尔维亚警方拘留贝尔格莱德市长亚历山大·沙皮奇最多48小时，检方称其涉嫌未向反腐败机构申报全部财产和收入，包括意大利的里雅斯特的一处别墅",
+      "location": "塞尔维亚·贝尔格莱德",
+      "summary": "据塞尔维亚N1电视台报道，贝尔格莱德第三基础检察院下令后，警方以涉嫌作为公职人员未向反腐败局申报全部财产和收入或提供虚假财产收入信息为由，决定对贝尔格莱德市长亚历山大·沙皮奇拘留最多48小时；在被拘留前，他在新贝尔格莱德的警察局 接受了讯问。检方称，他在2022年7月的财产和收入报告中未申报意大利的里雅斯特一座总面积399平方米的别墅、134平方米的车库及相关共有份额，而只申报了一套150平方米的两层公寓，该意大利房产的成交价为82万欧元。检方还怀疑，尽管反腐败局多次要求，他仍未申报在国内外持有的现金和账户资金，并正在核查其财产增加的情况，包括以20万欧元在新贝尔格莱德购买房产等。沙皮奇是前总统亚历山大·武契奇领导的塞尔维亚进步党成员；此前一天，前总理、该党副主席米洛什·武切维奇等人已在一起腐败调查中被捕。",
+      "url": "https://x.com/n1srbija/status/2135320298950123970",
+      "lat": 44.7866,
+      "lng": 20.4489,
+      "publishedAt": "2026-12-22T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Serbian police detain Belgrade Mayor Aleksandar Šapić for up to 48 hours; prosecutors say he is suspected of failing to declare all his assets and income to the anti-corruption agency, including a villa in Trieste, Italy",
+          "location": "Serbia · Belgrade",
+          "summary": "According to Serbia's N1 television, on the orders of the Third Basic Public Prosecutor's Office in Belgrade, police ordered Belgrade Mayor Aleksandar Šapić detained for up to 48 hours on suspicion that, as a public official, he failed to declare all his assets and income to the Agency for the Prevention of Corruption or gave false information about them; before being detained, he was questioned at a police station in New Belgrade. Prosecutors said that in his July 2022 asset and income report he did not declare a villa in Trieste, Italy, with a total cadastral area of 399 square meters, a 134-square-meter garage and related co-ownership shares, and instead declared only a 150-square-meter two-story apartment, although the purchase price of the Italian property was 820,000 euros. Prosecutors also suspect that, despite repeated requests from the anti-corruption agency, he did not declare cash and funds in accounts at home and abroad, and they are examining how his assets grew, including the purchase of property in New Belgrade for 200,000 euros. Šapić is a member of the Serbian Progressive Party led by former President Aleksandar Vučić; a day earlier, former Prime Minister and party deputy leader Miloš Vučević and others were arrested in a corruption investigation.",
+          "why": "With the Student List having won a parliamentary majority in the October elections, the Serbian Progressive Party out of power and a new government not yet formed, the detention of the sitting mayor of the capital shows anti-corruption investigations targeting the former ruling camp are widening, making Serbia's political transition worth watching.",
+          "tags": [
+            "Serbia",
+            "Šapić",
+            "Anti-corruption",
+            "Belgrade mayor"
+          ]
+        },
+        "es": {
+          "title": "La policía serbia detiene hasta 48 horas al alcalde de Belgrado, Aleksandar Šapić; la fiscalía dice que es sospechoso de no haber declarado todos sus bienes e ingresos ante la agencia anticorrupción, incluida una villa en Trieste, Italia",
+          "location": "Serbia · Belgrado",
+          "summary": "Según la televisión serbia N1, por orden de la Tercera Fiscalía Básica de Belgrado, la policía ordenó la detención de hasta 48 horas del alcalde de Belgrado, Aleksandar Šapić, bajo sospecha de que, como funcionario público, no declaró todos sus bienes e ingresos ante la Agencia para la Prevención de la Corrupción o dio datos falsos sobre ellos; antes de ser detenido, fue interrogado en una comisaría de Nuevo Belgrado. La fiscalía dijo que en su informe de bienes e ingresos de julio de 2022 no declaró una villa en Trieste, Italia, con una superficie catastral total de 399 metros cuadrados, un garaje de 134 metros cuadrados y participaciones de copropiedad relacionadas, y en su lugar declaró solo un apartamento de dos plantas de 150 metros cuadrados, aunque el precio de compra del inmueble italiano fue de 820.000 euros. La fiscalía también sospecha que, pese a las reiteradas peticiones de la agencia anticorrupción, no declaró el dinero en efectivo y los fondos en cuentas en el país y en el extranjero, y está examinando cómo aumentó su patrimonio, incluida la compra de un inmueble en Nuevo Belgrado por 200.000 euros. Šapić es miembro del Partido Progresista Serbio, liderado por el expresidente Aleksandar Vučić; un día antes, el ex primer ministro y vicepresidente del partido, Miloš Vučević, y otras personas fueron arrestados en una investigación por corrupción.",
+          "why": "Después de que la Lista Estudiantil ganara la mayoría parlamentaria en las elecciones de octubre, con el Partido Progresista Serbio fuera del poder y un nuevo gobierno aún sin formar, la detención del alcalde en funciones de la capital muestra que se amplían las investigaciones anticorrupción contra el antiguo bloque gobernante, por lo que la transición política de Serbia merece atención.",
+          "tags": [
+            "Serbia",
+            "Šapić",
+            "Anticorrupción",
+            "Alcalde de Belgrado"
+          ]
+        },
+        "fr": {
+          "title": "La police serbe place en garde à vue pour 48 heures au maximum le maire de Belgrade, Aleksandar Šapić ; le parquet affirme qu'il est soupçonné de ne pas avoir déclaré l'ensemble de son patrimoine et de ses revenus à l'agence anticorruption, notamment une villa à Trieste, en Italie",
+          "location": "Serbie · Belgrade",
+          "summary": "Selon la télévision serbe N1, sur ordre du troisième parquet de première instance de Belgrade, la police a ordonné la garde à vue pour 48 heures au maximum du maire de Belgrade, Aleksandar Šapić, soupçonné, en tant qu'agent public, de ne pas avoir déclaré l'ensemble de son patrimoine et de ses revenus à l'Agence de prévention de la corruption ou d'avoir fourni de fausses informations à leur sujet ; avant sa garde à vue, il a été interrogé dans un commissariat de Nouveau Belgrade. Le parquet indique que, dans sa déclaration de patrimoine et de revenus de juillet 2022, il n'a pas déclaré une villa à Trieste, en Italie, d'une superficie cadastrale totale de 399 mètres carrés, un garage de 134 mètres carrés et des parts de copropriété connexes, et n'a déclaré qu'un appartement de deux niveaux de 150 mètres carrés, alors que le prix d'achat du bien italien était de 820 000 euros. Le parquet soupçonne également que, malgré les demandes répétées de l'agence anticorruption, il n'a pas déclaré l'argent liquide et les fonds détenus sur des comptes dans le pays et à l'étranger, et examine l'augmentation de son patrimoine, notamment l'achat d'un bien à Nouveau Belgrade pour 200 000 euros. Šapić est membre du Parti progressiste serbe dirigé par l'ancien président Aleksandar Vučić ; la veille, l'ancien Premier ministre et vice-président du parti, Miloš Vučević, et d'autres personnes avaient été arrêtés dans une enquête pour corruption.",
+          "why": "Alors que la Liste étudiante a remporté la majorité parlementaire aux élections d'octobre, que le Parti progressiste serbe n'est plus au pouvoir et qu'un nouveau gouvernement n'est pas encore formé, la garde à vue du maire en exercice de la capitale montre que les enquêtes anticorruption visant l'ancien camp au pouvoir s'élargissent, ce qui rend la transition politique en Serbie digne d'attention.",
+          "tags": [
+            "Serbie",
+            "Šapić",
+            "Anticorruption",
+            "Maire de Belgrade"
+          ]
+        },
+        "ja": {
+          "title": "セルビア警察がベオグラード市長アレクサンダル・シャピッチ氏を最長48時間拘束した。検察は、同氏がイタリア・トリエステの別荘を含め、資産と収入のすべてを汚職防止機関に申告しなかった疑いがあるとしている",
+          "location": "セルビア · ベオグラード",
+          "summary": "セルビアのN1テレビによると、ベオグラード第3基礎検察庁の命令を受け、警察は、公職者として汚職防止庁に資産と収入のすべてを申告しなかった、または資産と収入について虚偽の情報を提供した疑いで、ベオグラード市長アレクサンダル・シャピッチ氏を最長48時間拘束することを決めた。拘束前、同氏はノヴィ・ベオグラードの警察署で事情聴取を受けた。検察によると、同氏は2022年7月の資産・収入報告書で、イタリア・トリエステにある登記面積合計399平方メートルの別荘、134平方メートルの車庫、関連する共有持分を申告せず、イタリアの不動産の売買価格が82万ユーロだったにもかかわらず、150平方メートルの2階建てのアパート1戸のみを申告していた。検察はまた、汚職防止庁の度重なる要請にもかかわらず、同氏が国内外で保有する現金や口座資金を申告しなかった疑いがあるとし、ノヴィ・ベオグラードで20万ユーロで不動産を購入した件など、資産増加の経緯を調べている。シャピッチ氏は、アレクサンダル・ヴチッチ前大統領が率いるセルビア進歩党の党員である。前日には、元首相で同党副党首のミロシュ・ヴチェビッチ氏らが汚職捜査で逮捕されていた。",
+          "why": "10月の選挙で学生リストが議会の過半数を獲得し、セルビア進歩党が政権を離れた一方で新政府がまだ発足していない中、現職の首都市長が拘束されたことは、旧与党勢力を対象とする汚職捜査が広がっていることを示しており、セルビアの政治移行に注目する必要がある。",
+          "tags": [
+            "セルビア",
+            "シャピッチ",
+            "汚職対策",
+            "ベオグラード市長"
+          ]
+        },
+        "ko": {
+          "title": "세르비아 경찰이 베오그라드 시장 알렉산다르 샤피치를 최대 48시간 구금했다. 검찰은 그가 이탈리아 트리에스테의 별장을 포함해 자산과 소득 전체를 부패방지기관에 신고하지 않은 혐의가 있다고 밝혔다",
+          "location": "세르비아 · 베오그라드",
+          "summary": "세르비아 N1 방송에 따르면 베오그라드 제3기초검찰청의 명령에 따라 경찰은 공직자로서 부패방지청에 자산과 소득 전체를 신고하지 않았거나 자산과 소득에 대해 허위 정보를 제공한 혐의로 베오그라드 시장 알렉산다르 샤피치를 최대 48시간 구금하기로 했다. 구금 전 그는 노비베오그라드 경찰서에서 조사를 받았다. 검찰은 그가 2022년 7월 자산·소득 신고서에서 이탈리아 트리에스테에 있는 지적 면적 총 399제곱미터의 별장, 134제곱미터의 차고, 관련 공동 소유 지분을 신고하지 않고, 해당 이탈리아 부동산의 매매가가 82만 유로였음에도 150제곱미터 규모의 2층 아파트 한 채만 신고했다고 밝혔다. 검찰은 또한 부패방지청의 여러 차례 요구에도 그가 국내외에 보유한 현금과 계좌 자금을 신고하지 않은 혐의가 있다고 보고, 노비베오그라드에서 20만 유로에 부동산을 매입한 건 등 그의 재산 증가 경위를 조사하고 있다. 샤피치는 알렉산다르 부치치 전 대통령이 이끄는 세르비아 진보당 소속이다. 하루 전에는 전 총리이자 이 당 부대표인 밀로시 부체비치 등이 부패 수사로 체포됐다.",
+          "why": "10월 선거에서 학생 명단이 의회 과반을 차지해 세르비아 진보당이 권력을 잃었고 새 정부가 아직 구성되지 않은 상황에서 현직 수도 시장이 구금된 것은 전 집권 세력을 겨냥한 부패 수사가 확대되고 있음을 보여주며, 세르비아의 정치 전환에 주목할 필요가 있다.",
+          "tags": [
+            "세르비아",
+            "샤피치",
+            "부패 척결",
+            "베오그라드 시장"
+          ]
+        },
+        "id": {
+          "title": "Polisi Serbia menahan Wali Kota Beograd Aleksandar Šapić hingga 48 jam; kejaksaan mengatakan ia diduga tidak melaporkan seluruh harta dan pendapatannya kepada lembaga antikorupsi, termasuk sebuah vila di Trieste, Italia",
+          "location": "Serbia · Beograd",
+          "summary": "Menurut televisi Serbia N1, atas perintah Kejaksaan Dasar Ketiga Beograd, polisi memerintahkan penahanan Wali Kota Beograd Aleksandar Šapić hingga 48 jam atas dugaan bahwa, sebagai pejabat publik, ia tidak melaporkan seluruh harta dan pendapatannya kepada Badan Pencegahan Korupsi atau memberikan informasi palsu tentangnya; sebelum ditahan, ia diperiksa di kantor polisi di Beograd Baru. Kejaksaan mengatakan bahwa dalam laporan harta dan pendapatannya pada Juli 2022, ia tidak melaporkan sebuah vila di Trieste, Italia, dengan total luas kadaster 399 meter persegi, garasi seluas 134 meter persegi, dan bagian kepemilikan bersama terkait, melainkan hanya melaporkan satu apartemen dua lantai seluas 150 meter persegi, padahal harga pembelian properti di Italia itu sebesar 820.000 euro. Kejaksaan juga menduga, meskipun badan antikorupsi berulang kali meminta, ia tidak melaporkan uang tunai dan dana di rekening di dalam dan luar negeri, dan sedang memeriksa bagaimana hartanya bertambah, termasuk pembelian properti di Beograd Baru seharga 200.000 euro. Šapić adalah anggota Partai Progresif Serbia yang dipimpin mantan Presiden Aleksandar Vučić; sehari sebelumnya, mantan Perdana Menteri sekaligus wakil pemimpin partai Miloš Vučević dan sejumlah orang lainnya ditangkap dalam penyelidikan korupsi.",
+          "why": "Setelah Daftar Mahasiswa memenangkan mayoritas parlemen dalam pemilu Oktober, Partai Progresif Serbia tidak lagi berkuasa, dan pemerintahan baru belum terbentuk, penahanan wali kota ibu kota yang masih menjabat menunjukkan penyelidikan antikorupsi yang menyasar kubu penguasa lama semakin meluas, sehingga transisi politik Serbia perlu dicermati.",
+          "tags": [
+            "Serbia",
+            "Šapić",
+            "Antikorupsi",
+            "Wali Kota Beograd"
+          ]
+        },
+        "hi": {
+          "title": "सर्बियाई पुलिस ने बेलग्रेड के मेयर अलेक्सांदर शापिच को 48 घंटे तक के लिए हिरासत में लिया; अभियोजन पक्ष का कहना है कि उन पर इटली के त्रिएस्ते में एक विला सहित अपनी सारी संपत्ति और आय भ्रष्टाचार-रोधी एजेंसी को घोषित न करने का संदेह है",
+          "location": "सर्बिया · बेलग्रेड",
+          "summary": "सर्बिया के N1 टेलीविजन के अनुसार, बेलग्रेड के तीसरे बेसिक पब्लिक प्रॉसिक्यूटर ऑफिस के आदेश पर पुलिस ने बेलग्रेड के मेयर अलेक्सांदर शापिच को इस संदेह में 48 घंटे तक के लिए हिरासत में लेने का आदेश दिया कि उन्होंने सार्वजनिक पदाधिकारी के रूप में भ्रष्टाचार निवारण एजेंसी को अपनी सारी संपत्ति और आय घोषित नहीं की या उसके बारे में गलत जानकारी दी; हिरासत से पहले उनसे नोवी बेलग्रेड के एक पुलिस स्टेशन में पूछताछ की गई। अभियोजन पक्ष ने कहा कि जुलाई 2022 की संपत्ति और आय रिपोर्ट में उन्होंने इटली के त्रिएस्ते में कुल 399 वर्ग मीटर क्षेत्रफल वाला विला, 134 वर्ग मीटर का गैराज और संबंधित सह-स्वामित्व हिस्से घोषित नहीं किए, बल्कि केवल 150 वर्ग मीटर का दो मंजिला अपार्टमेंट घोषित किया, जबकि उस इतालवी संपत्ति की खरीद कीमत 820,000 यूरो थी। अभियोजन पक्ष को यह भी संदेह है कि भ्रष्टाचार-रोधी एजेंसी के बार-बार अनुरोध के बावजूद उन्होंने देश और विदेश में रखी नकदी और खातों की धनराशि घोषित नहीं की, और वह उनकी संपत्ति बढ़ने की परिस्थितियों की जांच कर रहा है, जिनमें नोवी बेलग्रेड में 200,000 यूरो में संपत्ति खरीदना शामिल है। शापिच पूर्व राष्ट्रपति अलेक्सांदर वुचिच के नेतृत्व वाली सर्बियाई प्रोग्रेसिव पार्टी के सदस्य हैं; इससे एक दिन पहले पूर्व प्रधानमंत्री और पार्टी के उपनेता मिलोश वुचेविच समेत अन्य लोगों को भ्रष्टाचार जांच में गिरफ्तार किया गया था।",
+          "why": "अक्टूबर के चुनाव में स्टूडेंट लिस्ट को संसद में बहुमत मिलने, सर्बियाई प्रोग्रेसिव पार्टी के सत्ता से बाहर होने और नई सरकार अभी गठित न होने के बीच राजधानी के मौजूदा मेयर की हिरासत यह दिखाती है कि पूर्व सत्तारूढ़ खेमे के खिलाफ भ्रष्टाचार-रोधी जांच बढ़ रही है, इसलिए सर्बिया के राजनीतिक संक्रमण पर नजर रखना जरूरी है।",
+          "tags": [
+            "सर्बिया",
+            "शापिच",
+            "भ्रष्टाचार-रोधी अभियान",
+            "बेलग्रेड मेयर"
+          ]
+        },
+        "ar": {
+          "title": "الشرطة الصربية تحتجز عمدة بلغراد ألكسندر شابيتش لمدة تصل إلى 48 ساعة؛ والنيابة تقول إنه مشتبه به في عدم الإفصاح عن كامل ممتلكاته ودخله لوكالة مكافحة الفساد، بما في ذلك فيلا في ترييستي بإيطاليا",
+          "location": "صربيا · بلغراد",
+          "summary": "بحسب تلفزيون N1 الصربي، وبناء على أمر من النيابة العامة الأساسية الثالثة في بلغراد، أمرت الشرطة باحتجاز عمدة بلغراد ألكسندر شابيتش لمدة تصل إلى 48 ساعة للاشتباه في أنه، بصفته مسؤولا عاما، لم يفصح لوكالة منع الفساد عن كامل ممتلكاته ودخله أو قدم بيانات كاذبة بشأنها؛ وقبل احتجازه استُجوب في مركز شرطة في بلغراد الجديدة. وقالت النيابة إنه في تقريره عن الممتلكات والدخل في يوليو 2022 لم يفصح عن فيلا في ترييستي بإيطاليا تبلغ مساحتها المساحية الإجمالية 399 مترا مربعا، ومرآب مساحته 134 مترا مربعا، وحصص ملكية مشتركة ذات صلة، وبدلا من ذلك أفصح فقط عن شقة من طابقين مساحتها 150 مترا مربعا، رغم أن سعر شراء العقار الإيطالي بلغ 820 ألف يورو. وتشتبه النيابة أيضا في أنه، رغم طلبات وكالة مكافحة الفساد المتكررة، لم يفصح عن الأموال النقدية والأرصدة في حسابات داخل البلاد وخارجها، وهي تتحقق من ظروف زيادة ثروته، بما في ذلك شراء عقار في بلغراد الجديدة بمبلغ 200 ألف يورو. وشابيتش عضو في الحزب التقدمي الصربي الذي يقوده الرئيس السابق ألكسندر فوتشيتش؛ وقبل يوم واحد اعتُقل رئيس الوزراء السابق ونائب رئيس الحزب ميلوش فوتشيفيتش وآخرون في تحقيق بتهمة الفساد.",
+          "why": "بعد فوز \"قائمة الطلاب\" بأغلبية برلمانية في انتخابات أكتوبر، وخروج الحزب التقدمي الصربي من السلطة، وعدم تشكيل حكومة جديدة بعد، يُظهر احتجاز عمدة العاصمة الحالي أن تحقيقات مكافحة الفساد التي تستهدف المعسكر الحاكم السابق تتوسع، ما يستدعي متابعة التحول السياسي في صربيا.",
+          "tags": [
+            "صربيا",
+            "شابيتش",
+            "مكافحة الفساد",
+            "عمدة بلغراد"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "意大利",
+        "反对派",
+        "梅洛尼",
+        "2027年大选"
+      ],
+      "why": "反对派弥合援乌分歧并形成共同纲领，将影响意大利2027年大选格局，以及意大利未来对乌克兰和财富税政策的走向。",
+      "id": "2135321211043275098",
+      "title": "【意大利·罗马】意大利中左翼反对派联盟“广阔阵营”经数周谈判后就2027年大选共同纲领达成一致，为挑战总理梅洛尼铺路，并计划明年2月举行初选选出总理候选人",
+      "location": "意大利·罗马",
+      "summary": "据彭博社报道，意大利反对派联盟经过数月谈判，就共同纲领达成一致，弥合了在乌克兰问题上的分歧，为在大选中联合挑战总理焦尔吉娅·梅洛尼铺平道路。据Wanted in Rome报道，被称为“广阔阵营”的中左翼联盟在12月22日凌晨0时30分前结束了长达六小时的谈判；联合声明称联盟形成了“先进的纲领综合”，旨在提供替代梅洛尼、萨尔维尼和塔亚尼所代表右翼的选择。该联盟包括埃莉·施莱因领导的民主党、朱塞佩·孔特领导的五星运动、绿左联盟、意大利活力党、“+欧洲”和社会党人；谈判曾于12月12日因是否继续向乌克兰提供武器而破裂，最终文本没有提及武器，称支持乌克兰人民与致力于谈判实现和平“必须属于同一项责任”。纲领还把绿左联盟长期主张的财富税改为对“超富者”的“最低补充贡献”，即对净资产超过3000万欧元的部分征收1.5%、超过1亿欧元的部分征收2%，生产性企业资本除外，收入用于降低劳动收入和企业税负。",
+      "url": "https://x.com/business/status/2135321211043275098",
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "publishedAt": "2026-12-22T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Italy's center-left opposition alliance, the \"broad field,\" agrees on a joint program for the 2027 general election after weeks of talks, paving the way to challenge Prime Minister Meloni, and plans primaries in February to choose its candidate for prime minister",
+          "location": "Italy · Rome",
+          "summary": "According to Bloomberg, Italy's opposition alliance agreed on a joint program after months of talks, papering over differences on Ukraine and paving the way for a united front to challenge Prime Minister Giorgia Meloni in the general election. According to Wanted in Rome, the center-left alliance known as the \"campo largo\" (broad field) closed the deal shortly before 00:30 on December 22 after six hours of talks; a joint statement said the coalition had built an \"advanced programmatic synthesis\" aimed at offering an alternative to the right represented by Meloni, Salvini and Tajani. The alliance includes the Democratic Party led by Elly Schlein, the Five Star Movement led by Giuseppe Conte, the Greens and Left Alliance, Italia Viva, +Europa and the Socialists; talks collapsed on December 12 over whether to keep sending weapons to Ukraine, and the final text does not mention weapons, saying that support for the Ukrainian people and a commitment to a negotiated peace \"must be part of the same responsibility.\" The program also turned the wealth tax long demanded by the Greens and Left Alliance into a \"minimum supplementary contribution\" from the \"ultra-rich\": 1.5 percent on net assets above 30 million euros and 2 percent above 100 million euros, excluding productive business capital, with the revenue to fund cuts in taxes on employment income and businesses.",
+          "why": "By bridging differences over aid to Ukraine and settling on a joint program, the opposition could shape the landscape of Italy's 2027 general election and the future direction of Italian policy on Ukraine and wealth taxation.",
+          "tags": [
+            "Italy",
+            "Opposition",
+            "Meloni",
+            "2027 general election"
+          ]
+        },
+        "es": {
+          "title": "La alianza opositora de centroizquierda de Italia, el \"campo amplio\", acuerda un programa común para las elecciones generales de 2027 tras semanas de negociaciones, allanando el camino para desafiar a la primera ministra Meloni, y planea primarias en febrero para elegir a su candidato a primer ministro",
+          "location": "Italia · Roma",
+          "summary": "Según Bloomberg, la alianza opositora italiana acordó un programa común tras meses de negociaciones, limando sus diferencias sobre Ucrania y allanando el camino para un frente unido que desafíe a la primera ministra Giorgia Meloni en las elecciones generales. Según Wanted in Rome, la alianza de centroizquierda conocida como \"campo largo\" (campo amplio) cerró el acuerdo poco antes de las 00.30 del 22 de diciembre, tras seis horas de negociaciones; un comunicado conjunto dijo que la coalición había construido una \"síntesis programática avanzada\" destinada a ofrecer una alternativa a la derecha representada por Meloni, Salvini y Tajani. La alianza incluye al Partido Democrático, liderado por Elly Schlein, el Movimiento 5 Estrellas, liderado por Giuseppe Conte, la Alianza Verdes e Izquierda, Italia Viva, +Europa y los socialistas; las negociaciones se rompieron el 12 de diciembre por la cuestión de si seguir enviando armas a Ucrania, y el texto final no menciona las armas, al afirmar que el apoyo al pueblo ucraniano y el compromiso con una paz negociada \"deben formar parte de la misma responsabilidad\". El programa también convirtió el impuesto sobre el patrimonio, reclamado desde hace tiempo por la Alianza Verdes e Izquierda, en una \"contribución suplementaria mínima\" de los \"ultrarricos\": un 1,5 por ciento sobre el patrimonio neto superior a 30 millones de euros y un 2 por ciento por encima de 100 millones de euros, excluyendo el capital empresarial productivo, y los ingresos se destinarían a reducir los impuestos sobre las rentas del trabajo y las empresas.",
+          "why": "Al superar sus diferencias sobre la ayuda a Ucrania y acordar un programa común, la oposición podría influir en el panorama de las elecciones generales italianas de 2027 y en la orientación futura de la política italiana sobre Ucrania y el impuesto a la riqueza.",
+          "tags": [
+            "Italia",
+            "Oposición",
+            "Meloni",
+            "Elecciones generales de 2027"
+          ]
+        },
+        "fr": {
+          "title": "L'alliance d'opposition de centre gauche en Italie, le « champ large », s'accorde sur un programme commun pour les élections législatives de 2027 après des semaines de négociations, ouvrant la voie à un défi à la Première ministre Meloni, et prévoit des primaires en février pour désigner son candidat au poste de Premier ministre",
+          "location": "Italie · Rome",
+          "summary": "Selon Bloomberg, l'alliance d'opposition italienne s'est accordée sur un programme commun après des mois de négociations, en gommant ses divergences sur l'Ukraine et en ouvrant la voie à un front uni pour défier la Première ministre Giorgia Meloni lors des élections législatives. Selon Wanted in Rome, l'alliance de centre gauche connue sous le nom de « campo largo » (champ large) a conclu l'accord peu avant 0 h 30 le 22 décembre, après six heures de négociations ; un communiqué commun indique que la coalition a élaboré une « synthèse programmatique avancée » visant à offrir une alternative à la droite représentée par Meloni, Salvini et Tajani. L'alliance comprend le Parti démocrate dirigé par Elly Schlein, le Mouvement 5 étoiles dirigé par Giuseppe Conte, l'Alliance verts et gauche, Italia Viva, +Europa et les socialistes ; les négociations avaient échoué le 12 décembre sur la question de savoir s'il fallait continuer à envoyer des armes à l'Ukraine, et le texte final ne mentionne pas les armes, affirmant que le soutien au peuple ukrainien et l'engagement en faveur d'une paix négociée « doivent relever de la même responsabilité ». Le programme a aussi transformé l'impôt sur la fortune réclamé de longue date par l'Alliance verts et gauche en une « contribution supplémentaire minimale » des « ultra-riches » : 1,5 % sur le patrimoine net supérieur à 30 millions d'euros et 2 % au-delà de 100 millions d'euros, hors capital productif des entreprises, les recettes devant financer une baisse des impôts sur les revenus du travail et des entreprises.",
+          "why": "En surmontant ses divergences sur l'aide à l'Ukraine et en adoptant un programme commun, l'opposition pourrait peser sur le paysage des élections législatives italiennes de 2027 et sur l'orientation future de la politique italienne envers l'Ukraine et en matière d'imposition de la fortune.",
+          "tags": [
+            "Italie",
+            "Opposition",
+            "Meloni",
+            "Élections législatives de 2027"
+          ]
+        },
+        "ja": {
+          "title": "イタリアの中道左派野党連合「広い陣営」が、数週間の協議を経て2027年総選挙に向けた共通綱領で合意し、メローニ首相に対抗する道を開いた。来年2月に首相候補を選ぶ予備選を予定している",
+          "location": "イタリア · ローマ",
+          "summary": "ブルームバーグによると、イタリアの野党連合は数カ月の協議を経て共通綱領で合意し、ウクライナをめぐる相違を覆い隠し、総選挙でジョルジャ・メローニ首相に対抗する統一戦線への道を開いた。ウォンテッド・イン・ローマによると、「カンポ・ラルゴ」（広い陣営）と呼ばれる中道左派連合は、6時間の協議の末、12月22日午前0時30分直前に合意に達した。共同声明は、連合がメローニ氏、サルビーニ氏、タヤーニ氏に代表される右派に代わる選択肢を示すことを目指す「先進的な綱領上の統合」を築いたと述べた。この連合には、エリー・シュライン氏率いる民主党、ジュゼッペ・コンテ氏率いる五つ星運動、緑と左派同盟、イタリア・ヴィーヴァ、「＋ヨーロッパ」、社会党が含まれる。協議はウクライナへの武器供与を続けるかどうかをめぐり12月12日に決裂したが、最終文書は武器に言及せず、ウクライナ国民への支援と交渉による和平への取り組みは「同じ責任の一部でなければならない」と述べている。綱領はまた、緑と左派同盟が長年求めてきた富裕税を「超富裕層」による「最低限の追加拠出」に改め、純資産が3000万ユーロを超える部分に1.5％、1億ユーロを超える部分に2％を課すとした。生産的な事業資本は除外され、収入は勤労所得と企業への課税軽減に充てられる。",
+          "why": "野党がウクライナ支援をめぐる相違を乗り越えて共通綱領をまとめたことは、イタリアの2027年総選挙の構図や、ウクライナおよび富裕税に関するイタリアの今後の政策の方向性に影響し得る。",
+          "tags": [
+            "イタリア",
+            "野党",
+            "メローニ",
+            "2027年総選挙"
+          ]
+        },
+        "ko": {
+          "title": "이탈리아 중도좌파 야권 연합 '넓은 들판'이 몇 주간의 협상 끝에 2027년 총선 공동 강령에 합의해 멜로니 총리에 맞설 길을 열었으며, 내년 2월 총리 후보를 뽑는 경선을 계획하고 있다",
+          "location": "이탈리아 · 로마",
+          "summary": "블룸버그에 따르면 이탈리아 야권 연합은 몇 달간의 협상 끝에 공동 강령에 합의하며 우크라이나 문제를 둘러싼 이견을 봉합했고, 총선에서 조르자 멜로니 총리에 맞설 단일 전선을 위한 길을 열었다. 원티드 인 롬에 따르면 '캄포 라르고'(넓은 들판)로 불리는 중도좌파 연합은 6시간의 협상 끝에 12월 22일 오전 0시 30분 직전에 합의에 도달했다. 공동 성명은 연합이 멜로니, 살비니, 타야니로 대표되는 우파에 대한 대안을 제시하기 위한 '진전된 강령적 종합'을 마련했다고 밝혔다. 이 연합에는 엘리 슐라인이 이끄는 민주당, 주세페 콘테가 이끄는 오성운동, 녹색·좌파연합, 이탈리아 비바, '+유럽', 사회당이 포함된다. 협상은 우크라이나에 무기를 계속 보낼지를 두고 12월 12일 결렬됐지만, 최종 문안은 무기를 언급하지 않고 우크라이나 국민에 대한 지원과 협상을 통한 평화에 대한 노력은 \"같은 책임의 일부여야 한다\"고 밝혔다. 강령은 또한 녹색·좌파연합이 오랫동안 요구해 온 부유세를 '초부유층'의 '최소 추가 기여'로 바꿔, 순자산 3000만 유로 초과분에 1.5%, 1억 유로 초과분에 2%를 부과하기로 했다. 생산적 기업 자본은 제외되며, 수입은 근로소득과 기업에 대한 세금 인하에 사용된다.",
+          "why": "야권이 우크라이나 지원을 둘러싼 이견을 좁히고 공동 강령을 마련한 것은 이탈리아 2027년 총선의 구도와 우크라이나 및 부유세에 관한 이탈리아의 향후 정책 방향에 영향을 줄 수 있다.",
+          "tags": [
+            "이탈리아",
+            "야권",
+            "멜로니",
+            "2027년 총선"
+          ]
+        },
+        "id": {
+          "title": "Aliansi oposisi kiri-tengah Italia, \"medan luas\", menyepakati program bersama untuk pemilu 2027 setelah berminggu-minggu perundingan, membuka jalan untuk menantang Perdana Menteri Meloni, dan berencana menggelar pemilihan pendahuluan pada Februari untuk memilih calon perdana menterinya",
+          "location": "Italia · Roma",
+          "summary": "Menurut Bloomberg, aliansi oposisi Italia menyepakati program bersama setelah berbulan-bulan perundingan, menutupi perbedaan pendapat soal Ukraina dan membuka jalan bagi front bersama untuk menantang Perdana Menteri Giorgia Meloni dalam pemilu. Menurut Wanted in Rome, aliansi kiri-tengah yang dikenal sebagai \"campo largo\" (medan luas) mencapai kesepakatan sesaat sebelum pukul 00.30 pada 22 Desember, setelah enam jam perundingan; pernyataan bersama menyebutkan koalisi telah membangun \"sintesis programatik yang maju\" yang bertujuan menawarkan alternatif terhadap kubu kanan yang diwakili Meloni, Salvini, dan Tajani. Aliansi ini mencakup Partai Demokrat yang dipimpin Elly Schlein, Gerakan Lima Bintang yang dipimpin Giuseppe Conte, Aliansi Hijau dan Kiri, Italia Viva, +Europa, dan kaum Sosialis; perundingan runtuh pada 12 Desember terkait apakah akan terus mengirim senjata ke Ukraina, dan teks akhir tidak menyebut senjata, melainkan menyatakan dukungan bagi rakyat Ukraina dan komitmen pada perdamaian melalui perundingan \"harus menjadi bagian dari tanggung jawab yang sama\". Program tersebut juga mengubah pajak kekayaan yang lama dituntut Aliansi Hijau dan Kiri menjadi \"kontribusi tambahan minimum\" dari kalangan \"sangat kaya\": 1,5 persen atas kekayaan bersih di atas 30 juta euro dan 2 persen di atas 100 juta euro, tidak termasuk modal usaha produktif, dengan hasilnya untuk membiayai pemotongan pajak atas pendapatan kerja dan perusahaan.",
+          "why": "Dengan menjembatani perbedaan soal bantuan untuk Ukraina dan menyepakati program bersama, oposisi dapat memengaruhi peta pemilu Italia 2027 serta arah kebijakan Italia di masa depan terkait Ukraina dan pajak kekayaan.",
+          "tags": [
+            "Italia",
+            "Oposisi",
+            "Meloni",
+            "Pemilu 2027"
+          ]
+        },
+        "hi": {
+          "title": "इटली के केंद्र-वामपंथी विपक्षी गठबंधन 'व्यापक मोर्चा' ने हफ्तों की बातचीत के बाद 2027 के आम चुनाव के लिए साझा कार्यक्रम पर सहमति बनाई, जिससे प्रधानमंत्री मेलोनी को चुनौती देने का रास्ता खुला, और प्रधानमंत्री पद के उम्मीदवार को चुनने के लिए अगले साल फरवरी में प्राइमरी का योजना बनाई है",
+          "location": "इटली · रोम",
+          "summary": "ब्लूमबर्ग के अनुसार, इटली के विपक्षी गठबंधन ने महीनों की बातचीत के बाद साझा कार्यक्रम पर सहमति बनाई, यूक्रेन पर मतभेदों को पाटा और आम चुनाव में प्रधानमंत्री जियोर्जिया मेलोनी को चुनौती देने के लिए एकजुट मोर्चे का रास्ता खोला। वांटेड इन रोम के अनुसार, 'काम्पो लार्गो' (व्यापक मोर्चा) के नाम से जाने जाने वाले केंद्र-वामपंथी गठबंधन ने छह घंटे की बातचीत के बाद 22 दिसंबर को रात 00:30 बजे से कुछ पहले समझौता पूरा किया; संयुक्त बयान में कहा गया कि गठबंधन ने मेलोनी, साल्वीनी और तायानी द्वारा प्रतिनिधित्व किए जाने वाले दक्षिणपंथ के विकल्प के रूप में 'उन्नत कार्यक्रमगत संश्लेषण' तैयार किया है। इस गठबंधन में एली श्लाइन के नेतृत्व वाली डेमोक्रेटिक पार्टी, जुसेपे कोंते के नेतृत्व वाला फाइव स्टार मूवमेंट, ग्रीन्स एंड लेफ्ट अलायंस, इटालिया विवा, +यूरोप और सोशलिस्ट शामिल हैं; यूक्रेन को हथियार भेजना जारी रखा जाए या नहीं, इस पर 12 दिसंबर को बातचीत टूट गई थी, और अंतिम पाठ में हथियारों का उल्लेख नहीं है, बल्कि कहा गया है कि यूक्रेनी जनता का समर्थन और बातचीत के जरिए शांति के लिए प्रतिबद्धता \"एक ही जिम्मेदारी का हिस्सा होनी चाहिए\"। कार्यक्रम ने ग्रीन्स एंड लेफ्ट अलायंस की लंबे समय से चली आ रही संपत्ति कर की मांग को 'अति-अमीरों' के 'न्यूनतम अतिरिक्त योगदान' में बदल दिया: 30 मिलियन यूरो से अधिक की शुद्ध संपत्ति पर 1.5 प्रतिशत और 100 मिलियन यूरो से अधिक पर 2 प्रतिशत, जिसमें उत्पादक व्यावसायिक पूंजी शामिल नहीं है, और इससे प्राप्त राजस्व रोजगार आय और व्यवसायों पर कर घटाने में लगाया जाएगा।",
+          "why": "विपक्ष द्वारा यूक्रेन सहायता पर मतभेदों को पाटकर साझा कार्यक्रम तय करना इटली के 2027 आम चुनाव के परिदृश्य और यूक्रेन तथा संपत्ति कर पर इटली की भावी नीति की दिशा को प्रभावित कर सकता है।",
+          "tags": [
+            "इटली",
+            "विपक्ष",
+            "मेलोनी",
+            "2027 आम चुनाव"
+          ]
+        },
+        "ar": {
+          "title": "تحالف المعارضة اليساري الوسطي في إيطاليا، \"الميدان الواسع\"، يتفق على برنامج مشترك لانتخابات 2027 العامة بعد أسابيع من المفاوضات، ما يمهد الطريق لتحدي رئيسة الوزراء ميلوني، ويخطط لإجراء انتخابات تمهيدية في فبراير لاختيار مرشحه لرئاسة الوزراء",
+          "location": "إيطاليا · روما",
+          "summary": "بحسب بلومبرغ، اتفق تحالف المعارضة الإيطالي على برنامج مشترك بعد أشهر من المفاوضات، متجاوزا خلافاته بشأن أوكرانيا وممهدا الطريق لجبهة موحدة لتحدي رئيسة الوزراء جورجا ميلوني في الانتخابات العامة. وبحسب \"وونتد إن روما\"، توصل التحالف اليساري الوسطي المعروف باسم \"كامبو لارغو\" (الميدان الواسع) إلى الاتفاق قبل الساعة 00:30 بقليل من يوم 22 ديسمبر، بعد ست ساعات من المفاوضات؛ وقال بيان مشترك إن الائتلاف بنى \"توليفة برنامجية متقدمة\" تهدف إلى تقديم بديل لليمين الذي تمثله ميلوني وسالفيني وتاياني. ويضم التحالف الحزب الديمقراطي بقيادة إيلي شلاين، وحركة النجوم الخمسة بقيادة جوزيبي كونتي، وتحالف الخضر واليسار، وإيطاليا فيفا، و\"+أوروبا\"، والاشتراكيين؛ وكانت المفاوضات قد انهارت في 12 ديسمبر بسبب الخلاف حول الاستمرار في إرسال أسلحة إلى أوكرانيا، ولا يذكر النص النهائي الأسلحة، بل يقول إن دعم الشعب الأوكراني والالتزام بسلام تفاوضي \"يجب أن يكونا جزءا من المسؤولية نفسها\". كما حوّل البرنامج ضريبة الثروة التي طالب بها تحالف الخضر واليسار منذ فترة طويلة إلى \"مساهمة تكميلية دنيا\" من \"فائقي الثراء\": بنسبة 1.5 بالمئة على صافي الأصول التي تتجاوز 30 مليون يورو و2 بالمئة على ما يتجاوز 100 مليون يورو، مع استثناء رأس المال التجاري الإنتاجي، على أن تُستخدم العائدات لخفض الضرائب على دخل العمل والشركات.",
+          "why": "إن تجاوز المعارضة خلافاتها بشأن دعم أوكرانيا والاتفاق على برنامج مشترك قد يؤثر على مشهد الانتخابات العامة الإيطالية عام 2027 وعلى الاتجاه المستقبلي للسياسة الإيطالية تجاه أوكرانيا وضريبة الثروة.",
+          "tags": [
+            "إيطاليا",
+            "المعارضة",
+            "ميلوني",
+            "انتخابات 2027 العامة"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "刚果民主共和国",
+        "卡比拉",
+        "南基伍",
+        "叛军"
+      ],
+      "why": "刚果（金）东部冲突再度逼近南基伍省行政中心乌维拉，可能加剧平民流离失所，并牵动已派兵介入的邻国布隆迪，地区安全局势值得关注。",
+      "id": "2135229434915647676",
+      "title": "【刚果民主共和国·桑给】与刚果（金）前总统约瑟夫·卡比拉有关的叛军据报占领南基伍省战略城镇桑给，省级当局否认，战事迫使平民逃离",
+      "location": "刚果民主共和国·桑给",
+      "summary": "半岛电视台报道，当地消息人士称，前总统约瑟夫·卡比拉领导的“民族重建阵线”（FRN）武装人员经过数小时交战后，于周日进入南基伍省桑给镇并据称控制该镇，桑给位于南基伍省现行政中心乌维拉以北约35公里。一名通过电话接受半岛电视台采访的桑给居民说，他在战事蔓延到镇上时听到爆炸和枪声，并称看到刚果士兵离开该地区。南基伍省政府发言人迪迪埃·卡比否认该镇失守，称“桑给确实在刚果（金）武装部队和我们英勇的瓦扎伦多民兵控制之下”；双方说法均无法独立核实。桑给位于鲁济济平原通往乌维拉的关键路线上，近来是政府军在该地区作战的重要补给点，若失守将是政府的重大挫折，并可能使叛军更接近乌维拉。布隆迪已向南基伍部署部队，与刚果政府军及盟友民兵并肩作战，部分逃离战火的平民已进入布隆迪境内。",
+      "url": "https://x.com/AJEnglish/status/2135229434915647676",
+      "lat": -3.0833,
+      "lng": 29.0833,
+      "publishedAt": "2026-12-22T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Rebels linked to former Democratic Republic of the Congo President Joseph Kabila have reportedly seized the strategic town of Sange in South Kivu province; provincial authorities deny this, and fighting has forced civilians to flee",
+          "location": "DR Congo · Sange",
+          "summary": "Al Jazeera reported that local sources said fighters from the Front for the Refoundation of the Nation (FRN), led by former President Joseph Kabila, entered the town of Sange in South Kivu province on Sunday after hours of fighting and reportedly took control of it; Sange lies about 35 kilometers north of Uvira, the current seat of South Kivu's provincial administration. A Sange resident interviewed by Al Jazeera by phone said he heard explosions and gunfire as fighting reached the town, and said he saw Congolese soldiers leaving the area. Didier Kabi, spokesperson for the South Kivu provincial government, denied the town had fallen, saying \"Sange is indeed under the control of the FARDC and our valiant Wazalendo,\" referring to the Congolese armed forces and allied militias; the competing accounts could not be independently verified. Sange lies on the Ruzizi Plain along a key route to Uvira and has served in recent weeks as an important supply point for government forces operating in the area; its fall would be a significant setback for the government and could bring rebel fighters closer to Uvira. Burundi has deployed troops to South Kivu alongside Congolese government forces and allied militias, and some civilians fleeing the fighting have crossed into Burundi.",
+          "why": "The conflict in eastern DR Congo is again approaching Uvira, the administrative center of South Kivu, which could worsen civilian displacement and draw in neighboring Burundi, which has deployed troops, making regional security worth watching.",
+          "tags": [
+            "DR Congo",
+            "Kabila",
+            "South Kivu",
+            "Rebels"
+          ]
+        },
+        "es": {
+          "title": "Rebeldes vinculados al expresidente de la República Democrática del Congo Joseph Kabila habrían tomado la estratégica localidad de Sange, en la provincia de Kivu del Sur; las autoridades provinciales lo niegan y los combates han obligado a huir a civiles",
+          "location": "RD Congo · Sange",
+          "summary": "Al Jazeera informó que fuentes locales dijeron que combatientes del Frente para la Refundación de la Nación (FRN), liderado por el expresidente Joseph Kabila, entraron el domingo en la localidad de Sange, en la provincia de Kivu del Sur, tras horas de combates, y habrían tomado el control; Sange se encuentra a unos 35 kilómetros al norte de Uvira, actual sede de la administración provincial de Kivu del Sur. Un residente de Sange entrevistado por teléfono por Al Jazeera dijo que oyó explosiones y disparos cuando los combates llegaron a la localidad, y que vio a soldados congoleños abandonar la zona. Didier Kabi, portavoz del gobierno provincial de Kivu del Sur, negó que la localidad hubiera caído y dijo que \"Sange está efectivamente bajo el control de las FARDC y de nuestros valientes Wazalendo\", en referencia a las fuerzas armadas congoleñas y a las milicias aliadas; las versiones contrapuestas no pudieron verificarse de forma independiente. Sange se encuentra en la llanura de Ruzizi, en una ruta clave hacia Uvira, y en las últimas semanas ha servido como importante punto de abastecimiento para las fuerzas gubernamentales que operan en la zona; su caída sería un importante revés para el Gobierno y podría acercar a los rebeldes a Uvira. Burundi ha desplegado tropas en Kivu del Sur junto a las fuerzas gubernamentales congoleñas y las milicias aliadas, y algunos civiles que huyen de los combates han cruzado a Burundi.",
+          "why": "El conflicto en el este de la RD Congo vuelve a acercarse a Uvira, centro administrativo de Kivu del Sur, lo que podría agravar el desplazamiento de civiles e involucrar al vecino Burundi, que ha desplegado tropas, por lo que la seguridad regional merece atención.",
+          "tags": [
+            "RD Congo",
+            "Kabila",
+            "Kivu del Sur",
+            "Rebeldes"
+          ]
+        },
+        "fr": {
+          "title": "Des rebelles liés à l'ancien président de la République démocratique du Congo Joseph Kabila auraient pris la ville stratégique de Sange, dans la province du Sud-Kivu ; les autorités provinciales le démentent, et les combats ont forcé des civils à fuir",
+          "location": "RD Congo · Sange",
+          "summary": "Al Jazeera rapporte que, selon des sources locales, des combattants du Front pour la refondation de la nation (FRN), dirigé par l'ancien président Joseph Kabila, sont entrés dimanche dans la ville de Sange, dans la province du Sud-Kivu, après des heures de combats, et en auraient pris le contrôle ; Sange se trouve à environ 35 kilomètres au nord d'Uvira, siège actuel de l'administration provinciale du Sud-Kivu. Un habitant de Sange interrogé par téléphone par Al Jazeera a dit avoir entendu des explosions et des tirs lorsque les combats ont atteint la ville, et avoir vu des soldats congolais quitter la zone. Didier Kabi, porte-parole du gouvernement provincial du Sud-Kivu, a démenti la chute de la ville, affirmant que « Sange est bel et bien sous le contrôle des FARDC et de nos vaillants Wazalendo », en référence aux forces armées congolaises et aux milices alliées ; ces versions contradictoires n'ont pas pu être vérifiées de manière indépendante. Sange se trouve dans la plaine de la Ruzizi, sur un axe clé menant à Uvira, et a servi ces dernières semaines d'important point de ravitaillement pour les forces gouvernementales opérant dans la zone ; sa chute constituerait un revers important pour le gouvernement et pourrait rapprocher les rebelles d'Uvira. Le Burundi a déployé des troupes au Sud-Kivu aux côtés des forces gouvernementales congolaises et des milices alliées, et certains civils fuyant les combats ont traversé vers le Burundi.",
+          "why": "Le conflit dans l'est de la RD Congo se rapproche de nouveau d'Uvira, centre administratif du Sud-Kivu, ce qui pourrait aggraver les déplacements de civils et impliquer le Burundi voisin, qui a déployé des troupes ; la sécurité régionale mérite donc d'être suivie.",
+          "tags": [
+            "RD Congo",
+            "Kabila",
+            "Sud-Kivu",
+            "Rebelles"
+          ]
+        },
+        "ja": {
+          "title": "コンゴ民主共和国のジョゼフ・カビラ前大統領と関係する反政府勢力が、南キブ州の戦略的な町サンゲを掌握したと報じられている。州当局はこれを否定しており、戦闘で住民が避難を余儀なくされている",
+          "location": "コンゴ民主共和国 · サンゲ",
+          "summary": "アルジャジーラによると、地元の情報筋は、カビラ前大統領が率いる「国民再創設戦線」（FRN）の戦闘員が、数時間の戦闘の後、日曜日に南キブ州の町サンゲに入り、同町を掌握したとみられると述べた。サンゲは、現在の南キブ州行政の所在地であるウビラの北約35キロに位置する。アルジャジーラが電話で取材したサンゲの住民は、戦闘が町に及んだ際に爆発と銃声を聞き、コンゴ軍兵士が地域を離れるのを見たと語った。南キブ州政府のディディエ・カビ報道官は町が陥落したことを否定し、「サンゲは確かにコンゴ民主共和国軍と我々の勇敢なワザレンドの支配下にある」と述べ、コンゴ国軍と同盟民兵を指した。双方の主張は独立して確認できていない。サンゲはルジジ平原にあり、ウビラへ通じる重要な経路上に位置し、ここ数週間は同地域で作戦を行う政府軍の重要な補給拠点となってきた。陥落すれば政府にとって重大な後退となり、反政府勢力がウビラにさらに近づく可能性がある。ブルンジはコンゴ政府軍や同盟民兵とともに南キブ州に部隊を展開しており、戦闘から逃れた住民の一部はブルンジに越境している。",
+          "why": "コンゴ民主共和国東部の紛争が再び南キブ州の行政中心地ウビラに迫っており、住民の避難が深刻化し、部隊を展開している隣国ブルンジを巻き込む可能性があるため、地域の安全保障に注目する必要がある。",
+          "tags": [
+            "コンゴ民主共和国",
+            "カビラ",
+            "南キブ州",
+            "反政府勢力"
+          ]
+        },
+        "ko": {
+          "title": "콩고민주공화국 조제프 카빌라 전 대통령과 연계된 반군이 남키부주 전략 요충지 상게를 장악했다고 전해졌으며, 주 당국은 이를 부인했고 전투로 주민들이 피란길에 올랐다",
+          "location": "콩고민주공화국 · 상게",
+          "summary": "알자지라는 현지 소식통을 인용해 카빌라 전 대통령이 이끄는 '국민 재창설 전선'(FRN) 전투원들이 몇 시간 동안의 전투 끝에 일요일 남키부주 상게 마을에 진입해 이 마을을 장악한 것으로 알려졌다고 보도했다. 상게는 현재 남키부주 행정 소재지인 우비라에서 북쪽으로 약 35km 떨어져 있다. 알자지라와 전화 인터뷰를 한 상게 주민은 전투가 마을에 이르렀을 때 폭발음과 총성을 들었고 콩고 군인들이 지역을 떠나는 것을 봤다고 말했다. 남키부주 정부 대변인 디디에 카비는 마을이 함락됐다는 주장을 부인하며 \"상게는 분명 콩고민주공화국 국군과 우리의 용감한 와잘렌도의 통제 아래 있다\"고 말했는데, 이는 콩고 정부군과 동맹 민병대를 가리킨다. 양측 주장은 독립적으로 확인되지 않았다. 상게는 루지지 평원에 있으며 우비라로 이어지는 주요 경로에 위치해 있고, 최근 몇 주 동안 이 지역에서 작전하는 정부군의 중요한 보급 거점 역할을 해 왔다. 함락될 경우 정부에 중대한 타격이 되며 반군이 우비라에 더 가까워질 수 있다. 부룬디는 콩고 정부군 및 동맹 민병대와 함께 남키부주에 병력을 배치했으며, 전투를 피해 도망친 주민 일부는 부룬디로 넘어갔다.",
+          "why": "콩고민주공화국 동부 분쟁이 다시 남키부주 행정 중심지 우비라에 가까워지고 있어 주민 피란이 심화되고 병력을 배치한 이웃 나라 부룬디가 휘말릴 수 있으므로 역내 안보에 주목할 필요가 있다.",
+          "tags": [
+            "콩고민주공화국",
+            "카빌라",
+            "남키부주",
+            "반군"
+          ]
+        },
+        "id": {
+          "title": "Pemberontak yang terkait dengan mantan Presiden Republik Demokratik Kongo Joseph Kabila dilaporkan merebut kota strategis Sange di Provinsi Kivu Selatan; otoritas provinsi membantahnya, dan pertempuran memaksa warga sipil mengungsi",
+          "location": "RD Kongo · Sange",
+          "summary": "Al Jazeera melaporkan bahwa sumber-sumber lokal mengatakan para pejuang Front untuk Pendirian Kembali Bangsa (FRN), yang dipimpin mantan Presiden Joseph Kabila, memasuki kota Sange di Provinsi Kivu Selatan pada hari Minggu setelah berjam-jam pertempuran dan dilaporkan menguasainya; Sange terletak sekitar 35 kilometer di sebelah utara Uvira, yang saat ini menjadi pusat pemerintahan Provinsi Kivu Selatan. Seorang warga Sange yang diwawancarai Al Jazeera melalui telepon mengatakan ia mendengar ledakan dan tembakan ketika pertempuran mencapai kota itu, dan melihat tentara Kongo meninggalkan kawasan tersebut. Juru bicara pemerintah Provinsi Kivu Selatan, Didier Kabi, membantah kota itu jatuh, dengan mengatakan \"Sange memang berada di bawah kendali FARDC dan Wazalendo kami yang gagah berani,\" merujuk pada angkatan bersenjata Kongo dan milisi sekutu; keterangan yang saling bertentangan itu tidak dapat diverifikasi secara independen. Sange terletak di Dataran Ruzizi, di jalur penting menuju Uvira, dan dalam beberapa pekan terakhir menjadi titik pasokan penting bagi pasukan pemerintah yang beroperasi di kawasan itu; jatuhnya kota ini akan menjadi kemunduran besar bagi pemerintah dan dapat membawa pemberontak lebih dekat ke Uvira. Burundi telah mengerahkan pasukan ke Kivu Selatan bersama pasukan pemerintah Kongo dan milisi sekutu, dan sebagian warga sipil yang melarikan diri dari pertempuran telah menyeberang ke Burundi.",
+          "why": "Konflik di Kongo timur kembali mendekati Uvira, pusat administrasi Kivu Selatan, yang dapat memperburuk pengungsian warga sipil dan melibatkan negara tetangga Burundi yang telah mengerahkan pasukan, sehingga keamanan kawasan perlu dicermati.",
+          "tags": [
+            "RD Kongo",
+            "Kabila",
+            "Kivu Selatan",
+            "Pemberontak"
+          ]
+        },
+        "hi": {
+          "title": "कांगो लोकतांत्रिक गणराज्य के पूर्व राष्ट्रपति जोसेफ काबिला से जुड़े विद्रोहियों ने कथित तौर पर दक्षिण किवु प्रांत के रणनीतिक शहर सांगे पर कब्जा कर लिया; प्रांतीय अधिकारियों ने इससे इनकार किया और लड़ाई से नागरिक भागने को मजबूर हुए",
+          "location": "कांगो लोकतांत्रिक गणराज्य · सांगे",
+          "summary": "अल जजीरा ने बताया कि स्थानीय सूत्रों के अनुसार, पूर्व राष्ट्रपति जोसेफ काबिला के नेतृत्व वाले 'राष्ट्र के पुनर्स्थापन मोर्चे' (FRN) के लड़ाके कई घंटों की लड़ाई के बाद रविवार को दक्षिण किवु प्रांत के सांगे शहर में दाखिल हुए और कथित तौर पर उस पर नियंत्रण कर लिया; सांगे दक्षिण किवु के प्रांतीय प्रशासन के मौजूदा केंद्र उविरा से लगभग 35 किलोमीटर उत्तर में स्थित है। अल जजीरा से फोन पर बात करने वाले सांगे के एक निवासी ने कहा कि जब लड़ाई शहर तक पहुंची तो उन्होंने विस्फोट और गोलियों की आवाज सुनी, और कांगो के सैनिकों को इलाका छोड़ते देखा। दक्षिण किवु की प्रांतीय सरकार के प्रवक्ता डिडिए काबी ने शहर के पतन से इनकार करते हुए कहा कि \"सांगे वास्तव में कांगो लोकतांत्रिक गणराज्य की सशस्त्र सेनाओं और हमारे बहादुर वाजालेंदो के नियंत्रण में है\", जिसका आशय कांगो की सेना और सहयोगी मिलिशिया से था; परस्पर विरोधी दावों की स्वतंत्र रूप से पुष्टि नहीं हो सकी। सांगे रुजिजी मैदान में उविरा जाने वाले एक प्रमुख मार्ग पर स्थित है और हाल के हफ्तों में इस क्षेत्र में सक्रिय सरकारी बलों के लिए एक महत्वपूर्ण आपूर्ति केंद्र रहा है; इसके पतन से सरकार को बड़ा झटका लगेगा और विद्रोही उविरा के और करीब आ सकते हैं। बुरुंडी ने कांगो की सरकारी सेना और सहयोगी मिलिशिया के साथ दक्षिण किवु में सैनिक तैनात किए हैं, और लड़ाई से भाग रहे कुछ नागरिक बुरुंडी में प्रवेश कर चुके हैं।",
+          "why": "पूर्वी कांगो का संघर्ष फिर से दक्षिण किवु के प्रशासनिक केंद्र उविरा के करीब पहुंच रहा है, जिससे नागरिकों का विस्थापन बढ़ सकता है और सैनिक तैनात करने वाला पड़ोसी देश बुरुंडी भी इसमें खिंच सकता है, इसलिए क्षेत्रीय सुरक्षा पर नजर रखना जरूरी है।",
+          "tags": [
+            "कांगो लोकतांत्रिक गणराज्य",
+            "काबिला",
+            "दक्षिण किवु",
+            "विद्रोही"
+          ]
+        },
+        "ar": {
+          "title": "متمردون مرتبطون بالرئيس السابق لجمهورية الكونغو الديمقراطية جوزيف كابيلا استولوا على ما يبدو على بلدة سانغي الاستراتيجية في إقليم جنوب كيفو؛ والسلطات الإقليمية تنفي ذلك، وأجبر القتال المدنيين على الفرار",
+          "location": "الكونغو الديمقراطية · سانغي",
+          "summary": "أفادت الجزيرة بأن مصادر محلية قالت إن مقاتلين من \"جبهة إعادة تأسيس الأمة\" (FRN)، التي يقودها الرئيس السابق جوزيف كابيلا، دخلوا بلدة سانغي في إقليم جنوب كيفو يوم الأحد بعد ساعات من القتال واستولوا عليها على ما يبدو؛ وتقع سانغي على بعد نحو 35 كيلومترا شمال أوفيرا، المقر الحالي للإدارة الإقليمية لجنوب كيفو. وقال أحد سكان سانغي في مقابلة هاتفية مع الجزيرة إنه سمع انفجارات وإطلاق نار عندما وصل القتال إلى البلدة، وإنه رأى جنودا كونغوليين يغادرون المنطقة. ونفى المتحدث باسم حكومة إقليم جنوب كيفو ديدييه كابي سقوط البلدة، قائلا إن \"سانغي بالفعل تحت سيطرة القوات المسلحة لجمهورية الكونغو الديمقراطية وميليشيا وازاليندو الباسلة\"، في إشارة إلى الجيش الكونغولي والميليشيات الحليفة؛ ولم يتسن التحقق بشكل مستقل من الروايات المتضاربة. وتقع سانغي في سهل روزيزي على طريق رئيسي يؤدي إلى أوفيرا، وكانت في الأسابيع الأخيرة نقطة إمداد مهمة للقوات الحكومية العاملة في المنطقة؛ وسيكون سقوطها نكسة كبيرة للحكومة وقد يقرّب المتمردين من أوفيرا. ونشرت بوروندي قوات في جنوب كيفو إلى جانب القوات الحكومية الكونغولية والميليشيات الحليفة، وعبر بعض المدنيين الفارين من القتال إلى الأراضي البوروندية.",
+          "why": "يقترب الصراع في شرق الكونغو الديمقراطية مجددا من أوفيرا، المركز الإداري لجنوب كيفو، ما قد يفاقم نزوح المدنيين ويجر بوروندي المجاورة التي نشرت قوات، لذا يستحق الأمن الإقليمي المتابعة.",
+          "tags": [
+            "الكونغو الديمقراطية",
+            "كابيلا",
+            "جنوب كيفو",
+            "متمردون"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "尼日利亚",
+        "尼日尔",
+        "边境关闭",
+        "马哈米德阿拉伯人"
+      ],
+      "why": "尼日尔驱逐令引发的跨境人口流动已促使尼日利亚关闭部分边境并部署安全力量，关系到被驱逐族群的人道处境和乍得湖地区的安全稳定。",
+      "id": "2135300580377600014",
+      "title": "【尼日利亚·阿布贾】尼日利亚总统提努布下令立即关闭部分与尼日尔接壤的边境口岸，以阻止被尼日尔驱逐的阿拉伯游牧民涌入，内政部长称约贝州和博尔诺州已登记约2万人",
+      "location": "尼日利亚·阿布贾",
+      "summary": "路透社报道，尼日利亚内政部长奥卢本米·通吉-奥乔表示，总统博拉·提努布已下令立即关闭尼日利亚与尼日尔之间的部分边境口岸，以阻止被北方邻国驱逐的阿拉伯游牧民涌入。据尼日利亚《抨击报》报道，通吉-奥乔12月21日在阿布贾国家情报总协调办公室的新闻发布会上说，政府还成立了由尼日利亚移民局牵头、国家安全顾问办公室协调的跨部门边境安全特别工作组，负责守卫相关边境通道，并将入境者转移到受安全监控的指定安置中心。他说，尼日尔当局要求迪法地区的马哈米德阿拉伯社区在2026年12月31日前离开后，约贝州和博尔诺州已登记约2万人。他援引安全情报称，乍得湖一带的犯罪和恐怖分子正试图利用这一人口流动，但表示政府已及早发现并主动采取措施，呼吁民众不要恐慌。信息部长穆罕默德·伊德里斯澄清，关闭并非针对尼日利亚所有边境，而只涉及相关社区和这些移民经过的入境点；尼日利亚还在与尼日尔、乍得以及西非国家经济共同体、非洲联盟和联合国接触，寻求妥善解决。",
+      "url": "https://x.com/Reuters/status/2135300580377600014",
+      "lat": 9.0765,
+      "lng": 7.3986,
+      "publishedAt": "2026-12-22T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Nigerian President Tinubu orders the immediate closure of selected border crossings with Niger to stop an influx of Arab nomads expelled by Niger; the interior minister says about 20,000 people have been profiled in Yobe and Borno states",
+          "location": "Nigeria · Abuja",
+          "summary": "Reuters reported that Nigeria's interior minister, Olubunmi Tunji-Ojo, said President Bola Tinubu had ordered the immediate closure of selected border crossings between Nigeria and Niger to stop an influx of Arab nomads expelled by its northern neighbor. According to Nigeria's Punch newspaper, Tunji-Ojo said at a press briefing at the Office of the National Security Adviser in Abuja on December 21 that the government had also set up a special inter-agency border security task force, led by the Nigeria Immigration Service and coordinated by the Office of the National Security Adviser, to secure affected border corridors and move arrivals to designated security-monitored holding centers. He said that following directives by Nigerien authorities for Mahamid Arab communities in the Diffa region to leave their territory by December 31, 2026, approximately 20,000 people had been profiled and documented in Yobe and Borno states. He cited security intelligence indicating that criminal and terrorist elements around Lake Chad were attempting to exploit the movement, but said the government had detected this early and acted proactively, and urged the public not to panic. Information Minister Mohammed Idris clarified that the closure did not affect all of Nigeria's borders, only communities and entry points used by the migrants; Nigeria is also engaging Niger, Chad, the Economic Community of West African States, the African Union and the United Nations to seek an amicable resolution.",
+          "why": "Cross-border movement triggered by Niger's expulsion order has led Nigeria to close some border crossings and deploy security forces, affecting the humanitarian situation of the expelled community and stability in the Lake Chad region.",
+          "tags": [
+            "Nigeria",
+            "Niger",
+            "Border closure",
+            "Mahamid Arabs"
+          ]
+        },
+        "es": {
+          "title": "El presidente nigeriano Tinubu ordena el cierre inmediato de determinados pasos fronterizos con Níger para frenar la llegada de nómadas árabes expulsados por Níger; el ministro del Interior dice que unas 20.000 personas han sido registradas en los estados de Yobe y Borno",
+          "location": "Nigeria · Abuya",
+          "summary": "Reuters informó que el ministro del Interior de Nigeria, Olubunmi Tunji-Ojo, dijo que el presidente Bola Tinubu había ordenado el cierre inmediato de determinados pasos fronterizos entre Nigeria y Níger para frenar la llegada de nómadas árabes expulsados por su vecino del norte. Según el diario nigeriano Punch, Tunji-Ojo dijo el 21 de diciembre en una rueda de prensa en la Oficina del Asesor de Seguridad Nacional en Abuya que el Gobierno también había creado un grupo de trabajo especial interinstitucional de seguridad fronteriza, dirigido por el Servicio de Inmigración de Nigeria y coordinado por la Oficina del Asesor de Seguridad Nacional, para proteger los corredores fronterizos afectados y trasladar a los llegados a centros de acogida designados bajo vigilancia de seguridad. Dijo que, tras las directrices de las autoridades nigerinas para que las comunidades árabes mahamid de la región de Diffa abandonaran su territorio antes del 31 de diciembre de 2026, unas 20.000 personas habían sido registradas y documentadas en los estados de Yobe y Borno. Citó información de inteligencia según la cual elementos criminales y terroristas de la zona del lago Chad intentaban aprovechar ese movimiento, pero dijo que el Gobierno lo había detectado a tiempo y había actuado de forma proactiva, y pidió a la población que no entrara en pánico. El ministro de Información, Mohammed Idris, aclaró que el cierre no afectaba a todas las fronteras de Nigeria, sino solo a las comunidades y puntos de entrada utilizados por los migrantes; Nigeria también mantiene contactos con Níger, Chad, la Comunidad Económica de Estados de África Occidental, la Unión Africana y las Naciones Unidas para buscar una solución amistosa.",
+          "why": "El movimiento transfronterizo provocado por la orden de expulsión de Níger ha llevado a Nigeria a cerrar algunos pasos fronterizos y a desplegar fuerzas de seguridad, lo que afecta a la situación humanitaria de la comunidad expulsada y a la estabilidad de la región del lago Chad.",
+          "tags": [
+            "Nigeria",
+            "Níger",
+            "Cierre de fronteras",
+            "Árabes mahamid"
+          ]
+        },
+        "fr": {
+          "title": "Le président nigérian Tinubu ordonne la fermeture immédiate de certains points de passage frontaliers avec le Niger afin d'empêcher l'afflux de nomades arabes expulsés par le Niger ; le ministre de l'Intérieur indique qu'environ 20 000 personnes ont été recensées dans les États de Yobe et de Borno",
+          "location": "Nigeria · Abuja",
+          "summary": "Reuters rapporte que le ministre nigérian de l'Intérieur, Olubunmi Tunji-Ojo, a déclaré que le président Bola Tinubu avait ordonné la fermeture immédiate de certains points de passage frontaliers entre le Nigeria et le Niger afin d'empêcher l'afflux de nomades arabes expulsés par son voisin du nord. Selon le quotidien nigérian Punch, Tunji-Ojo a déclaré le 21 décembre, lors d'une conférence de presse au bureau du conseiller à la sécurité nationale à Abuja, que le gouvernement avait aussi créé une force spéciale interministérielle de sécurité frontalière, dirigée par le Service nigérian de l'immigration et coordonnée par le bureau du conseiller à la sécurité nationale, chargée de sécuriser les corridors frontaliers concernés et de transférer les arrivants vers des centres d'accueil désignés sous surveillance sécuritaire. Il a indiqué qu'après les directives des autorités nigériennes demandant aux communautés arabes mahamid de la région de Diffa de quitter leur territoire avant le 31 décembre 2026, environ 20 000 personnes avaient été recensées et enregistrées dans les États de Yobe et de Borno. Il a cité des renseignements selon lesquels des éléments criminels et terroristes de la région du lac Tchad tentaient d'exploiter ce mouvement, tout en affirmant que le gouvernement l'avait détecté tôt et avait agi de manière proactive, et en appelant la population à ne pas paniquer. Le ministre de l'Information, Mohammed Idris, a précisé que la fermeture ne concernait pas toutes les frontières du Nigeria, mais seulement les communautés et points d'entrée utilisés par les migrants ; le Nigeria est aussi en contact avec le Niger, le Tchad, la Communauté économique des États de l'Afrique de l'Ouest, l'Union africaine et les Nations unies pour rechercher une solution à l'amiable.",
+          "why": "Les mouvements transfrontaliers provoqués par l'ordre d'expulsion du Niger ont conduit le Nigeria à fermer certains points de passage et à déployer des forces de sécurité, ce qui touche la situation humanitaire de la communauté expulsée et la stabilité de la région du lac Tchad.",
+          "tags": [
+            "Nigeria",
+            "Niger",
+            "Fermeture de frontières",
+            "Arabes mahamid"
+          ]
+        },
+        "ja": {
+          "title": "ナイジェリアのティヌブ大統領が、ニジェールから追放されたアラブ系遊牧民の流入を阻止するため、ニジェールとの一部の国境検問所を即時閉鎖するよう命じた。内務大臣は、ヨベ州とボルノ州で約2万人が登録されたと述べた",
+          "location": "ナイジェリア · アブジャ",
+          "summary": "ロイターによると、ナイジェリアのオルブンミ・トゥンジ＝オジョ内務大臣は、ボラ・ティヌブ大統領が、北の隣国から追放されたアラブ系遊牧民の流入を阻止するため、ナイジェリアとニジェールの間の一部の国境検問所を即時閉鎖するよう命じたと述べた。ナイジェリア紙パンチによると、トゥンジ＝オジョ氏は12月21日、アブジャの国家安全保障顧問室で開いた記者会見で、政府はナイジェリア移民局が主導し国家安全保障顧問室が調整する省庁横断の国境警備特別対策チームも設置し、影響を受けた国境回廊の警備と、入国者を警備下の指定収容施設へ移送する任務に当たらせると述べた。同氏は、ニジェール当局がディファ地域のマハミド・アラブ人コミュニティに対し2026年12月31日までに同地域を離れるよう命じた後、ヨベ州とボルノ州で約2万人が登録・記録されたと述べた。同氏は、チャド湖周辺の犯罪者やテロ組織がこの人の移動を利用しようとしているとする治安情報を引用したが、政府は早期に察知して先手を打ったとし、国民にパニックにならないよう呼びかけた。モハメッド・イドリス情報大臣は、閉鎖はナイジェリアのすべての国境ではなく、関係するコミュニティや移民が通過した入国地点に限られると説明した。ナイジェリアはまた、円満な解決を目指し、ニジェール、チャド、西アフリカ諸国経済共同体、アフリカ連合、国連と協議している。",
+          "why": "ニジェールの追放命令によって生じた国境を越える人の移動を受け、ナイジェリアは一部の国境を閉鎖し治安部隊を展開しており、追放された人々の人道状況とチャド湖地域の安定に関わっている。",
+          "tags": [
+            "ナイジェリア",
+            "ニジェール",
+            "国境閉鎖",
+            "マハミド・アラブ人"
+          ]
+        },
+        "ko": {
+          "title": "티누부 나이지리아 대통령이 니제르에서 추방된 아랍계 유목민의 유입을 막기 위해 니제르와의 일부 국경 검문소를 즉시 폐쇄하라고 지시했으며, 내무장관은 요베주와 보르노주에서 약 2만 명이 등록됐다고 밝혔다",
+          "location": "나이지리아 · 아부자",
+          "summary": "로이터에 따르면 나이지리아 내무장관 올루분미 툰지오조는 볼라 티누부 대통령이 북쪽 이웃 나라에서 추방된 아랍계 유목민의 유입을 막기 위해 나이지리아와 니제르 사이의 일부 국경 검문소를 즉시 폐쇄하라고 지시했다고 밝혔다. 나이지리아 신문 펀치에 따르면 툰지오조는 12월 21일 아부자 국가안보보좌관실에서 연 기자회견에서 정부가 나이지리아 이민국이 주도하고 국가안보보좌관실이 조정하는 범기관 국경안보 특별대응팀도 구성했으며, 이 팀은 영향을 받은 국경 통로를 경비하고 입국자를 보안 감시가 이뤄지는 지정 수용시설로 옮기는 임무를 맡는다고 말했다. 그는 니제르 당국이 디파 지역의 마하미드 아랍 공동체에 2026년 12월 31일까지 해당 지역을 떠나라고 지시한 이후 요베주와 보르노주에서 약 2만 명이 등록·기록됐다고 밝혔다. 그는 차드호 일대의 범죄 및 테러 세력이 이 인구 이동을 이용하려 한다는 안보 정보를 인용했지만, 정부가 이를 조기에 파악해 선제적으로 대응했다며 국민에게 당황하지 말 것을 당부했다. 모하메드 이드리스 정보장관은 폐쇄가 나이지리아의 모든 국경이 아니라 관련 공동체와 이주민들이 이용한 입국 지점에 한정된다고 설명했다. 나이지리아는 또한 원만한 해결을 위해 니제르, 차드, 서아프리카경제공동체, 아프리카연합, 유엔과 접촉하고 있다.",
+          "why": "니제르의 추방 명령으로 촉발된 국경 간 인구 이동으로 나이지리아가 일부 국경을 폐쇄하고 보안 병력을 배치했으며, 이는 추방된 집단의 인도적 상황과 차드호 지역의 안정에 관련이 있다.",
+          "tags": [
+            "나이지리아",
+            "니제르",
+            "국경 폐쇄",
+            "마하미드 아랍인"
+          ]
+        },
+        "id": {
+          "title": "Presiden Nigeria Tinubu memerintahkan penutupan segera sejumlah pos lintas batas dengan Niger untuk menghentikan masuknya pengembara Arab yang diusir Niger; menteri dalam negeri mengatakan sekitar 20.000 orang telah didata di Negara Bagian Yobe dan Borno",
+          "location": "Nigeria · Abuja",
+          "summary": "Reuters melaporkan bahwa Menteri Dalam Negeri Nigeria Olubunmi Tunji-Ojo mengatakan Presiden Bola Tinubu telah memerintahkan penutupan segera sejumlah pos lintas batas antara Nigeria dan Niger untuk menghentikan masuknya pengembara Arab yang diusir oleh tetangga di utaranya. Menurut surat kabar Nigeria Punch, Tunji-Ojo mengatakan dalam konferensi pers di Kantor Penasihat Keamanan Nasional di Abuja pada 21 Desember bahwa pemerintah juga membentuk satuan tugas keamanan perbatasan antarlembaga khusus, yang dipimpin Dinas Imigrasi Nigeria dan dikoordinasikan Kantor Penasihat Keamanan Nasional, untuk mengamankan koridor perbatasan terdampak dan memindahkan para pendatang ke pusat penampungan yang ditunjuk dan diawasi aparat keamanan. Ia mengatakan bahwa setelah otoritas Niger memerintahkan komunitas Arab Mahamid di wilayah Diffa meninggalkan wilayah mereka paling lambat 31 Desember 2026, sekitar 20.000 orang telah didata dan dicatat di Negara Bagian Yobe dan Borno. Ia mengutip intelijen keamanan yang menunjukkan unsur kriminal dan teroris di sekitar Danau Chad berupaya memanfaatkan perpindahan penduduk itu, tetapi mengatakan pemerintah telah mendeteksinya lebih awal dan bertindak proaktif, serta meminta masyarakat tidak panik. Menteri Informasi Mohammed Idris menjelaskan bahwa penutupan itu tidak berlaku untuk semua perbatasan Nigeria, melainkan hanya komunitas dan titik masuk yang digunakan para migran; Nigeria juga menjalin komunikasi dengan Niger, Chad, Masyarakat Ekonomi Negara-Negara Afrika Barat, Uni Afrika, dan Perserikatan Bangsa-Bangsa untuk mencari penyelesaian secara damai.",
+          "why": "Perpindahan lintas batas yang dipicu perintah pengusiran Niger telah mendorong Nigeria menutup sejumlah pos perbatasan dan mengerahkan aparat keamanan, yang berkaitan dengan kondisi kemanusiaan komunitas yang diusir dan stabilitas kawasan Danau Chad.",
+          "tags": [
+            "Nigeria",
+            "Niger",
+            "Penutupan perbatasan",
+            "Arab Mahamid"
+          ]
+        },
+        "hi": {
+          "title": "नाइजीरियाई राष्ट्रपति टिनुबू ने नाइजर द्वारा निष्कासित अरब खानाबदोशों की आमद रोकने के लिए नाइजर के साथ कुछ सीमा चौकियों को तत्काल बंद करने का आदेश दिया; गृह मंत्री ने कहा कि योबे और बोर्नो राज्यों में लगभग 20,000 लोगों का पंजीकरण किया गया है",
+          "location": "नाइजीरिया · अबुजा",
+          "summary": "रॉयटर्स ने बताया कि नाइजीरिया के गृह मंत्री ओलुबुनमी तुंजी-ओजो ने कहा कि राष्ट्रपति बोला टिनुबू ने अपने उत्तरी पड़ोसी द्वारा निष्कासित अरब खानाबदोशों की आमद रोकने के लिए नाइजीरिया और नाइजर के बीच कुछ सीमा चौकियों को तत्काल बंद करने का आदेश दिया है। नाइजीरियाई अखबार पंच के अनुसार, तुंजी-ओजो ने 21 दिसंबर को अबुजा में राष्ट्रीय सुरक्षा सलाहकार कार्यालय में एक प्रेस वार्ता में कहा कि सरकार ने नाइजीरिया इमिग्रेशन सर्विस के नेतृत्व और राष्ट्रीय सुरक्षा सलाहकार कार्यालय के समन्वय में एक विशेष अंतर-एजेंसी सीमा सुरक्षा टास्क फोर्स भी बनाई है, जिसे प्रभावित सीमा गलियारों की सुरक्षा करने और आने वालों को सुरक्षा निगरानी वाले निर्धारित होल्डिंग केंद्रों में ले जाने का जिम्मा दिया गया है। उन्होंने कहा कि नाइजर के अधिकारियों द्वारा दिफा क्षेत्र के महामिद अरब समुदायों को 31 दिसंबर 2026 तक अपना क्षेत्र छोड़ने के निर्देश दिए जाने के बाद योबे और बोर्नो राज्यों में लगभग 20,000 लोगों का पंजीकरण और दस्तावेजीकरण किया गया है। उन्होंने सुरक्षा खुफिया जानकारी का हवाला देते हुए कहा कि चाड झील के आसपास के आपराधिक और आतंकवादी तत्व इस आवाजाही का फायदा उठाने की कोशिश कर रहे हैं, लेकिन कहा कि सरकार ने इसे जल्दी भांप लिया और सक्रिय कदम उठाए, और जनता से घबराने की जरूरत नहीं होने को कहा। सूचना मंत्री मोहम्मद इदरीस ने स्पष्ट किया कि यह बंद नाइजीरिया की सभी सीमाओं पर लागू नहीं है, बल्कि केवल संबंधित समुदायों और प्रवासियों द्वारा इस्तेमाल किए गए प्रवेश बिंदुओं तक सीमित है; नाइजीरिया सौहार्दपूर्ण समाधान के लिए नाइजर, चाड, पश्चिम अफ्रीकी राज्यों के आर्थिक समुदाय, अफ्रीकी संघ और संयुक्त राष्ट्र से भी संपर्क कर रहा है।",
+          "why": "नाइजर के निष्कासन आदेश से पैदा हुई सीमा पार आवाजाही के कारण नाइजीरिया ने कुछ सीमा चौकियां बंद कर दीं और सुरक्षा बल तैनात किए हैं, जिसका संबंध निष्कासित समुदाय की मानवीय स्थिति और चाड झील क्षेत्र की स्थिरता से है।",
+          "tags": [
+            "नाइजीरिया",
+            "नाइजर",
+            "सीमा बंद",
+            "महामिद अरब"
+          ]
+        },
+        "ar": {
+          "title": "الرئيس النيجيري تينوبو يأمر بالإغلاق الفوري لبعض المعابر الحدودية مع النيجر لوقف تدفق البدو العرب الذين طردتهم النيجر؛ ووزير الداخلية يقول إن نحو 20 ألف شخص سُجلوا في ولايتي يوبي وبورنو",
+          "location": "نيجيريا · أبوجا",
+          "summary": "أفادت رويترز بأن وزير الداخلية النيجيري أولوبونمي تونجي-أوجو قال إن الرئيس بولا تينوبو أمر بالإغلاق الفوري لبعض المعابر الحدودية بين نيجيريا والنيجر لوقف تدفق البدو العرب الذين طردهم جارها الشمالي. وبحسب صحيفة \"بنش\" النيجيرية، قال تونجي-أوجو في مؤتمر صحفي بمكتب مستشار الأمن القومي في أبوجا يوم 21 ديسمبر إن الحكومة شكلت أيضا فرقة عمل خاصة مشتركة بين الوكالات لأمن الحدود، تقودها مصلحة الهجرة النيجيرية وينسقها مكتب مستشار الأمن القومي، لتأمين الممرات الحدودية المتضررة ونقل الوافدين إلى مراكز إيواء محددة تخضع للمراقبة الأمنية. وقال إنه بعد توجيهات سلطات النيجر لمجتمعات عرب المحاميد في منطقة ديفا بمغادرة أراضيها بحلول 31 ديسمبر 2026، سُجل ووُثق نحو 20 ألف شخص في ولايتي يوبي وبورنو. واستشهد بمعلومات استخباراتية أمنية تشير إلى أن عناصر إجرامية وإرهابية حول بحيرة تشاد تحاول استغلال هذه الحركة، لكنه قال إن الحكومة اكتشفت ذلك مبكرا وتصرفت بشكل استباقي، ودعا المواطنين إلى عدم الذعر. وأوضح وزير الإعلام محمد إدريس أن الإغلاق لا يشمل كل حدود نيجيريا، بل يقتصر على المجتمعات ونقاط الدخول التي استخدمها المهاجرون؛ كما تتواصل نيجيريا مع النيجر وتشاد والمجموعة الاقتصادية لدول غرب أفريقيا والاتحاد الأفريقي والأمم المتحدة سعيا إلى حل ودي.",
+          "why": "دفعت الحركة العابرة للحدود الناجمة عن أمر الطرد الصادر عن النيجر نيجيريا إلى إغلاق بعض المعابر الحدودية ونشر قوات أمنية، وهو ما يتعلق بالوضع الإنساني للمجتمع المطرود واستقرار منطقة بحيرة تشاد.",
+          "tags": [
+            "نيجيريا",
+            "النيجر",
+            "إغلاق الحدود",
+            "عرب المحاميد"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "南苏丹",
+        "饥荒",
+        "琼莱州",
+        "人道危机"
+      ],
+      "why": "冲突、干旱和援助准入受限叠加，可能使南苏丹再次陷入饥荒，数百万人的生存受到威胁，国际援助响应和南苏丹政府保障人道通行的承诺受到考验。",
+      "id": "2135311906239840631",
+      "title": "【南苏丹·朱巴】联合国支持的饥荒审查委员会预计南苏丹琼莱州部分地区将出现饥荒，挪威难民理事会称饥荒“可能已经发生”，并指援助准入受阻加剧危机",
+      "location": "南苏丹·朱巴",
+      "summary": "路透社报道，联合国世界粮食计划署负责人承诺尽一切努力，阻止饥荒蔓延到南苏丹部分地区。挪威难民理事会12月22日在回应综合粮食安全阶段分类（IPC）饥荒审查委员会前一天关于琼莱州尼罗尔县、乌罗尔县和西阿科博的结论时表示，“饥荒预计将重返南苏丹，而且可能已经发生”，并称“没有人能说自己没有得到警告”。该机构南苏丹国家主任尼克·莱西说，尼罗尔和阿科博早在4月就被标记为有饥荒风险；琼莱州目前有12.9万人面临灾难性饥饿，邻近地区也面临饥荒风险，部分地区最早从本月开始。莱西表示，“干旱来了，但冲突和阻挠正把它变成饥荒”，他过去一周试图飞往由反政府武装控制、面临饥荒风险的阿科博，但政府一周多没有发放通行许可。他呼吁削减援助资金的捐助方立即恢复资金，因为许多家庭无法支撑到明年10月的收获季。",
+      "url": "https://x.com/Reuters/status/2135311906239840631",
+      "lat": 4.8594,
+      "lng": 31.5713,
+      "publishedAt": "2026-12-22T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "A UN-backed famine review committee projects famine in parts of South Sudan's Jonglei State; the Norwegian Refugee Council says famine \"may already be here\" and says restricted aid access is worsening the crisis",
+          "location": "South Sudan · Juba",
+          "summary": "Reuters reported that the head of the UN World Food Programme pledged to do everything possible to stop famine reaching parts of South Sudan. Responding on December 22 to findings released the previous day by the IPC Famine Review Committee on Nyirol and Uror counties and Akobo West in Jonglei State, the Norwegian Refugee Council said \"famine is now projected to return to South Sudan and may already be here,\" adding that \"no one can say they were not warned.\" The organization's country director in South Sudan, Nick Lacey, said Nyirol and Akobo were flagged as at risk of famine in April; across Jonglei, 129,000 people are currently facing catastrophic hunger, and neighboring areas are also at risk of famine, some from as early as this month. Lacey said \"the drought came, but conflict and obstruction are turning it into famine,\" and that over the past week he had tried to fly to Akobo, an area at risk of famine under the control of forces opposed to the government, but government clearances were not provided for over a week. He called on donors who have reduced funding to restore it now, as many families will not make it through until the harvests next October.",
+          "why": "Conflict, drought and restricted aid access combined could push South Sudan back into famine, threatening the survival of millions and testing the international aid response and the South Sudanese government's commitment to unimpeded humanitarian access.",
+          "tags": [
+            "South Sudan",
+            "Famine",
+            "Jonglei State",
+            "Humanitarian crisis"
+          ]
+        },
+        "es": {
+          "title": "Un comité de revisión de la hambruna respaldado por la ONU prevé hambruna en partes del estado de Jonglei, en Sudán del Sur; el Consejo Noruego para Refugiados dice que la hambruna \"quizá ya esté aquí\" y que las restricciones al acceso de la ayuda agravan la crisis",
+          "location": "Sudán del Sur · Yuba",
+          "summary": "Reuters informó que el director del Programa Mundial de Alimentos de la ONU se comprometió a hacer todo lo posible para evitar que la hambruna llegue a partes de Sudán del Sur. Al responder el 22 de diciembre a las conclusiones publicadas el día anterior por el Comité de Revisión de la Hambruna de la CIF sobre los condados de Nyirol y Uror y Akobo Oeste, en el estado de Jonglei, el Consejo Noruego para Refugiados dijo que \"se prevé que la hambruna regrese a Sudán del Sur y quizá ya esté aquí\", y añadió que \"nadie puede decir que no fue advertido\". El director nacional de la organización en Sudán del Sur, Nick Lacey, dijo que Nyirol y Akobo fueron señalados como zonas en riesgo de hambruna en abril; en todo Jonglei, 129.000 personas enfrentan actualmente hambre catastrófica, y zonas vecinas también corren riesgo de hambruna, algunas desde este mismo mes. Lacey dijo que \"llegó la sequía, pero el conflicto y la obstrucción la están convirtiendo en hambruna\", y que durante la última semana había intentado volar a Akobo, una zona en riesgo de hambruna bajo control de fuerzas opuestas al Gobierno, pero que durante más de una semana no se concedieron las autorizaciones gubernamentales. Pidió a los donantes que han reducido la financiación que la restablezcan ya, pues muchas familias no podrán resistir hasta las cosechas de octubre del próximo año.",
+          "why": "La combinación de conflicto, sequía y acceso restringido a la ayuda podría llevar a Sudán del Sur de nuevo a la hambruna, amenazando la supervivencia de millones de personas y poniendo a prueba la respuesta internacional y el compromiso del Gobierno sursudanés de garantizar el acceso humanitario sin obstáculos.",
+          "tags": [
+            "Sudán del Sur",
+            "Hambruna",
+            "Estado de Jonglei",
+            "Crisis humanitaria"
+          ]
+        },
+        "fr": {
+          "title": "Un comité d'examen de la famine soutenu par l'ONU prévoit une famine dans certaines parties de l'État de Jonglei, au Soudan du Sud ; le Conseil norvégien pour les réfugiés affirme que la famine « est peut-être déjà là » et que les restrictions d'accès à l'aide aggravent la crise",
+          "location": "Soudan du Sud · Djouba",
+          "summary": "Reuters rapporte que le responsable du Programme alimentaire mondial de l'ONU s'est engagé à tout faire pour empêcher la famine d'atteindre certaines parties du Soudan du Sud. En réaction, le 22 décembre, aux conclusions publiées la veille par le Comité d'examen de la famine de l'IPC sur les comtés de Nyirol et d'Uror et sur Akobo Ouest, dans l'État de Jonglei, le Conseil norvégien pour les réfugiés a déclaré que « la famine devrait faire son retour au Soudan du Sud et est peut-être déjà là », ajoutant que « personne ne peut dire qu'il n'a pas été prévenu ». Le directeur national de l'organisation au Soudan du Sud, Nick Lacey, a indiqué que Nyirol et Akobo avaient été signalés comme à risque de famine en avril ; dans l'ensemble du Jonglei, 129 000 personnes sont actuellement confrontées à une faim catastrophique, et des zones voisines sont également menacées de famine, certaines dès ce mois-ci. Lacey a déclaré que « la sécheresse est arrivée, mais le conflit et les entraves la transforment en famine », et qu'au cours de la semaine écoulée, il avait tenté de se rendre par avion à Akobo, une zone à risque de famine contrôlée par des forces opposées au gouvernement, mais que les autorisations gouvernementales n'avaient pas été délivrées pendant plus d'une semaine. Il a appelé les donateurs qui ont réduit leur financement à le rétablir dès maintenant, car de nombreuses familles ne pourront pas tenir jusqu'aux récoltes d'octobre prochain.",
+          "why": "La combinaison du conflit, de la sécheresse et d'un accès restreint à l'aide pourrait replonger le Soudan du Sud dans la famine, menaçant la survie de millions de personnes et mettant à l'épreuve la réponse humanitaire internationale ainsi que l'engagement du gouvernement sud-soudanais à garantir un accès humanitaire sans entrave.",
+          "tags": [
+            "Soudan du Sud",
+            "Famine",
+            "État de Jonglei",
+            "Crise humanitaire"
+          ]
+        },
+        "ja": {
+          "title": "国連が支援する飢饉審査委員会が、南スーダンのジョングレイ州の一部で飢饉が発生すると予測した。ノルウェー難民評議会は飢饉が「すでに起きている可能性がある」とし、援助へのアクセス制限が危機を悪化させていると指摘した",
+          "location": "南スーダン · ジュバ",
+          "summary": "ロイターによると、国連世界食糧計画（WFP）のトップは、飢饉が南スーダンの一部に及ぶのを防ぐため全力を尽くすと約束した。ノルウェー難民評議会は12月22日、総合的食料安全保障レベル分類（IPC）の飢饉審査委員会が前日に公表した、ジョングレイ州のニロル郡、ウロル郡、西アコボに関する調査結果に応え、「飢饉は南スーダンに再び戻ると予測されており、すでに起きている可能性がある」と述べ、「警告を受けていなかったとは誰も言えない」と付け加えた。同団体の南スーダン事務所代表ニック・レーシー氏は、ニロルとアコボは4月の時点で飢饉のリスクがあると指摘されていたと述べた。ジョングレイ州全体では現在12万9000人が壊滅的な飢餓状態にあり、周辺地域も飢饉のリスクにさらされ、一部は今月にもその恐れがあるという。レーシー氏は「干ばつは来たが、紛争と妨害がそれを飢饉に変えている」と述べ、過去1週間、反政府勢力が支配し飢饉のリスクがあるアコボへ飛行機で向かおうとしたが、政府の許可が1週間以上下りなかったと語った。同氏は、多くの家庭が来年10月の収穫期まで持ちこたえられないとして、資金を削減したドナーに直ちに資金を回復するよう求めた。",
+          "why": "紛争、干ばつ、援助アクセスの制限が重なり、南スーダンが再び飢饉に陥る可能性があり、数百万人の生存が脅かされるとともに、国際的な援助対応と、人道支援の妨げない通行を確保するという南スーダン政府の約束が試されている。",
+          "tags": [
+            "南スーダン",
+            "飢饉",
+            "ジョングレイ州",
+            "人道危機"
+          ]
+        },
+        "ko": {
+          "title": "유엔이 지원하는 기근 검토위원회가 남수단 종글레이주 일부 지역에 기근이 발생할 것으로 전망했다. 노르웨이 난민위원회는 기근이 '이미 시작됐을 수도 있다'며 구호 접근 제한이 위기를 악화시키고 있다고 지적했다",
+          "location": "남수단 · 주바",
+          "summary": "로이터에 따르면 유엔 세계식량계획(WFP) 수장은 기근이 남수단 일부 지역에 이르는 것을 막기 위해 할 수 있는 모든 조치를 하겠다고 약속했다. 노르웨이 난민위원회는 12월 22일 식량안보 통합분류(IPC) 기근 검토위원회가 전날 발표한 종글레이주 니롤 카운티, 우로르 카운티, 서아코보에 대한 조사 결과에 대응해 \"기근이 남수단에 다시 돌아올 것으로 전망되며 이미 시작됐을 수도 있다\"고 밝히고 \"아무도 경고를 받지 못했다고 말할 수 없다\"고 덧붙였다. 이 단체의 남수단 사무소장 닉 레이시는 니롤과 아코보가 4월에 이미 기근 위험 지역으로 지목됐다고 말했다. 종글레이주 전체에서 현재 12만9000명이 재앙적 수준의 굶주림에 직면해 있으며, 인근 지역도 기근 위험에 처해 있고 일부는 이번 달부터 그 위험이 있다고 했다. 레이시는 \"가뭄이 왔지만 분쟁과 방해가 이를 기근으로 바꾸고 있다\"고 말하며, 지난주 반정부 세력이 통제하고 기근 위험에 처한 아코보로 비행기를 타고 가려 했지만 일주일 넘게 정부 허가가 나지 않았다고 밝혔다. 그는 많은 가정이 내년 10월 수확기까지 버티지 못할 것이라며 지원금을 줄인 공여국들에 즉시 지원을 복원할 것을 촉구했다.",
+          "why": "분쟁, 가뭄, 구호 접근 제한이 겹치면서 남수단이 다시 기근에 빠질 수 있으며, 수백만 명의 생존이 위협받는 가운데 국제 구호 대응과 인도적 접근을 방해 없이 보장하겠다는 남수단 정부의 약속이 시험대에 올랐다.",
+          "tags": [
+            "남수단",
+            "기근",
+            "종글레이주",
+            "인도적 위기"
+          ]
+        },
+        "id": {
+          "title": "Komite peninjau kelaparan yang didukung PBB memperkirakan kelaparan di sebagian Negara Bagian Jonglei, Sudan Selatan; Dewan Pengungsi Norwegia mengatakan kelaparan \"mungkin sudah terjadi\" dan pembatasan akses bantuan memperburuk krisis",
+          "location": "Sudan Selatan · Juba",
+          "summary": "Reuters melaporkan bahwa pimpinan Program Pangan Dunia PBB berjanji melakukan segala yang mungkin untuk mencegah kelaparan melanda sebagian wilayah Sudan Selatan. Menanggapi pada 22 Desember temuan yang dirilis sehari sebelumnya oleh Komite Peninjau Kelaparan IPC mengenai county Nyirol dan Uror serta Akobo Barat di Negara Bagian Jonglei, Dewan Pengungsi Norwegia mengatakan \"kelaparan kini diperkirakan akan kembali ke Sudan Selatan dan mungkin sudah terjadi,\" serta menambahkan bahwa \"tidak ada yang bisa mengatakan mereka tidak diperingatkan.\" Direktur negara organisasi itu di Sudan Selatan, Nick Lacey, mengatakan Nyirol dan Akobo telah ditandai berisiko kelaparan pada April; di seluruh Jonglei, 129.000 orang saat ini menghadapi kelaparan yang bersifat bencana, dan wilayah tetangga juga berisiko kelaparan, sebagian bahkan sejak bulan ini. Lacey mengatakan \"kekeringan datang, tetapi konflik dan penghalangan mengubahnya menjadi kelaparan,\" dan bahwa selama sepekan terakhir ia berusaha terbang ke Akobo, wilayah berisiko kelaparan yang dikuasai pasukan penentang pemerintah, tetapi izin pemerintah tidak diberikan selama lebih dari sepekan. Ia menyerukan para donor yang telah mengurangi pendanaan untuk segera memulihkannya, karena banyak keluarga tidak akan mampu bertahan hingga panen Oktober tahun depan.",
+          "why": "Konflik, kekeringan, dan akses bantuan yang terbatas secara bersamaan dapat mendorong Sudan Selatan kembali ke kelaparan, mengancam kelangsungan hidup jutaan orang serta menguji respons bantuan internasional dan komitmen pemerintah Sudan Selatan untuk menjamin akses kemanusiaan tanpa hambatan.",
+          "tags": [
+            "Sudan Selatan",
+            "Kelaparan",
+            "Negara Bagian Jonglei",
+            "Krisis kemanusiaan"
+          ]
+        },
+        "hi": {
+          "title": "संयुक्त राष्ट्र समर्थित अकाल समीक्षा समिति ने दक्षिण सूडान के जोंगलेई राज्य के कुछ हिस्सों में अकाल की आशंका जताई; नॉर्वेजियन रिफ्यूजी काउंसिल ने कहा कि अकाल 'शायद पहले ही आ चुका है' और सहायता तक पहुंच पर प्रतिबंध संकट को बढ़ा रहे हैं",
+          "location": "दक्षिण सूडान · जुबा",
+          "summary": "रॉयटर्स ने बताया कि संयुक्त राष्ट्र विश्व खाद्य कार्यक्रम के प्रमुख ने दक्षिण सूडान के कुछ हिस्सों तक अकाल पहुंचने से रोकने के लिए हर संभव प्रयास करने का वादा किया। नॉर्वेजियन रिफ्यूजी काउंसिल ने 22 दिसंबर को एकीकृत खाद्य सुरक्षा चरण वर्गीकरण (IPC) की अकाल समीक्षा समिति द्वारा एक दिन पहले जोंगलेई राज्य के न्यिरोल और उरोर काउंटियों तथा पश्चिमी अकोबो के बारे में जारी निष्कर्षों पर प्रतिक्रिया देते हुए कहा कि \"दक्षिण सूडान में अकाल की वापसी की आशंका है और शायद यह पहले ही आ चुका है\", और कहा कि \"कोई यह नहीं कह सकता कि उन्हें चेतावनी नहीं दी गई थी\"। दक्षिण सूडान में संगठन के कंट्री डायरेक्टर निक लेसी ने कहा कि न्यिरोल और अकोबो को अप्रैल में ही अकाल के जोखिम वाले क्षेत्र के रूप में चिह्नित किया गया था; पूरे जोंगलेई में फिलहाल 129,000 लोग विनाशकारी भुखमरी का सामना कर रहे हैं, और पड़ोसी क्षेत्र भी अकाल के जोखिम में हैं, कुछ तो इसी महीने से। लेसी ने कहा कि \"सूखा आया, लेकिन संघर्ष और बाधाएं इसे अकाल में बदल रही हैं\", और बताया कि पिछले हफ्ते उन्होंने सरकार-विरोधी बलों के नियंत्रण वाले और अकाल के जोखिम वाले अकोबो जाने के लिए उड़ान भरने की कोशिश की, लेकिन एक सप्ताह से अधिक समय तक सरकारी अनुमति नहीं दी गई। उन्होंने उन दाताओं से, जिन्होंने फंडिंग घटाई है, उसे तुरंत बहाल करने की अपील की, क्योंकि कई परिवार अगले साल अक्टूबर की फसल तक टिक नहीं पाएंगे।",
+          "why": "संघर्ष, सूखा और सहायता तक सीमित पहुंच मिलकर दक्षिण सूडान को फिर से अकाल में धकेल सकते हैं, जिससे लाखों लोगों का जीवन खतरे में है और अंतरराष्ट्रीय सहायता प्रतिक्रिया तथा मानवीय पहुंच में बाधा न डालने की दक्षिण सूडान सरकार की प्रतिबद्धता की परीक्षा हो रही है।",
+          "tags": [
+            "दक्षिण सूडान",
+            "अकाल",
+            "जोंगलेई राज्य",
+            "मानवीय संकट"
+          ]
+        },
+        "ar": {
+          "title": "لجنة مراجعة المجاعة المدعومة من الأمم المتحدة تتوقع حدوث مجاعة في أجزاء من ولاية جونقلي في جنوب السودان؛ ومجلس اللاجئين النرويجي يقول إن المجاعة \"ربما تكون قد حدثت بالفعل\" وإن القيود على وصول المساعدات تفاقم الأزمة",
+          "location": "جنوب السودان · جوبا",
+          "summary": "أفادت رويترز بأن رئيس برنامج الأغذية العالمي التابع للأمم المتحدة تعهد ببذل كل ما في وسعه لمنع وصول المجاعة إلى أجزاء من جنوب السودان. وفي ردها يوم 22 ديسمبر على النتائج التي نشرتها في اليوم السابق لجنة مراجعة المجاعة التابعة للتصنيف المرحلي المتكامل للأمن الغذائي بشأن مقاطعتي نيرول وأورور وأكوبو الغربية في ولاية جونقلي، قال مجلس اللاجئين النرويجي إن \"المجاعة متوقع أن تعود إلى جنوب السودان وربما تكون قد حدثت بالفعل\"، مضيفا أنه \"لا يمكن لأحد أن يقول إنه لم يتم تحذيره\". وقال مدير المنظمة في جنوب السودان نيك ليسي إن نيرول وأكوبو صُنفتا معرضتين لخطر المجاعة في أبريل؛ ويواجه حاليا 129 ألف شخص في جونقلي جوعا كارثيا، كما أن المناطق المجاورة معرضة أيضا لخطر المجاعة، وبعضها بدءا من هذا الشهر. وقال ليسي إن \"الجفاف جاء، لكن الصراع والعرقلة يحولانه إلى مجاعة\"، وإنه حاول خلال الأسبوع الماضي السفر جوا إلى أكوبو، وهي منطقة معرضة لخطر المجاعة وتسيطر عليها قوات معارضة للحكومة، لكن التصاريح الحكومية لم تُمنح لأكثر من أسبوع. ودعا المانحين الذين خفضوا التمويل إلى استعادته الآن، لأن كثيرا من الأسر لن تتمكن من الصمود حتى موسم الحصاد في أكتوبر المقبل.",
+          "why": "قد يؤدي تضافر الصراع والجفاف وتقييد وصول المساعدات إلى دفع جنوب السودان مجددا إلى المجاعة، بما يهدد بقاء ملايين الأشخاص ويختبر الاستجابة الدولية للمساعدات والتزام حكومة جنوب السودان بضمان وصول إنساني دون عوائق.",
+          "tags": [
+            "جنوب السودان",
+            "مجاعة",
+            "ولاية جونقلي",
+            "أزمة إنسانية"
+          ]
+        }
+      }
+    },
+    {
+      "region": "拉美",
+      "source": "X 热点",
+      "tags": [
+        "巴西",
+        "弗拉维奥·博索纳罗",
+        "洗钱调查",
+        "联邦警察"
+      ],
+      "why": "前总统博索纳罗之子、曾参加2026年总统选举的弗拉维奥·博索纳罗被卷入洗钱调查，可能影响巴西右翼政治力量的走向，也反映出巴西对博彩行业资金流动的监管关注。",
+      "id": "2135342348921868562",
+      "title": "【巴西·巴西利亚】巴西联邦警察展开行动，调查涉嫌通过企业和博彩平台洗钱的案件，参议员弗拉维奥·博索纳罗在巴西利亚的律师事务所和律师兼商人维勒·托马兹被列为目标",
+      "location": "巴西·巴西利亚",
+      "summary": "据巴西环球电视网旗下新闻网站g1报道，巴西联邦警察12月22日展开行动，调查一个涉嫌通过企业、第三方账户和体育博彩平台（即所谓“bets”）隐藏非法来源资金的团伙。据环球电视台获得的信息，参议员弗拉维奥·博索纳罗（自由党）在巴西利亚的律师事务所、律师兼商人维勒·托马兹以及里约热内卢州彩票公司（Loterj）都是此次行动的目标；g1联系了相关辩护方，但尚未得到回应。彭博社也报道，弗拉维奥·博索纳罗是巴西联邦警察一项涉及博彩平台的涉嫌洗钱调查的目标。调查人员正在查明维勒·托马兹是否组织和运作了一个专业洗钱团伙，为其本人和他人转移、隐藏非法来源资金；调查还涉及服务采购以及授权企业进入州彩票行业方面可能存在的违规行为。警方共执行由联邦最高法院授权的21份司法令状，包括16份搜查扣押令和5份人身搜查令，地点涉及巴西利亚（12份）、库里蒂巴（6份）、福斯-杜伊瓜苏、圣保罗和里约热内卢（各1份）；g1称，弗拉维奥·博索纳罗在10月总统选举失利后不久移居美国。",
+      "url": "https://x.com/business/status/2135342348921868562",
+      "lat": -15.7939,
+      "lng": -47.8828,
+      "publishedAt": "2026-12-22T20:05:00+08:00",
+      "i18n": {
+        "en": {
+          "title": "Brazil's Federal Police launch an operation investigating a suspected money-laundering scheme using companies and betting platforms; the Brasília law office of Senator Flávio Bolsonaro and lawyer and businessman Willer Tomaz are among the targets",
+          "location": "Brazil · Brasília",
+          "summary": "According to g1, the news site of Brazil's TV Globo, Brazil's Federal Police launched an operation on December 22 to investigate a scheme suspected of hiding money of illegal origin through companies, third-party accounts and sports betting platforms, known as \"bets.\" According to information obtained by TV Globo, the Brasília law office of Senator Flávio Bolsonaro (Liberal Party), lawyer and businessman Willer Tomaz, and the Rio de Janeiro State Lottery (Loterj) are among the targets of the operation; g1 contacted the defense lawyers but had not received a response. Bloomberg also reported that Flávio Bolsonaro is a target of a Brazilian federal police investigation into suspected money laundering involving gambling platforms. Investigators are examining whether Willer Tomaz organized and ran a professional money-laundering scheme to move and hide funds of illegal origin, both his own and those of others; the investigation also covers possible irregularities in the contracting of services and in authorizing companies to operate in the state lottery sector. Police are carrying out 21 court orders authorized by the Supreme Federal Court, including 16 search-and-seizure warrants and five personal search warrants, in Brasília (12), Curitiba (6), Foz do Iguaçu, São Paulo and Rio de Janeiro (one each). g1 said Flávio Bolsonaro moved to the United States in October, shortly after losing the presidential election.",
+          "why": "Flávio Bolsonaro, son of former President Bolsonaro and a candidate in the 2026 presidential election, being drawn into a money-laundering investigation could affect the direction of Brazil's right-wing political forces and reflects Brazil's regulatory focus on money flows in the betting industry.",
+          "tags": [
+            "Brazil",
+            "Flávio Bolsonaro",
+            "Money-laundering probe",
+            "Federal Police"
+          ]
+        },
+        "es": {
+          "title": "La Policía Federal de Brasil lanza una operación que investiga un presunto esquema de lavado de dinero mediante empresas y plataformas de apuestas; el bufete en Brasilia del senador Flávio Bolsonaro y el abogado y empresario Willer Tomaz figuran entre los objetivos",
+          "location": "Brasil · Brasilia",
+          "summary": "Según g1, el sitio de noticias de TV Globo de Brasil, la Policía Federal de Brasil lanzó el 22 de diciembre una operación para investigar un esquema sospechoso de ocultar dinero de origen ilícito mediante empresas, cuentas de terceros y plataformas de apuestas deportivas, conocidas como \"bets\". Según información obtenida por TV Globo, el bufete de abogados en Brasilia del senador Flávio Bolsonaro (Partido Liberal), el abogado y empresario Willer Tomaz y la Lotería del Estado de Río de Janeiro (Loterj) figuran entre los objetivos de la operación; g1 contactó a las defensas, pero aún no había recibido respuesta. Bloomberg también informó que Flávio Bolsonaro es objetivo de una investigación de la policía federal brasileña por presunto lavado de dinero relacionado con plataformas de apuestas. Los investigadores examinan si Willer Tomaz organizó y operó un esquema profesional de lavado de dinero para mover y ocultar fondos de origen ilícito, tanto propios como de otras personas; la investigación también abarca posibles irregularidades en la contratación de servicios y en la autorización de empresas para operar en el sector de loterías estatales. La policía cumple 21 órdenes judiciales autorizadas por el Supremo Tribunal Federal, entre ellas 16 órdenes de registro e incautación y cinco de registro personal, en Brasilia (12), Curitiba (6), Foz do Iguaçu, São Paulo y Río de Janeiro (una cada una). g1 dijo que Flávio Bolsonaro se mudó a Estados Unidos en octubre, poco después de perder las elecciones presidenciales.",
+          "why": "Que Flávio Bolsonaro, hijo del expresidente Bolsonaro y candidato en las elecciones presidenciales de 2026, quede implicado en una investigación por lavado de dinero podría influir en el rumbo de las fuerzas políticas de derecha de Brasil y refleja la atención regulatoria del país sobre los flujos de dinero en el sector de las apuestas.",
+          "tags": [
+            "Brasil",
+            "Flávio Bolsonaro",
+            "Investigación por lavado de dinero",
+            "Policía Federal"
+          ]
+        },
+        "fr": {
+          "title": "La police fédérale brésilienne lance une opération enquêtant sur un système présumé de blanchiment d'argent via des entreprises et des plateformes de paris ; le cabinet d'avocats à Brasília du sénateur Flávio Bolsonaro et l'avocat et homme d'affaires Willer Tomaz figurent parmi les cibles",
+          "location": "Brésil · Brasília",
+          "summary": "Selon g1, le site d'information de TV Globo au Brésil, la police fédérale brésilienne a lancé le 22 décembre une opération pour enquêter sur un système soupçonné de dissimuler de l'argent d'origine illégale au moyen d'entreprises, de comptes de tiers et de plateformes de paris sportifs, appelées « bets ». Selon des informations obtenues par TV Globo, le cabinet d'avocats à Brasília du sénateur Flávio Bolsonaro (Parti libéral), l'avocat et homme d'affaires Willer Tomaz et la Loterie de l'État de Rio de Janeiro (Loterj) figurent parmi les cibles de l'opération ; g1 a contacté les avocats de la défense, mais n'avait pas encore obtenu de réponse. Bloomberg a également rapporté que Flávio Bolsonaro est visé par une enquête de la police fédérale brésilienne pour blanchiment d'argent présumé lié à des plateformes de paris. Les enquêteurs cherchent à déterminer si Willer Tomaz a organisé et fait fonctionner un système professionnel de blanchiment d'argent pour déplacer et dissimuler des fonds d'origine illégale, les siens comme ceux d'autres personnes ; l'enquête porte aussi sur d'éventuelles irrégularités dans la passation de marchés de services et dans l'autorisation d'entreprises à opérer dans le secteur des loteries de l'État. La police exécute 21 mandats judiciaires autorisés par la Cour suprême fédérale, dont 16 mandats de perquisition et de saisie et cinq mandats de fouille corporelle, à Brasília (12), Curitiba (6), Foz do Iguaçu, São Paulo et Rio de Janeiro (un chacun). g1 indique que Flávio Bolsonaro s'est installé aux États-Unis en octobre, peu après avoir perdu l'élection présidentielle.",
+          "why": "Le fait que Flávio Bolsonaro, fils de l'ancien président Bolsonaro et candidat à l'élection présidentielle de 2026, soit visé par une enquête pour blanchiment d'argent pourrait influer sur l'orientation des forces politiques de droite au Brésil et reflète l'attention des autorités brésiliennes sur les flux financiers du secteur des paris.",
+          "tags": [
+            "Brésil",
+            "Flávio Bolsonaro",
+            "Enquête pour blanchiment",
+            "Police fédérale"
+          ]
+        },
+        "ja": {
+          "title": "ブラジル連邦警察が、企業や賭博プラットフォームを通じたマネーロンダリング疑惑を捜査する作戦を開始した。フラビオ・ボルソナロ上院議員のブラジリアの法律事務所と、弁護士で実業家のウィレル・トマス氏が対象に含まれている",
+          "location": "ブラジル · ブラジリア",
+          "summary": "ブラジルのTVグローボのニュースサイトg1によると、ブラジル連邦警察は12月22日、企業、第三者の口座、「ベッツ」と呼ばれるスポーツ賭博プラットフォームを通じて違法な出所の資金を隠していた疑いのある組織を捜査する作戦を開始した。TVグローボが入手した情報によると、フラビオ・ボルソナロ上院議員（自由党）のブラジリアの法律事務所、弁護士で実業家のウィレル・トマス氏、リオデジャネイロ州宝くじ公社（ロテルジ）が作戦の対象に含まれている。g1は弁護側に連絡したが、まだ返答を得ていない。ブルームバーグも、フラビオ・ボルソナロ氏が賭博プラットフォームに関わるマネーロンダリング疑惑についてブラジル連邦警察の捜査対象になっていると報じた。捜査当局は、ウィレル・トマス氏が本人や他人の違法な出所の資金を移動・隠匿するために組織的なマネーロンダリングの仕組みを組織・運営していたかどうかを調べている。捜査は、サービス契約や州の宝くじ分野で事業を行う企業の認可における不正の可能性にも及んでいる。警察は連邦最高裁判所が認めた司法令状21件を執行しており、うち捜索差押令状が16件、身体捜索令状が5件で、対象地はブラジリア（12件）、クリチバ（6件）、フォス・ド・イグアス、サンパウロ、リオデジャネイロ（各1件）である。g1によると、フラビオ・ボルソナロ氏は大統領選に敗れた直後の10月に米国へ移住した。",
+          "why": "ボルソナロ前大統領の息子で2026年大統領選に出馬したフラビオ・ボルソナロ氏がマネーロンダリング捜査に関与していることは、ブラジルの右派政治勢力の今後に影響する可能性があり、賭博業界の資金の流れに対するブラジルの規制当局の関心も反映している。",
+          "tags": [
+            "ブラジル",
+            "フラビオ・ボルソナロ",
+            "マネーロンダリング捜査",
+            "連邦警察"
+          ]
+        },
+        "ko": {
+          "title": "브라질 연방경찰이 기업과 베팅 플랫폼을 통한 자금세탁 의혹을 수사하는 작전에 나섰으며, 플라비우 보우소나루 상원의원의 브라질리아 법률사무소와 변호사 겸 사업가 윌레르 토마스가 대상에 포함됐다",
+          "location": "브라질 · 브라질리아",
+          "summary": "브라질 TV 글로부 산하 뉴스 사이트 g1에 따르면 브라질 연방경찰은 12월 22일 기업, 제3자 계좌, '베츠'로 불리는 스포츠 베팅 플랫폼을 통해 불법 출처의 자금을 숨긴 것으로 의심되는 조직을 수사하는 작전에 착수했다. TV 글로부가 입수한 정보에 따르면 플라비우 보우소나루 상원의원(자유당)의 브라질리아 법률사무소, 변호사 겸 사업가 윌레르 토마스, 리우데자네이루 주 복권공사(로테르지)가 이번 작전의 대상에 포함됐다. g1은 변호인 측에 연락했지만 아직 답변을 받지 못했다. 블룸버그도 플라비우 보우소나루가 베팅 플랫폼과 관련된 자금세탁 의혹에 대해 브라질 연방경찰의 수사 대상이 됐다고 보도했다. 수사당국은 윌레르 토마스가 자신과 다른 사람들의 불법 출처 자금을 이동시키고 숨기기 위해 조직적인 자금세탁 조직을 구성·운영했는지 조사하고 있다. 수사는 서비스 계약과 주 복권 분야에서 활동할 기업 허가 과정의 부정 가능성에도 미치고 있다. 경찰은 연방대법원이 승인한 영장 21건을 집행하고 있으며, 이 가운데 압수수색 영장이 16건, 신체수색 영장이 5건이고, 대상 지역은 브라질리아(12건), 쿠리치바(6건), 포스두이구아수, 상파울루, 리우데자네이루(각 1건)이다. g1은 플라비우 보우소나루가 대선에서 패배한 직후인 10월 미국으로 이주했다고 전했다.",
+          "why": "보우소나루 전 대통령의 아들이자 2026년 대선 후보였던 플라비우 보우소나루가 자금세탁 수사에 연루된 것은 브라질 우파 정치 세력의 향방에 영향을 줄 수 있으며, 베팅 업계의 자금 흐름에 대한 브라질 당국의 규제 관심을 보여준다.",
+          "tags": [
+            "브라질",
+            "플라비우 보우소나루",
+            "자금세탁 수사",
+            "연방경찰"
+          ]
+        },
+        "id": {
+          "title": "Polisi Federal Brasil melancarkan operasi yang menyelidiki dugaan skema pencucian uang melalui perusahaan dan platform taruhan; kantor hukum Senator Flávio Bolsonaro di Brasília serta pengacara dan pengusaha Willer Tomaz termasuk di antara sasaran",
+          "location": "Brasil · Brasília",
+          "summary": "Menurut g1, situs berita TV Globo Brasil, Polisi Federal Brasil pada 22 Desember melancarkan operasi untuk menyelidiki skema yang diduga menyembunyikan uang dari sumber ilegal melalui perusahaan, rekening pihak ketiga, dan platform taruhan olahraga yang dikenal sebagai \"bets\". Menurut informasi yang diperoleh TV Globo, kantor hukum Senator Flávio Bolsonaro (Partai Liberal) di Brasília, pengacara dan pengusaha Willer Tomaz, serta Lotere Negara Bagian Rio de Janeiro (Loterj) termasuk di antara sasaran operasi; g1 menghubungi pihak pembela, tetapi belum menerima tanggapan. Bloomberg juga melaporkan bahwa Flávio Bolsonaro menjadi sasaran penyelidikan polisi federal Brasil atas dugaan pencucian uang yang melibatkan platform perjudian. Penyidik sedang memeriksa apakah Willer Tomaz mengorganisasi dan menjalankan skema pencucian uang profesional untuk memindahkan dan menyembunyikan dana dari sumber ilegal, baik miliknya sendiri maupun milik orang lain; penyelidikan juga mencakup kemungkinan penyimpangan dalam pengadaan jasa dan dalam pemberian izin kepada perusahaan untuk beroperasi di sektor lotere negara bagian. Polisi menjalankan 21 surat perintah pengadilan yang disahkan Mahkamah Agung Federal, termasuk 16 surat perintah penggeledahan dan penyitaan serta lima surat perintah penggeledahan badan, di Brasília (12), Curitiba (6), Foz do Iguaçu, São Paulo, dan Rio de Janeiro (masing-masing satu). g1 menyebutkan Flávio Bolsonaro pindah ke Amerika Serikat pada Oktober, tak lama setelah kalah dalam pemilihan presiden.",
+          "why": "Keterlibatan Flávio Bolsonaro, putra mantan Presiden Bolsonaro dan kandidat dalam pemilihan presiden 2026, dalam penyelidikan pencucian uang dapat memengaruhi arah kekuatan politik kanan Brasil dan mencerminkan perhatian regulator Brasil terhadap aliran dana di industri taruhan.",
+          "tags": [
+            "Brasil",
+            "Flávio Bolsonaro",
+            "Penyelidikan pencucian uang",
+            "Polisi Federal"
+          ]
+        },
+        "hi": {
+          "title": "ब्राजील की संघीय पुलिस ने कंपनियों और सट्टेबाजी प्लेटफार्मों के जरिए कथित मनी लॉन्ड्रिंग की जांच के लिए अभियान शुरू किया; सीनेटर फ्लावियो बोल्सोनारो का ब्रासीलिया स्थित कानून कार्यालय और वकील व व्यवसायी विलेर तोमाज निशाने पर हैं",
+          "location": "ब्राजील · ब्रासीलिया",
+          "summary": "ब्राजील के टीवी ग्लोबो की समाचार वेबसाइट g1 के अनुसार, ब्राजील की संघीय पुलिस ने 22 दिसंबर को कंपनियों, तीसरे पक्ष के खातों और 'बेट्स' कहे जाने वाले खेल सट्टेबाजी प्लेटफार्मों के जरिए अवैध स्रोत के धन को छिपाने के संदिग्ध नेटवर्क की जांच के लिए अभियान शुरू किया। टीवी ग्लोबो को मिली जानकारी के अनुसार, सीनेटर फ्लावियो बोल्सोनारो (लिबरल पार्टी) का ब्रासीलिया स्थित कानून कार्यालय, वकील और व्यवसायी विलेर तोमाज तथा रियो डी जनेरियो राज्य लॉटरी (लोतेर्ज) इस अभियान के निशाने पर हैं; g1 ने बचाव पक्ष के वकीलों से संपर्क किया, लेकिन अभी तक कोई जवाब नहीं मिला। ब्लूमबर्ग ने भी बताया कि फ्लावियो बोल्सोनारो सट्टेबाजी प्लेटफार्मों से जुड़ी कथित मनी लॉन्ड्रिंग को लेकर ब्राजील की संघीय पुलिस की जांच के निशाने पर हैं। जांचकर्ता यह पता लगा रहे हैं कि क्या विलेर तोमाज ने अपने और दूसरों के अवैध स्रोत के धन को स्थानांतरित करने और छिपाने के लिए एक पेशेवर मनी लॉन्ड्रिंग नेटवर्क संगठित और संचालित किया; जांच में सेवाओं की खरीद और राज्य लॉटरी क्षेत्र में काम करने के लिए कंपनियों को दी गई मंजूरी में संभावित अनियमितताएं भी शामिल हैं। पुलिस संघीय सर्वोच्च न्यायालय द्वारा अधिकृत 21 न्यायिक वारंटों का पालन कर रही है, जिनमें 16 तलाशी और जब्ती वारंट तथा पांच व्यक्तिगत तलाशी वारंट शामिल हैं, और ये ब्रासीलिया (12), कुरितिबा (6), फोज दो इगुआसू, साओ पाउलो और रियो डी जनेरियो (एक-एक) में हैं। g1 के अनुसार, फ्लावियो बोल्सोनारो राष्ट्रपति चुनाव हारने के कुछ ही समय बाद अक्टूबर में अमेरिका चले गए थे।",
+          "why": "पूर्व राष्ट्रपति बोल्सोनारो के बेटे और 2026 के राष्ट्रपति चुनाव के उम्मीदवार फ्लावियो बोल्सोनारो का मनी लॉन्ड्रिंग जांच में घिरना ब्राजील की दक्षिणपंथी राजनीतिक ताकतों की दिशा को प्रभावित कर सकता है, और यह सट्टेबाजी उद्योग में धन के प्रवाह पर ब्राजील के नियामकों के ध्यान को दर्शाता है।",
+          "tags": [
+            "ब्राजील",
+            "फ्लावियो बोल्सोनारो",
+            "मनी लॉन्ड्रिंग जांच",
+            "संघीय पुलिस"
+          ]
+        },
+        "ar": {
+          "title": "الشرطة الفدرالية البرازيلية تشن عملية للتحقيق في مخطط مزعوم لغسل الأموال عبر شركات ومنصات مراهنات؛ ومكتب المحاماة الخاص بالسناتور فلافيو بولسونارو في برازيليا والمحامي ورجل الأعمال ويلر توماز من بين المستهدفين",
+          "location": "البرازيل · برازيليا",
+          "summary": "بحسب موقع g1 الإخباري التابع لقناة تي في غلوبو البرازيلية، شنت الشرطة الفدرالية البرازيلية في 22 ديسمبر عملية للتحقيق في مخطط يُشتبه في أنه يخفي أموالا من مصادر غير مشروعة عبر شركات وحسابات أطراف ثالثة ومنصات مراهنات رياضية تُعرف باسم \"بيتس\". وبحسب معلومات حصلت عليها تي في غلوبو، فإن مكتب المحاماة الخاص بالسناتور فلافيو بولسونارو (الحزب الليبرالي) في برازيليا، والمحامي ورجل الأعمال ويلر توماز، ويانصيب ولاية ريو دي جانيرو (لوتيرج)، من بين أهداف العملية؛ وتواصل g1 مع هيئات الدفاع لكنها لم تتلق ردا بعد. وأفادت بلومبرغ أيضا بأن فلافيو بولسونارو مستهدف في تحقيق تجريه الشرطة الفدرالية البرازيلية بشأن غسل أموال مزعوم مرتبط بمنصات القمار. ويحقق المحققون فيما إذا كان ويلر توماز قد نظم وأدار مخططا احترافيا لغسل الأموال لنقل وإخفاء أموال من مصادر غير مشروعة، سواء أمواله أو أموال آخرين؛ ويشمل التحقيق أيضا مخالفات محتملة في التعاقد على الخدمات وفي ترخيص شركات للعمل في قطاع يانصيب الولاية. وتنفذ الشرطة 21 أمرا قضائيا أذنت بها المحكمة الفدرالية العليا، منها 16 أمر تفتيش ومصادرة وخمسة أوامر تفتيش شخصي، في برازيليا (12) وكوريتيبا (6) وفوز دو إيغواسو وساو باولو وريو دي جانيرو (واحد لكل منها). وذكر g1 أن فلافيو بولسونارو انتقل إلى الولايات المتحدة في أكتوبر، بعد وقت قصير من خسارته الانتخابات الرئاسية.",
+          "why": "إن استهداف فلافيو بولسونارو، نجل الرئيس السابق بولسونارو ومرشح في الانتخابات الرئاسية لعام 2026، في تحقيق بغسل الأموال قد يؤثر على مسار القوى السياسية اليمينية في البرازيل، ويعكس اهتمام الجهات الرقابية البرازيلية بتدفقات الأموال في قطاع المراهنات.",
+          "tags": [
+            "البرازيل",
+            "فلافيو بولسونارو",
+            "تحقيق غسل الأموال",
+            "الشرطة الفدرالية"
+          ]
+        }
+      }
+    },
     {
       "region": "中东",
       "source": "X 热点",
