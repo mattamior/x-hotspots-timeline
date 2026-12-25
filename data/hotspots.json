@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-25T08:05:00+08:00",
+  "updatedAt": "2026-12-25T12:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "土耳其",
+        "印度尼西亚",
+        "S-400",
+        "F-35"
+      ],
+      "why": "S-400问题多年来一直是土耳其与美国关系的主要障碍，转运若完成，可能推动土耳其重返F-35项目，并改变北约内部的防务关系。",
+      "id": "2136313501572374610",
+      "title": "【土耳其·安卡拉】路透社独家援引消息人士称，土耳其将在数小时内开始把俄制S-400导弹防御系统实际转运至印度尼西亚，此举将为安卡拉采购美国F-35战斗机铺平道路",
+      "location": "土耳其·安卡拉",
+      "summary": "路透社援引两名知情人士（其中包括一名美国官员）报道，土耳其将在数小时内开始把从俄罗斯购买的S-400导弹防御系统实际转运至印度尼西亚，两名消息人士称周四已在为预计的转运打包部件。土耳其国防部当天另行表示，已启动放弃S-400的程序，但未说明系统将运往何处，也未给出时间表。土耳其2019年接收S-400后被美国逐出F-35项目，并遭美国依据《以制裁反击美国敌人法》实施制裁。上周二十国集团峰会期间，美国总统特朗普称土耳其已同意“摆脱”S-400，但拒绝透露去向。报道称，在F-35出售得以推进之前，美国国务卿鲁比奥仍须向国会证明土耳其已不再拥有S-400。",
+      "publishedAt": "2026-12-25T12:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2136313501572374610",
+      "lat": 39.9334,
+      "lng": 32.8597,
+      "i18n": {
+        "en": {
+          "title": "Reuters, citing sources, reported exclusively that Turkey would begin physically transferring its Russian-made S-400 missile defence systems to Indonesia within hours, a step that would pave the way for Ankara to buy US-made F-35 fighter jets",
+          "location": "Türkiye · Ankara",
+          "summary": "Reuters, citing two people familiar with the matter, including a US official, reported that Turkey was set to start the physical transfer of the Russian-made S-400 missile defence systems it bought from Russia to Indonesia in the coming hours, and the two people said parts were being packed on Thursday in preparation for the expected transfer. Turkey’s defence ministry separately said on Thursday that it had started the process of relinquishing the S-400s, but did not say where they were being shipped or give a timeline. Turkey was removed from the F-35 programme and sanctioned by the United States under the Countering America’s Adversaries Through Sanctions Act after receiving the S-400s in 2019. During last week’s G20 summit, US President Donald Trump said Turkey had agreed to “get rid of” the S-400s but declined to say where they were going. The report said US Secretary of State Marco Rubio must still certify to Congress that Turkey no longer possesses the S-400s before an F-35 sale can proceed.",
+          "why": "The S-400 dispute has been a major obstacle in Turkish-US relations for years, and completing the transfer could move Turkey back toward the F-35 programme and reshape defence ties within NATO.",
+          "tags": [
+            "Türkiye",
+            "Indonesia",
+            "S-400",
+            "F-35"
+          ]
+        },
+        "hi": {
+          "title": "रॉयटर्स ने सूत्रों के हवाले से विशेष रिपोर्ट दी कि तुर्की कुछ ही घंटों में रूस निर्मित S-400 मिसाइल रक्षा प्रणालियों को इंडोनेशिया भेजना शुरू करेगा, जिससे अंकारा के लिए अमेरिकी F-35 लड़ाकू विमान खरीदने का रास्ता खुलेगा",
+          "location": "तुर्की · अंकारा",
+          "summary": "रॉयटर्स ने दो जानकार लोगों, जिनमें एक अमेरिकी अधिकारी शामिल है, के हवाले से बताया कि तुर्की रूस से खरीदी गई S-400 मिसाइल रक्षा प्रणालियों को अगले कुछ घंटों में इंडोनेशिया भेजने की भौतिक प्रक्रिया शुरू करने वाला है, और दोनों ने कहा कि गुरुवार को अपेक्षित स्थानांतरण की तैयारी में पुर्जों की पैकिंग की जा रही थी। तुर्की के रक्षा मंत्रालय ने गुरुवार को अलग से कहा कि उसने S-400 को छोड़ने की प्रक्रिया शुरू कर दी है, लेकिन यह नहीं बताया कि उन्हें कहाँ भेजा जा रहा है और कोई समय-सीमा भी नहीं दी। 2019 में S-400 प्राप्त करने के बाद तुर्की को F-35 कार्यक्रम से हटा दिया गया था और अमेरिका ने ‘काउंटरिंग अमेरिकाज़ एडवर्सरीज़ थ्रू सैंक्शंस एक्ट’ के तहत उस पर प्रतिबंध लगाए थे। पिछले सप्ताह के G20 शिखर सम्मेलन के दौरान अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा था कि तुर्की S-400 से ‘छुटकारा पाने’ पर सहमत हो गया है, लेकिन यह बताने से इनकार किया कि उन्हें कहाँ भेजा जाएगा। रिपोर्ट के अनुसार, F-35 की बिक्री आगे बढ़ने से पहले अमेरिकी विदेश मंत्री मार्को रुबियो को अब भी कांग्रेस को प्रमाणित करना होगा कि तुर्की के पास अब S-400 नहीं हैं।",
+          "why": "S-400 विवाद वर्षों से तुर्की-अमेरिका संबंधों में बड़ी बाधा रहा है, और स्थानांतरण पूरा होने पर तुर्की F-35 कार्यक्रम की ओर लौट सकता है तथा नाटो के भीतर रक्षा संबंध बदल सकते हैं।",
+          "tags": [
+            "तुर्की",
+            "इंडोनेशिया",
+            "S-400",
+            "F-35"
+          ]
+        },
+        "es": {
+          "title": "Reuters informó en exclusiva, citando fuentes, que Turquía comenzaría en las próximas horas el traslado físico de sus sistemas de defensa antimisiles S-400 de fabricación rusa a Indonesia, un paso que allanaría el camino para que Ankara compre cazas F-35 estadounidenses",
+          "location": "Turquía · Ankara",
+          "summary": "Reuters informó, citando a dos personas familiarizadas con el asunto, entre ellas un funcionario estadounidense, que Turquía se disponía a iniciar en las próximas horas el traslado físico a Indonesia de los sistemas de defensa antimisiles S-400 que compró a Rusia, y ambas personas dijeron que el jueves se estaban embalando componentes en preparación del traslado previsto. El Ministerio de Defensa turco dijo por separado el jueves que había iniciado el proceso de renunciar a los S-400, pero no indicó adónde se enviarían ni dio un calendario. Turquía fue expulsada del programa F-35 y sancionada por Estados Unidos en virtud de la Ley para Contrarrestar a los Adversarios de Estados Unidos mediante Sanciones tras recibir los S-400 en 2019. Durante la cumbre del G20 de la semana pasada, el presidente estadounidense Donald Trump dijo que Turquía había aceptado “deshacerse” de los S-400, pero se negó a decir adónde serían enviados. El informe señaló que el secretario de Estado estadounidense, Marco Rubio, todavía debe certificar ante el Congreso que Turquía ya no posee los S-400 antes de que pueda avanzar una venta de F-35.",
+          "why": "La disputa por los S-400 ha sido durante años un gran obstáculo en las relaciones entre Turquía y Estados Unidos, y completar el traslado podría acercar a Turquía de nuevo al programa F-35 y reconfigurar los vínculos de defensa dentro de la OTAN.",
+          "tags": [
+            "Turquía",
+            "Indonesia",
+            "S-400",
+            "F-35"
+          ]
+        },
+        "fr": {
+          "title": "Reuters a rapporté en exclusivité, citant des sources, que la Turquie allait commencer dans les heures suivantes le transfert physique de ses systèmes de défense antimissile S-400 de fabrication russe vers l’Indonésie, une étape qui ouvrirait la voie à l’achat par Ankara d’avions de combat F-35 américains",
+          "location": "Turquie · Ankara",
+          "summary": "Reuters, citant deux personnes au fait du dossier, dont un responsable américain, a rapporté que la Turquie s’apprêtait à commencer dans les heures suivantes le transfert physique vers l’Indonésie des systèmes de défense antimissile S-400 achetés à la Russie, et les deux personnes ont indiqué que des éléments étaient emballés jeudi en vue du transfert prévu. Le ministère turc de la Défense a déclaré séparément jeudi avoir engagé le processus de renoncement aux S-400, sans préciser leur destination ni donner de calendrier. La Turquie a été exclue du programme F-35 et sanctionnée par les États-Unis au titre de la loi visant à contrer les adversaires de l’Amérique par des sanctions après avoir reçu les S-400 en 2019. Lors du sommet du G20 de la semaine dernière, le président américain Donald Trump a dit que la Turquie avait accepté de « se débarrasser » des S-400, mais a refusé de dire où ils seraient envoyés. Selon le reportage, le secrétaire d’État américain Marco Rubio doit encore certifier au Congrès que la Turquie ne possède plus les S-400 avant qu’une vente de F-35 puisse avoir lieu.",
+          "why": "Le différend sur les S-400 constitue depuis des années un obstacle majeur dans les relations turco-américaines, et l’achèvement du transfert pourrait rapprocher la Turquie du programme F-35 et remodeler les liens de défense au sein de l’OTAN.",
+          "tags": [
+            "Turquie",
+            "Indonésie",
+            "S-400",
+            "F-35"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت رويترز نقلاً عن مصادر في تقرير حصري أن تركيا ستبدأ خلال ساعات النقل الفعلي لمنظومات الدفاع الصاروخي الروسية الصنع إس-400 إلى إندونيسيا، وهي خطوة من شأنها تمهيد الطريق أمام أنقرة لشراء مقاتلات إف-35 الأمريكية",
+          "location": "تركيا · أنقرة",
+          "summary": "ذكرت رويترز نقلاً عن شخصين مطلعين، أحدهما مسؤول أمريكي، أن تركيا تستعد لبدء النقل الفعلي لمنظومات الدفاع الصاروخي إس-400 التي اشترتها من روسيا إلى إندونيسيا خلال الساعات المقبلة، وقال الشخصان إن أجزاءً منها كانت تُعبأ يوم الخميس استعداداً للنقل المتوقع. وقالت وزارة الدفاع التركية بشكل منفصل يوم الخميس إنها بدأت عملية التخلي عن منظومات إس-400، لكنها لم تحدد وجهتها ولم تقدم جدولاً زمنياً. وكانت تركيا قد أُخرجت من برنامج إف-35 وفرضت عليها الولايات المتحدة عقوبات بموجب قانون مكافحة خصوم أمريكا بالعقوبات بعد تسلّمها منظومات إس-400 عام 2019. وخلال قمة مجموعة العشرين الأسبوع الماضي، قال الرئيس الأمريكي دونالد ترامب إن تركيا وافقت على “التخلص” من إس-400، لكنه رفض الكشف عن وجهتها. وأفاد التقرير بأن وزير الخارجية الأمريكي ماركو روبيو لا يزال يتعين عليه أن يشهد أمام الكونغرس بأن تركيا لم تعد تمتلك إس-400 قبل أن يتسنى المضي في بيع إف-35.",
+          "why": "ظل الخلاف حول إس-400 لسنوات عقبة رئيسية في العلاقات التركية الأمريكية، وقد يؤدي إتمام النقل إلى إعادة تركيا نحو برنامج إف-35 وإعادة تشكيل العلاقات الدفاعية داخل حلف شمال الأطلسي.",
+          "tags": [
+            "تركيا",
+            "إندونيسيا",
+            "إس-400",
+            "إف-35"
+          ]
+        },
+        "ja": {
+          "title": "ロイター通信は関係筋の話として、トルコが数時間以内にロシア製S-400ミサイル防衛システムのインドネシアへの実際の移送を開始する見通しだと独占報道し、これはアンカラによる米国製F-35戦闘機の購入への道を開くことになるとした",
+          "location": "トルコ · アンカラ",
+          "summary": "ロイター通信は、米国当局者1人を含む事情に詳しい2人の話として、トルコがロシアから購入したS-400ミサイル防衛システムのインドネシアへの実際の移送を数時間以内に開始する見通しだと報じ、2人は予定される移送に備えて木曜日に部品の梱包が進められていたと述べた。トルコ国防省は同日、別途、S-400の放棄手続きを開始したと発表したが、移送先や日程は明らかにしなかった。トルコは2019年にS-400を受領した後、F-35計画から外され、米国の「敵対者制裁対抗法」に基づく制裁を受けた。先週のG20サミットで、トランプ米大統領はトルコがS-400を「手放す」ことに同意したと述べたが、移送先については明言しなかった。報道によると、F-35の売却を進めるには、ルビオ米国務長官がトルコがもはやS-400を保有していないことを議会に証明する必要がある。",
+          "why": "S-400問題は長年トルコと米国の関係における大きな障害となっており、移送が完了すればトルコのF-35計画への復帰が進み、NATO内の防衛関係が変わる可能性がある。",
+          "tags": [
+            "トルコ",
+            "インドネシア",
+            "S-400",
+            "F-35"
+          ]
+        },
+        "ko": {
+          "title": "로이터통신은 소식통을 인용해 튀르키예가 몇 시간 안에 러시아제 S-400 미사일 방어 체계를 인도네시아로 실제 이전하기 시작할 것이라고 단독 보도했으며, 이는 앙카라가 미국제 F-35 전투기를 구매할 수 있는 길을 열어줄 것이라고 전했다",
+          "location": "튀르키예 · 앙카라",
+          "summary": "로이터통신은 미국 관리 1명을 포함한 사정에 정통한 두 사람을 인용해, 튀르키예가 러시아에서 구매한 S-400 미사일 방어 체계를 몇 시간 안에 인도네시아로 실제 이전하기 시작할 예정이라고 보도했으며, 두 사람은 예상되는 이전에 대비해 목요일에 부품 포장이 진행되고 있었다고 말했다. 튀르키예 국방부는 같은 날 별도로 S-400을 포기하는 절차를 시작했다고 밝혔지만 이송 장소나 일정은 밝히지 않았다. 튀르키예는 2019년 S-400을 인도받은 뒤 F-35 사업에서 배제됐고, 미국의 ‘제재를 통한 미국 적대국 대응법’에 따른 제재를 받았다. 지난주 G20 정상회의에서 도널드 트럼프 미국 대통령은 튀르키예가 S-400을 ‘처분’하기로 합의했다고 말했지만 어디로 보내질지는 밝히기를 거부했다. 보도에 따르면 F-35 판매가 진행되려면 마코 루비오 미국 국무장관이 튀르키예가 더 이상 S-400을 보유하지 않는다는 점을 의회에 증명해야 한다.",
+          "why": "S-400 문제는 수년간 튀르키예와 미국 관계의 주요 걸림돌이었으며, 이전이 완료되면 튀르키예의 F-35 사업 복귀가 추진되고 나토 내 방위 관계가 바뀔 수 있다.",
+          "tags": [
+            "튀르키예",
+            "인도네시아",
+            "S-400",
+            "F-35"
+          ]
+        },
+        "id": {
+          "title": "Reuters, mengutip sumber, melaporkan secara eksklusif bahwa Turki akan mulai memindahkan secara fisik sistem pertahanan rudal S-400 buatan Rusia ke Indonesia dalam beberapa jam, langkah yang akan membuka jalan bagi Ankara untuk membeli jet tempur F-35 buatan AS",
+          "location": "Turki · Ankara",
+          "summary": "Reuters, mengutip dua orang yang mengetahui masalah tersebut, termasuk seorang pejabat AS, melaporkan bahwa Turki akan mulai memindahkan secara fisik sistem pertahanan rudal S-400 yang dibelinya dari Rusia ke Indonesia dalam beberapa jam, dan kedua orang itu mengatakan suku cadang sedang dikemas pada hari Kamis sebagai persiapan pemindahan yang diperkirakan. Kementerian Pertahanan Turki secara terpisah mengatakan pada hari Kamis bahwa pihaknya telah memulai proses melepaskan S-400, tetapi tidak menyebutkan ke mana sistem itu akan dikirim atau memberikan jadwal. Turki dikeluarkan dari program F-35 dan dikenai sanksi oleh Amerika Serikat berdasarkan Undang-Undang Melawan Musuh Amerika melalui Sanksi setelah menerima S-400 pada 2019. Pada KTT G20 pekan lalu, Presiden AS Donald Trump mengatakan Turki telah setuju untuk “menyingkirkan” S-400, tetapi menolak menyebutkan ke mana sistem itu akan dikirim. Laporan itu menyebutkan Menteri Luar Negeri AS Marco Rubio masih harus menyatakan kepada Kongres bahwa Turki tidak lagi memiliki S-400 sebelum penjualan F-35 dapat dilanjutkan.",
+          "why": "Sengketa S-400 selama bertahun-tahun menjadi hambatan besar dalam hubungan Turki-AS, dan penyelesaian pemindahan ini dapat membawa Turki kembali ke program F-35 serta mengubah hubungan pertahanan di dalam NATO.",
+          "tags": [
+            "Turki",
+            "Indonesia",
+            "S-400",
+            "F-35"
+          ]
+        }
+      }
+    },
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "美国",
+        "中国",
+        "贸易休战",
+        "关税"
+      ],
+      "why": "休战延长推迟了美中两国重新回到高关税和出口限制的风险，但芯片管制立法可能再次加剧双方经贸摩擦。",
+      "id": "2136192473827291401",
+      "title": "【美国·华盛顿】美国与中国同意将贸易休战延长六个月，华盛顿和北京继续努力缓和双方激烈的战略竞争",
+      "location": "美国·华盛顿",
+      "summary": "半岛电视台报道，美国与中国同意将贸易休战延长六个月，双方继续努力缓和激烈的战略竞争。美国财政部长贝森特和美国贸易代表格里尔表示，休战将延长至2027年7月10日；这一安排原定于1月10日到期。该休战源于特朗普总统与中国国家主席习近平2025年10月在韩国釜山达成的安排，包括暂停更高关税以及部分关键矿产和出口限制。中国商务部周四确认延长，称这将为中美经贸合作注入更大确定性和稳定性。延长宣布之际，美国国会刚通过进一步限制中国获取先进人工智能芯片的法案，北京已警告将采取反制措施。",
+      "publishedAt": "2026-12-25T12:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2136192473827291401",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "i18n": {
+        "en": {
+          "title": "The United States and China agreed to extend their trade truce by six months, as Washington and Beijing continue efforts to lower the temperature in their heated strategic rivalry",
+          "location": "United States · Washington",
+          "summary": "Al Jazeera reported that the United States and China agreed to extend their trade truce by six months, as the two sides continue efforts to lower the temperature in their heated strategic rivalry. US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said the pause would extend to July 10, 2027; the arrangement had been due to expire on January 10. The truce stems from the arrangement reached by President Donald Trump and Chinese President Xi Jinping in Busan, South Korea, in October 2025, including a pause on higher tariffs and on some critical-mineral and export restrictions. China’s Ministry of Commerce confirmed the extension on Thursday, saying it would inject greater certainty and stability into China-US economic and trade cooperation. The extension was announced days after the US Congress passed a bill further restricting China’s access to advanced AI chips, and Beijing has warned of countermeasures.",
+          "why": "The extension delays the risk of the United States and China returning to steep tariffs and export restrictions, but chip-control legislation could reignite trade friction between them.",
+          "tags": [
+            "United States",
+            "China",
+            "Trade truce",
+            "Tariffs"
+          ]
+        },
+        "hi": {
+          "title": "अमेरिका और चीन अपनी व्यापारिक युद्धविराम को छह महीने बढ़ाने पर सहमत हुए, जबकि वॉशिंगटन और बीजिंग अपनी तीव्र रणनीतिक प्रतिद्वंद्विता में तनाव कम करने के प्रयास जारी रखे हुए हैं",
+          "location": "संयुक्त राज्य अमेरिका · वाशिंगटन",
+          "summary": "अल जज़ीरा ने बताया कि अमेरिका और चीन अपनी व्यापारिक युद्धविराम को छह महीने बढ़ाने पर सहमत हुए हैं, और दोनों पक्ष अपनी तीव्र रणनीतिक प्रतिद्वंद्विता में तनाव कम करने के प्रयास जारी रखे हुए हैं। अमेरिकी वित्त मंत्री स्कॉट बेसेंट और अमेरिकी व्यापार प्रतिनिधि जेमिसन ग्रीयर ने कहा कि यह विराम 10 जुलाई 2027 तक बढ़ाया जाएगा; यह व्यवस्था 10 जनवरी को समाप्त होने वाली थी। यह युद्धविराम अक्टूबर 2025 में दक्षिण कोरिया के बुसान में राष्ट्रपति डोनाल्ड ट्रंप और चीन के राष्ट्रपति शी जिनपिंग के बीच हुए समझौते से उपजा है, जिसमें उच्च टैरिफ तथा कुछ महत्वपूर्ण खनिजों और निर्यात प्रतिबंधों पर रोक शामिल थी। चीन के वाणिज्य मंत्रालय ने गुरुवार को विस्तार की पुष्टि की और कहा कि इससे चीन-अमेरिका आर्थिक और व्यापारिक सहयोग में अधिक निश्चितता और स्थिरता आएगी। यह विस्तार अमेरिकी कांग्रेस द्वारा चीन की उन्नत एआई चिप्स तक पहुंच को और सीमित करने वाला विधेयक पारित किए जाने के कुछ दिन बाद घोषित हुआ, और बीजिंग ने जवाबी कदमों की चेतावनी दी है।",
+          "why": "विस्तार से अमेरिका और चीन के ऊंचे टैरिफ और निर्यात प्रतिबंधों पर लौटने का जोखिम टलता है, लेकिन चिप नियंत्रण कानून दोनों के बीच व्यापारिक घर्षण फिर बढ़ा सकता है।",
+          "tags": [
+            "अमेरिका",
+            "चीन",
+            "व्यापारिक युद्धविराम",
+            "टैरिफ"
+          ]
+        },
+        "es": {
+          "title": "Estados Unidos y China acordaron prorrogar seis meses su tregua comercial, mientras Washington y Pekín siguen esforzándose por rebajar la tensión en su intensa rivalidad estratégica",
+          "location": "Estados Unidos · Washington",
+          "summary": "Al Jazeera informó que Estados Unidos y China acordaron prorrogar seis meses su tregua comercial, mientras ambas partes siguen esforzándose por rebajar la tensión en su intensa rivalidad estratégica. El secretario del Tesoro estadounidense, Scott Bessent, y el representante comercial de Estados Unidos, Jamieson Greer, dijeron que la pausa se extendería hasta el 10 de julio de 2027; el acuerdo debía expirar el 10 de enero. La tregua se deriva del acuerdo alcanzado por el presidente Donald Trump y el presidente chino Xi Jinping en Busan, Corea del Sur, en octubre de 2025, que incluía una pausa en aranceles más altos y en algunas restricciones a minerales críticos y a las exportaciones. El Ministerio de Comercio de China confirmó la prórroga el jueves y dijo que aportaría mayor certidumbre y estabilidad a la cooperación económica y comercial entre China y Estados Unidos. La prórroga se anunció días después de que el Congreso estadounidense aprobara un proyecto de ley que restringe aún más el acceso de China a chips avanzados de inteligencia artificial, y Pekín ha advertido de contramedidas.",
+          "why": "La prórroga retrasa el riesgo de que Estados Unidos y China vuelvan a aranceles elevados y restricciones a la exportación, pero la legislación de control de chips podría reavivar la fricción comercial entre ambos.",
+          "tags": [
+            "Estados Unidos",
+            "China",
+            "Tregua comercial",
+            "Aranceles"
+          ]
+        },
+        "fr": {
+          "title": "Les États-Unis et la Chine sont convenus de prolonger de six mois leur trêve commerciale, alors que Washington et Pékin poursuivent leurs efforts pour apaiser leur vive rivalité stratégique",
+          "location": "États-Unis · Washington",
+          "summary": "Al Jazeera a rapporté que les États-Unis et la Chine étaient convenus de prolonger de six mois leur trêve commerciale, alors que les deux parties poursuivent leurs efforts pour apaiser leur vive rivalité stratégique. Le secrétaire américain au Trésor, Scott Bessent, et le représentant américain au Commerce, Jamieson Greer, ont indiqué que la pause serait prolongée jusqu’au 10 juillet 2027 ; l’arrangement devait expirer le 10 janvier. La trêve découle de l’arrangement conclu par le président Donald Trump et le président chinois Xi Jinping à Busan, en Corée du Sud, en octobre 2025, comprenant une pause sur des droits de douane plus élevés et sur certaines restrictions visant les minerais critiques et les exportations. Le ministère chinois du Commerce a confirmé la prolongation jeudi, affirmant qu’elle apporterait davantage de certitude et de stabilité à la coopération économique et commerciale sino-américaine. La prolongation a été annoncée quelques jours après l’adoption par le Congrès américain d’un projet de loi restreignant davantage l’accès de la Chine aux puces avancées d’intelligence artificielle, et Pékin a averti qu’il prendrait des contre-mesures.",
+          "why": "La prolongation retarde le risque d’un retour des États-Unis et de la Chine à des droits de douane élevés et à des restrictions à l’exportation, mais la législation sur le contrôle des puces pourrait raviver les frictions commerciales entre eux.",
+          "tags": [
+            "États-Unis",
+            "Chine",
+            "Trêve commerciale",
+            "Droits de douane"
+          ]
+        },
+        "ar": {
+          "title": "اتفقت الولايات المتحدة والصين على تمديد هدنتهما التجارية ستة أشهر، في وقت تواصل فيه واشنطن وبكين جهودهما لخفض التوتر في تنافسهما الاستراتيجي الحاد",
+          "location": "الولايات المتحدة · واشنطن",
+          "summary": "ذكرت قناة الجزيرة أن الولايات المتحدة والصين اتفقتا على تمديد هدنتهما التجارية ستة أشهر، في وقت يواصل فيه الطرفان جهودهما لخفض التوتر في تنافسهما الاستراتيجي الحاد. وقال وزير الخزانة الأمريكي سكوت بيسنت والممثل التجاري الأمريكي جيميسون غرير إن التهدئة ستمتد حتى 10 يوليو 2027؛ وكان من المقرر أن ينتهي هذا الترتيب في 10 يناير. وتعود الهدنة إلى الترتيب الذي توصل إليه الرئيس دونالد ترامب والرئيس الصيني شي جين بينغ في بوسان بكوريا الجنوبية في أكتوبر 2025، والذي شمل تعليقاً للرسوم الجمركية الأعلى ولبعض القيود على المعادن الحيوية والصادرات. وأكدت وزارة التجارة الصينية التمديد يوم الخميس، قائلة إنه سيضخ قدراً أكبر من اليقين والاستقرار في التعاون الاقتصادي والتجاري بين الصين والولايات المتحدة. وجاء إعلان التمديد بعد أيام من إقرار الكونغرس الأمريكي مشروع قانون يزيد تقييد وصول الصين إلى رقائق الذكاء الاصطناعي المتقدمة، وقد حذرت بكين من اتخاذ إجراءات مضادة.",
+          "why": "يؤجل التمديد خطر عودة الولايات المتحدة والصين إلى الرسوم الجمركية المرتفعة وقيود التصدير، لكن تشريع الرقابة على الرقائق قد يعيد إشعال الاحتكاك التجاري بينهما.",
+          "tags": [
+            "الولايات المتحدة",
+            "الصين",
+            "الهدنة التجارية",
+            "الرسوم الجمركية"
+          ]
+        },
+        "ja": {
+          "title": "米国と中国は貿易休戦を6か月延長することで合意し、ワシントンと北京は激しい戦略的対立の緊張を和らげる努力を続けている",
+          "location": "アメリカ · ワシントン",
+          "summary": "アルジャジーラは、米国と中国が貿易休戦を6か月延長することで合意し、双方が激しい戦略的対立の緊張を和らげる努力を続けていると報じた。ベッセント米財務長官とグリア米通商代表は、休戦は2027年7月10日まで延長されると述べた。この取り決めは1月10日に期限を迎える予定だった。休戦は2025年10月に韓国・釜山でトランプ大統領と中国の習近平国家主席が合意した取り決めに由来し、より高い関税や一部の重要鉱物・輸出規制の停止を含む。中国商務省は木曜日に延長を確認し、米中の経済・貿易協力により大きな確実性と安定をもたらすと述べた。延長は、中国による先端AI半導体へのアクセスをさらに制限する法案を米議会が可決した数日後に発表され、北京は対抗措置を警告している。",
+          "why": "延長により米中が高関税や輸出規制に戻るリスクは先送りされるが、半導体規制法案が両者の貿易摩擦を再び激化させる可能性がある。",
+          "tags": [
+            "アメリカ",
+            "中国",
+            "貿易休戦",
+            "関税"
+          ]
+        },
+        "ko": {
+          "title": "미국과 중국이 무역 휴전을 6개월 연장하기로 합의했으며, 워싱턴과 베이징은 격화된 전략적 경쟁의 긴장을 낮추기 위한 노력을 계속하고 있다",
+          "location": "미국 · 워싱턴",
+          "summary": "알자지라는 미국과 중국이 무역 휴전을 6개월 연장하기로 합의했으며, 양측이 격화된 전략적 경쟁의 긴장을 낮추기 위한 노력을 계속하고 있다고 보도했다. 스콧 베선트 미국 재무장관과 제이미슨 그리어 미국 무역대표부 대표는 휴전 기간이 2027년 7월 10일까지 연장된다고 밝혔다. 이 합의는 1월 10일 만료될 예정이었다. 휴전은 2025년 10월 한국 부산에서 도널드 트럼프 대통령과 시진핑 중국 국가주석이 도출한 합의에서 비롯됐으며, 더 높은 관세와 일부 핵심 광물 및 수출 제한의 중단을 포함한다. 중국 상무부는 목요일 연장을 확인하며 중미 경제·무역 협력에 더 큰 확실성과 안정성을 불어넣을 것이라고 밝혔다. 연장 발표는 미국 의회가 중국의 첨단 AI 반도체 접근을 더욱 제한하는 법안을 통과시킨 며칠 뒤에 나왔으며, 베이징은 대응 조치를 경고했다.",
+          "why": "연장으로 미국과 중국이 고율 관세와 수출 제한으로 되돌아갈 위험은 늦춰지지만, 반도체 통제 입법이 양측의 무역 마찰을 다시 키울 수 있다.",
+          "tags": [
+            "미국",
+            "중국",
+            "무역 휴전",
+            "관세"
+          ]
+        },
+        "id": {
+          "title": "Amerika Serikat dan China sepakat memperpanjang gencatan perdagangan mereka selama enam bulan, sementara Washington dan Beijing terus berupaya meredakan rivalitas strategis mereka yang memanas",
+          "location": "Amerika Serikat · Washington",
+          "summary": "Al Jazeera melaporkan Amerika Serikat dan China sepakat memperpanjang gencatan perdagangan mereka selama enam bulan, sementara kedua pihak terus berupaya meredakan rivalitas strategis mereka yang memanas. Menteri Keuangan AS Scott Bessent dan Perwakilan Dagang AS Jamieson Greer mengatakan jeda tersebut akan diperpanjang hingga 10 Juli 2027; pengaturan itu sebelumnya akan berakhir pada 10 Januari. Gencatan ini berasal dari kesepakatan yang dicapai Presiden Donald Trump dan Presiden China Xi Jinping di Busan, Korea Selatan, pada Oktober 2025, termasuk penangguhan tarif yang lebih tinggi serta sebagian pembatasan mineral penting dan ekspor. Kementerian Perdagangan China mengonfirmasi perpanjangan itu pada hari Kamis dan mengatakan hal tersebut akan memberikan kepastian dan stabilitas yang lebih besar bagi kerja sama ekonomi dan perdagangan China-AS. Perpanjangan itu diumumkan beberapa hari setelah Kongres AS mengesahkan RUU yang semakin membatasi akses China terhadap cip AI canggih, dan Beijing telah memperingatkan akan mengambil langkah balasan.",
+          "why": "Perpanjangan ini menunda risiko Amerika Serikat dan China kembali ke tarif tinggi dan pembatasan ekspor, tetapi undang-undang pengendalian cip dapat kembali memicu gesekan perdagangan di antara keduanya.",
+          "tags": [
+            "Amerika Serikat",
+            "China",
+            "Gencatan perdagangan",
+            "Tarif"
+          ]
+        }
+      }
+    },
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "美国",
+        "中国",
+        "人工智能芯片",
+        "出口管制"
+      ],
+      "why": "特朗普从可能否决转为表示将签署，意味着国会推动的芯片出口管制将获得法律效力，也可能考验刚刚延长的中美贸易休战。",
+      "id": "2136245537036996970",
+      "title": "【美国·华盛顿】特朗普总统表示，他计划签署加强对中国获取美国先进人工智能芯片限制的法案",
+      "location": "美国·华盛顿",
+      "summary": "路透社报道，美国总统特朗普表示计划签署加强对中国获取美国先进人工智能芯片限制的立法。特朗普周四在接受NBC新闻采访时表示将签署该法案，随后在佛罗里达州海湖庄园再次表示，他会在当晚阅读法案后签署。此前他曾对该法案表示保留，称其可能损害美国经济并引发与中国的贸易战。该法案在国会两院均获一致通过，将加强对先进芯片和芯片制造设备的出口管制。中国驻美国大使馆表示，否则中国将采取“坚决反制措施”；特朗普则淡化报复风险，称“我认为我们会没事的，中国和我关系很好”。",
+      "publishedAt": "2026-12-25T12:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2136245537036996970",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "i18n": {
+        "en": {
+          "title": "President Trump said he plans to sign legislation that tightens restrictions on China’s access to advanced American AI chips",
+          "location": "United States · Washington",
+          "summary": "Reuters reported that US President Donald Trump said he plans to sign legislation tightening restrictions on China’s access to advanced American AI chips. Trump said in an interview with NBC News on Thursday that he would sign the bill, and later repeated at his Mar-a-Lago club in Florida that he would read the legislation that evening before signing it. He had earlier expressed reservations about the bill, warning it could harm the US economy and trigger a trade war with China. The bill passed both chambers of Congress unanimously and strengthens export controls on advanced chips and chipmaking equipment. The Chinese Embassy in the United States said that otherwise China would respond with “resolute countermeasures”; Trump played down the risk of retaliation, saying, “I think we’re going to be in good shape. China and I have a good relationship.”",
+          "why": "Trump’s shift from a possible veto to saying he will sign means the chip export controls pushed by Congress are set to become law, and it could test the newly extended US-China trade truce.",
+          "tags": [
+            "United States",
+            "China",
+            "AI chips",
+            "Export controls"
+          ]
+        },
+        "hi": {
+          "title": "राष्ट्रपति ट्रंप ने कहा कि वे चीन की उन्नत अमेरिकी एआई चिप्स तक पहुंच पर प्रतिबंध कड़े करने वाले विधेयक पर हस्ताक्षर करने की योजना बना रहे हैं",
+          "location": "संयुक्त राज्य अमेरिका · वाशिंगटन",
+          "summary": "रॉयटर्स ने बताया कि अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने चीन की उन्नत अमेरिकी एआई चिप्स तक पहुंच पर प्रतिबंध कड़े करने वाले कानून पर हस्ताक्षर करने की योजना बताई है। ट्रंप ने गुरुवार को एनबीसी न्यूज़ को दिए साक्षात्कार में कहा कि वे विधेयक पर हस्ताक्षर करेंगे, और बाद में फ्लोरिडा के अपने मार-ए-लागो क्लब में दोहराया कि वे उस शाम कानून को पढ़ेंगे और फिर हस्ताक्षर करेंगे। इससे पहले उन्होंने विधेयक पर आपत्ति जताई थी और कहा था कि यह अमेरिकी अर्थव्यवस्था को नुकसान पहुंचा सकता है और चीन के साथ व्यापार युद्ध छेड़ सकता है। यह विधेयक कांग्रेस के दोनों सदनों में सर्वसम्मति से पारित हुआ और उन्नत चिप्स तथा चिप निर्माण उपकरणों पर निर्यात नियंत्रण मजबूत करता है। अमेरिका में चीनी दूतावास ने कहा कि अन्यथा चीन “दृढ़ जवाबी कदमों” के साथ प्रतिक्रिया देगा; ट्रंप ने जवाबी कार्रवाई के जोखिम को कम करके आंका और कहा, “मुझे लगता है कि हम ठीक रहेंगे। चीन और मेरे संबंध अच्छे हैं।”",
+          "why": "ट्रंप का संभावित वीटो से हस्ताक्षर करने की बात तक पहुंचना यह दर्शाता है कि कांग्रेस द्वारा आगे बढ़ाया गया चिप निर्यात नियंत्रण कानून बनने वाला है, और यह हाल ही में बढ़ाए गए अमेरिका-चीन व्यापारिक युद्धविराम की परीक्षा ले सकता है।",
+          "tags": [
+            "अमेरिका",
+            "चीन",
+            "एआई चिप्स",
+            "निर्यात नियंत्रण"
+          ]
+        },
+        "es": {
+          "title": "El presidente Trump dijo que planea firmar una ley que endurece las restricciones al acceso de China a los chips avanzados de inteligencia artificial estadounidenses",
+          "location": "Estados Unidos · Washington",
+          "summary": "Reuters informó que el presidente estadounidense Donald Trump dijo que planea firmar una ley que endurece las restricciones al acceso de China a los chips avanzados de inteligencia artificial estadounidenses. Trump dijo en una entrevista con NBC News el jueves que firmaría el proyecto, y más tarde repitió en su club Mar-a-Lago, en Florida, que leería la legislación esa noche antes de firmarla. Anteriormente había expresado reservas sobre el proyecto, advirtiendo que podría perjudicar la economía estadounidense y desencadenar una guerra comercial con China. El proyecto fue aprobado por unanimidad en ambas cámaras del Congreso y refuerza los controles de exportación sobre chips avanzados y equipos de fabricación de chips. La Embajada de China en Estados Unidos dijo que, de lo contrario, China respondería con “contramedidas resueltas”; Trump restó importancia al riesgo de represalias y dijo: “Creo que estaremos bien. China y yo tenemos una buena relación”.",
+          "why": "El paso de Trump de un posible veto a decir que firmará significa que los controles de exportación de chips impulsados por el Congreso están encaminados a convertirse en ley, y podría poner a prueba la recién prorrogada tregua comercial entre Estados Unidos y China.",
+          "tags": [
+            "Estados Unidos",
+            "China",
+            "Chips de IA",
+            "Controles de exportación"
+          ]
+        },
+        "fr": {
+          "title": "Le président Trump a déclaré qu’il prévoyait de signer une loi renforçant les restrictions à l’accès de la Chine aux puces avancées d’intelligence artificielle américaines",
+          "location": "États-Unis · Washington",
+          "summary": "Reuters a rapporté que le président américain Donald Trump avait déclaré prévoir de signer une loi renforçant les restrictions à l’accès de la Chine aux puces avancées d’intelligence artificielle américaines. Trump a dit jeudi dans un entretien à NBC News qu’il signerait le texte, puis a répété dans son club de Mar-a-Lago, en Floride, qu’il lirait la loi le soir même avant de la signer. Il avait auparavant exprimé des réserves sur ce texte, avertissant qu’il pourrait nuire à l’économie américaine et déclencher une guerre commerciale avec la Chine. Le texte a été adopté à l’unanimité par les deux chambres du Congrès et renforce les contrôles à l’exportation sur les puces avancées et les équipements de fabrication de puces. L’ambassade de Chine aux États-Unis a déclaré que, dans le cas contraire, la Chine répondrait par des « contre-mesures résolues » ; Trump a minimisé le risque de représailles, affirmant : « Je pense que nous nous en sortirons bien. La Chine et moi avons de bonnes relations. »",
+          "why": "Le passage de Trump d’un possible veto à l’annonce qu’il signera signifie que les contrôles à l’exportation de puces voulus par le Congrès sont en passe de devenir loi, et cela pourrait mettre à l’épreuve la trêve commerciale sino-américaine tout juste prolongée.",
+          "tags": [
+            "États-Unis",
+            "Chine",
+            "Puces d’IA",
+            "Contrôles à l’exportation"
+          ]
+        },
+        "ar": {
+          "title": "قال الرئيس ترامب إنه يعتزم توقيع تشريع يشدد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأمريكية المتقدمة",
+          "location": "الولايات المتحدة · واشنطن",
+          "summary": "ذكرت رويترز أن الرئيس الأمريكي دونالد ترامب قال إنه يعتزم توقيع تشريع يشدد القيود على وصول الصين إلى رقائق الذكاء الاصطناعي الأمريكية المتقدمة. وقال ترامب في مقابلة مع إن بي سي نيوز يوم الخميس إنه سيوقع مشروع القانون، وكرر لاحقاً في ناديه مار إيه لاغو بولاية فلوريدا أنه سيقرأ التشريع مساء ذلك اليوم قبل توقيعه. وكان قد أبدى في وقت سابق تحفظات على المشروع، محذراً من أنه قد يضر بالاقتصاد الأمريكي ويشعل حرباً تجارية مع الصين. وأقر الكونغرس المشروع بالإجماع في مجلسيه، وهو يعزز ضوابط التصدير على الرقائق المتقدمة ومعدات تصنيع الرقائق. وقالت السفارة الصينية في الولايات المتحدة إنه بخلاف ذلك سترد الصين “بإجراءات مضادة حازمة”؛ وقلل ترامب من خطر الرد، قائلاً: “أعتقد أننا سنكون بخير. علاقتي بالصين جيدة”.",
+          "why": "انتقال ترامب من احتمال استخدام حق النقض إلى القول إنه سيوقع يعني أن ضوابط تصدير الرقائق التي دفع بها الكونغرس في طريقها لتصبح قانوناً، وقد يختبر ذلك الهدنة التجارية بين الولايات المتحدة والصين التي مُددت مؤخراً.",
+          "tags": [
+            "الولايات المتحدة",
+            "الصين",
+            "رقائق الذكاء الاصطناعي",
+            "ضوابط التصدير"
+          ]
+        },
+        "ja": {
+          "title": "トランプ大統領は、中国による米国の先端AI半導体へのアクセスに対する制限を強化する法案に署名する予定だと述べた",
+          "location": "アメリカ · ワシントン",
+          "summary": "ロイター通信は、トランプ米大統領が中国による米国の先端AI半導体へのアクセスに対する制限を強化する法案に署名する予定だと述べたと報じた。トランプ氏は木曜日、NBCニュースのインタビューで法案に署名すると述べ、その後フロリダ州のマール・ア・ラーゴで、その夜に法案を読んだうえで署名すると改めて述べた。同氏は以前、この法案が米国経済を損ない、中国との貿易戦争を引き起こしかねないとして懸念を示していた。法案は連邦議会の上下両院で全会一致で可決され、先端半導体と半導体製造装置への輸出規制を強化する。在米中国大使館は、そうでなければ中国は「断固たる対抗措置」で応じると述べた。トランプ氏は報復のリスクを軽視し、「我々は大丈夫だと思う。中国と私は良い関係にある」と述べた。",
+          "why": "トランプ氏が拒否権行使の可能性から署名するとの表明に転じたことは、議会が推進した半導体輸出規制が法律となる見通しを意味し、延長されたばかりの米中貿易休戦を試す可能性がある。",
+          "tags": [
+            "アメリカ",
+            "中国",
+            "AI半導体",
+            "輸出規制"
+          ]
+        },
+        "ko": {
+          "title": "트럼프 대통령은 중국의 미국 첨단 AI 반도체 접근에 대한 제한을 강화하는 법안에 서명할 계획이라고 밝혔다",
+          "location": "미국 · 워싱턴",
+          "summary": "로이터통신은 도널드 트럼프 미국 대통령이 중국의 미국 첨단 AI 반도체 접근에 대한 제한을 강화하는 법안에 서명할 계획이라고 밝혔다고 보도했다. 트럼프는 목요일 NBC 뉴스와의 인터뷰에서 법안에 서명하겠다고 말했고, 이후 플로리다주 마러라고에서 그날 저녁 법안을 읽은 뒤 서명하겠다고 다시 밝혔다. 그는 앞서 이 법안이 미국 경제에 해를 끼치고 중국과의 무역 전쟁을 촉발할 수 있다며 유보적인 입장을 보인 바 있다. 법안은 의회 상하원에서 만장일치로 통과됐으며 첨단 반도체와 반도체 제조 장비에 대한 수출 통제를 강화한다. 주미 중국대사관은 그렇지 않으면 중국이 “단호한 대응 조치”로 맞설 것이라고 밝혔다. 트럼프는 보복 위험을 일축하며 “우리는 괜찮을 것이라고 생각한다. 중국과 나는 좋은 관계다”라고 말했다.",
+          "why": "트럼프가 거부권 행사 가능성에서 서명하겠다는 입장으로 돌아선 것은 의회가 추진한 반도체 수출 통제가 법제화될 것임을 뜻하며, 최근 연장된 미중 무역 휴전을 시험할 수 있다.",
+          "tags": [
+            "미국",
+            "중국",
+            "AI 반도체",
+            "수출 통제"
+          ]
+        },
+        "id": {
+          "title": "Presiden Trump mengatakan ia berencana menandatangani undang-undang yang memperketat pembatasan akses China terhadap cip AI canggih Amerika",
+          "location": "Amerika Serikat · Washington",
+          "summary": "Reuters melaporkan Presiden AS Donald Trump mengatakan ia berencana menandatangani undang-undang yang memperketat pembatasan akses China terhadap cip AI canggih Amerika. Trump mengatakan dalam wawancara dengan NBC News pada hari Kamis bahwa ia akan menandatangani RUU tersebut, dan kemudian mengulangi di klub Mar-a-Lago miliknya di Florida bahwa ia akan membaca undang-undang itu malam harinya sebelum menandatanganinya. Sebelumnya ia menyatakan keberatan terhadap RUU itu, memperingatkan bahwa hal tersebut dapat merugikan ekonomi AS dan memicu perang dagang dengan China. RUU itu disahkan dengan suara bulat di kedua kamar Kongres dan memperkuat kontrol ekspor atas cip canggih dan peralatan pembuat cip. Kedutaan Besar China di Amerika Serikat mengatakan jika tidak, China akan merespons dengan “langkah balasan yang tegas”; Trump meremehkan risiko pembalasan dan berkata, “Saya pikir kita akan baik-baik saja. China dan saya memiliki hubungan yang baik.”",
+          "why": "Perubahan sikap Trump dari kemungkinan veto menjadi menyatakan akan menandatangani berarti kontrol ekspor cip yang didorong Kongres akan menjadi undang-undang, dan hal itu dapat menguji gencatan perdagangan AS-China yang baru saja diperpanjang.",
+          "tags": [
+            "Amerika Serikat",
+            "China",
+            "Cip AI",
+            "Kontrol ekspor"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "刚果民主共和国",
+        "金沙萨",
+        "洪水",
+        "灾害"
+      ],
+      "why": "金沙萨再次发生大规模洪灾，凸显非洲大型城市在快速城市化和极端降雨下的脆弱性，以及灾后公共卫生风险。",
+      "id": "2136283303514697748",
+      "title": "【刚果民主共和国·金沙萨】卫生部报告显示，本周洪水在刚果（金）首都造成115人死亡",
+      "location": "刚果民主共和国·金沙萨",
+      "summary": "路透社报道，路透社看到的一份刚果（金）卫生部报告显示，暴雨引发的洪水本周在首都金沙萨造成115人死亡，其中81人死于周三和周四。报告称另有12人失踪，洪水影响超过5600户家庭，损坏至少10处卫生设施，并冲击水井和厕所等卫生基础设施。金沙萨人口超过1500万，监管不足的快速城市化使这座城市容易在强降雨后发生山洪。蒙恩加富拉区区长塞弗兰·马兰巴说，部分遇难者溺亡，另一些人触电或被倒塌的建筑墙壁压死。卫生部报告呼吁采取广泛应对措施，并警告需紧急行动防止霍乱疫情。",
+      "publishedAt": "2026-12-25T12:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2136283303514697748",
+      "lat": -4.4419,
+      "lng": 15.2663,
+      "i18n": {
+        "en": {
+          "title": "Floods killed 115 people in Congo’s capital this week, a health ministry report shows",
+          "location": "DR Congo · Kinshasa",
+          "summary": "Reuters reported that flooding caused by torrential rains killed 115 people in Kinshasa, the capital of the Democratic Republic of the Congo, this week, including 81 on Wednesday and Thursday alone, according to a report prepared by the health ministry and seen by Reuters. The report said 12 more people were missing, and the flooding affected more than 5,600 households, damaged at least 10 health facilities and hit sanitation infrastructure including wells and latrines. Kinshasa has a population of more than 15 million, and poorly regulated rapid urbanization has made the city vulnerable to flash floods after intense rains. Severin Malamba, mayor of Kinshasa’s Mont-Ngafula commune, said some of the dead drowned, while others were electrocuted or killed when building walls collapsed. The health ministry report called for a wide-ranging response and warned that urgent action was needed to prevent a cholera outbreak.",
+          "why": "Another large flood disaster in Kinshasa highlights the vulnerability of major African cities to rapid urbanization and extreme rainfall, as well as the public-health risks that follow.",
+          "tags": [
+            "DR Congo",
+            "Kinshasa",
+            "Floods",
+            "Disaster"
+          ]
+        },
+        "hi": {
+          "title": "स्वास्थ्य मंत्रालय की रिपोर्ट से पता चलता है कि इस सप्ताह बाढ़ ने कांगो की राजधानी में 115 लोगों की जान ले ली",
+          "location": "कांगो लोकतांत्रिक गणराज्य · किंशासा",
+          "summary": "रॉयटर्स ने बताया कि रॉयटर्स द्वारा देखी गई स्वास्थ्य मंत्रालय की एक रिपोर्ट के अनुसार, मूसलाधार बारिश से आई बाढ़ ने इस सप्ताह कांगो लोकतांत्रिक गणराज्य की राजधानी किंशासा में 115 लोगों की जान ले ली, जिनमें 81 की मौत अकेले बुधवार और गुरुवार को हुई। रिपोर्ट में कहा गया कि 12 अन्य लोग लापता हैं, बाढ़ ने 5,600 से अधिक परिवारों को प्रभावित किया, कम से कम 10 स्वास्थ्य सुविधाओं को नुकसान पहुंचाया और कुओं तथा शौचालयों जैसे स्वच्छता ढांचे को प्रभावित किया। किंशासा की आबादी 1.5 करोड़ से अधिक है, और खराब ढंग से नियंत्रित तेज शहरीकरण ने शहर को भारी बारिश के बाद अचानक आने वाली बाढ़ के प्रति संवेदनशील बना दिया है। किंशासा के मोंट-न्गाफुला कम्यून के मेयर सेवेरिन मालाम्बा ने कहा कि मृतकों में से कुछ डूब गए, जबकि अन्य की बिजली के झटके से या इमारतों की दीवारें गिरने से मौत हुई। स्वास्थ्य मंत्रालय की रिपोर्ट ने व्यापक प्रतिक्रिया का आह्वान किया और चेतावनी दी कि हैजा के प्रकोप को रोकने के लिए तत्काल कार्रवाई जरूरी है।",
+          "why": "किंशासा में एक और बड़ी बाढ़ आपदा अफ्रीका के बड़े शहरों की तेज शहरीकरण और अत्यधिक वर्षा के प्रति संवेदनशीलता तथा उसके बाद के सार्वजनिक स्वास्थ्य जोखिमों को उजागर करती है।",
+          "tags": [
+            "कांगो लोकतांत्रिक गणराज्य",
+            "किंशासा",
+            "बाढ़",
+            "आपदा"
+          ]
+        },
+        "es": {
+          "title": "Las inundaciones mataron a 115 personas en la capital del Congo esta semana, según un informe del Ministerio de Salud",
+          "location": "RD Congo · Kinsasa",
+          "summary": "Reuters informó que las inundaciones provocadas por lluvias torrenciales mataron a 115 personas en Kinsasa, la capital de la República Democrática del Congo, esta semana, incluidas 81 solo el miércoles y el jueves, según un informe elaborado por el Ministerio de Salud y visto por Reuters. El informe señaló que otras 12 personas estaban desaparecidas, y que las inundaciones afectaron a más de 5.600 hogares, dañaron al menos 10 centros de salud y golpearon infraestructuras de saneamiento, incluidos pozos y letrinas. Kinsasa tiene más de 15 millones de habitantes, y una urbanización rápida y mal regulada ha hecho que la ciudad sea vulnerable a inundaciones repentinas tras lluvias intensas. Severin Malamba, alcalde de la comuna de Mont-Ngafula de Kinsasa, dijo que algunos de los fallecidos se ahogaron, mientras que otros murieron electrocutados o cuando se derrumbaron paredes de edificios. El informe del Ministerio de Salud pidió una respuesta amplia y advirtió que se necesitaban medidas urgentes para evitar un brote de cólera.",
+          "why": "Otro gran desastre por inundaciones en Kinsasa pone de relieve la vulnerabilidad de las grandes ciudades africanas ante la urbanización rápida y las lluvias extremas, así como los riesgos de salud pública posteriores.",
+          "tags": [
+            "RD Congo",
+            "Kinsasa",
+            "Inundaciones",
+            "Desastre"
+          ]
+        },
+        "fr": {
+          "title": "Les inondations ont tué 115 personnes dans la capitale du Congo cette semaine, selon un rapport du ministère de la Santé",
+          "location": "RD Congo · Kinshasa",
+          "summary": "Reuters a rapporté que des inondations provoquées par des pluies torrentielles ont tué 115 personnes à Kinshasa, la capitale de la République démocratique du Congo, cette semaine, dont 81 rien que mercredi et jeudi, selon un rapport préparé par le ministère de la Santé et consulté par Reuters. Le rapport indique que 12 autres personnes étaient portées disparues, et que les inondations ont touché plus de 5 600 ménages, endommagé au moins 10 établissements de santé et affecté des infrastructures d’assainissement, notamment des puits et des latrines. Kinshasa compte plus de 15 millions d’habitants, et une urbanisation rapide et mal régulée a rendu la ville vulnérable aux crues soudaines après de fortes pluies. Severin Malamba, bourgmestre de la commune de Mont-Ngafula à Kinshasa, a déclaré que certaines victimes s’étaient noyées, tandis que d’autres avaient été électrocutées ou tuées par l’effondrement de murs de bâtiments. Le rapport du ministère de la Santé a appelé à une réponse de grande ampleur et averti qu’une action urgente était nécessaire pour prévenir une épidémie de choléra.",
+          "why": "Une nouvelle catastrophe majeure due aux inondations à Kinshasa met en lumière la vulnérabilité des grandes villes africaines face à l’urbanisation rapide et aux pluies extrêmes, ainsi que les risques sanitaires qui s’ensuivent.",
+          "tags": [
+            "RD Congo",
+            "Kinshasa",
+            "Inondations",
+            "Catastrophe"
+          ]
+        },
+        "ar": {
+          "title": "تُظهر تقرير لوزارة الصحة أن الفيضانات قتلت 115 شخصاً في عاصمة الكونغو هذا الأسبوع",
+          "location": "الكونغو الديمقراطية · كينشاسا",
+          "summary": "ذكرت رويترز أن الفيضانات الناجمة عن أمطار غزيرة قتلت 115 شخصاً في كينشاسا، عاصمة جمهورية الكونغو الديمقراطية، هذا الأسبوع، بينهم 81 يومي الأربعاء والخميس وحدهما، وفقاً لتقرير أعدته وزارة الصحة واطلعت عليه رويترز. وقال التقرير إن 12 شخصاً آخرين في عداد المفقودين، وإن الفيضانات أثرت على أكثر من 5600 أسرة، وألحقت أضراراً بما لا يقل عن 10 مرافق صحية، وأصابت البنية التحتية للصرف الصحي بما في ذلك الآبار والمراحيض. ويبلغ عدد سكان كينشاسا أكثر من 15 مليون نسمة، وقد جعل التوسع الحضري السريع سيئ التنظيم المدينة عرضة للفيضانات المفاجئة بعد الأمطار الغزيرة. وقال سيفران مالامبا، رئيس بلدية مونت نغافولا في كينشاسا، إن بعض الضحايا غرقوا، بينما صُعق آخرون بالكهرباء أو قُتلوا عندما انهارت جدران مبانٍ. ودعا تقرير وزارة الصحة إلى استجابة واسعة النطاق، وحذر من ضرورة اتخاذ إجراءات عاجلة لمنع تفشي الكوليرا.",
+          "why": "تسلط كارثة فيضانات كبيرة أخرى في كينشاسا الضوء على هشاشة المدن الأفريقية الكبرى أمام التوسع الحضري السريع والأمطار الشديدة، فضلاً عن مخاطر الصحة العامة التي تعقبها.",
+          "tags": [
+            "الكونغو الديمقراطية",
+            "كينشاسا",
+            "فيضانات",
+            "كارثة"
+          ]
+        },
+        "ja": {
+          "title": "保健省の報告書によると、今週コンゴの首都で洪水により115人が死亡した",
+          "location": "コンゴ民主共和国 · キンシャサ",
+          "summary": "ロイター通信は、同通信が入手した保健省の報告書によると、豪雨による洪水で今週、コンゴ民主共和国の首都キンシャサで115人が死亡し、そのうち81人が水曜と木曜だけで亡くなったと報じた。報告書によると、さらに12人が行方不明となり、洪水は5600世帯以上に影響し、少なくとも10か所の医療施設に損害を与え、井戸やトイレなどの衛生インフラを直撃した。キンシャサの人口は1500万人を超え、規制の不十分な急速な都市化により、激しい雨の後の鉄砲水に弱い都市となっている。キンシャサのモン・ガフラ地区のセブラン・マランバ区長は、死者の一部は溺死し、他は感電または建物の壁の崩落で亡くなったと述べた。保健省の報告書は広範な対応を求め、コレラの発生を防ぐために緊急の行動が必要だと警告した。",
+          "why": "キンシャサで再び大規模な洪水災害が起きたことは、急速な都市化と極端な降雨に対するアフリカの大都市の脆弱性と、その後の公衆衛生上のリスクを浮き彫りにしている。",
+          "tags": [
+            "コンゴ民主共和国",
+            "キンシャサ",
+            "洪水",
+            "災害"
+          ]
+        },
+        "ko": {
+          "title": "보건부 보고서에 따르면 이번 주 콩고 수도에서 홍수로 115명이 숨졌다",
+          "location": "콩고민주공화국 · 킨샤사",
+          "summary": "로이터통신은 로이터가 입수한 보건부 보고서에 따르면 폭우로 인한 홍수로 이번 주 콩고민주공화국 수도 킨샤사에서 115명이 숨졌으며, 이 가운데 81명이 수요일과 목요일에만 사망했다고 보도했다. 보고서는 12명이 추가로 실종됐고, 홍수로 5600가구 이상이 피해를 입었으며 최소 10곳의 보건 시설이 손상되고 우물과 화장실 등 위생 기반시설이 타격을 입었다고 밝혔다. 킨샤사 인구는 1500만 명이 넘으며, 규제가 미흡한 급속한 도시화로 이 도시는 강한 비 이후 돌발 홍수에 취약해졌다. 킨샤사 몽응가풀라 코뮌의 세브랭 말람바 구청장은 사망자 일부는 익사했고, 다른 이들은 감전되거나 건물 벽이 무너져 숨졌다고 말했다. 보건부 보고서는 광범위한 대응을 촉구하며 콜레라 발생을 막기 위한 긴급 조치가 필요하다고 경고했다.",
+          "why": "킨샤사에서 다시 대규모 홍수 재난이 발생한 것은 급속한 도시화와 극한 강우에 대한 아프리카 대도시의 취약성, 그리고 이후의 공중보건 위험을 보여준다.",
+          "tags": [
+            "콩고민주공화국",
+            "킨샤사",
+            "홍수",
+            "재난"
+          ]
+        },
+        "id": {
+          "title": "Banjir menewaskan 115 orang di ibu kota Kongo pekan ini, menurut laporan kementerian kesehatan",
+          "location": "RD Kongo · Kinshasa",
+          "summary": "Reuters melaporkan bahwa banjir akibat hujan deras menewaskan 115 orang di Kinshasa, ibu kota Republik Demokratik Kongo, pekan ini, termasuk 81 orang hanya pada hari Rabu dan Kamis, menurut laporan yang disusun kementerian kesehatan dan dilihat oleh Reuters. Laporan itu menyebutkan 12 orang lainnya hilang, dan banjir berdampak pada lebih dari 5.600 rumah tangga, merusak setidaknya 10 fasilitas kesehatan, serta menghantam infrastruktur sanitasi termasuk sumur dan jamban. Kinshasa berpenduduk lebih dari 15 juta jiwa, dan urbanisasi pesat yang kurang teregulasi membuat kota itu rentan terhadap banjir bandang setelah hujan lebat. Severin Malamba, wali kota komune Mont-Ngafula di Kinshasa, mengatakan sebagian korban tewas tenggelam, sementara yang lain tersengat listrik atau tewas ketika dinding bangunan runtuh. Laporan kementerian kesehatan menyerukan respons menyeluruh dan memperingatkan perlunya tindakan mendesak untuk mencegah wabah kolera.",
+          "why": "Bencana banjir besar lainnya di Kinshasa menyoroti kerentanan kota-kota besar Afrika terhadap urbanisasi pesat dan curah hujan ekstrem, serta risiko kesehatan masyarakat yang menyusul.",
+          "tags": [
+            "RD Kongo",
+            "Kinshasa",
+            "Banjir",
+            "Bencana"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "利比亚",
+        "的黎波里",
+        "机场",
+        "重建"
+      ],
+      "why": "的黎波里国际机场重新开放是利比亚战后重建和恢复正常运转的标志性进展，也将改善首都的航空运输能力。",
+      "id": "2136239245635244520",
+      "title": "【利比亚·的黎波里】利比亚的黎波里当局在的黎波里国际机场因冲突关闭十多年后，重新开放该机场的商业航班",
+      "location": "利比亚·的黎波里",
+      "summary": "路透社报道，利比亚民族团结政府总理阿卜杜勒哈米德·德拜巴表示，的黎波里当局周四重新开放的黎波里国际机场，恢复商业航班，此前该机场因冲突关闭了十多年。德拜巴在电视直播的仪式上说，机场1号航站楼已准备好投入运营并接待乘客，并宣布启动2号航站楼建设，使机场年客运能力达到2000万。他说，2号航站楼将由利比亚、卡塔尔和土耳其的投资伙伴关系承建。该机场位于首都以南约25公里，2014年武装冲突期间严重受损，此后的黎波里主要依靠东部原军用机场米提加国际机场承担国际航班。重新开放恰逢利比亚独立75周年，预计将缓解米提加机场的压力。",
+      "publishedAt": "2026-12-25T12:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2136239245635244520",
+      "lat": 32.8872,
+      "lng": 13.1913,
+      "i18n": {
+        "en": {
+          "title": "Libya’s Tripoli-based authorities reopened Tripoli International Airport to commercial flights after more than a decade of closure because of conflict",
+          "location": "Libya · Tripoli",
+          "summary": "Reuters reported that Libya’s Tripoli-based authorities reopened Tripoli International Airport to commercial flights on Thursday after more than a decade of closure due to conflict, according to Abdulhamid Dbeibah, prime minister of the Government of National Unity. Dbeibah said at a televised ceremony that the airport’s Terminal 1 was ready to operate and receive passengers, and announced the launch of construction of Terminal 2 to bring the airport’s total annual capacity to 20 million passengers. He said Terminal 2 would be carried out by a Libyan-Qatari-Turkish investment partnership. The airport, about 25 km south of the capital, was severely damaged during fighting in 2014, and since then Tripoli has relied mainly on Mitiga International Airport, a former military airbase east of the city, for international flights. The reopening coincided with the 75th anniversary of Libya’s independence and is expected to ease pressure on Mitiga.",
+          "why": "The reopening of Tripoli International Airport is a symbolic step in Libya’s postwar reconstruction and return to normal functioning, and it will improve the capital’s air transport capacity.",
+          "tags": [
+            "Libya",
+            "Tripoli",
+            "Airport",
+            "Reconstruction"
+          ]
+        },
+        "hi": {
+          "title": "लीबिया के त्रिपोली स्थित अधिकारियों ने संघर्ष के कारण एक दशक से अधिक समय तक बंद रहने के बाद त्रिपोली अंतरराष्ट्रीय हवाई अड्डे को वाणिज्यिक उड़ानों के लिए फिर से खोल दिया",
+          "location": "लीबिया · त्रिपोली",
+          "summary": "रॉयटर्स ने बताया कि राष्ट्रीय एकता सरकार के प्रधानमंत्री अब्दुल हमीद दबीबा के अनुसार, त्रिपोली स्थित लीबियाई अधिकारियों ने गुरुवार को त्रिपोली अंतरराष्ट्रीय हवाई अड्डे को वाणिज्यिक उड़ानों के लिए फिर से खोल दिया, जो संघर्ष के कारण एक दशक से अधिक समय से बंद था। दबीबा ने टेलीविजन पर प्रसारित एक समारोह में कहा कि हवाई अड्डे का टर्मिनल 1 संचालन और यात्रियों को स्वीकार करने के लिए तैयार है, और टर्मिनल 2 के निर्माण की शुरुआत की घोषणा की, जिससे हवाई अड्डे की कुल वार्षिक क्षमता 2 करोड़ यात्रियों तक पहुंच जाएगी। उन्होंने कहा कि टर्मिनल 2 लीबिया-कतर-तुर्की निवेश साझेदारी द्वारा बनाया जाएगा। राजधानी से लगभग 25 किलोमीटर दक्षिण में स्थित यह हवाई अड्डा 2014 की लड़ाई के दौरान बुरी तरह क्षतिग्रस्त हो गया था, और तब से त्रिपोली अंतरराष्ट्रीय उड़ानों के लिए मुख्य रूप से शहर के पूर्व में स्थित पूर्व सैन्य हवाई अड्डे मितीगा अंतरराष्ट्रीय हवाई अड्डे पर निर्भर रहा है। यह पुनः उद्घाटन लीबिया की स्वतंत्रता की 75वीं वर्षगांठ के साथ हुआ और इससे मितीगा पर दबाव कम होने की उम्मीद है।",
+          "why": "त्रिपोली अंतरराष्ट्रीय हवाई अड्डे का फिर से खुलना लीबिया के युद्धोपरांत पुनर्निर्माण और सामान्य कामकाज की ओर वापसी में एक प्रतीकात्मक कदम है, और इससे राजधानी की हवाई परिवहन क्षमता बेहतर होगी।",
+          "tags": [
+            "लीबिया",
+            "त्रिपोली",
+            "हवाई अड्डा",
+            "पुनर्निर्माण"
+          ]
+        },
+        "es": {
+          "title": "Las autoridades libias con sede en Trípoli reabrieron el Aeropuerto Internacional de Trípoli a los vuelos comerciales tras más de una década cerrado a causa del conflicto",
+          "location": "Libia · Trípoli",
+          "summary": "Reuters informó que las autoridades libias con sede en Trípoli reabrieron el jueves el Aeropuerto Internacional de Trípoli a los vuelos comerciales tras más de una década cerrado debido al conflicto, según Abdulhamid Dbeibah, primer ministro del Gobierno de Unidad Nacional. Dbeibah dijo en una ceremonia televisada que la Terminal 1 del aeropuerto estaba lista para operar y recibir pasajeros, y anunció el inicio de la construcción de la Terminal 2 para llevar la capacidad anual total del aeropuerto a 20 millones de pasajeros. Dijo que la Terminal 2 será realizada por una asociación de inversión libio-catarí-turca. El aeropuerto, situado a unos 25 km al sur de la capital, resultó gravemente dañado durante los combates de 2014, y desde entonces Trípoli ha dependido principalmente del Aeropuerto Internacional de Mitiga, una antigua base aérea militar al este de la ciudad, para los vuelos internacionales. La reapertura coincidió con el 75.º aniversario de la independencia de Libia y se espera que alivie la presión sobre Mitiga.",
+          "why": "La reapertura del Aeropuerto Internacional de Trípoli es un paso simbólico en la reconstrucción de posguerra de Libia y su regreso al funcionamiento normal, y mejorará la capacidad de transporte aéreo de la capital.",
+          "tags": [
+            "Libia",
+            "Trípoli",
+            "Aeropuerto",
+            "Reconstrucción"
+          ]
+        },
+        "fr": {
+          "title": "Les autorités libyennes basées à Tripoli ont rouvert l’aéroport international de Tripoli aux vols commerciaux après plus d’une décennie de fermeture en raison du conflit",
+          "location": "Libye · Tripoli",
+          "summary": "Reuters a rapporté que les autorités libyennes basées à Tripoli ont rouvert jeudi l’aéroport international de Tripoli aux vols commerciaux après plus d’une décennie de fermeture due au conflit, selon Abdelhamid Dbeibah, premier ministre du Gouvernement d’union nationale. Dbeibah a déclaré lors d’une cérémonie télévisée que le terminal 1 de l’aéroport était prêt à fonctionner et à accueillir des passagers, et a annoncé le lancement de la construction du terminal 2 afin de porter la capacité annuelle totale de l’aéroport à 20 millions de passagers. Il a indiqué que le terminal 2 serait réalisé par un partenariat d’investissement libyo-qatari-turc. L’aéroport, situé à environ 25 km au sud de la capitale, a été gravement endommagé lors des combats de 2014, et depuis lors Tripoli dépend principalement de l’aéroport international de Mitiga, une ancienne base aérienne militaire à l’est de la ville, pour les vols internationaux. La réouverture a coïncidé avec le 75e anniversaire de l’indépendance de la Libye et devrait soulager l’aéroport de Mitiga.",
+          "why": "La réouverture de l’aéroport international de Tripoli est une étape symbolique de la reconstruction d’après-guerre de la Libye et de son retour à un fonctionnement normal, et elle améliorera la capacité de transport aérien de la capitale.",
+          "tags": [
+            "Libye",
+            "Tripoli",
+            "Aéroport",
+            "Reconstruction"
+          ]
+        },
+        "ar": {
+          "title": "أعادت السلطات الليبية في طرابلس فتح مطار طرابلس الدولي أمام الرحلات التجارية بعد أكثر من عقد من الإغلاق بسبب الصراع",
+          "location": "ليبيا · طرابلس",
+          "summary": "ذكرت رويترز أن السلطات الليبية في طرابلس أعادت يوم الخميس فتح مطار طرابلس الدولي أمام الرحلات التجارية بعد أكثر من عقد من الإغلاق بسبب الصراع، وفقاً لرئيس حكومة الوحدة الوطنية عبد الحميد الدبيبة. وقال الدبيبة في حفل متلفز إن مبنى الركاب رقم 1 في المطار أصبح جاهزاً للعمل واستقبال المسافرين، وأعلن بدء إنشاء مبنى الركاب رقم 2 لرفع الطاقة الاستيعابية السنوية الإجمالية للمطار إلى 20 مليون مسافر. وقال إن مبنى الركاب رقم 2 ستنفذه شراكة استثمارية ليبية قطرية تركية. وتعرض المطار، الواقع على بعد نحو 25 كيلومتراً جنوب العاصمة، لأضرار جسيمة خلال القتال عام 2014، ومنذ ذلك الحين اعتمدت طرابلس بشكل رئيسي على مطار معيتيقة الدولي، وهو قاعدة جوية عسكرية سابقة شرق المدينة، للرحلات الدولية. وتزامنت إعادة الافتتاح مع الذكرى الخامسة والسبعين لاستقلال ليبيا، ومن المتوقع أن تخفف الضغط عن مطار معيتيقة.",
+          "why": "تعد إعادة فتح مطار طرابلس الدولي خطوة رمزية في إعادة إعمار ليبيا بعد الحرب وعودتها إلى العمل الطبيعي، وستحسن القدرة على النقل الجوي في العاصمة.",
+          "tags": [
+            "ليبيا",
+            "طرابلس",
+            "مطار",
+            "إعادة الإعمار"
+          ]
+        },
+        "ja": {
+          "title": "リビアのトリポリ当局は、紛争のため10年以上閉鎖されていたトリポリ国際空港を商業便向けに再開した",
+          "location": "リビア · トリポリ",
+          "summary": "ロイター通信は、国民統一政府のアブドルハミド・ドバイバ首相によると、トリポリを拠点とするリビア当局が木曜日、紛争のため10年以上閉鎖されていたトリポリ国際空港を商業便向けに再開したと報じた。ドバイバ氏はテレビ中継された式典で、空港の第1ターミナルが運用と旅客受け入れの準備が整ったと述べ、空港の年間総収容能力を2000万人に引き上げる第2ターミナルの建設開始を発表した。同氏は、第2ターミナルはリビア・カタール・トルコの投資パートナーシップによって建設されると述べた。首都の南約25キロにあるこの空港は2014年の戦闘で大きな被害を受け、それ以降トリポリは国際線について主に市の東にある旧軍用飛行場のミティガ国際空港に依存してきた。再開はリビア独立75周年と重なり、ミティガ空港の負担を軽減すると期待されている。",
+          "why": "トリポリ国際空港の再開は、リビアの戦後復興と正常な機能への回帰における象徴的な一歩であり、首都の航空輸送能力を改善する。",
+          "tags": [
+            "リビア",
+            "トリポリ",
+            "空港",
+            "復興"
+          ]
+        },
+        "ko": {
+          "title": "리비아 트리폴리 당국은 분쟁으로 10년 넘게 폐쇄됐던 트리폴리 국제공항을 상업 항공편에 다시 개방했다",
+          "location": "리비아 · 트리폴리",
+          "summary": "로이터통신은 국민통합정부 압둘하미드 드베이바 총리의 말을 인용해, 트리폴리를 기반으로 한 리비아 당국이 목요일 분쟁으로 10년 넘게 폐쇄됐던 트리폴리 국제공항을 상업 항공편에 다시 개방했다고 보도했다. 드베이바는 텔레비전으로 중계된 기념식에서 공항 제1터미널이 운영과 승객 맞이를 할 준비가 됐다고 말하고, 공항의 연간 총 수용 능력을 2000만 명으로 늘리기 위한 제2터미널 건설 착수를 발표했다. 그는 제2터미널이 리비아·카타르·튀르키예 투자 파트너십에 의해 건설될 것이라고 말했다. 수도에서 남쪽으로 약 25km 떨어진 이 공항은 2014년 전투 당시 심각하게 파손됐으며, 이후 트리폴리는 국제선에 대해 주로 도시 동쪽의 옛 군 비행장인 미티가 국제공항에 의존해 왔다. 재개방은 리비아 독립 75주년과 맞물렸으며 미티가 공항의 부담을 덜어줄 것으로 기대된다.",
+          "why": "트리폴리 국제공항 재개방은 리비아의 전후 재건과 정상 기능 회복에서 상징적인 진전이며, 수도의 항공 운송 능력을 개선할 것이다.",
+          "tags": [
+            "리비아",
+            "트리폴리",
+            "공항",
+            "재건"
+          ]
+        },
+        "id": {
+          "title": "Otoritas Libya yang berbasis di Tripoli membuka kembali Bandara Internasional Tripoli untuk penerbangan komersial setelah lebih dari satu dekade ditutup akibat konflik",
+          "location": "Libya · Tripoli",
+          "summary": "Reuters melaporkan bahwa otoritas Libya yang berbasis di Tripoli membuka kembali Bandara Internasional Tripoli untuk penerbangan komersial pada hari Kamis setelah lebih dari satu dekade ditutup akibat konflik, menurut Perdana Menteri Pemerintah Persatuan Nasional Abdulhamid Dbeibah. Dbeibah mengatakan dalam upacara yang disiarkan televisi bahwa Terminal 1 bandara siap beroperasi dan menerima penumpang, serta mengumumkan dimulainya pembangunan Terminal 2 untuk meningkatkan total kapasitas tahunan bandara menjadi 20 juta penumpang. Ia mengatakan Terminal 2 akan dikerjakan oleh kemitraan investasi Libya-Qatar-Turki. Bandara yang terletak sekitar 25 km di selatan ibu kota itu rusak parah selama pertempuran pada 2014, dan sejak itu Tripoli terutama bergantung pada Bandara Internasional Mitiga, bekas pangkalan udara militer di timur kota, untuk penerbangan internasional. Pembukaan kembali itu bertepatan dengan peringatan 75 tahun kemerdekaan Libya dan diperkirakan akan meringankan tekanan pada Mitiga.",
+          "why": "Pembukaan kembali Bandara Internasional Tripoli merupakan langkah simbolis dalam rekonstruksi Libya pascaperang dan kembalinya fungsi normal, serta akan meningkatkan kapasitas transportasi udara ibu kota.",
+          "tags": [
+            "Libya",
+            "Tripoli",
+            "Bandara",
+            "Rekonstruksi"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "菲律宾",
+        "索托",
+        "副总统",
+        "弹劾"
+      ],
+      "why": "索托宣誓完成了菲律宾副总统职位的宪法继任程序，结束了莎拉·杜特尔特被免职后副总统职位空缺的局面。",
+      "id": "2135928813515391256",
+      "title": "【菲律宾·马尼拉】维森特·“蒂托”索托三世宣誓就任菲律宾新任副总统，此前前副总统莎拉·杜特尔特被参议院弹劾法庭定罪并免职",
+      "location": "菲律宾·马尼拉",
+      "summary": "菲律宾GMA新闻报道，维森特·“蒂托”索托三世周四宣誓就任菲律宾新任副总统，他将成为菲律宾第16任副总统。参议院和众议院于12月23日分别表决确认了索托的提名，该提名由马科斯总统于12月21日提出。莎拉·杜特尔特12月17日被参议院弹劾法庭认定存在来源不明财富并定罪免职。菲律宾星报报道，索托在最高法院宣誓，由最高法院高级副法官马维克·莱昂宁主持，他将完成杜特尔特剩余任期，至2028年6月30日。杜特尔特的盟友此前向最高法院寻求临时限制令以阻止索托的确认，最高法院表示尚未发出任何禁令救济。",
+      "publishedAt": "2026-12-25T12:05:00+08:00",
+      "url": "https://x.com/gmanews/status/2135928813515391256",
+      "lat": 14.5995,
+      "lng": 120.9842,
+      "i18n": {
+        "en": {
+          "title": "Vicente “Tito” Sotto III took his oath as the new vice president of the Philippines, following the removal of former vice president Sara Duterte after the Senate impeachment court found her guilty",
+          "location": "Philippines · Manila",
+          "summary": "Philippine outlet GMA News reported that Vicente “Tito” Sotto III took his oath on Thursday as the new vice president of the Philippines, and he will serve as the country’s 16th vice president. The Senate and the House of Representatives separately voted on December 23 to confirm Sotto’s nomination, which President Marcos made on December 21. Sara Duterte was convicted and removed from office by the Senate impeachment court on December 17 after being found guilty of having unexplained wealth. The Philippine Star reported that Sotto took his oath at the Supreme Court before Senior Associate Justice Marvic Leonen, and he will serve the remainder of Duterte’s term, which ends June 30, 2028. Duterte allies had gone to the Supreme Court seeking a temporary restraining order to halt Sotto’s confirmation, and the court said no injunctive relief had been issued.",
+          "why": "Sotto’s oath completes the constitutional succession for the Philippine vice presidency and ends the vacancy left after Sara Duterte’s removal.",
+          "tags": [
+            "Philippines",
+            "Sotto",
+            "Vice president",
+            "Impeachment"
+          ]
+        },
+        "hi": {
+          "title": "विसेंटे “टीटो” सोटो तृतीय ने फिलीपींस के नए उपराष्ट्रपति के रूप में शपथ ली, इससे पहले पूर्व उपराष्ट्रपति सारा दुतेर्ते को सीनेट की महाभियोग अदालत ने दोषी ठहराकर पद से हटा दिया था",
+          "location": "फिलीपींस · मनीला",
+          "summary": "फिलीपींस के समाचार संस्थान जीएमए न्यूज़ ने बताया कि विसेंटे “टीटो” सोटो तृतीय ने गुरुवार को फिलीपींस के नए उपराष्ट्रपति के रूप में शपथ ली, और वे देश के 16वें उपराष्ट्रपति के रूप में कार्य करेंगे। सीनेट और प्रतिनिधि सभा ने 23 दिसंबर को अलग-अलग मतदान कर सोटो के नामांकन की पुष्टि की, जिसे राष्ट्रपति मार्कोस ने 21 दिसंबर को किया था। सारा दुतेर्ते को 17 दिसंबर को सीनेट की महाभियोग अदालत ने अस्पष्ट संपत्ति का दोषी पाते हुए दोषी ठहराया और पद से हटा दिया था। फिलीपीन स्टार ने बताया कि सोटो ने सुप्रीम कोर्ट में वरिष्ठ सहयोगी न्यायाधीश मार्विक लिओनिन के समक्ष शपथ ली, और वे दुतेर्ते के शेष कार्यकाल को पूरा करेंगे, जो 30 जून 2028 को समाप्त होता है। दुतेर्ते के सहयोगियों ने सोटो की पुष्टि रोकने के लिए अस्थायी निषेधाज्ञा मांगते हुए सुप्रीम कोर्ट का रुख किया था, और अदालत ने कहा कि कोई निषेधात्मक राहत जारी नहीं की गई थी।",
+          "why": "सोटो की शपथ फिलीपींस के उपराष्ट्रपति पद के लिए संवैधानिक उत्तराधिकार को पूरा करती है और सारा दुतेर्ते को हटाए जाने के बाद खाली हुए पद को भरती है।",
+          "tags": [
+            "फिलीपींस",
+            "सोटो",
+            "उपराष्ट्रपति",
+            "महाभियोग"
+          ]
+        },
+        "es": {
+          "title": "Vicente “Tito” Sotto III juró como nuevo vicepresidente de Filipinas, tras la destitución de la exvicepresidenta Sara Duterte después de que el tribunal de juicio político del Senado la declarara culpable",
+          "location": "Filipinas · Manila",
+          "summary": "El medio filipino GMA News informó que Vicente “Tito” Sotto III juró el jueves como nuevo vicepresidente de Filipinas, y ejercerá como el 16.º vicepresidente del país. El Senado y la Cámara de Representantes votaron por separado el 23 de diciembre para confirmar la nominación de Sotto, que el presidente Marcos hizo el 21 de diciembre. Sara Duterte fue declarada culpable y destituida por el tribunal de juicio político del Senado el 17 de diciembre, tras ser hallada culpable de tener riqueza no justificada. The Philippine Star informó que Sotto juró ante el Tribunal Supremo, ante el magistrado asociado principal Marvic Leonen, y cumplirá el resto del mandato de Duterte, que termina el 30 de junio de 2028. Aliados de Duterte habían acudido al Tribunal Supremo para pedir una orden de restricción temporal que frenara la confirmación de Sotto, y el tribunal dijo que no se había emitido ninguna medida cautelar.",
+          "why": "El juramento de Sotto completa la sucesión constitucional de la vicepresidencia filipina y pone fin a la vacante dejada tras la destitución de Sara Duterte.",
+          "tags": [
+            "Filipinas",
+            "Sotto",
+            "Vicepresidente",
+            "Juicio político"
+          ]
+        },
+        "fr": {
+          "title": "Vicente « Tito » Sotto III a prêté serment comme nouveau vice-président des Philippines, après la destitution de l’ancienne vice-présidente Sara Duterte, déclarée coupable par la cour de destitution du Sénat",
+          "location": "Philippines · Manille",
+          "summary": "Le média philippin GMA News a rapporté que Vicente « Tito » Sotto III avait prêté serment jeudi comme nouveau vice-président des Philippines, et qu’il serait le 16e vice-président du pays. Le Sénat et la Chambre des représentants ont voté séparément le 23 décembre pour confirmer la nomination de Sotto, faite par le président Marcos le 21 décembre. Sara Duterte a été déclarée coupable et destituée par la cour de destitution du Sénat le 17 décembre, après avoir été reconnue coupable de détenir une fortune inexpliquée. Le Philippine Star a rapporté que Sotto avait prêté serment devant la Cour suprême, devant le juge associé principal Marvic Leonen, et qu’il achèvera le reste du mandat de Duterte, qui prend fin le 30 juin 2028. Des alliés de Duterte avaient saisi la Cour suprême pour demander une ordonnance restrictive temporaire afin de bloquer la confirmation de Sotto, et la Cour a indiqué qu’aucune mesure injonctive n’avait été prononcée.",
+          "why": "La prestation de serment de Sotto achève la succession constitutionnelle à la vice-présidence philippine et met fin à la vacance laissée par la destitution de Sara Duterte.",
+          "tags": [
+            "Philippines",
+            "Sotto",
+            "Vice-président",
+            "Destitution"
+          ]
+        },
+        "ar": {
+          "title": "أدى فيسنتي “تيتو” سوتو الثالث اليمين نائباً جديداً لرئيس الفلبين، بعد عزل نائبة الرئيس السابقة سارة دوتيرتي إثر إدانتها من محكمة المساءلة في مجلس الشيوخ",
+          "location": "الفلبين · مانيلا",
+          "summary": "ذكرت وسيلة الإعلام الفلبينية جي إم إيه نيوز أن فيسنتي “تيتو” سوتو الثالث أدى اليمين يوم الخميس نائباً جديداً لرئيس الفلبين، وسيشغل منصب نائب الرئيس السادس عشر للبلاد. وصوّت مجلس الشيوخ ومجلس النواب بشكل منفصل في 23 ديسمبر لتأكيد ترشيح سوتو، الذي قدمه الرئيس ماركوس في 21 ديسمبر. وكانت سارة دوتيرتي قد أُدينت وعُزلت من منصبها من قبل محكمة المساءلة في مجلس الشيوخ في 17 ديسمبر بعد إدانتها بحيازة ثروة غير مبررة. وذكرت صحيفة فيليبين ستار أن سوتو أدى اليمين في المحكمة العليا أمام كبير القضاة المشاركين مارفيك ليونين، وسيكمل ما تبقى من ولاية دوتيرتي التي تنتهي في 30 يونيو 2028. وكان حلفاء دوتيرتي قد لجأوا إلى المحكمة العليا طلباً لأمر تقييدي مؤقت لوقف تأكيد سوتو، وقالت المحكمة إنه لم يصدر أي إجراء زجري.",
+          "why": "يكمل أداء سوتو اليمين إجراءات الخلافة الدستورية لمنصب نائب رئيس الفلبين، وينهي الشغور الذي خلّفه عزل سارة دوتيرتي.",
+          "tags": [
+            "الفلبين",
+            "سوتو",
+            "نائب الرئيس",
+            "المساءلة"
+          ]
+        },
+        "ja": {
+          "title": "ビセンテ・「ティト」・ソット3世がフィリピンの新副大統領に就任する宣誓を行った。これに先立ち、サラ・ドゥテルテ前副大統領は上院弾劾裁判所で有罪とされ罷免されていた",
+          "location": "フィリピン · マニラ",
+          "summary": "フィリピンのGMAニュースは、ビセンテ・「ティト」・ソット3世が木曜日にフィリピンの新副大統領として宣誓し、同国第16代副大統領を務めると報じた。上院と下院は12月23日にそれぞれ採決し、マルコス大統領が12月21日に行ったソット氏の指名を承認した。サラ・ドゥテルテ氏は12月17日、説明のつかない資産を有していたとして上院弾劾裁判所で有罪とされ、罷免された。フィリピン・スター紙は、ソット氏が最高裁判所でマービック・レオネン筆頭陪席判事の前で宣誓し、2028年6月30日に終わるドゥテルテ氏の残りの任期を務めると報じた。ドゥテルテ氏の盟友はソット氏の承認を阻止するため一時的差止命令を求めて最高裁に申し立てていたが、最高裁は差止命令は出されていないと述べた。",
+          "why": "ソット氏の宣誓はフィリピン副大統領職の憲法上の継承手続きを完了させ、サラ・ドゥテルテ氏の罷免後に生じていた空席を解消する。",
+          "tags": [
+            "フィリピン",
+            "ソット",
+            "副大統領",
+            "弾劾"
+          ]
+        },
+        "ko": {
+          "title": "비센테 ‘티토’ 소토 3세가 필리핀 신임 부통령으로 취임 선서를 했다. 앞서 사라 두테르테 전 부통령은 상원 탄핵 재판부에서 유죄 판결을 받고 파면됐다",
+          "location": "필리핀 · 마닐라",
+          "summary": "필리핀 언론 GMA 뉴스는 비센테 ‘티토’ 소토 3세가 목요일 필리핀 신임 부통령으로 취임 선서를 했으며, 그는 필리핀 제16대 부통령을 맡게 된다고 보도했다. 상원과 하원은 12월 23일 각각 표결해 마르코스 대통령이 12월 21일 지명한 소토의 지명을 인준했다. 사라 두테르테는 12월 17일 상원 탄핵 재판부에서 출처 불명 재산을 보유한 혐의로 유죄 판결을 받고 파면됐다. 필리핀 스타는 소토가 대법원에서 마빅 레오넨 선임 대법관 앞에서 선서했으며, 2028년 6월 30일 끝나는 두테르테의 남은 임기를 수행할 것이라고 보도했다. 두테르테 측 인사들은 소토 인준을 막기 위해 임시 금지 명령을 요청하며 대법원에 제소했지만, 대법원은 어떤 금지 명령도 내려지지 않았다고 밝혔다.",
+          "why": "소토의 선서는 필리핀 부통령직의 헌법상 승계 절차를 마무리하고, 사라 두테르테 파면 이후 생긴 공석을 해소한다.",
+          "tags": [
+            "필리핀",
+            "소토",
+            "부통령",
+            "탄핵"
+          ]
+        },
+        "id": {
+          "title": "Vicente “Tito” Sotto III mengucapkan sumpah sebagai wakil presiden baru Filipina, setelah mantan wakil presiden Sara Duterte diberhentikan karena dinyatakan bersalah oleh pengadilan pemakzulan Senat",
+          "location": "Filipina · Manila",
+          "summary": "Media Filipina GMA News melaporkan Vicente “Tito” Sotto III mengucapkan sumpah pada hari Kamis sebagai wakil presiden baru Filipina, dan ia akan menjabat sebagai wakil presiden ke-16 negara itu. Senat dan Dewan Perwakilan secara terpisah memberikan suara pada 23 Desember untuk mengonfirmasi pencalonan Sotto, yang diajukan Presiden Marcos pada 21 Desember. Sara Duterte dinyatakan bersalah dan diberhentikan oleh pengadilan pemakzulan Senat pada 17 Desember setelah terbukti memiliki kekayaan yang tidak dapat dijelaskan. The Philippine Star melaporkan Sotto mengucapkan sumpah di Mahkamah Agung di hadapan Hakim Agung Senior Madya Marvic Leonen, dan ia akan menyelesaikan sisa masa jabatan Duterte yang berakhir pada 30 Juni 2028. Sekutu Duterte sebelumnya mengajukan permohonan ke Mahkamah Agung untuk meminta perintah penahanan sementara guna menghentikan konfirmasi Sotto, dan mahkamah mengatakan tidak ada putusan injungsi yang dikeluarkan.",
+          "why": "Sumpah Sotto menyelesaikan suksesi konstitusional jabatan wakil presiden Filipina dan mengakhiri kekosongan setelah pemberhentian Sara Duterte.",
+          "tags": [
+            "Filipina",
+            "Sotto",
+            "Wakil presiden",
+            "Pemakzulan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "叙利亚",
+        "大马士革",
+        "爆炸",
+        "安全"
+      ],
+      "why": "大马士革再次发生爆炸袭击，显示叙利亚过渡时期的安全形势依然脆弱，可能影响新当局稳定局势的努力。",
+      "id": "2136201551966589388",
+      "title": "【叙利亚·大马士革】叙利亚首都大马士革一个设有多国使馆和联合国办事处的街区，一辆出租车在安全检查站附近爆炸，至少3人死亡、7人受伤",
+      "location": "叙利亚·大马士革",
+      "summary": "半岛电视台报道，叙利亚卫生部称，周四叙利亚首都大马士革西南部迈泽区的爆炸至少造成3人死亡、7人受伤。叙利亚内部安全部队说，爆炸发生在迈泽区的一辆出租车内，有关部门已封锁现场并展开调查，以确定爆炸的性质和经过。半岛电视台援引当地安全部队称，车辆在一个安全检查站附近爆炸，事发街区设有多国使馆和联合国办事处。当局尚未说明怀疑对象，目前也没有任何方面宣称负责。自2024年12月巴沙尔·阿萨德政权倒台以来，叙利亚多次发生针对平民和安全部队的袭击，维护安全仍是新当局面临的主要挑战。",
+      "publishedAt": "2026-12-25T12:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2136201551966589388",
+      "lat": 33.5138,
+      "lng": 36.2765,
+      "i18n": {
+        "en": {
+          "title": "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint in a neighbourhood that is home to embassies and UN offices in Syria’s capital, Damascus",
+          "location": "Syria · Damascus",
+          "summary": "Al Jazeera reported that Syria’s Ministry of Health said an explosion on Thursday in the Mezzeh district in the southwest of the Syrian capital, Damascus, killed at least three people and injured seven others. Syria’s Internal Security Forces said the explosion occurred “in a taxi” in the Mezzeh district, and that the relevant authorities were cordoning off the scene and launching an investigation to determine the nature and circumstances of the explosion. Local security forces told Al Jazeera that the vehicle exploded near a security checkpoint, and the blast took place in a neighbourhood that is home to embassies and UN offices. Authorities have not said whom they suspect, and no one has so far claimed responsibility. Syria has frequently been hit by attacks against civilians and security forces since the fall of former President Bashar al-Assad in December 2024, and ensuring security remains a key challenge for the new authorities.",
+          "why": "Another bomb attack in Damascus shows that security in Syria’s transitional period remains fragile and could affect the new authorities’ efforts to stabilize the country.",
+          "tags": [
+            "Syria",
+            "Damascus",
+            "Explosion",
+            "Security"
+          ]
+        },
+        "hi": {
+          "title": "सीरिया की राजधानी दमिश्क के एक ऐसे इलाके में, जहां दूतावास और संयुक्त राष्ट्र कार्यालय स्थित हैं, सुरक्षा चेकपॉइंट के पास एक टैक्सी में विस्फोट होने से कम से कम तीन लोग मारे गए और सात अन्य घायल हो गए",
+          "location": "सीरिया · दमिश्क",
+          "summary": "अल जज़ीरा ने बताया कि सीरिया के स्वास्थ्य मंत्रालय के अनुसार गुरुवार को सीरिया की राजधानी दमिश्क के दक्षिण-पश्चिम में मज़ेह जिले में हुए विस्फोट में कम से कम तीन लोग मारे गए और सात अन्य घायल हो गए। सीरिया के आंतरिक सुरक्षा बलों ने कहा कि विस्फोट मज़ेह जिले में “एक टैक्सी में” हुआ, और संबंधित अधिकारी घटनास्थल को घेरकर विस्फोट की प्रकृति और परिस्थितियों का पता लगाने के लिए जांच शुरू कर रहे हैं। स्थानीय सुरक्षा बलों ने अल जज़ीरा को बताया कि वाहन एक सुरक्षा चेकपॉइंट के पास फटा, और विस्फोट ऐसे इलाके में हुआ जहां दूतावास और संयुक्त राष्ट्र कार्यालय स्थित हैं। अधिकारियों ने अभी नहीं बताया कि उन्हें किस पर संदेह है, और अब तक किसी ने जिम्मेदारी नहीं ली है। दिसंबर 2024 में पूर्व राष्ट्रपति बशर अल-असद के शासन के पतन के बाद से सीरिया में नागरिकों और सुरक्षा बलों पर बार-बार हमले हुए हैं, और सुरक्षा सुनिश्चित करना नए अधिकारियों के लिए एक प्रमुख चुनौती बनी हुई है।",
+          "why": "दमिश्क में एक और बम हमला दर्शाता है कि सीरिया के संक्रमणकाल में सुरक्षा स्थिति अब भी नाजुक है, और यह देश को स्थिर करने के नए अधिकारियों के प्रयासों को प्रभावित कर सकता है।",
+          "tags": [
+            "सीरिया",
+            "दमिश्क",
+            "विस्फोट",
+            "सुरक्षा"
+          ]
+        },
+        "es": {
+          "title": "Al menos tres personas murieron y otras siete resultaron heridas cuando un taxi explotó cerca de un puesto de control de seguridad en un barrio donde se encuentran embajadas y oficinas de la ONU en Damasco, la capital de Siria",
+          "location": "Siria · Damasco",
+          "summary": "Al Jazeera informó que el Ministerio de Salud de Siria dijo que una explosión ocurrida el jueves en el distrito de Mezzeh, al suroeste de la capital siria, Damasco, mató al menos a tres personas e hirió a otras siete. Las Fuerzas de Seguridad Interna de Siria dijeron que la explosión ocurrió “en un taxi” en el distrito de Mezzeh, y que las autoridades competentes estaban acordonando el lugar e iniciando una investigación para determinar la naturaleza y las circunstancias de la explosión. Fuerzas de seguridad locales dijeron a Al Jazeera que el vehículo explotó cerca de un puesto de control de seguridad, y la explosión ocurrió en un barrio donde se encuentran embajadas y oficinas de la ONU. Las autoridades no han dicho de quién sospechan, y hasta ahora nadie ha reivindicado la autoría. Siria ha sufrido frecuentes ataques contra civiles y fuerzas de seguridad desde la caída del expresidente Bashar al-Assad en diciembre de 2024, y garantizar la seguridad sigue siendo un desafío clave para las nuevas autoridades.",
+          "why": "Otro atentado con bomba en Damasco muestra que la seguridad durante el período de transición en Siria sigue siendo frágil y podría afectar los esfuerzos de las nuevas autoridades por estabilizar el país.",
+          "tags": [
+            "Siria",
+            "Damasco",
+            "Explosión",
+            "Seguridad"
+          ]
+        },
+        "fr": {
+          "title": "Au moins trois personnes ont été tuées et sept autres blessées lorsqu’un taxi a explosé près d’un poste de contrôle de sécurité dans un quartier abritant des ambassades et des bureaux de l’ONU à Damas, la capitale syrienne",
+          "location": "Syrie · Damas",
+          "summary": "Al Jazeera a rapporté que le ministère syrien de la Santé avait indiqué qu’une explosion survenue jeudi dans le quartier de Mezzeh, au sud-ouest de la capitale syrienne, Damas, avait tué au moins trois personnes et blessé sept autres. Les forces de sécurité intérieure syriennes ont déclaré que l’explosion s’était produite « dans un taxi » dans le quartier de Mezzeh, et que les autorités compétentes bouclaient les lieux et ouvraient une enquête pour déterminer la nature et les circonstances de l’explosion. Des forces de sécurité locales ont dit à Al Jazeera que le véhicule avait explosé près d’un poste de contrôle de sécurité, et l’explosion a eu lieu dans un quartier qui abrite des ambassades et des bureaux de l’ONU. Les autorités n’ont pas indiqué qui elles soupçonnaient, et personne n’a jusqu’à présent revendiqué l’attentat. La Syrie a été fréquemment frappée par des attaques contre des civils et des forces de sécurité depuis la chute de l’ancien président Bachar al-Assad en décembre 2024, et assurer la sécurité reste un défi majeur pour les nouvelles autorités.",
+          "why": "Un nouvel attentat à la bombe à Damas montre que la sécurité pendant la période de transition en Syrie reste fragile et pourrait affecter les efforts des nouvelles autorités pour stabiliser le pays.",
+          "tags": [
+            "Syrie",
+            "Damas",
+            "Explosion",
+            "Sécurité"
+          ]
+        },
+        "ar": {
+          "title": "قُتل ما لا يقل عن ثلاثة أشخاص وأصيب سبعة آخرون عندما انفجرت سيارة أجرة قرب نقطة تفتيش أمنية في حي يضم سفارات ومكاتب للأمم المتحدة في العاصمة السورية دمشق",
+          "location": "سوريا · دمشق",
+          "summary": "ذكرت قناة الجزيرة أن وزارة الصحة السورية قالت إن انفجاراً وقع يوم الخميس في حي المزة جنوب غرب العاصمة السورية دمشق أسفر عن مقتل ما لا يقل عن ثلاثة أشخاص وإصابة سبعة آخرين. وقالت قوى الأمن الداخلي السورية إن الانفجار وقع “في سيارة أجرة” في حي المزة، وإن الجهات المختصة تطوق المكان وتباشر تحقيقاً لتحديد طبيعة الانفجار وملابساته. وأبلغت قوات أمن محلية الجزيرة بأن المركبة انفجرت قرب نقطة تفتيش أمنية، ووقع الانفجار في حي يضم سفارات ومكاتب للأمم المتحدة. ولم تعلن السلطات عمن تشتبه به، ولم تعلن أي جهة حتى الآن مسؤوليتها. وقد تعرضت سوريا مراراً لهجمات استهدفت مدنيين وقوات أمن منذ سقوط نظام الرئيس السابق بشار الأسد في ديسمبر 2024، ولا يزال ضمان الأمن تحدياً رئيسياً أمام السلطات الجديدة.",
+          "why": "يُظهر هجوم تفجيري آخر في دمشق أن الوضع الأمني في المرحلة الانتقالية في سوريا لا يزال هشاً، وقد يؤثر على جهود السلطات الجديدة لتحقيق الاستقرار في البلاد.",
+          "tags": [
+            "سوريا",
+            "دمشق",
+            "انفجار",
+            "الأمن"
+          ]
+        },
+        "ja": {
+          "title": "シリアの首都ダマスカスで、大使館や国連事務所が集まる地区の治安検問所付近でタクシーが爆発し、少なくとも3人が死亡、7人が負傷した",
+          "location": "シリア · ダマスカス",
+          "summary": "アルジャジーラは、シリア保健省によると、木曜日にシリアの首都ダマスカス南西部のメッゼ地区で起きた爆発で、少なくとも3人が死亡し、7人が負傷したと報じた。シリアの国内治安部隊は、爆発はメッゼ地区の「タクシーの中」で起きたと述べ、関係当局が現場を封鎖し、爆発の性質と経緯を特定するための捜査を開始したと述べた。地元の治安部隊はアルジャジーラに、車両は治安検問所の近くで爆発したと伝え、爆発は大使館や国連事務所が集まる地区で起きた。当局は誰を疑っているかを明らかにしておらず、これまでのところ犯行声明を出した者はいない。2024年12月にバッシャール・アサド前大統領の政権が崩壊して以降、シリアでは市民や治安部隊を狙った攻撃が頻発しており、治安の確保は新当局にとって依然として大きな課題となっている。",
+          "why": "ダマスカスで再び爆弾攻撃が起きたことは、シリアの移行期における治安が依然として脆弱であることを示しており、国の安定化に向けた新当局の取り組みに影響する可能性がある。",
+          "tags": [
+            "シリア",
+            "ダマスカス",
+            "爆発",
+            "治安"
+          ]
+        },
+        "ko": {
+          "title": "시리아 수도 다마스쿠스에서 대사관과 유엔 사무소가 있는 지역의 보안 검문소 근처에서 택시가 폭발해 최소 3명이 숨지고 7명이 다쳤다",
+          "location": "시리아 · 다마스쿠스",
+          "summary": "알자지라는 시리아 보건부의 말을 인용해 목요일 시리아 수도 다마스쿠스 남서부 메제 지구에서 발생한 폭발로 최소 3명이 숨지고 7명이 다쳤다고 보도했다. 시리아 국내보안군은 폭발이 메제 지구의 “택시 안”에서 발생했으며, 관계 당국이 현장을 봉쇄하고 폭발의 성격과 경위를 규명하기 위한 조사에 착수했다고 밝혔다. 현지 보안군은 알자지라에 차량이 보안 검문소 근처에서 폭발했다고 전했으며, 폭발은 대사관과 유엔 사무소가 있는 지역에서 발생했다. 당국은 누구를 의심하는지 밝히지 않았으며, 지금까지 책임을 주장한 세력은 없다. 2024년 12월 바샤르 알아사드 전 대통령 정권이 무너진 이후 시리아에서는 민간인과 보안군을 겨냥한 공격이 자주 발생했으며, 치안 확보는 새 당국의 주요 과제로 남아 있다.",
+          "why": "다마스쿠스에서 다시 폭탄 공격이 발생한 것은 시리아 과도기의 치안이 여전히 취약함을 보여주며, 국가 안정을 위한 새 당국의 노력에 영향을 줄 수 있다.",
+          "tags": [
+            "시리아",
+            "다마스쿠스",
+            "폭발",
+            "치안"
+          ]
+        },
+        "id": {
+          "title": "Setidaknya tiga orang tewas dan tujuh lainnya luka-luka ketika sebuah taksi meledak di dekat pos pemeriksaan keamanan di kawasan yang menjadi lokasi kedutaan besar dan kantor PBB di ibu kota Suriah, Damaskus",
+          "location": "Suriah · Damaskus",
+          "summary": "Al Jazeera melaporkan Kementerian Kesehatan Suriah mengatakan ledakan pada hari Kamis di distrik Mezzeh di barat daya ibu kota Suriah, Damaskus, menewaskan setidaknya tiga orang dan melukai tujuh lainnya. Pasukan Keamanan Dalam Negeri Suriah mengatakan ledakan itu terjadi “di dalam taksi” di distrik Mezzeh, dan pihak berwenang terkait sedang menyekat lokasi serta memulai penyelidikan untuk menentukan sifat dan keadaan ledakan. Pasukan keamanan setempat mengatakan kepada Al Jazeera bahwa kendaraan itu meledak di dekat pos pemeriksaan keamanan, dan ledakan terjadi di kawasan yang menjadi lokasi kedutaan besar dan kantor PBB. Pihak berwenang belum menyebutkan siapa yang mereka curigai, dan sejauh ini tidak ada pihak yang mengklaim bertanggung jawab. Suriah telah berulang kali dilanda serangan terhadap warga sipil dan pasukan keamanan sejak jatuhnya pemerintahan mantan Presiden Bashar al-Assad pada Desember 2024, dan menjamin keamanan tetap menjadi tantangan utama bagi otoritas baru.",
+          "why": "Serangan bom lainnya di Damaskus menunjukkan bahwa keamanan pada masa transisi Suriah masih rapuh dan dapat memengaruhi upaya otoritas baru untuk menstabilkan negara.",
+          "tags": [
+            "Suriah",
+            "Damaskus",
+            "Ledakan",
+            "Keamanan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "比利时",
+        "政治危机",
+        "德韦弗",
+        "预算"
+      ],
+      "why": "比利时政府因预算争执倒台，国王罕见公开批评党派纷争，凸显该国财政整顿和政治稳定面临的困难。",
+      "id": "2136145148308332954",
+      "title": "【比利时·布鲁塞尔】比利时国王在圣诞致辞中呼吁结束政治危机",
+      "location": "比利时·布鲁塞尔",
+      "summary": "英国广播公司报道，比利时国王菲利普在圣诞前夜致辞中呼吁尽快结束该国的政治危机。12天前，首相巴特·德韦弗因其所在的五党执政联盟未能就紧缩预算达成一致而辞职，目前仍以看守身份主持政府。菲利普说：“我深感遗憾，我们走到了这一步”，并表示“党派利益、个人对立和不合时宜的言论”压倒了“共同利益和妥协意愿”。德韦弗的紧缩预算旨在节省100亿欧元，联盟中的四个政党已同意，但社会党弗鲁特党拒绝支持削减，主张对富人加税并减少对养老金和医疗部门的削减。作为议会君主制国家的国王，菲利普没有独立的政治权力，很少评论时事；他说，鉴于国际局势“充满冲突、不稳定且难以预测”，比利时“承受不起长期危机”。",
+      "publishedAt": "2026-12-25T12:05:00+08:00",
+      "url": "https://x.com/BBCWorld/status/2136145148308332954",
+      "lat": 50.8503,
+      "lng": 4.3517,
+      "i18n": {
+        "en": {
+          "title": "Belgium’s king uses Christmas message to call for end to political crisis",
+          "location": "Belgium · Brussels",
+          "summary": "The BBC reported that Belgium’s King Philippe called for a swift end to the country’s political crisis in his Christmas Eve address. Twelve days earlier, Prime Minister Bart De Wever resigned over his five-party coalition’s failure to agree on an austerity budget, and he remains in charge in a caretaker capacity. “I deeply regret that we have reached this point,” Philippe said, adding that “partisan interests, personal antagonisms and ill-timed statements” had prevailed over “the common good and a willingness to compromise”. De Wever’s austerity budget, aimed at finding €10bn in savings, was agreed by four parties in his coalition, but one member, the socialist Vooruit party, refused to endorse the cuts and wanted to raise taxes on the rich and make fewer cuts to pensions and the health sector. King Philippe, who has no independent political powers in Belgium’s parliamentary monarchy, rarely comments on current affairs, and he said the country “cannot afford a prolonged crisis” given the “conflictual, unstable and unpredictable” international context.",
+          "why": "The fall of Belgium’s government over a budget dispute, and the king’s rare public criticism of partisan infighting, highlight the difficulties the country faces in fiscal consolidation and political stability.",
+          "tags": [
+            "Belgium",
+            "Political crisis",
+            "De Wever",
+            "Budget"
+          ]
+        },
+        "hi": {
+          "title": "बेल्जियम के राजा ने क्रिसमस संदेश में राजनीतिक संकट समाप्त करने का आह्वान किया",
+          "location": "बेल्जियम · ब्रसेल्स",
+          "summary": "बीबीसी ने बताया कि बेल्जियम के राजा फिलिप ने क्रिसमस की पूर्व संध्या पर अपने संबोधन में देश के राजनीतिक संकट को शीघ्र समाप्त करने का आह्वान किया। इससे 12 दिन पहले प्रधानमंत्री बार्ट डी वेवर ने अपने पांच दलों वाले गठबंधन के मितव्ययिता बजट पर सहमत न हो पाने के कारण इस्तीफा दे दिया था, और वे अभी भी कार्यवाहक रूप में सरकार चला रहे हैं। फिलिप ने कहा, “मुझे गहरा खेद है कि हम इस स्थिति तक पहुंच गए हैं,” और कहा कि “दलीय हित, व्यक्तिगत विरोध और अनुचित समय पर दिए गए बयान” “सामान्य हित और समझौते की इच्छा” पर हावी हो गए। डी वेवर का मितव्ययिता बजट, जिसका लक्ष्य 1,000 करोड़ यूरो की बचत करना था, उनके गठबंधन के चार दलों ने स्वीकार किया था, लेकिन एक सदस्य, समाजवादी वूरुइत पार्टी ने कटौतियों का समर्थन करने से इनकार किया और अमीरों पर कर बढ़ाने तथा पेंशन और स्वास्थ्य क्षेत्र में कम कटौती करने की मांग की। बेल्जियम की संसदीय राजशाही में राजा फिलिप के पास स्वतंत्र राजनीतिक शक्तियां नहीं हैं और वे शायद ही कभी समसामयिक मामलों पर टिप्पणी करते हैं; उन्होंने कहा कि अंतरराष्ट्रीय स्थिति के “संघर्षपूर्ण, अस्थिर और अप्रत्याशित” होने के कारण देश “लंबे संकट का जोखिम नहीं उठा सकता”।",
+          "why": "बजट विवाद पर बेल्जियम सरकार का गिरना और राजा द्वारा दलीय कलह की दुर्लभ सार्वजनिक आलोचना, देश के सामने राजकोषीय सुदृढ़ीकरण और राजनीतिक स्थिरता की कठिनाइयों को उजागर करती है।",
+          "tags": [
+            "बेल्जियम",
+            "राजनीतिक संकट",
+            "डी वेवर",
+            "बजट"
+          ]
+        },
+        "es": {
+          "title": "El rey de Bélgica utiliza su mensaje de Navidad para pedir el fin de la crisis política",
+          "location": "Bélgica · Bruselas",
+          "summary": "La BBC informó que el rey Felipe de Bélgica pidió un rápido fin de la crisis política del país en su discurso de Nochebuena. Doce días antes, el primer ministro Bart De Wever dimitió por la incapacidad de su coalición de cinco partidos para acordar un presupuesto de austeridad, y sigue al frente del Gobierno en funciones. “Lamento profundamente que hayamos llegado a este punto”, dijo Felipe, y añadió que “los intereses partidistas, los antagonismos personales y las declaraciones inoportunas” habían prevalecido sobre “el bien común y la voluntad de compromiso”. El presupuesto de austeridad de De Wever, destinado a lograr 10.000 millones de euros de ahorro, fue acordado por cuatro partidos de su coalición, pero uno de sus miembros, el partido socialista Vooruit, se negó a respaldar los recortes y quería aumentar los impuestos a los ricos y hacer menos recortes en las pensiones y el sector sanitario. El rey Felipe, que no tiene poderes políticos independientes en la monarquía parlamentaria belga, rara vez comenta la actualidad, y dijo que el país “no puede permitirse una crisis prolongada” dado el contexto internacional “conflictivo, inestable e impredecible”.",
+          "why": "La caída del Gobierno belga por una disputa presupuestaria y la rara crítica pública del rey a las luchas partidistas ponen de relieve las dificultades del país en materia de consolidación fiscal y estabilidad política.",
+          "tags": [
+            "Bélgica",
+            "Crisis política",
+            "De Wever",
+            "Presupuesto"
+          ]
+        },
+        "fr": {
+          "title": "Le roi des Belges utilise son message de Noël pour appeler à la fin de la crise politique",
+          "location": "Belgique · Bruxelles",
+          "summary": "La BBC a rapporté que le roi Philippe de Belgique avait appelé à une fin rapide de la crise politique du pays dans son discours de la veille de Noël. Douze jours plus tôt, le premier ministre Bart De Wever avait démissionné en raison de l’incapacité de sa coalition de cinq partis à s’accorder sur un budget d’austérité, et il reste aux affaires en tant que chef d’un gouvernement en affaires courantes. « Je regrette profondément que nous en soyons arrivés là », a déclaré Philippe, ajoutant que « les intérêts partisans, les antagonismes personnels et les déclarations inopportunes » avaient prévalu sur « le bien commun et la volonté de compromis ». Le budget d’austérité de De Wever, visant à dégager 10 milliards d’euros d’économies, avait été approuvé par quatre partis de sa coalition, mais l’un de ses membres, le parti socialiste Vooruit, a refusé de soutenir les coupes et souhaitait augmenter les impôts des plus riches et réduire moins les pensions et le secteur de la santé. Le roi Philippe, qui ne dispose d’aucun pouvoir politique indépendant dans la monarchie parlementaire belge, commente rarement l’actualité, et il a déclaré que le pays « ne peut pas se permettre une crise prolongée » compte tenu du contexte international « conflictuel, instable et imprévisible ».",
+          "why": "La chute du gouvernement belge sur un différend budgétaire et la rare critique publique du roi contre les querelles partisanes soulignent les difficultés du pays en matière d’assainissement budgétaire et de stabilité politique.",
+          "tags": [
+            "Belgique",
+            "Crise politique",
+            "De Wever",
+            "Budget"
+          ]
+        },
+        "ar": {
+          "title": "ملك بلجيكا يستخدم رسالته بمناسبة عيد الميلاد للدعوة إلى إنهاء الأزمة السياسية",
+          "location": "بلجيكا · بروكسل",
+          "summary": "ذكرت هيئة الإذاعة البريطانية أن ملك بلجيكا فيليب دعا في خطابه عشية عيد الميلاد إلى إنهاء سريع للأزمة السياسية في البلاد. وقبل ذلك باثني عشر يوماً، استقال رئيس الوزراء بارت دي ويفر بسبب فشل ائتلافه المكون من خمسة أحزاب في الاتفاق على ميزانية تقشف، ولا يزال يتولى رئاسة الحكومة بصفة تصريف أعمال. وقال فيليب: “أشعر بأسف عميق لأننا وصلنا إلى هذه النقطة”، مضيفاً أن “المصالح الحزبية والخصومات الشخصية والتصريحات في غير وقتها” تغلبت على “الصالح العام والاستعداد للتوافق”. وكانت ميزانية التقشف التي قدمها دي ويفر، والهادفة إلى توفير 10 مليارات يورو، قد وافقت عليها أربعة أحزاب في ائتلافه، لكن أحد أعضائه، حزب فورويت الاشتراكي، رفض تأييد التخفيضات وأراد زيادة الضرائب على الأثرياء وتقليص التخفيضات في المعاشات وقطاع الصحة. والملك فيليب، الذي لا يملك صلاحيات سياسية مستقلة في النظام الملكي البرلماني البلجيكي، نادراً ما يعلق على الشؤون الجارية، وقال إن البلاد “لا تستطيع تحمل أزمة طويلة” نظراً للسياق الدولي “الصراعي وغير المستقر والذي لا يمكن التنبؤ به”.",
+          "why": "يسلط سقوط الحكومة البلجيكية بسبب خلاف حول الميزانية، والانتقاد العلني النادر من الملك للخلافات الحزبية، الضوء على الصعوبات التي تواجهها البلاد في ضبط المالية العامة والاستقرار السياسي.",
+          "tags": [
+            "بلجيكا",
+            "أزمة سياسية",
+            "دي ويفر",
+            "الميزانية"
+          ]
+        },
+        "ja": {
+          "title": "ベルギー国王がクリスマスのメッセージで政治危機の終結を呼びかけた",
+          "location": "ベルギー · ブリュッセル",
+          "summary": "BBCは、ベルギーのフィリップ国王がクリスマスイブの演説で、同国の政治危機を速やかに終わらせるよう呼びかけたと報じた。その12日前、バルト・デ・ウェーベル首相は、自身が率いる5党連立が緊縮予算で合意できなかったことを受けて辞任し、現在も暫定的に政権を担っている。フィリップ国王は「このような事態に至ったことを深く遺憾に思う」と述べ、「党派的利益、個人的な対立、時機を逸した発言」が「共通の利益と妥協の意思」に優先したと述べた。デ・ウェーベル氏の緊縮予算は100億ユーロの歳出削減を目指すもので、連立の4党は合意していたが、構成党の一つである社会主義政党フルーイトは削減の支持を拒否し、富裕層への増税と年金・医療分野の削減縮小を求めていた。ベルギーの議会君主制において独立した政治権限を持たないフィリップ国王は時事問題についてめったに発言しないが、国際情勢が「対立的で不安定、予測不可能」であるとして、同国は「長期の危機を許容できない」と述べた。",
+          "why": "予算をめぐる対立によるベルギー政府の崩壊と、党派間の争いへの国王の異例の公的批判は、同国が財政再建と政治的安定で直面する困難を浮き彫りにしている。",
+          "tags": [
+            "ベルギー",
+            "政治危機",
+            "デ・ウェーベル",
+            "予算"
+          ]
+        },
+        "ko": {
+          "title": "벨기에 국왕이 크리스마스 메시지에서 정치 위기 종식을 촉구했다",
+          "location": "벨기에 · 브뤼셀",
+          "summary": "BBC는 벨기에의 필리프 국왕이 크리스마스 이브 연설에서 국가의 정치 위기를 신속히 끝낼 것을 촉구했다고 보도했다. 12일 전 바르트 더 베이버 총리는 자신이 이끄는 5개 정당 연립정부가 긴축 예산에 합의하지 못하면서 사임했으며, 현재도 과도정부 자격으로 정부를 이끌고 있다. 필리프 국왕은 “우리가 이런 지경에 이른 것을 깊이 유감스럽게 생각한다”고 말하며 “당파적 이익, 개인적 반목, 때늦은 발언”이 “공동선과 타협 의지”보다 앞섰다고 말했다. 100억 유로 절감을 목표로 한 더 베이버의 긴축 예산은 연립 내 4개 정당이 합의했지만, 구성 정당 중 하나인 사회주의 정당 포라우트는 삭감 지지를 거부하고 부유층 증세와 연금 및 보건 분야 삭감 축소를 원했다. 벨기에 의회 군주제에서 독립적인 정치 권한이 없는 필리프 국왕은 시사 문제에 대해 좀처럼 언급하지 않지만, 국제 정세가 “갈등적이고 불안정하며 예측 불가능”하다며 벨기에가 “장기 위기를 감당할 수 없다”고 말했다.",
+          "why": "예산 분쟁으로 인한 벨기에 정부의 붕괴와 당파 간 다툼에 대한 국왕의 이례적인 공개 비판은 벨기에가 재정 건전화와 정치적 안정에서 직면한 어려움을 보여준다.",
+          "tags": [
+            "벨기에",
+            "정치 위기",
+            "더 베이버",
+            "예산"
+          ]
+        },
+        "id": {
+          "title": "Raja Belgia menggunakan pesan Natalnya untuk menyerukan diakhirinya krisis politik",
+          "location": "Belgia · Brussel",
+          "summary": "BBC melaporkan Raja Belgia Philippe menyerukan agar krisis politik negaranya segera diakhiri dalam pidato Malam Natalnya. Dua belas hari sebelumnya, Perdana Menteri Bart De Wever mengundurkan diri karena koalisi lima partainya gagal menyepakati anggaran penghematan, dan ia tetap memimpin pemerintahan sebagai pejabat sementara. “Saya sangat menyesal kita telah sampai pada titik ini,” kata Philippe, seraya menambahkan bahwa “kepentingan partisan, antagonisme pribadi, dan pernyataan yang tidak tepat waktu” telah mengalahkan “kepentingan bersama dan kemauan untuk berkompromi”. Anggaran penghematan De Wever, yang bertujuan menghemat 10 miliar euro, telah disepakati oleh empat partai dalam koalisinya, tetapi salah satu anggotanya, partai sosialis Vooruit, menolak mendukung pemotongan tersebut dan ingin menaikkan pajak bagi orang kaya serta mengurangi pemotongan pensiun dan sektor kesehatan. Raja Philippe, yang tidak memiliki kekuasaan politik independen dalam monarki parlementer Belgia, jarang mengomentari peristiwa terkini, dan ia mengatakan negara itu “tidak mampu menanggung krisis yang berkepanjangan” mengingat konteks internasional yang “penuh konflik, tidak stabil, dan tidak dapat diprediksi”.",
+          "why": "Jatuhnya pemerintah Belgia akibat perselisihan anggaran, serta kritik publik raja yang jarang terjadi terhadap pertikaian partisan, menyoroti kesulitan yang dihadapi negara itu dalam konsolidasi fiskal dan stabilitas politik.",
+          "tags": [
+            "Belgia",
+            "Krisis politik",
+            "De Wever",
+            "Anggaran"
+          ]
+        }
+      }
+    },
     {
       "region": "欧洲",
       "source": "X 热点",
