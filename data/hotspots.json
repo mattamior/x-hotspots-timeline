@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-24T20:05:00+08:00",
+  "updatedAt": "2026-12-25T08:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "俄罗斯",
+        "乌克兰",
+        "圣诞停火",
+        "普京"
+      ],
+      "why": "节日停火能否维持，以及普京把和平与领土控制和乌克兰签署者的“合法权限”挂钩，将影响停火之后能否延长以及和谈条件。",
+      "id": "2136134880584962059",
+      "title": "【俄罗斯·莫斯科】俄罗斯总统普京称俄方希望与乌克兰实现“永久和平”，但表示和平文件须由拥有合法权限的乌克兰方面签署，并称俄方将继续夺取仍由乌克兰控制的领土",
+      "location": "俄罗斯·莫斯科",
+      "summary": "俄罗斯总统普京周四在电视采访中表示，俄罗斯希望与乌克兰实现“永久和平”，但称乌克兰方面有关解决冲突的文件必须由有权签署的人签署，并表示俄方将继续“解放”仍由乌克兰控制的所谓历史地区领土。普京还称，已经开始的圣诞停火总体上得到双方遵守。乌克兰总统泽连斯基当天说，当天开始后未再记录到俄方导弹袭击、航空炸弹或大规模无人机袭击，多数前线地段相对平静，但仍记录到第一人称视角无人机打击、炮击、无人机投掷弹药和使用轻武器等俄方违规，并有人员死亡和受伤。泽连斯基说，美方已建立停火监督沟通渠道，乌方将向监督方面提供所记录的违规信息，并要求美方确保与俄方的沟通，保障乌克兰全境实现全面停火。他还表示，乌克兰希望圣诞和新年期间分阶段的平静不要中断，结束战争需要俄方作出积极回应。",
+      "publishedAt": "2026-12-25T08:05:00+08:00",
+      "url": "https://x.com/xflash_media/status/2136134880584962059",
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "i18n": {
+        "en": {
+          "title": "Russian President Vladimir Putin said Russia wants “eternal peace” with Ukraine, but said documents on a settlement must be signed by Ukrainian representatives with the legal authority to do so, and that Russia would continue taking territory still held by Ukraine",
+          "location": "Russia · Moscow",
+          "summary": "Russian President Vladimir Putin said in a television interview on Thursday that Russia wants “eternal peace” with Ukraine, but that documents on settling the conflict on Kyiv’s side must be signed by those who have the right to do so, and that Russia would continue to “liberate” territory of what he called historical regions that remain under Ukrainian control. Putin also said the Christmas ceasefire that had begun was generally being observed by both sides. Ukrainian President Volodymyr Zelenskyy said that day that no Russian missile strikes, use of aerial bombs or massive drone attacks had been recorded since the start of the day, and that the situation remained calm in most sectors of the front line, but that violations by the Russian side were also being recorded, including FPV drone strikes, artillery shelling, munitions dropped from drones and the use of small arms, with people killed and wounded. Zelenskyy said the American side had established a communication channel for ceasefire monitoring, that Ukraine would provide the monitoring group with information on documented violations, and he asked the American side to ensure appropriate communication with the Russian side and guarantee a full ceasefire across all of Ukraine’s territory. He also said Ukraine wanted the silence during the phased Christmas and New Year ceasefire not to be interrupted, and that ending the war required a positive response from Russia.",
+          "why": "Whether the holiday ceasefire holds, and Putin’s linking of peace to territorial control and to the “legal authority” of Ukrainian signatories, will affect whether the pause can be extended and on what terms talks proceed.",
+          "tags": [
+            "Russia",
+            "Ukraine",
+            "Christmas ceasefire",
+            "Putin"
+          ]
+        },
+        "hi": {
+          "title": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने कहा कि रूस यूक्रेन के साथ “शाश्वत शांति” चाहता है, लेकिन समझौते से जुड़े दस्तावेज़ उन्हीं यूक्रेनी प्रतिनिधियों को हस्ताक्षरित करने चाहिए जिनके पास ऐसा करने का कानूनी अधिकार है, और रूस यूक्रेन के नियंत्रण वाले क्षेत्रों को लेना जारी रखेगा",
+          "location": "रूस · मॉस्को",
+          "summary": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने गुरुवार को एक टेलीविजन साक्षात्कार में कहा कि रूस यूक्रेन के साथ “शाश्वत शांति” चाहता है, लेकिन कीव की ओर से संघर्ष समाधान से जुड़े दस्तावेज़ उन्हीं लोगों को हस्ताक्षरित करने चाहिए जिन्हें ऐसा करने का अधिकार है, और रूस उन तथाकथित ऐतिहासिक क्षेत्रों के इलाकों को “मुक्त” करना जारी रखेगा जो अभी भी यूक्रेन के नियंत्रण में हैं। पुतिन ने यह भी कहा कि शुरू हो चुका क्रिसमस युद्धविराम आम तौर पर दोनों पक्षों द्वारा माना जा रहा है। यूक्रेनी राष्ट्रपति वोलोदिमिर ज़ेलेंस्की ने उसी दिन कहा कि दिन शुरू होने के बाद से रूसी मिसाइल हमले, हवाई बमों का इस्तेमाल या बड़े ड्रोन हमले दर्ज नहीं हुए, और मोर्चे के अधिकांश क्षेत्रों में स्थिति शांत रही, लेकिन रूसी पक्ष के उल्लंघन भी दर्ज हुए, जिनमें एफपीवी ड्रोन हमले, तोपखाने की गोलाबारी, ड्रोन से गिराए गए गोला-बारूद और छोटे हथियारों का इस्तेमाल शामिल है, और लोग मारे गए तथा घायल हुए। ज़ेलेंस्की ने कहा कि अमेरिकी पक्ष ने युद्धविराम निगरानी के लिए संचार चैनल स्थापित किया है, यूक्रेन निगरानी समूह को दर्ज उल्लंघनों की जानकारी देगा, और उन्होंने अमेरिकी पक्ष से रूसी पक्ष के साथ उचित संचार सुनिश्चित करने तथा यूक्रेन के पूरे क्षेत्र में पूर्ण युद्धविराम की गारंटी देने को कहा। उन्होंने यह भी कहा कि यूक्रेन चाहता है कि क्रिसमस और नववर्ष की चरणबद्ध युद्धविराम अवधि की शांति बाधित न हो, और युद्ध समाप्त करने के लिए रूस की सकारात्मक प्रतिक्रिया जरूरी है।",
+          "why": "त्योहार का युद्धविराम टिकता है या नहीं, और पुतिन का शांति को क्षेत्रीय नियंत्रण तथा यूक्रेनी हस्ताक्षरकर्ताओं के “कानूनी अधिकार” से जोड़ना, यह तय करने में असर डालेगा कि विराम बढ़ाया जा सकता है या नहीं और बातचीत किन शर्तों पर आगे बढ़ेगी।",
+          "tags": [
+            "रूस",
+            "यूक्रेन",
+            "क्रिसमस युद्धविराम",
+            "पुतिन"
+          ]
+        },
+        "es": {
+          "title": "El presidente ruso, Vladímir Putin, dijo que Rusia quiere una “paz eterna” con Ucrania, pero que los documentos sobre un arreglo deben ser firmados por representantes ucranianos con autoridad legal para hacerlo, y que Rusia seguirá tomando territorio aún controlado por Ucrania",
+          "location": "Rusia · Moscú",
+          "summary": "El presidente ruso, Vladímir Putin, dijo el jueves en una entrevista televisada que Rusia quiere una “paz eterna” con Ucrania, pero que los documentos sobre la solución del conflicto por parte de Kiev deben ser firmados por quienes tienen derecho a hacerlo, y que Rusia seguiría “liberando” territorios de las llamadas regiones históricas que permanecen bajo control ucraniano. Putin también dijo que el alto el fuego de Navidad que había comenzado estaba siendo observado en general por ambas partes. El presidente ucraniano, Volodímir Zelenski, dijo ese día que desde el inicio de la jornada no se habían registrado ataques rusos con misiles, uso de bombas aéreas ni ataques masivos con drones, y que la situación seguía en calma en la mayoría de los sectores del frente, pero que también se registraban violaciones por parte rusa, incluidos ataques con drones FPV, bombardeos de artillería, municiones lanzadas desde drones y uso de armas ligeras, con personas muertas y heridas. Zelenski dijo que la parte estadounidense había establecido un canal de comunicación para supervisar el alto el fuego, que Ucrania entregaría al grupo de supervisión información sobre las violaciones documentadas, y pidió a la parte estadounidense que garantizara una comunicación adecuada con la parte rusa y un alto el fuego pleno en todo el territorio de Ucrania. También dijo que Ucrania quería que el silencio durante las fases del alto el fuego de Navidad y Año Nuevo no se interrumpiera, y que poner fin a la guerra requería una respuesta positiva de Rusia.",
+          "why": "Que el alto el fuego festivo se mantenga, y que Putin vincule la paz al control territorial y a la “autoridad legal” de los firmantes ucranianos, influirá en si la pausa puede prolongarse y en qué condiciones avanzan las negociaciones.",
+          "tags": [
+            "Rusia",
+            "Ucrania",
+            "Alto el fuego de Navidad",
+            "Putin"
+          ]
+        },
+        "fr": {
+          "title": "Le président russe Vladimir Poutine a dit que la Russie veut une « paix éternelle » avec l’Ukraine, mais que les documents sur un règlement doivent être signés par des représentants ukrainiens ayant l’autorité légale de le faire, et que la Russie continuerait de prendre des territoires encore contrôlés par l’Ukraine",
+          "location": "Russie · Moscou",
+          "summary": "Le président russe Vladimir Poutine a déclaré jeudi dans un entretien télévisé que la Russie veut une « paix éternelle » avec l’Ukraine, mais que les documents relatifs au règlement du conflit du côté de Kiev doivent être signés par ceux qui ont le droit de le faire, et que la Russie continuerait de « libérer » les territoires des régions dites historiques encore sous contrôle ukrainien. Poutine a aussi dit que le cessez-le-feu de Noël qui avait commencé était globalement respecté par les deux parties. Le président ukrainien Volodymyr Zelensky a dit ce jour-là qu’aucune frappe de missile russe, utilisation de bombes aériennes ou attaque massive de drones n’avait été enregistrée depuis le début de la journée, et que la situation restait calme dans la plupart des secteurs du front, mais que des violations du côté russe étaient aussi enregistrées, notamment des frappes de drones FPV, des tirs d’artillerie, des munitions larguées par des drones et l’usage d’armes légères, avec des personnes tuées et blessées. Zelensky a dit que la partie américaine avait établi un canal de communication pour le suivi du cessez-le-feu, que l’Ukraine fournirait au groupe de suivi des informations sur les violations documentées, et il a demandé à la partie américaine d’assurer une communication appropriée avec la partie russe et de garantir un cessez-le-feu complet sur tout le territoire de l’Ukraine. Il a aussi dit que l’Ukraine souhaitait que le silence pendant les phases du cessez-le-feu de Noël et du Nouvel An ne soit pas interrompu, et que la fin de la guerre nécessitait une réponse positive de la Russie.",
+          "why": "Le maintien du cessez-le-feu des fêtes, et le fait que Poutine lie la paix au contrôle territorial et à l’« autorité légale » des signataires ukrainiens, pèseront sur la possibilité de prolonger la pause et sur les conditions des négociations.",
+          "tags": [
+            "Russie",
+            "Ukraine",
+            "Cessez-le-feu de Noël",
+            "Poutine"
+          ]
+        },
+        "ar": {
+          "title": "قال الرئيس الروسي فلاديمير بوتين إن روسيا تريد «سلاماً أبدياً» مع أوكرانيا، لكن وثائق التسوية يجب أن يوقعها ممثلون أوكرانيون لديهم الصلاحية القانونية لذلك، وإن روسيا ستواصل السيطرة على أراض لا تزال أوكرانيا تسيطر عليها",
+          "location": "روسيا · موسكو",
+          "summary": "قال الرئيس الروسي فلاديمير بوتين يوم الخميس في مقابلة تلفزيونية إن روسيا تريد «سلاماً أبدياً» مع أوكرانيا، لكن الوثائق المتعلقة بتسوية النزاع من جانب كييف يجب أن يوقعها من لهم الحق في ذلك، وإن روسيا ستواصل «تحرير» أراضي ما سماها المناطق التاريخية التي لا تزال تحت سيطرة أوكرانيا. وقال بوتين أيضاً إن وقف إطلاق النار في عيد الميلاد الذي بدأ كان يُحترم عموماً من الجانبين. وقال الرئيس الأوكراني فولوديمير زيلينسكي في اليوم نفسه إنه منذ بداية اليوم لم تُسجل ضربات صاروخية روسية أو استخدام قنابل جوية أو هجمات واسعة بالطائرات المسيّرة، وإن الوضع ظل هادئاً في معظم قطاعات خط الجبهة، لكن انتهاكات من الجانب الروسي سُجلت أيضاً، منها ضربات بطائرات مسيّرة من منظور الشخص الأول وقصف مدفعي وذخائر أُلقيت من طائرات مسيّرة واستخدام أسلحة خفيفة، مع سقوط قتلى وجرحى. وقال زيلينسكي إن الجانب الأمريكي أنشأ قناة اتصال لمراقبة وقف إطلاق النار، وإن أوكرانيا ستقدم لمجموعة المراقبة معلومات عن الانتهاكات الموثقة، وطلب من الجانب الأمريكي ضمان تواصل مناسب مع الجانب الروسي وضمان وقف كامل لإطلاق النار في جميع أراضي أوكرانيا. وقال أيضاً إن أوكرانيا تريد ألا ينقطع الهدوء خلال مراحل وقف إطلاق النار في عيد الميلاد ورأس السنة، وإن إنهاء الحرب يحتاج إلى رد إيجابي من روسيا.",
+          "why": "ما إذا كان وقف إطلاق النار في العطلة سيصمد، وربط بوتين السلام بالسيطرة على الأراضي وبـ«الصلاحية القانونية» للموقعين الأوكرانيين، سيؤثران في إمكان تمديد الهدنة وفي شروط المفاوضات.",
+          "tags": [
+            "روسيا",
+            "أوكرانيا",
+            "وقف إطلاق النار في عيد الميلاد",
+            "بوتين"
+          ]
+        },
+        "ja": {
+          "title": "ロシアのプーチン大統領は、ロシアはウクライナとの「永遠の平和」を望むとしつつ、解決に関する文書は署名する法的権限を持つウクライナ側が署名すべきだと述べ、ウクライナがなお支配する領土の奪取を続けると述べた",
+          "location": "ロシア · モスクワ",
+          "summary": "ロシアのウラジーミル・プーチン大統領は木曜日のテレビインタビューで、ロシアはウクライナとの「永遠の平和」を望むと述べたが、キーウ側の紛争解決に関する文書は署名する権利を持つ者が署名すべきだとし、ロシアはウクライナの支配下に残るいわゆる歴史的地域の領土を「解放」し続けると述べた。プーチンはまた、始まったクリスマス停戦は双方によっておおむね守られていると述べた。ウクライナのウォロディミル・ゼレンスキー大統領は同日、その日の初め以降、ロシアによるミサイル攻撃、航空爆弾の使用、大規模なドローン攻撃は記録されておらず、前線の大半の区域では状況は落ち着いているが、FPVドローンによる攻撃、砲撃、ドローンからの弾薬投下、小火器の使用などロシア側の違反も記録され、死傷者が出ていると述べた。ゼレンスキーは、米国側が停戦監視のための連絡経路を設けたとし、ウクライナは記録された違反の情報を監視側に提供すると述べ、米国側にロシア側との適切な連絡を確保し、ウクライナ全土での完全な停戦を保証するよう求めた。また、クリスマスと新年にかけた段階的な停戦の静けさが途切れないことをウクライナは望んでおり、戦争を終わらせるにはロシアの前向きな対応が必要だと述べた。",
+          "why": "祝日停戦が維持されるか、またプーチンが平和を領土支配やウクライナ側署名者の「法的権限」と結びつけたことは、停戦を延長できるか、交渉がどのような条件で進むかに影響する。",
+          "tags": [
+            "ロシア",
+            "ウクライナ",
+            "クリスマス停戦",
+            "プーチン"
+          ]
+        },
+        "ko": {
+          "title": "러시아 푸틴 대통령은 러시아가 우크라이나와의 ‘영원한 평화’를 원한다고 하면서도, 해결 관련 문서는 서명할 법적 권한이 있는 우크라이나 측이 서명해야 하며 러시아가 우크라이나가 아직 통제하는 영토를 계속 차지하겠다고 말했다",
+          "location": "러시아 · 모스크바",
+          "summary": "러시아의 블라디미르 푸틴 대통령은 목요일 텔레비전 인터뷰에서 러시아가 우크라이나와의 ‘영원한 평화’를 원한다고 밝혔지만, 키이우 측의 분쟁 해결 관련 문서는 서명할 권리가 있는 사람이 서명해야 하며 러시아는 우크라이나 통제 아래 남아 있는 이른바 역사적 지역의 영토를 계속 ‘해방’하겠다고 말했다. 푸틴은 또한 시작된 크리스마스 휴전이 양측에 의해 대체로 지켜지고 있다고 말했다. 우크라이나의 볼로디미르 젤렌스키 대통령은 이날 하루가 시작된 뒤 러시아의 미사일 공격, 항공 폭탄 사용, 대규모 드론 공격은 기록되지 않았고 전선 대부분 구역에서 상황은 평온했지만, 1인칭 시점 드론 공격, 포격, 드론에서 투하된 탄약, 소화기 사용 등 러시아 측의 위반도 기록됐으며 사망자와 부상자가 발생했다고 말했다. 젤렌스키는 미국 측이 휴전 감시를 위한 소통 채널을 마련했다고 밝히고, 우크라이나는 기록된 위반 정보를 감시 측에 제공하겠다고 했으며, 미국 측에 러시아 측과의 적절한 소통을 보장하고 우크라이나 전역에서 완전한 휴전을 보장해 달라고 요청했다. 그는 또한 우크라이나는 크리스마스와 새해에 걸친 단계적 휴전 기간의 고요가 중단되지 않기를 바라며, 전쟁을 끝내려면 러시아의 긍정적 응답이 필요하다고 말했다.",
+          "why": "명절 휴전이 유지되는지, 그리고 푸틴이 평화를 영토 통제 및 우크라이나 서명자의 ‘법적 권한’과 연결한 점은 휴전을 연장할 수 있는지와 협상이 어떤 조건에서 진행될지에 영향을 준다.",
+          "tags": [
+            "러시아",
+            "우크라이나",
+            "크리스마스 휴전",
+            "푸틴"
+          ]
+        },
+        "id": {
+          "title": "Presiden Rusia Vladimir Putin mengatakan Rusia menginginkan “perdamaian abadi” dengan Ukraina, tetapi dokumen penyelesaian harus ditandatangani oleh pihak Ukraina yang memiliki wewenang hukum untuk melakukannya, dan Rusia akan terus merebut wilayah yang masih dikuasai Ukraina",
+          "location": "Rusia · Moskwa",
+          "summary": "Presiden Rusia Vladimir Putin mengatakan dalam wawancara televisi pada hari Kamis bahwa Rusia menginginkan “perdamaian abadi” dengan Ukraina, tetapi dokumen penyelesaian konflik dari pihak Kyiv harus ditandatangani oleh mereka yang berhak melakukannya, dan Rusia akan terus “membebaskan” wilayah yang disebutnya kawasan bersejarah yang masih berada di bawah kendali Ukraina. Putin juga mengatakan gencatan senjata Natal yang telah dimulai secara umum dipatuhi oleh kedua pihak. Presiden Ukraina Volodymyr Zelenskyy mengatakan pada hari itu bahwa sejak awal hari tidak tercatat serangan rudal Rusia, penggunaan bom udara, atau serangan drone besar-besaran, dan situasi tetap tenang di sebagian besar sektor garis depan, tetapi pelanggaran oleh pihak Rusia juga tercatat, termasuk serangan drone FPV, tembakan artileri, amunisi yang dijatuhkan dari drone, dan penggunaan senjata ringan, dengan korban tewas dan luka-luka. Zelenskyy mengatakan pihak Amerika telah membentuk saluran komunikasi untuk pemantauan gencatan senjata, Ukraina akan memberikan informasi tentang pelanggaran yang terdokumentasi kepada pihak pemantau, dan ia meminta pihak Amerika memastikan komunikasi yang tepat dengan pihak Rusia serta menjamin gencatan senjata penuh di seluruh wilayah Ukraina. Ia juga mengatakan Ukraina ingin ketenangan selama fase gencatan senjata Natal dan Tahun Baru tidak terputus, dan mengakhiri perang membutuhkan tanggapan positif dari Rusia.",
+          "why": "Apakah gencatan senjata hari libur bertahan, serta kaitan yang dibuat Putin antara perdamaian dengan kendali wilayah dan “wewenang hukum” penandatangan Ukraina, akan memengaruhi apakah jeda dapat diperpanjang dan dengan syarat apa perundingan berlanjut.",
+          "tags": [
+            "Rusia",
+            "Ukraina",
+            "Gencatan senjata Natal",
+            "Putin"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "英国",
+        "俄罗斯",
+        "华莱士",
+        "乌克兰"
+      ],
+      "why": "俄罗斯对英国前国防大臣启动相关司法程序，显示莫斯科继续对支持乌克兰的西方前高官施加压力。",
+      "id": "2136028774131192101",
+      "title": "【英国·伦敦】英国前国防大臣本·华莱士称，俄罗斯已传唤他到莫斯科一家军事法庭，就恐怖主义相关指控出庭，他指此案与自己支持乌克兰有关",
+      "location": "英国·伦敦",
+      "summary": "英国前国防大臣本·华莱士表示，他获悉自己被安排于当天在莫斯科一家军事法庭就恐怖主义指控出庭。华莱士于2019年至2023年担任英国国防大臣，他认为此案与他在乌克兰战争上的立场有关，并警告俄罗斯总统普京“似乎无意和平”。英国广播公司第四台《今日》节目报道了他的上述说法。有报道称，俄方指控涉及“协助恐怖主义活动”，华莱士则把相关程序视为恐吓。投资者、长期批评普京的比尔·布劳德在X上写道，自己也曾被俄罗斯缺席审判并两次被判18年，并欢迎华莱士。",
+      "publishedAt": "2026-12-25T08:05:00+08:00",
+      "url": "https://x.com/BBCr4today/status/2136028774131192101",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "i18n": {
+        "en": {
+          "title": "Former UK defence secretary Ben Wallace said Russia had summoned him to appear before a military court in Moscow on terrorism-related charges, which he linked to his support for Ukraine",
+          "location": "United Kingdom · London",
+          "summary": "Former UK defence secretary Ben Wallace said he had been told he was due to appear before a military court in Moscow that day on terrorism charges. Wallace served as UK defence secretary from 2019 to 2023. He believes the case is due to his stance on the Ukraine war, and he warned that Russian President Vladimir Putin “seems to have no intention of peace”. BBC Radio 4’s Today programme reported his remarks. Reports said the Russian accusations concerned “assisting terrorist activity”, and Wallace treated the proceedings as intimidation. Investor and longtime Putin critic Bill Browder wrote on X that he had also been tried in absentia by Russia and sentenced twice to 18 years, and welcomed Wallace.",
+          "why": "Russia’s legal proceedings against a former British defence secretary show Moscow continuing to pressure former senior Western officials who supported Ukraine.",
+          "tags": [
+            "United Kingdom",
+            "Russia",
+            "Wallace",
+            "Ukraine"
+          ]
+        },
+        "hi": {
+          "title": "ब्रिटेन के पूर्व रक्षा सचिव बेन वालेस ने कहा कि रूस ने उन्हें आतंकवाद से जुड़े आरोपों में मॉस्को की एक सैन्य अदालत में पेश होने के लिए बुलाया है, और उन्होंने इस मामले को यूक्रेन के प्रति अपने समर्थन से जोड़ा",
+          "location": "यूनाइटेड किंगडम · लंदन",
+          "summary": "ब्रिटेन के पूर्व रक्षा सचिव बेन वालेस ने कहा कि उन्हें बताया गया है कि आतंकवाद के आरोपों में उसी दिन मॉस्को की एक सैन्य अदालत में उनकी पेशी होनी है। वालेस 2019 से 2023 तक ब्रिटेन के रक्षा सचिव रहे। उनका मानना है कि यह मामला यूक्रेन युद्ध पर उनके रुख के कारण है, और उन्होंने चेतावनी दी कि रूसी राष्ट्रपति व्लादिमीर पुतिन “शांति का कोई इरादा नहीं रखते प्रतीत होते”। बीबीसी रेडियो 4 के टुडे कार्यक्रम ने उनकी यह बात रिपोर्ट की। रिपोर्टों में कहा गया कि रूसी आरोप “आतंकवादी गतिविधि में सहायता” से जुड़े थे, और वालेस ने इस कार्यवाही को डराने की कोशिश माना। निवेशक और पुतिन के लंबे समय से आलोचक बिल ब्राउडर ने X पर लिखा कि रूस ने उन्हें भी अनुपस्थिति में मुकदमे में दो बार 18 वर्ष की सजा सुनाई थी, और उन्होंने वालेस का स्वागत किया।",
+          "why": "ब्रिटेन के पूर्व रक्षा सचिव के खिलाफ रूस की कानूनी कार्यवाही दिखाती है कि मॉस्को यूक्रेन का समर्थन करने वाले पश्चिमी पूर्व वरिष्ठ अधिकारियों पर दबाव जारी रखे हुए है।",
+          "tags": [
+            "यूनाइटेड किंगडम",
+            "रूस",
+            "वालेस",
+            "यूक्रेन"
+          ]
+        },
+        "es": {
+          "title": "El exsecretario de Defensa británico Ben Wallace dijo que Rusia lo había citado a comparecer ante un tribunal militar en Moscú por cargos relacionados con terrorismo, y vinculó el caso con su apoyo a Ucrania",
+          "location": "Reino Unido · Londres",
+          "summary": "El exsecretario de Defensa británico Ben Wallace dijo que le habían informado de que debía comparecer ese día ante un tribunal militar en Moscú por cargos de terrorismo. Wallace fue secretario de Defensa del Reino Unido de 2019 a 2023. Considera que el caso se debe a su postura sobre la guerra de Ucrania, y advirtió de que el presidente ruso, Vladímir Putin, “parece no tener intención de paz”. El programa Today de BBC Radio 4 informó de sus declaraciones. Según informaciones, las acusaciones rusas se referían a “asistir a actividad terrorista”, y Wallace consideró el procedimiento como una intimidación. El inversor y crítico de larga data de Putin, Bill Browder, escribió en X que Rusia también lo había juzgado en ausencia y lo había condenado dos veces a 18 años, y dio la bienvenida a Wallace.",
+          "why": "El procedimiento judicial de Rusia contra un exsecretario de Defensa británico muestra que Moscú sigue presionando a antiguos altos cargos occidentales que apoyaron a Ucrania.",
+          "tags": [
+            "Reino Unido",
+            "Rusia",
+            "Wallace",
+            "Ucrania"
+          ]
+        },
+        "fr": {
+          "title": "L’ancien ministre britannique de la Défense Ben Wallace a dit que la Russie l’avait convoqué devant un tribunal militaire à Moscou pour des accusations liées au terrorisme, et il a relié l’affaire à son soutien à l’Ukraine",
+          "location": "Royaume-Uni · Londres",
+          "summary": "L’ancien ministre britannique de la Défense Ben Wallace a dit qu’on l’avait informé qu’il devait comparaître ce jour-là devant un tribunal militaire à Moscou pour des accusations de terrorisme. Wallace a été ministre britannique de la Défense de 2019 à 2023. Il estime que l’affaire tient à sa position sur la guerre en Ukraine, et il a averti que le président russe Vladimir Poutine « ne semble avoir aucune intention de paix ». L’émission Today de BBC Radio 4 a rapporté ses propos. Selon des informations, les accusations russes portaient sur le fait d’« assister une activité terroriste », et Wallace a considéré la procédure comme une intimidation. L’investisseur et critique de longue date de Poutine, Bill Browder, a écrit sur X qu’il avait lui aussi été jugé par contumace par la Russie et condamné deux fois à 18 ans, et il a souhaité la bienvenue à Wallace.",
+          "why": "La procédure engagée par la Russie contre un ancien ministre britannique de la Défense montre que Moscou continue de faire pression sur d’anciens hauts responsables occidentaux qui ont soutenu l’Ukraine.",
+          "tags": [
+            "Royaume-Uni",
+            "Russie",
+            "Wallace",
+            "Ukraine"
+          ]
+        },
+        "ar": {
+          "title": "قال وزير الدفاع البريطاني السابق بن والاس إن روسيا استدعته للمثول أمام محكمة عسكرية في موسكو بتهم مرتبطة بالإرهاب، وربط القضية بدعمه لأوكرانيا",
+          "location": "المملكة المتحدة · لندن",
+          "summary": "قال وزير الدفاع البريطاني السابق بن والاس إنه أُبلغ بأنه مقرر مثوله في ذلك اليوم أمام محكمة عسكرية في موسكو بتهم إرهاب. شغل والاس منصب وزير الدفاع البريطاني من 2019 إلى 2023. وهو يرى أن القضية مرتبطة بموقفه من الحرب في أوكرانيا، وحذر من أن الرئيس الروسي فلاديمير بوتين «يبدو أنه لا ينوي السلام». ونقل برنامج «توداي» في إذاعة بي بي سي الرابعة تصريحاته. وقالت تقارير إن الاتهامات الروسية تتعلق بـ«مساعدة نشاط إرهابي»، واعتبر والاس الإجراءات ترهيباً. وكتب المستثمر والمنتقد القديم لبوتين بيل براودر على إكس أن روسيا حاكمته أيضاً غيابياً وحكمت عليه مرتين بالسجن 18 عاماً، ورحب بوالاس.",
+          "why": "الإجراءات القضائية الروسية ضد وزير دفاع بريطاني سابق تظهر أن موسكو تواصل الضغط على مسؤولين غربيين سابقين كبار دعموا أوكرانيا.",
+          "tags": [
+            "المملكة المتحدة",
+            "روسيا",
+            "والاس",
+            "أوكرانيا"
+          ]
+        },
+        "ja": {
+          "title": "英国のベン・ウォレス前国防相は、ロシアがテロ関連の容疑でモスクワの軍事裁判所への出頭を求めたと述べ、この件をウクライナ支援と結びつけた",
+          "location": "イギリス · ロンドン",
+          "summary": "英国のベン・ウォレス前国防相は、テロ容疑でその日にモスクワの軍事裁判所に出頭する予定だと伝えられたと述べた。ウォレスは2019年から2023年まで英国の国防相を務めた。彼は、この件はウクライナ戦争に対する自身の立場によるものだと考え、ロシアのウラジーミル・プーチン大統領は「和平の意思がないように見える」と警告した。BBCラジオ4の番組「トゥデイ」が彼の発言を報じた。報道によると、ロシア側の容疑は「テロ活動への援助」に関わり、ウォレスはこの手続きを威圧と受け止めた。投資家で長年のプーチン批判者であるビル・ブラウダーはXに、自身もロシアで欠席裁判にかけられ、2度にわたり懲役18年の判決を受けたと書き、ウォレスを迎えた。",
+          "why": "英国の前国防相に対するロシアの司法手続きは、モスクワがウクライナを支援した西側の元高官への圧力を続けていることを示している。",
+          "tags": [
+            "イギリス",
+            "ロシア",
+            "ウォレス",
+            "ウクライナ"
+          ]
+        },
+        "ko": {
+          "title": "영국의 벤 월리스 전 국방장관은 러시아가 테러 관련 혐의로 모스크바의 군사법원 출석을 요구했다고 밝히고, 이 사건을 우크라이나 지원과 연결했다",
+          "location": "영국 · 런던",
+          "summary": "영국의 벤 월리스 전 국방장관은 테러 혐의로 그날 모스크바의 군사법원에 출석할 예정이라는 통보를 받았다고 말했다. 월리스는 2019년부터 2023년까지 영국 국방장관을 지냈다. 그는 이 사건이 우크라이나 전쟁에 대한 자신의 입장 때문이라고 보고, 러시아의 블라디미르 푸틴 대통령이 “평화 의지가 없어 보인다”고 경고했다. BBC 라디오4의 ‘투데이’ 프로그램이 그의 발언을 보도했다. 보도에 따르면 러시아 측 혐의는 ‘테러 활동 지원’과 관련되며, 월리스는 이 절차를 겁박으로 받아들였다. 투자자이자 오랜 푸틴 비판자인 빌 브라우더는 X에 자신도 러시아에서 궐석재판을 받고 두 차례 징역 18년을 선고받았다고 쓰며 월리스를 맞이했다.",
+          "why": "영국 전 국방장관에 대한 러시아의 사법 절차는 모스크바가 우크라이나를 지원한 서방 전직 고위 인사들에 대한 압박을 이어가고 있음을 보여 준다.",
+          "tags": [
+            "영국",
+            "러시아",
+            "월리스",
+            "우크라이나"
+          ]
+        },
+        "id": {
+          "title": "Mantan menteri pertahanan Inggris Ben Wallace mengatakan Rusia telah memanggilnya untuk hadir di pengadilan militer di Moskwa atas tuduhan terkait terorisme, dan ia mengaitkan perkara itu dengan dukungannya kepada Ukraina",
+          "location": "Inggris · London",
+          "summary": "Mantan menteri pertahanan Inggris Ben Wallace mengatakan ia diberi tahu bahwa ia dijadwalkan hadir hari itu di pengadilan militer di Moskwa atas tuduhan terorisme. Wallace menjabat menteri pertahanan Inggris dari 2019 hingga 2023. Ia menilai perkara itu terkait sikapnya terhadap perang Ukraina, dan memperingatkan bahwa Presiden Rusia Vladimir Putin “tampaknya tidak berniat untuk damai”. Program Today di BBC Radio 4 melaporkan pernyataannya. Laporan menyebut tuduhan Rusia menyangkut “membantu aktivitas teroris”, dan Wallace memandang proses itu sebagai intimidasi. Investor dan pengkritik lama Putin, Bill Browder, menulis di X bahwa ia juga pernah diadili in absentia oleh Rusia dan dua kali dijatuhi hukuman 18 tahun, serta menyambut Wallace.",
+          "why": "Proses hukum Rusia terhadap mantan menteri pertahanan Inggris menunjukkan Moskwa terus menekan mantan pejabat tinggi Barat yang mendukung Ukraina.",
+          "tags": [
+            "Inggris",
+            "Rusia",
+            "Wallace",
+            "Ukraina"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "孟加拉国",
+        "中国",
+        "歼-10CE",
+        "军购"
+      ],
+      "why": "这笔军购扩大中国战斗机在南亚的出口，可能影响印度周边的空中力量格局。",
+      "id": "2135999180627657081",
+      "title": "【孟加拉国·达卡】孟加拉国与中国签署政府间协议，采购20架歼-10CE多用途战斗机，报道称交易估计价值23亿美元，包括培训、后勤和设备",
+      "location": "孟加拉国·达卡",
+      "summary": "孟加拉国周四与中国签署政府间协议，为孟加拉国空军采购歼-10CE多用途战斗机。报道称，这批装备包括20架歼-10CE，即中国歼-10C的出口型，估计价值23亿美元，包括培训、后勤和设备，付款分摊在10个财年。签字在达卡军营的空军总部进行，孟加拉国军方此前表示当天将签署采购协议。彭博社报道，孟加拉国成为中国歼-10战斗机的最新客户，该机型在去年的印度与巴基斯坦冲突中受到关注。有报道称，孟加拉国成为继巴基斯坦之后第二个确认的歼-10C出口客户。",
+      "publishedAt": "2026-12-25T08:05:00+08:00",
+      "url": "https://x.com/business/status/2135999180627657081",
+      "lat": 23.8103,
+      "lng": 90.4125,
+      "i18n": {
+        "en": {
+          "title": "Bangladesh signed a government-to-government agreement with China to buy 20 J-10CE multirole fighter jets, with reports putting the deal at an estimated $2.3 billion including training, logistics and equipment",
+          "location": "Bangladesh · Dhaka",
+          "summary": "Bangladesh signed a government-to-government agreement with China on Thursday to buy J-10CE multirole fighter jets for the Bangladesh Air Force. Reports said the package covers 20 J-10CE jets, the export version of China’s J-10C, at an estimated $2.3 billion including training, logistics and equipment, with payments spread over 10 fiscal years. The signing took place at Air Headquarters in Dhaka Cantonment, and Bangladesh’s military had earlier said the procurement agreement would be signed that day. Bloomberg reported that Bangladesh had become the latest customer of China’s J-10 fighter jet, which rose to fame during the India-Pakistan conflict last year. Reports said Bangladesh became the second confirmed export customer for the J-10C after Pakistan.",
+          "why": "The purchase expands China’s fighter-jet exports in South Asia and could affect the air-power balance around India.",
+          "tags": [
+            "Bangladesh",
+            "China",
+            "J-10CE",
+            "Arms purchase"
+          ]
+        },
+        "hi": {
+          "title": "बांग्लादेश ने चीन के साथ 20 जे-10सीई बहुउद्देशीय लड़ाकू विमान खरीदने का सरकार-से-सरकार समझौता किया, रिपोर्टों के अनुसार प्रशिक्षण, रसद और उपकरणों सहित सौदे का अनुमानित मूल्य 2.3 अरब डॉलर है",
+          "location": "बांग्लादेश · ढाका",
+          "summary": "बांग्लादेश ने गुरुवार को बांग्लादेश वायु सेना के लिए जे-10सीई बहुउद्देशीय लड़ाकू विमान खरीदने हेतु चीन के साथ सरकार-से-सरकार समझौते पर हस्ताक्षर किए। रिपोर्टों के अनुसार इस पैकेज में चीन के जे-10सी के निर्यात संस्करण जे-10सीई के 20 विमान शामिल हैं, प्रशिक्षण, रसद और उपकरणों सहित अनुमानित मूल्य 2.3 अरब डॉलर है, और भुगतान 10 वित्त वर्षों में फैला है। हस्ताक्षर ढाका छावनी के वायु मुख्यालय में हुए, और बांग्लादेश सेना ने पहले कहा था कि खरीद समझौते पर उसी दिन हस्ताक्षर होंगे। ब्लूमबर्ग ने बताया कि बांग्लादेश चीन के जे-10 लड़ाकू विमान का नवीनतम ग्राहक बन गया है, जो पिछले वर्ष भारत-पाकिस्तान संघर्ष के दौरान चर्चा में आया था। रिपोर्टों के अनुसार बांग्लादेश पाकिस्तान के बाद जे-10सी का दूसरा पुष्टि किया गया निर्यात ग्राहक बना।",
+          "why": "यह खरीद दक्षिण एशिया में चीन के लड़ाकू विमानों के निर्यात को बढ़ाती है और भारत के आसपास हवाई शक्ति संतुलन को प्रभावित कर सकती है।",
+          "tags": [
+            "बांग्लादेश",
+            "चीन",
+            "जे-10सीई",
+            "हथियार खरीद"
+          ]
+        },
+        "es": {
+          "title": "Bangladés firmó un acuerdo de gobierno a gobierno con China para comprar 20 cazas polivalentes J-10CE; según informaciones, el acuerdo se estima en 2.300 millones de dólares, incluidos entrenamiento, logística y equipos",
+          "location": "Bangladés · Daca",
+          "summary": "Bangladés firmó el jueves un acuerdo de gobierno a gobierno con China para comprar cazas polivalentes J-10CE para la Fuerza Aérea de Bangladés. Según informaciones, el paquete incluye 20 aviones J-10CE, la versión de exportación del J-10C chino, por un valor estimado de 2.300 millones de dólares, incluidos entrenamiento, logística y equipos, con pagos repartidos en 10 años fiscales. La firma tuvo lugar en el cuartel general de la fuerza aérea en el acantonamiento de Daca, y el ejército de Bangladés había dicho antes que el acuerdo de adquisición se firmaría ese día. Bloomberg informó de que Bangladés se había convertido en el cliente más reciente del caza chino J-10, que ganó notoriedad durante el conflicto entre India y Pakistán del año pasado. Según informaciones, Bangladés se convirtió en el segundo cliente de exportación confirmado del J-10C después de Pakistán.",
+          "why": "La compra amplía las exportaciones chinas de cazas en Asia del Sur y podría afectar el equilibrio de poder aéreo alrededor de India.",
+          "tags": [
+            "Bangladés",
+            "China",
+            "J-10CE",
+            "Compra de armas"
+          ]
+        },
+        "fr": {
+          "title": "Le Bangladesh a signé un accord d’État à État avec la Chine pour acheter 20 avions de combat multirôles J-10CE ; selon des informations, le contrat est estimé à 2,3 milliards de dollars, formation, logistique et équipements compris",
+          "location": "Bangladesh · Dacca",
+          "summary": "Le Bangladesh a signé jeudi un accord d’État à État avec la Chine pour acheter des avions de combat multirôles J-10CE destinés à l’armée de l’air bangladaise. Selon des informations, le lot comprend 20 appareils J-10CE, la version d’exportation du J-10C chinois, pour un montant estimé à 2,3 milliards de dollars, formation, logistique et équipements compris, avec des paiements étalés sur 10 exercices budgétaires. La signature a eu lieu au quartier général de l’armée de l’air, dans le cantonnement de Dacca, et l’armée bangladaise avait indiqué auparavant que l’accord d’acquisition serait signé ce jour-là. Bloomberg a rapporté que le Bangladesh était devenu le dernier client de l’avion de combat chinois J-10, qui s’est fait connaître lors du conflit entre l’Inde et le Pakistan l’an dernier. Selon des informations, le Bangladesh est devenu le deuxième client à l’exportation confirmé du J-10C après le Pakistan.",
+          "why": "Cet achat élargit les exportations chinoises d’avions de combat en Asie du Sud et pourrait modifier l’équilibre aérien autour de l’Inde.",
+          "tags": [
+            "Bangladesh",
+            "Chine",
+            "J-10CE",
+            "Achat d’armes"
+          ]
+        },
+        "ar": {
+          "title": "وقّعت بنغلاديش اتفاقاً حكومياً مع الصين لشراء 20 مقاتلة متعددة المهام من طراز جيه-10 سي إي، وقالت تقارير إن الصفقة تُقدَّر بنحو 2.3 مليار دولار شاملة التدريب والدعم اللوجستي والمعدات",
+          "location": "بنغلاديش · دكا",
+          "summary": "وقّعت بنغلاديش يوم الخميس اتفاقاً حكومياً مع الصين لشراء مقاتلات متعددة المهام من طراز جيه-10 سي إي لصالح سلاح الجو البنغلاديشي. وقالت تقارير إن الصفقة تشمل 20 طائرة جيه-10 سي إي، وهي نسخة التصدير من المقاتلة الصينية جيه-10 سي، بقيمة تقديرية تبلغ 2.3 مليار دولار شاملة التدريب والدعم اللوجستي والمعدات، على أن تُسدد المدفوعات على مدى 10 سنوات مالية. وجرى التوقيع في مقر سلاح الجو داخل كانتونمنت دكا، وكان الجيش البنغلاديشي قد قال في وقت سابق إن اتفاق الشراء سيُوقَّع في ذلك اليوم. وأفادت بلومبرغ بأن بنغلاديش أصبحت أحدث زبون للمقاتلة الصينية جيه-10، التي اشتهرت خلال الصراع بين الهند وباكستان العام الماضي. وقالت تقارير إن بنغلاديش أصبحت ثاني زبون تصدير مؤكد للمقاتلة جيه-10 سي بعد باكستان.",
+          "why": "توسّع هذه الصفقة صادرات الصين من المقاتلات في جنوب آسيا، وقد تؤثر في توازن القوة الجوية حول الهند.",
+          "tags": [
+            "بنغلاديش",
+            "الصين",
+            "جيه-10 سي إي",
+            "شراء أسلحة"
+          ]
+        },
+        "ja": {
+          "title": "バングラデシュは中国との政府間協定に署名し、J-10CE多用途戦闘機20機を調達する。報道では、訓練、後方支援、装備を含め取引額は推定23億ドルとされる",
+          "location": "バングラデシュ · ダッカ",
+          "summary": "バングラデシュは木曜日、バングラデシュ空軍向けにJ-10CE多用途戦闘機を調達するため、中国との政府間協定に署名した。報道によると、この一式には中国のJ-10Cの輸出型であるJ-10CEが20機含まれ、訓練、後方支援、装備を含めた推定額は23億ドルで、支払いは10会計年度に分けられる。署名はダッカ駐屯地の空軍司令部で行われ、バングラデシュ軍は事前に、調達協定がその日に署名されると述べていた。ブルームバーグは、バングラデシュが中国のJ-10戦闘機の最新の顧客になったと報じ、この機種は昨年のインドとパキスタンの衝突で注目を集めた。報道によると、バングラデシュはパキスタンに次ぐJ-10Cの2番目の確認された輸出先となった。",
+          "why": "この購入は南アジアでの中国戦闘機の輸出を広げ、インド周辺の航空戦力の均衡に影響する可能性がある。",
+          "tags": [
+            "バングラデシュ",
+            "中国",
+            "J-10CE",
+            "武器購入"
+          ]
+        },
+        "ko": {
+          "title": "방글라데시가 중국과 정부 간 협정에 서명해 J-10CE 다목적 전투기 20대를 구매하기로 했으며, 보도에 따르면 훈련·군수·장비를 포함한 거래 규모는 약 23억 달러로 추정된다",
+          "location": "방글라데시 · 다카",
+          "summary": "방글라데시는 목요일 방글라데시 공군을 위해 J-10CE 다목적 전투기를 구매하는 중국과의 정부 간 협정에 서명했다. 보도에 따르면 이 구성에는 중국 J-10C의 수출형인 J-10CE 20대가 포함되며, 훈련·군수·장비를 포함해 약 23억 달러로 추정되고 대금은 10개 회계연도에 걸쳐 지급된다. 서명은 다카 주둔지의 공군 본부에서 이뤄졌고, 방글라데시 군은 앞서 구매 협정이 그날 서명될 것이라고 밝혔다. 블룸버그는 방글라데시가 중국 J-10 전투기의 최신 고객이 됐다고 보도했으며, 이 기종은 지난해 인도와 파키스탄 충돌 때 주목을 받았다. 보도에 따르면 방글라데시는 파키스탄에 이어 J-10C의 두 번째 확인된 수출 고객이 됐다.",
+          "why": "이번 구매는 남아시아에서 중국 전투기 수출을 넓히며, 인도 주변의 항공 전력 균형에 영향을 줄 수 있다.",
+          "tags": [
+            "방글라데시",
+            "중국",
+            "J-10CE",
+            "무기 구매"
+          ]
+        },
+        "id": {
+          "title": "Bangladesh menandatangani perjanjian antarpemerintah dengan China untuk membeli 20 jet tempur multiperan J-10CE; laporan menyebut nilai kesepakatan diperkirakan 2,3 miliar dolar AS termasuk pelatihan, logistik, dan peralatan",
+          "location": "Bangladesh · Dhaka",
+          "summary": "Bangladesh menandatangani perjanjian antarpemerintah dengan China pada hari Kamis untuk membeli jet tempur multiperan J-10CE bagi Angkatan Udara Bangladesh. Laporan menyebut paket itu mencakup 20 jet J-10CE, versi ekspor J-10C China, dengan nilai perkiraan 2,3 miliar dolar AS termasuk pelatihan, logistik, dan peralatan, serta pembayaran yang tersebar selama 10 tahun fiskal. Penandatanganan berlangsung di Markas Angkatan Udara di Kantonmen Dhaka, dan militer Bangladesh sebelumnya mengatakan perjanjian pengadaan akan ditandatangani hari itu. Bloomberg melaporkan Bangladesh menjadi pelanggan terbaru jet tempur J-10 China, yang dikenal luas selama konflik India-Pakistan tahun lalu. Laporan menyebut Bangladesh menjadi pelanggan ekspor kedua yang dikonfirmasi untuk J-10C setelah Pakistan.",
+          "why": "Pembelian ini memperluas ekspor jet tempur China di Asia Selatan dan dapat memengaruhi keseimbangan kekuatan udara di sekitar India.",
+          "tags": [
+            "Bangladesh",
+            "China",
+            "J-10CE",
+            "Pembelian senjata"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "沙特阿拉伯",
+        "中国",
+        "防务合作",
+        "哈立德·本·萨勒曼"
+      ],
+      "why": "沙特国防大臣访华并同时会见中国防务和高层领导人，显示两国在防务合作和地区安全议题上继续协调。",
+      "id": "2136141247165432128",
+      "title": "【中国·北京】沙特阿拉伯国防大臣哈立德·本·萨勒曼在北京会见中国国防部长董军，双方重申加强沙中防务合作，他还向中国国家副主席韩正转交沙特国王致中国国家主席的信函",
+      "location": "中国·北京",
+      "summary": "沙特阿拉伯国防大臣哈立德·本·萨勒曼在北京会见中国国防部长董军。哈立德在X上说，双方重申加强沙特与中国防务合作的重要性，并探讨推进合作的方式，还讨论了促进全球和平与安全等共同关心的议题。他还表示，根据领导层指示，他会见了中国国家副主席韩正，并转交了沙特国王致中国国家主席的信函，转达了沙特领导层对国家主席和韩正的问候。双方回顾了两国战略关系以及加强合作的前景，并就地区和国际局势交换意见，包括缓和紧张局势，以及停止针对平民和民用基础设施的袭击。双方重申反对任何威胁国际水道航行安全与自由的行为。",
+      "publishedAt": "2026-12-25T08:05:00+08:00",
+      "url": "https://x.com/kbsalsaud/status/2136141247165432128",
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "i18n": {
+        "en": {
+          "title": "Saudi Defence Minister Khalid bin Salman met Chinese Defence Minister Dong Jun in Beijing, and the two sides reaffirmed stronger Saudi-Chinese defence cooperation; he also delivered a letter from the Saudi king to China’s president to Chinese Vice President Han Zheng",
+          "location": "China · Beijing",
+          "summary": "Saudi Arabia’s Defence Minister Khalid bin Salman met Chinese Defence Minister Dong Jun in Beijing. Khalid said on X that the two sides reaffirmed the importance of enhancing Saudi-Chinese defence cooperation and explored ways to advance it, and also discussed efforts to promote global peace and security and other topics of mutual interest. He also said that, upon the directives of the leadership, he met Chinese Vice President Han Zheng and delivered a letter from the Custodian of the Two Holy Mosques to the president of China, conveying the leadership’s greetings to the president and to Vice President Han. The two sides reviewed the strategic relations between the two countries and prospects for strengthening cooperation, and exchanged views on regional and international developments, including efforts to de-escalate tensions and the need to halt attacks targeting civilians and civilian infrastructure. They reaffirmed their rejection of any actions that threaten the security and freedom of navigation in international waterways.",
+          "why": "The Saudi defence minister’s visit to China and his meetings with Chinese defence and senior leaders show the two countries continuing to coordinate on defence cooperation and regional security.",
+          "tags": [
+            "Saudi Arabia",
+            "China",
+            "Defence cooperation",
+            "Khalid bin Salman"
+          ]
+        },
+        "hi": {
+          "title": "सऊदी रक्षा मंत्री खालिद बिन सलमान ने बीजिंग में चीन के रक्षा मंत्री डोंग जुन से मुलाकात की, और दोनों पक्षों ने सऊदी-चीन रक्षा सहयोग बढ़ाने की पुष्टि की; उन्होंने चीन के उपराष्ट्रपति हान झेंग को सऊदी राजा का चीन के राष्ट्रपति के नाम पत्र भी सौंपा",
+          "location": "चीन · बीजिंग",
+          "summary": "सऊदी अरब के रक्षा मंत्री खालिद बिन सलमान ने बीजिंग में चीन के रक्षा मंत्री डोंग जुन से मुलाकात की। खालिद ने X पर कहा कि दोनों पक्षों ने सऊदी-चीन रक्षा सहयोग बढ़ाने के महत्व की पुष्टि की और उसे आगे बढ़ाने के तरीकों पर विचार किया, तथा वैश्विक शांति और सुरक्षा को बढ़ावा देने के प्रयासों और आपसी हित के अन्य विषयों पर भी चर्चा की। उन्होंने यह भी कहा कि नेतृत्व के निर्देश पर उन्होंने चीन के उपराष्ट्रपति हान झेंग से मुलाकात की और दो पवित्र मस्जिदों के सेवक का चीन के राष्ट्रपति के नाम पत्र सौंपा, तथा राष्ट्रपति और उपराष्ट्रपति हान को नेतृत्व का अभिवादन पहुंचाया। दोनों पक्षों ने दोनों देशों के रणनीतिक संबंधों और सहयोग मजबूत करने की संभावनाओं की समीक्षा की, और क्षेत्रीय तथा अंतरराष्ट्रीय घटनाक्रम पर विचार साझा किए, जिनमें तनाव कम करने के प्रयास और नागरिकों तथा नागरिक अवसंरचना को निशाना बनाने वाले हमलों को रोकने की जरूरत शामिल है। उन्होंने अंतरराष्ट्रीय जलमार्गों में नौवहन की सुरक्षा और स्वतंत्रता को खतरे में डालने वाली किसी भी कार्रवाई को अस्वीकार करने की पुष्टि की।",
+          "why": "सऊदी रक्षा मंत्री की चीन यात्रा और चीनी रक्षा तथा वरिष्ठ नेताओं से उनकी मुलाकातें दिखाती हैं कि दोनों देश रक्षा सहयोग और क्षेत्रीय सुरक्षा पर समन्वय जारी रखे हुए हैं।",
+          "tags": [
+            "सऊदी अरब",
+            "चीन",
+            "रक्षा सहयोग",
+            "खालिद बिन सलमान"
+          ]
+        },
+        "es": {
+          "title": "El ministro de Defensa saudí, Jalid bin Salmán, se reunió en Pekín con el ministro de Defensa chino, Dong Jun, y ambas partes reafirmaron el fortalecimiento de la cooperación de defensa saudí-china; también entregó al vicepresidente chino, Han Zheng, una carta del rey saudí al presidente de China",
+          "location": "China · Pekín",
+          "summary": "El ministro de Defensa de Arabia Saudí, Jalid bin Salmán, se reunió en Pekín con el ministro de Defensa chino, Dong Jun. Jalid dijo en X que ambas partes reafirmaron la importancia de reforzar la cooperación de defensa saudí-china y exploraron formas de impulsarla, y también trataron los esfuerzos para promover la paz y la seguridad mundiales y otros temas de interés mutuo. También dijo que, por instrucciones del liderazgo, se reunió con el vicepresidente chino, Han Zheng, y entregó una carta del Custodio de las Dos Mezquitas Sagradas al presidente de China, transmitiendo los saludos del liderazgo al presidente y al vicepresidente Han. Ambas partes repasaron las relaciones estratégicas entre los dos países y las perspectivas de reforzar la cooperación, e intercambiaron opiniones sobre la evolución regional e internacional, incluidos los esfuerzos para reducir las tensiones y la necesidad de detener los ataques contra civiles e infraestructuras civiles. Reafirmaron su rechazo a cualquier acción que amenace la seguridad y la libertad de navegación en las vías navegables internacionales.",
+          "why": "La visita a China del ministro de Defensa saudí y sus reuniones con líderes chinos de defensa y de alto nivel muestran que ambos países siguen coordinándose en cooperación de defensa y seguridad regional.",
+          "tags": [
+            "Arabia Saudí",
+            "China",
+            "Cooperación de defensa",
+            "Jalid bin Salmán"
+          ]
+        },
+        "fr": {
+          "title": "Le ministre saoudien de la Défense Khalid ben Salmane a rencontré à Pékin le ministre chinois de la Défense Dong Jun, et les deux parties ont réaffirmé le renforcement de la coopération de défense saoudo-chinoise ; il a aussi remis au vice-président chinois Han Zheng une lettre du roi saoudien au président chinois",
+          "location": "Chine · Pékin",
+          "summary": "Le ministre saoudien de la Défense Khalid ben Salmane a rencontré à Pékin le ministre chinois de la Défense Dong Jun. Khalid a dit sur X que les deux parties avaient réaffirmé l’importance de renforcer la coopération de défense saoudo-chinoise et exploré les moyens de la faire progresser, et qu’elles avaient aussi discuté des efforts pour promouvoir la paix et la sécurité mondiales ainsi que d’autres sujets d’intérêt commun. Il a aussi dit que, sur instruction des dirigeants, il avait rencontré le vice-président chinois Han Zheng et remis une lettre du Gardien des deux saintes mosquées au président de la Chine, transmettant les salutations des dirigeants au président et au vice-président Han. Les deux parties ont passé en revue les relations stratégiques entre les deux pays et les perspectives de renforcement de la coopération, et ont échangé leurs vues sur l’évolution régionale et internationale, notamment les efforts de désescalade et la nécessité de mettre fin aux attaques visant les civils et les infrastructures civiles. Elles ont réaffirmé leur rejet de toute action menaçant la sécurité et la liberté de navigation dans les voies navigables internationales.",
+          "why": "La visite en Chine du ministre saoudien de la Défense et ses entretiens avec des responsables chinois de la défense et de haut niveau montrent que les deux pays continuent de se coordonner sur la coopération de défense et la sécurité régionale.",
+          "tags": [
+            "Arabie saoudite",
+            "Chine",
+            "Coopération de défense",
+            "Khalid ben Salmane"
+          ]
+        },
+        "ar": {
+          "title": "التقى وزير الدفاع السعودي خالد بن سلمان وزير الدفاع الصيني دونغ جون في بكين، وأكد الجانبان تعزيز التعاون الدفاعي السعودي الصيني؛ كما سلّم نائب الرئيس الصيني هان تشنغ رسالة من الملك السعودي إلى الرئيس الصيني",
+          "location": "الصين · بكين",
+          "summary": "التقى وزير الدفاع السعودي خالد بن سلمان وزير الدفاع الصيني دونغ جون في بكين. وقال خالد على إكس إن الجانبين أكدا أهمية تعزيز التعاون الدفاعي السعودي الصيني واستكشفا سبل تطويره، كما ناقشا الجهود الرامية إلى تعزيز السلام والأمن العالميين وموضوعات أخرى ذات اهتمام مشترك. وقال أيضاً إنه، بتوجيه من القيادة، التقى نائب الرئيس الصيني هان تشنغ وسلّمه رسالة من خادم الحرمين الشريفين إلى رئيس الصين، ونقل تحيات القيادة إلى الرئيس وإلى نائب الرئيس هان. واستعرض الجانبان العلاقات الاستراتيجية بين البلدين وآفاق تعزيز التعاون، وتبادلا وجهات النظر حول التطورات الإقليمية والدولية، بما في ذلك جهود خفض التصعيد وضرورة وقف الهجمات التي تستهدف المدنيين والبنية التحتية المدنية. وأكدا رفضهما أي أعمال تهدد أمن وحرية الملاحة في الممرات المائية الدولية.",
+          "why": "زيارة وزير الدفاع السعودي إلى الصين ولقاؤه قادة صينيين في الدفاع وعلى مستوى رفيع تظهر أن البلدين يواصلان التنسيق في التعاون الدفاعي والأمن الإقليمي.",
+          "tags": [
+            "السعودية",
+            "الصين",
+            "التعاون الدفاعي",
+            "خالد بن سلمان"
+          ]
+        },
+        "ja": {
+          "title": "サウジアラビアのハーリド・ビン・サルマン国防相は北京で中国の董軍国防相と会談し、双方はサウジと中国の防衛協力の強化を再確認した。また中国の韓正国家副主席に、サウジ国王から中国国家主席への書簡を手渡した",
+          "location": "中国 · 北京",
+          "summary": "サウジアラビアのハーリド・ビン・サルマン国防相は北京で、中国の董軍国防相と会談した。ハーリドはXで、双方がサウジと中国の防衛協力を強化する重要性を再確認し、協力を進める方法を探ったほか、世界の平和と安全を促進する取り組みなど相互の関心事項についても協議したと述べた。また、指導部の指示により中国の韓正国家副主席と会談し、二聖モスクの守護者から中国国家主席への書簡を手渡し、国家主席と韓副主席に指導部の挨拶を伝えたと述べた。双方は両国の戦略的関係と協力強化の見通しを振り返り、緊張緩和の取り組みや、民間人と民間インフラを標的とする攻撃を止める必要性など、地域および国際情勢について意見を交換した。双方は、国際水路における航行の安全と自由を脅かすいかなる行為にも反対することを再確認した。",
+          "why": "サウジ国防相の訪中と、中国の防衛当局者および高官との会談は、両国が防衛協力と地域の安全保障で引き続き調整していることを示している。",
+          "tags": [
+            "サウジアラビア",
+            "中国",
+            "防衛協力",
+            "ハーリド・ビン・サルマン"
+          ]
+        },
+        "ko": {
+          "title": "사우디아라비아 칼리드 빈 살만 국방장관이 베이징에서 중국 둥쥔 국방부장과 만나 양측이 사우디-중국 국방 협력 강화를 재확인했으며, 중국 한정 국가부주석에게 사우디 국왕이 중국 국가주석에게 보내는 서한도 전달했다",
+          "location": "중국 · 베이징",
+          "summary": "사우디아라비아의 칼리드 빈 살만 국방장관은 베이징에서 중국의 둥쥔 국방부장과 만났다. 칼리드는 X에서 양측이 사우디-중국 국방 협력을 강화하는 것의 중요성을 재확인하고 이를 진전시킬 방안을 모색했으며, 세계 평화와 안보를 증진하기 위한 노력 등 상호 관심사도 논의했다고 밝혔다. 그는 또한 지도부의 지시에 따라 중국 한정 국가부주석을 만나 두 성원의 수호자가 중국 국가주석에게 보내는 서한을 전달하고, 국가주석과 한 부주석에게 지도부의 인사를 전했다고 말했다. 양측은 양국 간 전략 관계와 협력 강화 전망을 검토하고, 긴장 완화 노력과 민간인 및 민간 기반시설을 겨냥한 공격을 중단할 필요성 등 지역 및 국제 정세에 대해 의견을 교환했다. 양측은 국제 수로에서 항행의 안전과 자유를 위협하는 어떠한 행동에도 반대한다는 입장을 재확인했다.",
+          "why": "사우디 국방장관의 중국 방문과 중국 국방 및 고위 지도자들과의 만남은 양국이 국방 협력과 지역 안보에서 계속 조율하고 있음을 보여 준다.",
+          "tags": [
+            "사우디아라비아",
+            "중국",
+            "국방 협력",
+            "칼리드 빈 살만"
+          ]
+        },
+        "id": {
+          "title": "Menteri Pertahanan Arab Saudi Khalid bin Salman bertemu Menteri Pertahanan China Dong Jun di Beijing, dan kedua pihak menegaskan penguatan kerja sama pertahanan Saudi-China; ia juga menyerahkan surat raja Saudi kepada presiden China kepada Wakil Presiden China Han Zheng",
+          "location": "China · Beijing",
+          "summary": "Menteri Pertahanan Arab Saudi Khalid bin Salman bertemu Menteri Pertahanan China Dong Jun di Beijing. Khalid mengatakan di X bahwa kedua pihak menegaskan pentingnya meningkatkan kerja sama pertahanan Saudi-China dan menjajaki cara memajukannya, serta membahas upaya mendorong perdamaian dan keamanan global dan topik lain yang menjadi kepentingan bersama. Ia juga mengatakan bahwa, atas arahan kepemimpinan, ia bertemu Wakil Presiden China Han Zheng dan menyerahkan surat dari Penjaga Dua Masjid Suci kepada presiden China, serta menyampaikan salam kepemimpinan kepada presiden dan Wakil Presiden Han. Kedua pihak meninjau hubungan strategis antara kedua negara dan prospek penguatan kerja sama, serta bertukar pandangan tentang perkembangan regional dan internasional, termasuk upaya meredakan ketegangan dan perlunya menghentikan serangan yang menargetkan warga sipil dan infrastruktur sipil. Mereka menegaskan penolakan terhadap tindakan apa pun yang mengancam keamanan dan kebebasan navigasi di jalur air internasional.",
+          "why": "Kunjungan menteri pertahanan Saudi ke China dan pertemuannya dengan pemimpin pertahanan serta pejabat tinggi China menunjukkan kedua negara terus berkoordinasi dalam kerja sama pertahanan dan keamanan regional.",
+          "tags": [
+            "Arab Saudi",
+            "China",
+            "Kerja sama pertahanan",
+            "Khalid bin Salman"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "以色列",
+        "伊朗",
+        "艾森科特",
+        "美国"
+      ],
+      "why": "有关以色列准备以军事行动支持美国对伊朗封锁的报道，关系到新政府与美国的对伊协调，以及地区冲突是否再度升级。",
+      "id": "2136217224268403166",
+      "title": "【以色列·耶路撒冷】以色列总理艾森科特周四召集安全内阁；伊朗国际援引以色列第12频道报道称，他在会上表示以色列正准备军事行动以支持美国对伊朗的海上封锁",
+      "location": "以色列·耶路撒冷",
+      "summary": "以色列总理加迪·艾森科特周四在耶路撒冷总理办公室召集安全内阁，总理办公室发布了会议照片。伊朗国际援引以色列第12频道报道称，艾森科特在会上告诉安全内阁，以色列正准备一场军事行动，以支持美国对伊朗的海上封锁。报道称，他正优先确定伊朗境内的目标，并协调以色列政治和军事领导层，为可能的打击做准备，此前当天他在摩萨德总部进行了磋商。报道还称，内阁会议是在艾森科特与美国总统特朗普会面两天后举行的，双方据报就可能触发对伊朗再次采取军事行动的三条红线达成一致。据艾森科特办公室，他在就任以来首次访问摩萨德总部时对高级情报官员说，尽管三年多线作战取得重大进展，以色列尚未实现战争目标，“取得胜利仍在我们前方”。",
+      "publishedAt": "2026-12-25T08:05:00+08:00",
+      "url": "https://x.com/IranIntl_En/status/2136217224268403166",
+      "lat": 31.7683,
+      "lng": 35.2137,
+      "i18n": {
+        "en": {
+          "title": "Israeli Prime Minister Gadi Eisenkot convened the security cabinet on Thursday; Iran International, citing Israel’s Channel 12, reported that he told the meeting Israel was preparing a military campaign to support the US naval blockade of Iran",
+          "location": "Israel · Jerusalem",
+          "summary": "Israeli Prime Minister Gadi Eisenkot convened the security cabinet on Thursday at the Prime Minister’s Office in Jerusalem, and the prime minister’s office released a photo of the meeting. Iran International, citing Israel’s Channel 12, reported that Eisenkot told his security cabinet that Israel was preparing a military campaign to support the US naval blockade of Iran. The report said he was prioritizing the identification of targets in Iran and coordination between Israel’s political and military leadership ahead of a potential attack, following consultations at Mossad headquarters earlier in the day. It also said the cabinet meeting came two days after Eisenkot met US President Donald Trump, and that the two leaders reportedly agreed on three red lines that could trigger renewed military action against Iran. According to Eisenkot’s office, he told senior intelligence officials during his first visit to Mossad headquarters since taking office that Israel had yet to achieve its war objectives despite significant gains over three years of fighting on multiple fronts, saying “Achieving victory still lies ahead of us.”",
+          "why": "Reports that Israel is preparing military action to support the US blockade of Iran bear on the new government’s coordination with Washington and on whether the regional conflict escalates again.",
+          "tags": [
+            "Israel",
+            "Iran",
+            "Eisenkot",
+            "United States"
+          ]
+        },
+        "hi": {
+          "title": "इज़राइल के प्रधानमंत्री गादी आइज़ेनकोट ने गुरुवार को सुरक्षा कैबिनेट बुलाई; ईरान इंटरनेशनल ने इज़राइल के चैनल 12 के हवाले से बताया कि उन्होंने बैठक में कहा कि इज़राइल ईरान की अमेरिकी नौसैनिक नाकाबंदी का समर्थन करने के लिए सैन्य अभियान तैयार कर रहा है",
+          "location": "इज़राइल · यरुशलम",
+          "summary": "इज़राइल के प्रधानमंत्री गादी आइज़ेनकोट ने गुरुवार को यरुशलम में प्रधानमंत्री कार्यालय में सुरक्षा कैबिनेट बुलाई, और प्रधानमंत्री कार्यालय ने बैठक की तस्वीर जारी की। ईरान इंटरनेशनल ने इज़राइल के चैनल 12 के हवाले से बताया कि आइज़ेनकोट ने सुरक्षा कैबिनेट से कहा कि इज़राइल ईरान की अमेरिकी नौसैनिक नाकाबंदी का समर्थन करने के लिए सैन्य अभियान तैयार कर रहा है। रिपोर्ट के अनुसार, वे संभावित हमले से पहले ईरान में लक्ष्यों की पहचान और इज़राइल के राजनीतिक तथा सैन्य नेतृत्व के बीच समन्वय को प्राथमिकता दे रहे थे, और उससे पहले उसी दिन मोसाद मुख्यालय में परामर्श हुआ था। रिपोर्ट में यह भी कहा गया कि कैबिनेट बैठक आइज़ेनकोट और अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप की मुलाकात के दो दिन बाद हुई, और दोनों नेताओं ने कथित तौर पर तीन लाल रेखाओं पर सहमति बनाई जो ईरान के खिलाफ फिर से सैन्य कार्रवाई शुरू कर सकती हैं। आइज़ेनकोट के कार्यालय के अनुसार, पद संभालने के बाद मोसाद मुख्यालय की अपनी पहली यात्रा में उन्होंने वरिष्ठ खुफिया अधिकारियों से कहा कि कई मोर्चों पर तीन साल की लड़ाई में महत्वपूर्ण उपलब्धियों के बावजूद इज़राइल ने अभी युद्ध के लक्ष्य हासिल नहीं किए हैं, और कहा कि “जीत हासिल करना अभी भी हमारे आगे है।”",
+          "why": "ईरान की अमेरिकी नाकाबंदी का समर्थन करने के लिए इज़राइल के सैन्य कार्रवाई तैयार करने की रिपोर्टें नई सरकार के वाशिंगटन के साथ समन्वय और क्षेत्रीय संघर्ष के फिर बढ़ने से जुड़ी हैं।",
+          "tags": [
+            "इज़राइल",
+            "ईरान",
+            "आइज़ेनकोट",
+            "संयुक्त राज्य अमेरिका"
+          ]
+        },
+        "es": {
+          "title": "El primer ministro israelí, Gadi Eisenkot, convocó el jueves al gabinete de seguridad; Iran International, citando el Canal 12 de Israel, informó de que dijo en la reunión que Israel preparaba una campaña militar para apoyar el bloqueo naval estadounidense de Irán",
+          "location": "Israel · Jerusalén",
+          "summary": "El primer ministro israelí, Gadi Eisenkot, convocó el jueves al gabinete de seguridad en la oficina del primer ministro en Jerusalén, y la oficina del primer ministro publicó una foto de la reunión. Iran International, citando el Canal 12 de Israel, informó de que Eisenkot dijo a su gabinete de seguridad que Israel preparaba una campaña militar para apoyar el bloqueo naval estadounidense de Irán. El informe dijo que estaba dando prioridad a la identificación de objetivos en Irán y a la coordinación entre el liderazgo político y militar de Israel ante un posible ataque, tras consultas ese mismo día en la sede del Mosad. También dijo que la reunión del gabinete se produjo dos días después de que Eisenkot se reuniera con el presidente estadounidense, Donald Trump, y que ambos líderes habrían acordado tres líneas rojas que podrían desencadenar una nueva acción militar contra Irán. Según la oficina de Eisenkot, durante su primera visita a la sede del Mosad desde que asumió el cargo dijo a altos funcionarios de inteligencia que Israel aún no había logrado sus objetivos de guerra pese a avances significativos en tres años de combates en varios frentes, y afirmó: “Lograr la victoria todavía está por delante de nosotros”.",
+          "why": "Los informes de que Israel prepara una acción militar para apoyar el bloqueo estadounidense de Irán afectan a la coordinación del nuevo gobierno con Washington y a si el conflicto regional vuelve a escalar.",
+          "tags": [
+            "Israel",
+            "Irán",
+            "Eisenkot",
+            "Estados Unidos"
+          ]
+        },
+        "fr": {
+          "title": "Le Premier ministre israélien Gadi Eisenkot a réuni jeudi le cabinet de sécurité ; Iran International, citant la chaîne israélienne Channel 12, a rapporté qu’il avait dit lors de la réunion qu’Israël préparait une campagne militaire pour soutenir le blocus naval américain de l’Iran",
+          "location": "Israël · Jérusalem",
+          "summary": "Le Premier ministre israélien Gadi Eisenkot a réuni jeudi le cabinet de sécurité au bureau du Premier ministre à Jérusalem, et le bureau du Premier ministre a publié une photo de la réunion. Iran International, citant la chaîne israélienne Channel 12, a rapporté qu’Eisenkot avait dit à son cabinet de sécurité qu’Israël préparait une campagne militaire pour soutenir le blocus naval américain de l’Iran. Selon le reportage, il donnait la priorité à l’identification de cibles en Iran et à la coordination entre les dirigeants politiques et militaires israéliens avant une éventuelle attaque, après des consultations plus tôt dans la journée au siège du Mossad. Il indiquait aussi que la réunion du cabinet avait eu lieu deux jours après la rencontre entre Eisenkot et le président américain Donald Trump, et que les deux dirigeants se seraient entendus sur trois lignes rouges susceptibles de déclencher une nouvelle action militaire contre l’Iran. Selon le bureau d’Eisenkot, lors de sa première visite au siège du Mossad depuis son entrée en fonction, il a dit à de hauts responsables du renseignement qu’Israël n’avait pas encore atteint ses objectifs de guerre malgré des gains importants en trois ans de combats sur plusieurs fronts, affirmant : « Remporter la victoire est encore devant nous. »",
+          "why": "Les informations selon lesquelles Israël prépare une action militaire pour soutenir le blocus américain de l’Iran concernent la coordination du nouveau gouvernement avec Washington et le risque d’une nouvelle escalade régionale.",
+          "tags": [
+            "Israël",
+            "Iran",
+            "Eisenkot",
+            "États-Unis"
+          ]
+        },
+        "ar": {
+          "title": "عقد رئيس الوزراء الإسرائيلي غادي آيزنكوت مجلس الوزراء الأمني يوم الخميس؛ ونقلت إيران إنترناشيونال عن القناة 12 الإسرائيلية أنه قال في الاجتماع إن إسرائيل تستعد لحملة عسكرية لدعم الحصار البحري الأمريكي على إيران",
+          "location": "إسرائيل · القدس",
+          "summary": "عقد رئيس الوزراء الإسرائيلي غادي آيزنكوت يوم الخميس مجلس الوزراء الأمني في مكتب رئيس الوزراء في القدس، ونشر مكتب رئيس الوزراء صورة للاجتماع. ونقلت إيران إنترناشيونال عن القناة 12 الإسرائيلية أن آيزنكوت قال لمجلس الوزراء الأمني إن إسرائيل تستعد لحملة عسكرية لدعم الحصار البحري الأمريكي على إيران. وقالت الرواية إنه يعطي الأولوية لتحديد أهداف في إيران والتنسيق بين القيادتين السياسية والعسكرية في إسرائيل قبل هجوم محتمل، بعد مشاورات في مقر الموساد في وقت سابق من اليوم. وقالت أيضاً إن اجتماع المجلس جاء بعد يومين من لقاء آيزنكوت بالرئيس الأمريكي دونالد ترامب، وإن الزعيمين اتفقا بحسب التقارير على ثلاثة خطوط حمراء قد تؤدي إلى تجدد عمل عسكري ضد إيران. وبحسب مكتب آيزنكوت، قال لكبار مسؤولي الاستخبارات خلال زيارته الأولى لمقر الموساد منذ توليه المنصب إن إسرائيل لم تحقق بعد أهدافها في الحرب رغم مكاسب كبيرة خلال ثلاث سنوات من القتال على جبهات متعددة، مضيفاً: «تحقيق النصر لا يزال أمامنا».",
+          "why": "التقارير عن استعداد إسرائيل لعمل عسكري لدعم الحصار الأمريكي على إيران تتصل بتنسيق الحكومة الجديدة مع واشنطن وبما إذا كان الصراع الإقليمي سيتصاعد مجدداً.",
+          "tags": [
+            "إسرائيل",
+            "إيران",
+            "آيزنكوت",
+            "الولايات المتحدة"
+          ]
+        },
+        "ja": {
+          "title": "イスラエルのアイゼンコット首相は木曜日に安全保障内閣を招集した。イラン・インターナショナルはイスラエルの第12チャンネルを引用し、彼が会合で、米国によるイラン海上封鎖を支援する軍事作戦をイスラエルが準備していると述べたと報じた",
+          "location": "イスラエル · エルサレム",
+          "summary": "イスラエルのガディ・アイゼンコット首相は木曜日、エルサレムの首相府で安全保障内閣を招集し、首相府は会合の写真を公開した。イラン・インターナショナルはイスラエルの第12チャンネルを引用し、アイゼンコットが安全保障内閣に対し、米国によるイランの海上封鎖を支援する軍事作戦をイスラエルが準備していると述べた、と報じた。報道によると、彼は攻撃の可能性に備え、イラン国内の標的の特定とイスラエルの政治・軍事指導部の調整を優先しており、その日のうちにモサド本部で協議していた。また、内閣会合はアイゼンコットとドナルド・トランプ米大統領の会談の2日後に開かれ、両者はイランへの軍事行動再開の引き金となり得る3つのレッドラインで合意したとされる、と報じた。アイゼンコット首相府によると、就任後初めてモサド本部を訪れた際、彼は上級情報当局者に対し、複数の戦線での3年間の戦闘で大きな成果があったにもかかわらず、イスラエルはまだ戦争目的を達成していないとし、「勝利の達成はまだ我々の前方にある」と述べた。",
+          "why": "イスラエルが米国の対イラン封鎖を支援する軍事行動を準備しているとの報道は、新政権とワシントンの対イラン調整、および地域紛争が再び激化するかどうかに関わる。",
+          "tags": [
+            "イスラエル",
+            "イラン",
+            "アイゼンコット",
+            "アメリカ"
+          ]
+        },
+        "ko": {
+          "title": "이스라엘 아이젠코트 총리가 목요일 안보 내각을 소집했다. 이란 인터내셔널은 이스라엘 채널12를 인용해, 그가 회의에서 이스라엘이 미국의 대이란 해상 봉쇄를 지원하기 위한 군사 작전을 준비하고 있다고 말했다고 보도했다",
+          "location": "이스라엘 · 예루살렘",
+          "summary": "이스라엘의 가디 아이젠코트 총리는 목요일 예루살렘 총리실에서 안보 내각을 소집했고, 총리실은 회의 사진을 공개했다. 이란 인터내셔널은 이스라엘 채널12를 인용해, 아이젠코트가 안보 내각에 이스라엘이 미국의 대이란 해상 봉쇄를 지원하기 위한 군사 작전을 준비하고 있다고 말했다고 보도했다. 보도에 따르면 그는 잠재적 공격에 앞서 이란 내 표적 식별과 이스라엘 정치·군사 지도부 간 조율을 우선하고 있었으며, 그날 앞서 모사드 본부에서 협의를 했다. 또한 내각 회의는 아이젠코트가 도널드 트럼프 미국 대통령과 만난 지 이틀 뒤에 열렸고, 두 정상은 이란에 대한 군사 행동 재개를 촉발할 수 있는 세 가지 레드라인에 합의한 것으로 전해졌다고 보도했다. 아이젠코트 총리실에 따르면, 취임 후 처음으로 모사드 본부를 방문했을 때 그는 고위 정보 당국자들에게 여러 전선에서 3년간 싸워 상당한 성과를 거뒀지만 이스라엘은 아직 전쟁 목표를 달성하지 못했다며 “승리의 달성은 여전히 우리 앞에 있다”고 말했다.",
+          "why": "이스라엘이 미국의 대이란 봉쇄를 지원하는 군사 행동을 준비한다는 보도는 새 정부와 워싱턴의 대이란 조율, 그리고 지역 분쟁이 다시 격화할지와 관련된다.",
+          "tags": [
+            "이스라엘",
+            "이란",
+            "아이젠코트",
+            "미국"
+          ]
+        },
+        "id": {
+          "title": "Perdana Menteri Israel Gadi Eisenkot mengadakan kabinet keamanan pada hari Kamis; Iran International, mengutip Channel 12 Israel, melaporkan bahwa ia mengatakan dalam pertemuan itu Israel sedang menyiapkan kampanye militer untuk mendukung blokade laut AS terhadap Iran",
+          "location": "Israel · Yerusalem",
+          "summary": "Perdana Menteri Israel Gadi Eisenkot mengadakan kabinet keamanan pada hari Kamis di Kantor Perdana Menteri di Yerusalem, dan kantor perdana menteri merilis foto pertemuan itu. Iran International, mengutip Channel 12 Israel, melaporkan bahwa Eisenkot mengatakan kepada kabinet keamanannya bahwa Israel sedang menyiapkan kampanye militer untuk mendukung blokade laut AS terhadap Iran. Laporan itu menyebut ia memprioritaskan identifikasi sasaran di Iran serta koordinasi antara kepemimpinan politik dan militer Israel menjelang kemungkinan serangan, setelah konsultasi di markas Mossad lebih awal pada hari itu. Laporan juga menyebut pertemuan kabinet berlangsung dua hari setelah Eisenkot bertemu Presiden AS Donald Trump, dan kedua pemimpin dilaporkan sepakat tentang tiga garis merah yang dapat memicu tindakan militer baru terhadap Iran. Menurut kantor Eisenkot, dalam kunjungan pertamanya ke markas Mossad sejak menjabat, ia mengatakan kepada pejabat intelijen senior bahwa Israel belum mencapai tujuan perangnya meskipun ada kemajuan signifikan selama tiga tahun pertempuran di beberapa front, dengan mengatakan “Mencapai kemenangan masih ada di depan kita.”",
+          "why": "Laporan bahwa Israel menyiapkan tindakan militer untuk mendukung blokade AS terhadap Iran berkaitan dengan koordinasi pemerintah baru dengan Washington dan apakah konflik regional kembali meningkat.",
+          "tags": [
+            "Israel",
+            "Iran",
+            "Eisenkot",
+            "Amerika Serikat"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "巴基斯坦",
+        "自杀式袭击",
+        "巴基斯坦塔利班",
+        "阿富汗"
+      ],
+      "why": "葬礼上的大规模平民伤亡发生在巴基斯坦空袭阿富汗之后，可能加剧巴阿边境的安全紧张和相互指责。",
+      "id": "2136061245946032553",
+      "title": "【巴基斯坦·坎贝尔赫尔】巴基斯坦开伯尔-普什图省坎贝尔赫尔村一场葬礼遭自杀式炸弹袭击，英国第四台新闻援引官员称至少27人死亡、至少20人受伤",
+      "location": "巴基斯坦·坎贝尔赫尔",
+      "summary": "巴基斯坦西北部开伯尔-普什图省坎贝尔赫尔村一场葬礼周四遭自杀式炸弹袭击。英国第四台新闻援引官员称，至少27人死亡、至少20人受伤，并称这是近年来最致命的袭击之一。袭击发生在与阿富汗接壤的省份。第四台称，尚无组织宣称负责，但省级警方将袭击归咎于巴基斯坦塔利班，即TTP，而TTP否认参与。袭击发生在巴基斯坦对阿富汗发动空袭一天之后；巴基斯坦称空袭针对武装分子藏身处，阿富汗塔利班称那些空袭造成12人死亡，其中多数是妇女和儿童。巴基斯坦指责阿富汗窝藏武装分子；巴基斯坦塔利班与阿富汗塔利班是不同组织，但关系密切。",
+      "publishedAt": "2026-12-25T08:05:00+08:00",
+      "url": "https://x.com/Channel4News/status/2136061245946032553",
+      "lat": 33.925,
+      "lng": 71.432,
+      "i18n": {
+        "en": {
+          "title": "A suicide bomb attack struck a funeral in the village of Qambar Khel in Pakistan’s Khyber Pakhtunkhwa province; Channel 4 News, citing officials, said at least 27 people were killed and at least 20 wounded",
+          "location": "Pakistan · Qambar Khel",
+          "summary": "A suicide bomb attack struck a funeral on Thursday in the village of Qambar Khel in northwestern Pakistan’s Khyber Pakhtunkhwa province. Channel 4 News, citing officials, said at least 27 people were killed and at least 20 others were wounded, and that officials described it as one of the deadliest attacks in recent years. The blast happened in a province that borders Afghanistan. Channel 4 said nobody had yet claimed responsibility, but provincial police were blaming the Pakistani Taliban, known as the TTP, and the TTP denied involvement. The attack came a day after Pakistan launched airstrikes on Afghanistan; Pakistan said the strikes targeted militant hideouts, while the Afghan Taliban said 12 people were killed in those strikes and that the majority were women and children. Pakistan accuses Afghanistan of sheltering militants; the Pakistani Taliban is separate from the Afghan Taliban but closely allied.",
+          "why": "Mass civilian casualties at a funeral, a day after Pakistani airstrikes in Afghanistan, could deepen security tensions and mutual accusations along the Pakistan-Afghanistan border.",
+          "tags": [
+            "Pakistan",
+            "Suicide attack",
+            "Pakistani Taliban",
+            "Afghanistan"
+          ]
+        },
+        "hi": {
+          "title": "पाकिस्तान के खैबर पख्तूनख्वा प्रांत के कंबर खेल गांव में एक जनाजे पर आत्मघाती बम हमला हुआ; चैनल 4 न्यूज़ ने अधिकारियों के हवाले से कहा कि कम से कम 27 लोग मारे गए और कम से कम 20 घायल हुए",
+          "location": "पाकिस्तान · कंबर खेल",
+          "summary": "उत्तर-पश्चिमी पाकिस्तान के खैबर पख्तूनख्वा प्रांत के कंबर खेल गांव में गुरुवार को एक जनाजे पर आत्मघाती बम हमला हुआ। चैनल 4 न्यूज़ ने अधिकारियों के हवाले से कहा कि कम से कम 27 लोग मारे गए और कम से कम 20 अन्य घायल हुए, और अधिकारियों ने इसे हाल के वर्षों के सबसे घातक हमलों में से एक बताया। धमाका अफगानिस्तान से सटी सीमा वाले प्रांत में हुआ। चैनल 4 ने कहा कि अभी तक किसी संगठन ने जिम्मेदारी नहीं ली, लेकिन प्रांतीय पुलिस हमले के लिए पाकिस्तानी तालिबान यानी टीटीपी को जिम्मेदार ठहरा रही है, और टीटीपी ने संलिप्तता से इनकार किया। हमला पाकिस्तान द्वारा अफगानिस्तान पर हवाई हमलों के एक दिन बाद हुआ; पाकिस्तान ने कहा कि हमले उग्रवादियों के ठिकानों पर थे, जबकि अफगान तालिबान ने कहा कि उन हमलों में 12 लोग मारे गए और उनमें अधिकांश महिलाएं और बच्चे थे। पाकिस्तान अफगानिस्तान पर उग्रवादियों को शरण देने का आरोप लगाता है; पाकिस्तानी तालिबान अफगान तालिबान से अलग है, लेकिन दोनों करीबी सहयोगी हैं।",
+          "why": "अफगानिस्तान में पाकिस्तानी हवाई हमलों के एक दिन बाद जनाजे में बड़े पैमाने पर नागरिक हताहत होना पाकिस्तान-अफगानिस्तान सीमा पर सुरक्षा तनाव और आपसी आरोपों को बढ़ा सकता है।",
+          "tags": [
+            "पाकिस्तान",
+            "आत्मघाती हमला",
+            "पाकिस्तानी तालिबान",
+            "अफगानिस्तान"
+          ]
+        },
+        "es": {
+          "title": "Un atentado suicida golpeó un funeral en la aldea de Qambar Khel, en la provincia pakistaní de Jaiber Pastunjuá; Channel 4 News, citando a funcionarios, dijo que al menos 27 personas murieron y al menos 20 resultaron heridas",
+          "location": "Pakistán · Qambar Khel",
+          "summary": "Un atentado suicida golpeó el jueves un funeral en la aldea de Qambar Khel, en la provincia de Jaiber Pastunjuá, en el noroeste de Pakistán. Channel 4 News, citando a funcionarios, dijo que al menos 27 personas murieron y al menos otras 20 resultaron heridas, y que los funcionarios lo describieron como uno de los ataques más mortíferos de los últimos años. La explosión ocurrió en una provincia fronteriza con Afganistán. Channel 4 dijo que nadie había reivindicado aún la autoría, pero que la policía provincial culpaba a los talibanes pakistaníes, conocidos como TTP, y que el TTP negó su participación. El ataque ocurrió un día después de que Pakistán lanzara ataques aéreos contra Afganistán; Pakistán dijo que los ataques apuntaban a escondites de militantes, mientras que los talibanes afganos dijeron que 12 personas murieron en esos ataques y que la mayoría eran mujeres y niños. Pakistán acusa a Afganistán de dar refugio a militantes; los talibanes pakistaníes son distintos de los talibanes afganos, pero están estrechamente aliados.",
+          "why": "Las numerosas víctimas civiles en un funeral, un día después de ataques aéreos pakistaníes en Afganistán, podrían agravar las tensiones de seguridad y las acusaciones mutuas en la frontera entre Pakistán y Afganistán.",
+          "tags": [
+            "Pakistán",
+            "Atentado suicida",
+            "Talibanes pakistaníes",
+            "Afganistán"
+          ]
+        },
+        "fr": {
+          "title": "Un attentat suicide a frappé des funérailles dans le village de Qambar Khel, dans la province pakistanaise de Khyber Pakhtunkhwa ; Channel 4 News, citant des responsables, a indiqué qu’au moins 27 personnes avaient été tuées et au moins 20 blessées",
+          "location": "Pakistan · Qambar Khel",
+          "summary": "Un attentat suicide a frappé jeudi des funérailles dans le village de Qambar Khel, dans la province de Khyber Pakhtunkhwa, au nord-ouest du Pakistan. Channel 4 News, citant des responsables, a indiqué qu’au moins 27 personnes avaient été tuées et au moins 20 autres blessées, et que les responsables le décrivaient comme l’un des attentats les plus meurtriers de ces dernières années. L’explosion s’est produite dans une province frontalière de l’Afghanistan. Channel 4 a dit que personne n’avait encore revendiqué l’attaque, mais que la police provinciale accusait les talibans pakistanais, connus sous le nom de TTP, et que le TTP niait toute implication. L’attentat est survenu un jour après des frappes aériennes pakistanaises en Afghanistan ; le Pakistan a dit que ces frappes visaient des caches de militants, tandis que les talibans afghans ont dit que 12 personnes avaient été tuées dans ces frappes et que la majorité étaient des femmes et des enfants. Le Pakistan accuse l’Afghanistan d’abriter des militants ; les talibans pakistanais sont distincts des talibans afghans, mais étroitement alliés.",
+          "why": "Le lourd bilan civil lors de funérailles, au lendemain de frappes aériennes pakistanaises en Afghanistan, pourrait aggraver les tensions sécuritaires et les accusations mutuelles à la frontière entre le Pakistan et l’Afghanistan.",
+          "tags": [
+            "Pakistan",
+            "Attentat suicide",
+            "Talibans pakistanais",
+            "Afghanistan"
+          ]
+        },
+        "ar": {
+          "title": "ضرب هجوم انتحاري جنازة في قرية قمبار خيل بإقليم خيبر بختونخوا في باكستان؛ وقالت قناة 4 نيوز نقلاً عن مسؤولين إن 27 شخصاً على الأقل قتلوا وأصيب 20 على الأقل",
+          "location": "باكستان · قمبار خيل",
+          "summary": "ضرب هجوم انتحاري يوم الخميس جنازة في قرية قمبار خيل بإقليم خيبر بختونخوا شمال غربي باكستان. وقالت قناة 4 نيوز نقلاً عن مسؤولين إن 27 شخصاً على الأقل قتلوا وأصيب 20 آخرون على الأقل، وإن المسؤولين وصفوه بأنه أحد أكثر الهجمات دموية في السنوات الأخيرة. ووقع الانفجار في إقليم يحد أفغانستان. وقالت القناة إنه لم تعلن أي جهة مسؤوليتها بعد، لكن شرطة الإقليم تلقي باللوم على حركة طالبان باكستان المعروفة باسم تي تي بي، ونفت الحركة تورطها. وجاء الهجوم بعد يوم من شن باكستان غارات جوية على أفغانستان؛ وقالت باكستان إن الغارات استهدفت مخابئ مسلحين، بينما قالت طالبان الأفغانية إن 12 شخصاً قتلوا في تلك الغارات وإن معظمهم من النساء والأطفال. وتتهم باكستان أفغانستان بإيواء مسلحين؛ وطالبان باكستان منفصلة عن طالبان الأفغانية لكنها حليفة وثيقة لها.",
+          "why": "سقوط عدد كبير من الضحايا المدنيين في جنازة، بعد يوم من غارات باكستانية على أفغانستان، قد يعمق التوتر الأمني والاتهام المتبادل على الحدود بين باكستان وأفغانستان.",
+          "tags": [
+            "باكستان",
+            "هجوم انتحاري",
+            "طالبان باكستان",
+            "أفغانستان"
+          ]
+        },
+        "ja": {
+          "title": "パキスタンのカイバル・パクトゥンクワ州カンバル・ヘル村の葬儀が自爆攻撃を受け、チャンネル4ニュースは当局者の話として少なくとも27人が死亡し、少なくとも20人が負傷したと伝えた",
+          "location": "パキスタン · カンバル・ヘル",
+          "summary": "パキスタン北西部カイバル・パクトゥンクワ州のカンバル・ヘル村で木曜日、葬儀が自爆攻撃を受けた。チャンネル4ニュースは当局者の話として、少なくとも27人が死亡し、少なくとも20人が負傷したと伝え、当局者は近年で最も死者の多い攻撃の一つだと述べたという。爆発はアフガニスタンと国境を接する州で起きた。チャンネル4は、まだ犯行声明を出した組織はないが、州警察はパキスタン・タリバン（TTP）の犯行だとしており、TTPは関与を否定していると伝えた。攻撃は、パキスタンがアフガニスタンに空爆を行った翌日に起きた。パキスタンは空爆が武装勢力の潜伏先を狙ったものだとし、アフガニスタンのタリバンはそれらの空爆で12人が死亡し、大半は女性と子どもだったと述べた。パキスタンはアフガニスタンが武装勢力をかくまっていると非難している。パキスタン・タリバンはアフガニスタンのタリバンとは別組織だが、緊密な同盟関係にある。",
+          "why": "アフガニスタンへのパキスタン空爆の翌日に葬儀で多数の民間人が犠牲になったことは、パキスタンとアフガニスタンの国境沿いの安全保障上の緊張と相互非難を深める可能性がある。",
+          "tags": [
+            "パキスタン",
+            "自爆攻撃",
+            "パキスタン・タリバン",
+            "アフガニスタン"
+          ]
+        },
+        "ko": {
+          "title": "파키스탄 카이베르파크툰크와주 캄바르켈 마을의 장례식이 자살 폭탄 공격을 받았고, 채널4 뉴스는 당국자를 인용해 최소 27명이 숨지고 최소 20명이 다쳤다고 전했다",
+          "location": "파키스탄 · 캄바르켈",
+          "summary": "파키스탄 북서부 카이베르파크툰크와주의 캄바르켈 마을에서 목요일 장례식이 자살 폭탄 공격을 받았다. 채널4 뉴스는 당국자를 인용해 최소 27명이 숨지고 최소 20명이 다쳤으며, 당국자들은 이를 최근 몇 년 사이 가장 치명적인 공격 중 하나라고 말했다고 전했다. 폭발은 아프가니스탄과 국경을 맞댄 주에서 일어났다. 채널4는 아직 책임을 주장한 조직은 없지만 주 경찰은 파키스탄 탈레반, 즉 TTP의 소행으로 보고 있으며 TTP는 연루를 부인했다고 전했다. 공격은 파키스탄이 아프가니스탄을 공습한 다음 날 일어났다. 파키스탄은 공습이 무장세력 은신처를 겨냥했다고 했고, 아프간 탈레반은 그 공습으로 12명이 숨졌으며 대부분이 여성과 어린이였다고 말했다. 파키스탄은 아프가니스탄이 무장세력을 숨겨 준다고 비난한다. 파키스탄 탈레반은 아프간 탈레반과 별개 조직이지만 긴밀한 동맹 관계다.",
+          "why": "아프가니스탄에 대한 파키스탄 공습 다음 날 장례식에서 다수의 민간인 사상자가 발생한 것은 파키스탄-아프가니스탄 국경의 안보 긴장과 상호 비난을 키울 수 있다.",
+          "tags": [
+            "파키스탄",
+            "자살 공격",
+            "파키스탄 탈레반",
+            "아프가니스탄"
+          ]
+        },
+        "id": {
+          "title": "Serangan bom bunuh diri menghantam pemakaman di desa Qambar Khel di provinsi Khyber Pakhtunkhwa, Pakistan; Channel 4 News, mengutip pejabat, mengatakan sedikitnya 27 orang tewas dan sedikitnya 20 terluka",
+          "location": "Pakistan · Qambar Khel",
+          "summary": "Serangan bom bunuh diri menghantam pemakaman pada hari Kamis di desa Qambar Khel di provinsi Khyber Pakhtunkhwa, barat laut Pakistan. Channel 4 News, mengutip pejabat, mengatakan sedikitnya 27 orang tewas dan sedikitnya 20 lainnya terluka, dan pejabat menyebutnya salah satu serangan paling mematikan dalam beberapa tahun terakhir. Ledakan terjadi di provinsi yang berbatasan dengan Afghanistan. Channel 4 mengatakan belum ada pihak yang mengklaim tanggung jawab, tetapi polisi provinsi menyalahkan Taliban Pakistan yang dikenal sebagai TTP, dan TTP membantah keterlibatan. Serangan itu terjadi sehari setelah Pakistan melancarkan serangan udara ke Afghanistan; Pakistan mengatakan serangan itu menargetkan persembunyian militan, sementara Taliban Afghanistan mengatakan 12 orang tewas dalam serangan tersebut dan mayoritas adalah perempuan dan anak-anak. Pakistan menuduh Afghanistan melindungi militan; Taliban Pakistan terpisah dari Taliban Afghanistan tetapi bersekutu erat.",
+          "why": "Korban sipil dalam jumlah besar di sebuah pemakaman, sehari setelah serangan udara Pakistan di Afghanistan, dapat memperdalam ketegangan keamanan dan saling tuduh di perbatasan Pakistan-Afghanistan.",
+          "tags": [
+            "Pakistan",
+            "Serangan bunuh diri",
+            "Taliban Pakistan",
+            "Afghanistan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "埃塞俄比亚",
+        "埃及",
+        "尼罗河",
+        "赔偿"
+      ],
+      "why": "巨额索赔把尼罗河用水争议推向新的外交和法律层面，可能加剧埃塞俄比亚与埃及之间的紧张。",
+      "id": "2136054289642422764",
+      "title": "【埃塞俄比亚·亚的斯亚贝巴】埃塞俄比亚正寻求埃及赔偿超过225亿美元，指称埃及干预其水利开发项目；一份政府研究草案认定超过23个项目受到融资困难影响",
+      "location": "埃塞俄比亚·亚的斯亚贝巴",
+      "summary": "埃塞俄比亚正寻求埃及赔偿超过225亿美元，指称埃及干预其水利开发项目。一份政府研究草案认定，有超过23个项目受到融资困难影响。埃塞俄比亚还寻求埃及和苏丹为尼罗河流域保护提供资金。这一赔偿要求为围绕尼罗河的长期争端增添了新的财务维度。尼罗河水资源分配长期涉及上游国家的水电和灌溉开发，以及下游埃及和苏丹的用水权益。",
+      "publishedAt": "2026-12-25T08:05:00+08:00",
+      "url": "https://x.com/BusInsiderSSA/status/2136054289642422764",
+      "lat": 9.032,
+      "lng": 38.7469,
+      "i18n": {
+        "en": {
+          "title": "Ethiopia is seeking more than $22.5 billion in compensation from Egypt over alleged interference with its water development projects; a draft government study identified more than 23 projects affected by financing difficulties",
+          "location": "Ethiopia · Addis Ababa",
+          "summary": "Ethiopia is seeking more than $22.5 billion in compensation from Egypt over alleged interference with its water development projects. A draft government study identified more than 23 projects affected by financing difficulties. Ethiopia is also seeking financial contributions from Egypt and Sudan towards Nile Basin conservation. The compensation demand adds a new financial dimension to the decades-long dispute over the Nile River. Allocation of Nile water has long involved upstream countries’ hydropower and irrigation development and the water rights of downstream Egypt and Sudan.",
+          "why": "A compensation claim of this size moves the Nile water dispute onto a new diplomatic and legal track and could increase tension between Ethiopia and Egypt.",
+          "tags": [
+            "Ethiopia",
+            "Egypt",
+            "Nile",
+            "Compensation"
+          ]
+        },
+        "hi": {
+          "title": "इथियोपिया अपने जल विकास परियोजनाओं में कथित हस्तक्षेप को लेकर मिस्र से 22.5 अरब डॉलर से अधिक मुआवजे की मांग कर रहा है; एक मसौदा सरकारी अध्ययन में वित्तपोषण कठिनाइयों से प्रभावित 23 से अधिक परियोजनाओं की पहचान की गई",
+          "location": "इथियोपिया · अदीस अबाबा",
+          "summary": "इथियोपिया अपने जल विकास परियोजनाओं में कथित हस्तक्षेप को लेकर मिस्र से 22.5 अरब डॉलर से अधिक मुआवजे की मांग कर रहा है। एक मसौदा सरकारी अध्ययन में वित्तपोषण कठिनाइयों से प्रभावित 23 से अधिक परियोजनाओं की पहचान की गई। इथियोपिया नील बेसिन संरक्षण के लिए मिस्र और सूडान से वित्तीय योगदान भी मांग रहा है। यह मुआवजा मांग नील नदी पर दशकों पुराने विवाद में एक नया वित्तीय आयाम जोड़ती है। नील जल का बंटवारा लंबे समय से ऊपरी देशों के जलविद्युत और सिंचाई विकास तथा निचले मिस्र और सूडान के जल अधिकारों से जुड़ा रहा है।",
+          "why": "इतनी बड़ी मुआवजा मांग नील जल विवाद को नए कूटनीतिक और कानूनी रास्ते पर ले जाती है और इथियोपिया तथा मिस्र के बीच तनाव बढ़ा सकती है।",
+          "tags": [
+            "इथियोपिया",
+            "मिस्र",
+            "नील",
+            "मुआवजा"
+          ]
+        },
+        "es": {
+          "title": "Etiopía busca más de 22.500 millones de dólares en compensación de Egipto por una presunta interferencia en sus proyectos de desarrollo hídrico; un borrador de estudio gubernamental identificó más de 23 proyectos afectados por dificultades de financiación",
+          "location": "Etiopía · Adís Abeba",
+          "summary": "Etiopía busca más de 22.500 millones de dólares en compensación de Egipto por una presunta interferencia en sus proyectos de desarrollo hídrico. Un borrador de estudio gubernamental identificó más de 23 proyectos afectados por dificultades de financiación. Etiopía también busca contribuciones financieras de Egipto y Sudán para la conservación de la cuenca del Nilo. La demanda de compensación añade una nueva dimensión financiera a la disputa de décadas sobre el río Nilo. El reparto del agua del Nilo ha implicado durante mucho tiempo el desarrollo hidroeléctrico y de riego de los países río arriba y los derechos de agua de Egipto y Sudán, río abajo.",
+          "why": "Una reclamación de compensación de esta magnitud lleva la disputa por el agua del Nilo a un nuevo plano diplomático y jurídico y podría aumentar la tensión entre Etiopía y Egipto.",
+          "tags": [
+            "Etiopía",
+            "Egipto",
+            "Nilo",
+            "Compensación"
+          ]
+        },
+        "fr": {
+          "title": "L’Éthiopie demande plus de 22,5 milliards de dollars d’indemnisation à l’Égypte pour une ingérence présumée dans ses projets de développement hydraulique ; un projet d’étude gouvernementale a recensé plus de 23 projets touchés par des difficultés de financement",
+          "location": "Éthiopie · Addis-Abeba",
+          "summary": "L’Éthiopie demande plus de 22,5 milliards de dollars d’indemnisation à l’Égypte pour une ingérence présumée dans ses projets de développement hydraulique. Un projet d’étude gouvernementale a recensé plus de 23 projets touchés par des difficultés de financement. L’Éthiopie demande aussi des contributions financières de l’Égypte et du Soudan pour la conservation du bassin du Nil. Cette demande d’indemnisation ajoute une nouvelle dimension financière au différend de plusieurs décennies sur le Nil. Le partage des eaux du Nil concerne depuis longtemps le développement hydroélectrique et l’irrigation des pays d’amont, ainsi que les droits d’eau de l’Égypte et du Soudan en aval.",
+          "why": "Une demande d’indemnisation de cette ampleur place le différend sur les eaux du Nil sur un nouveau terrain diplomatique et juridique et pourrait accroître les tensions entre l’Éthiopie et l’Égypte.",
+          "tags": [
+            "Éthiopie",
+            "Égypte",
+            "Nil",
+            "Indemnisation"
+          ]
+        },
+        "ar": {
+          "title": "تسعى إثيوبيا للحصول على تعويض يزيد على 22.5 مليار دولار من مصر بسبب تدخل مزعوم في مشاريعها لتنمية المياه؛ وحددت مسودة دراسة حكومية أكثر من 23 مشروعاً تأثر بصعوبات التمويل",
+          "location": "إثيوبيا · أديس أبابا",
+          "summary": "تسعى إثيوبيا للحصول على تعويض يزيد على 22.5 مليار دولار من مصر بسبب تدخل مزعوم في مشاريعها لتنمية المياه. وحددت مسودة دراسة حكومية أكثر من 23 مشروعاً تأثر بصعوبات التمويل. كما تسعى إثيوبيا إلى مساهمات مالية من مصر والسودان لحفظ حوض النيل. ويضيف طلب التعويض بعداً مالياً جديداً إلى النزاع المستمر منذ عقود حول نهر النيل. وارتبط توزيع مياه النيل منذ زمن طويل بتنمية الطاقة الكهرومائية والري في دول المنبع وبحقوق المياه في مصر والسودان عند المصب.",
+          "why": "مطالبة تعويض بهذا الحجم تنقل نزاع مياه النيل إلى مسار دبلوماسي وقانوني جديد وقد تزيد التوتر بين إثيوبيا ومصر.",
+          "tags": [
+            "إثيوبيا",
+            "مصر",
+            "النيل",
+            "تعويض"
+          ]
+        },
+        "ja": {
+          "title": "エチオピアは、水開発事業への干渉があったとしてエジプトに225億ドル超の補償を求めており、政府の調査草案は資金調達難の影響を受けた事業が23件超あるとした",
+          "location": "エチオピア · アディスアベバ",
+          "summary": "エチオピアは、自国の水開発事業への干渉があったとして、エジプトに225億ドルを超える補償を求めている。政府の調査草案は、資金調達の困難の影響を受けた事業が23件を超えるとした。エチオピアはまた、ナイル川流域の保全に向けてエジプトとスーダンに資金拠出を求めている。この補償要求は、ナイル川をめぐる数十年にわたる紛争に新たな財政的側面を加える。ナイル川の水配分は長く、上流国の水力発電と灌漑の開発、および下流のエジプトとスーダンの水利権に関わってきた。",
+          "why": "これほどの規模の補償請求は、ナイル川の水をめぐる争いを新たな外交・法的な局面に移し、エチオピアとエジプトの緊張を高める可能性がある。",
+          "tags": [
+            "エチオピア",
+            "エジプト",
+            "ナイル",
+            "補償"
+          ]
+        },
+        "ko": {
+          "title": "에티오피아가 물 개발 사업에 대한 간섭이 있었다며 이집트에 225억 달러가 넘는 배상을 요구하고 있으며, 정부 연구 초안은 자금 조달 어려움의 영향을 받은 사업이 23개를 넘는다고 밝혔다",
+          "location": "에티오피아 · 아디스아바바",
+          "summary": "에티오피아는 자국의 물 개발 사업에 대한 간섭이 있었다며 이집트에 225억 달러가 넘는 배상을 요구하고 있다. 정부 연구 초안은 자금 조달 어려움의 영향을 받은 사업이 23개를 넘는다고 확인했다. 에티오피아는 또한 나일강 유역 보전을 위해 이집트와 수단의 재정 기여를 요구하고 있다. 이 배상 요구는 나일강을 둘러싼 수십 년간의 분쟁에 새로운 재정적 차원을 더한다. 나일강 물 배분은 오랫동안 상류 국가의 수력 발전과 관개 개발, 그리고 하류 이집트와 수단의 물 권리와 관련되어 왔다.",
+          "why": "이 규모의 배상 요구는 나일강 물 분쟁을 새로운 외교·법적 국면으로 옮기며 에티오피아와 이집트 사이의 긴장을 높일 수 있다.",
+          "tags": [
+            "에티오피아",
+            "이집트",
+            "나일",
+            "배상"
+          ]
+        },
+        "id": {
+          "title": "Ethiopia sedang meminta kompensasi lebih dari 22,5 miliar dolar AS dari Mesir atas dugaan campur tangan terhadap proyek pengembangan airnya; draf studi pemerintah mengidentifikasi lebih dari 23 proyek yang terdampak kesulitan pendanaan",
+          "location": "Ethiopia · Addis Ababa",
+          "summary": "Ethiopia sedang meminta kompensasi lebih dari 22,5 miliar dolar AS dari Mesir atas dugaan campur tangan terhadap proyek pengembangan airnya. Draf studi pemerintah mengidentifikasi lebih dari 23 proyek yang terdampak kesulitan pendanaan. Ethiopia juga meminta kontribusi keuangan dari Mesir dan Sudan untuk konservasi Daerah Aliran Sungai Nil. Tuntutan kompensasi ini menambah dimensi keuangan baru pada sengketa puluhan tahun atas Sungai Nil. Pembagian air Nil telah lama melibatkan pengembangan pembangkit listrik tenaga air dan irigasi negara-negara hulu serta hak air Mesir dan Sudan di hilir.",
+          "why": "Tuntutan kompensasi sebesar ini memindahkan sengketa air Nil ke jalur diplomatik dan hukum yang baru dan dapat meningkatkan ketegangan antara Ethiopia dan Mesir.",
+          "tags": [
+            "Ethiopia",
+            "Mesir",
+            "Nil",
+            "Kompensasi"
+          ]
+        }
+      }
+    },
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "美国",
+        "特朗普",
+        "外包",
+        "就业"
+      ],
+      "why": "备忘录把白领岗位外包提升为联邦政策审查对象，可能影响大型企业的海外用工安排和联邦承包规则。",
+      "id": "2136095379888210260",
+      "title": "【美国·华盛顿】美国总统特朗普签署总统备忘录，针对企业把白领岗位外包到海外，并点名克罗格计划削减约3000个公司职位、占其公司员工的37%",
+      "location": "美国·华盛顿",
+      "summary": "美国总统特朗普签署一份总统备忘录，针对美国企业把白领岗位外包到海外。备忘录点名克罗格，称该公司最近宣布计划削减3000个公司职位，占其公司员工的37%，并在海外设立全球能力中心，雇用财务分析师、审计人员、物流专家和房地产专业人员。备忘录称，美国企业目前运营近1800个海外全球能力中心，雇用估计200万名外国员工，四年间增加27%。特朗普下令在45天内评估外包白领岗位的经济影响，并在90天内审查联邦采购，研究如何阻止或限制联邦承包商外包。美国劳工部表示，正与经济顾问委员会和商务部合作，应对企业外包白领岗位。",
+      "publishedAt": "2026-12-25T08:05:00+08:00",
+      "url": "https://x.com/EricLDaugh/status/2136095379888210260",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "i18n": {
+        "en": {
+          "title": "US President Donald Trump signed a presidential memorandum targeting the offshoring of white-collar jobs, and named Kroger’s plan to eliminate about 3,000 corporate positions, 37 percent of its corporate workforce",
+          "location": "United States · Washington",
+          "summary": "US President Donald Trump signed a presidential memorandum targeting the corporate offshoring of American white-collar jobs. The memorandum named Kroger, saying the company recently announced a plan to eliminate 3,000 corporate positions, representing 37 percent of its corporate workforce, and establish a new overseas global capability center employing financial analysts, auditors, logistics specialists and real estate professionals. The memorandum said US corporations now run nearly 1,800 overseas global capability centers employing an estimated 2 million foreign workers, up 27 percent in four years. Trump ordered a 45-day economic assessment of offshored white-collar jobs and a 90-day review of federal procurement to see how to discourage or prohibit offshoring by federal contractors. The US Labor Department said it is working with the Council of Economic Advisers and the Commerce Department to address the corporate offshoring of white-collar jobs.",
+          "why": "The memorandum makes white-collar offshoring a subject of federal policy review and could affect large companies’ overseas staffing and federal contracting rules.",
+          "tags": [
+            "United States",
+            "Trump",
+            "Offshoring",
+            "Employment"
+          ]
+        },
+        "hi": {
+          "title": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने व्हाइट-कॉलर नौकरियों के विदेश में स्थानांतरण को लेकर एक राष्ट्रपति ज्ञापन पर हस्ताक्षर किए, और क्रोगर की लगभग 3,000 कॉर्पोरेट पद समाप्त करने की योजना का उल्लेख किया, जो उसके कॉर्पोरेट कर्मचारियों का 37 प्रतिशत है",
+          "location": "संयुक्त राज्य अमेरिका · वाशिंगटन",
+          "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने अमेरिकी व्हाइट-कॉलर नौकरियों को कंपनियों द्वारा विदेश भेजने को लेकर एक राष्ट्रपति ज्ञापन पर हस्ताक्षर किए। ज्ञापन में क्रोगर का नाम लिया गया और कहा गया कि कंपनी ने हाल ही में 3,000 कॉर्पोरेट पद समाप्त करने की योजना की घोषणा की, जो उसके कॉर्पोरेट कर्मचारियों का 37 प्रतिशत है, और विदेश में एक नया वैश्विक क्षमता केंद्र स्थापित करने की योजना बनाई, जहां वित्तीय विश्लेषक, लेखा परीक्षक, रसद विशेषज्ञ और रियल एस्टेट पेशेवर काम करेंगे। ज्ञापन में कहा गया कि अमेरिकी कंपनियां अब लगभग 1,800 विदेशी वैश्विक क्षमता केंद्र चलाती हैं, जिनमें अनुमानित 20 लाख विदेशी कर्मचारी हैं, और यह संख्या चार वर्षों में 27 प्रतिशत बढ़ी है। ट्रंप ने विदेश भेजी गई व्हाइट-कॉलर नौकरियों का 45 दिनों में आर्थिक आकलन और संघीय खरीद की 90 दिनों में समीक्षा का आदेश दिया, ताकि देखा जा सके कि संघीय ठेकेदारों द्वारा विदेश में काम भेजने को कैसे रोका या हतोत्साहित किया जाए। अमेरिकी श्रम विभाग ने कहा कि वह व्हाइट-कॉलर नौकरियों के कॉर्पोरेट विदेश स्थानांतरण से निपटने के लिए आर्थिक सलाहकार परिषद और वाणिज्य विभाग के साथ काम कर रहा है।",
+          "why": "यह ज्ञापन व्हाइट-कॉलर नौकरियों के विदेश स्थानांतरण को संघीय नीति समीक्षा का विषय बनाता है और बड़ी कंपनियों की विदेशी स्टाफिंग तथा संघीय ठेका नियमों को प्रभावित कर सकता है।",
+          "tags": [
+            "संयुक्त राज्य अमेरिका",
+            "ट्रंप",
+            "विदेश में नौकरी स्थानांतरण",
+            "रोजगार"
+          ]
+        },
+        "es": {
+          "title": "El presidente de Estados Unidos, Donald Trump, firmó un memorando presidencial contra la deslocalización de empleos de oficina, y mencionó el plan de Kroger de eliminar unos 3.000 puestos corporativos, el 37 por ciento de su plantilla corporativa",
+          "location": "Estados Unidos · Washington",
+          "summary": "El presidente de Estados Unidos, Donald Trump, firmó un memorando presidencial contra la deslocalización empresarial de empleos de oficina estadounidenses. El memorando mencionó a Kroger y dijo que la empresa anunció recientemente un plan para eliminar 3.000 puestos corporativos, el 37 por ciento de su plantilla corporativa, y establecer un nuevo centro global de capacidades en el extranjero que emplearía a analistas financieros, auditores, especialistas en logística y profesionales inmobiliarios. El memorando dijo que las empresas estadounidenses operan ahora casi 1.800 centros globales de capacidades en el extranjero, con unos 2 millones de trabajadores extranjeros, un aumento del 27 por ciento en cuatro años. Trump ordenó una evaluación económica de 45 días sobre los empleos de oficina deslocalizados y una revisión de 90 días de la contratación federal para ver cómo desalentar o prohibir la deslocalización por parte de contratistas federales. El Departamento de Trabajo de Estados Unidos dijo que trabaja con el Consejo de Asesores Económicos y el Departamento de Comercio para abordar la deslocalización empresarial de empleos de oficina.",
+          "why": "El memorando convierte la deslocalización de empleos de oficina en objeto de revisión de la política federal y podría afectar la plantilla en el extranjero de grandes empresas y las normas de contratación federal.",
+          "tags": [
+            "Estados Unidos",
+            "Trump",
+            "Deslocalización",
+            "Empleo"
+          ]
+        },
+        "fr": {
+          "title": "Le président américain Donald Trump a signé un mémorandum présidentiel visant la délocalisation d’emplois de cols blancs, et a cité le projet de Kroger de supprimer environ 3 000 postes au siège, soit 37 pour cent de ses effectifs de siège",
+          "location": "États-Unis · Washington",
+          "summary": "Le président américain Donald Trump a signé un mémorandum présidentiel visant la délocalisation par les entreprises d’emplois américains de cols blancs. Le mémorandum a cité Kroger, indiquant que l’entreprise avait récemment annoncé un projet de supprimer 3 000 postes au siège, soit 37 pour cent de ses effectifs de siège, et de créer un nouveau centre mondial de compétences à l’étranger employant des analystes financiers, des auditeurs, des spécialistes de la logistique et des professionnels de l’immobilier. Le mémorandum indique que les entreprises américaines exploitent désormais près de 1 800 centres mondiaux de compétences à l’étranger, employant environ 2 millions de travailleurs étrangers, en hausse de 27 pour cent en quatre ans. Trump a ordonné une évaluation économique de 45 jours des emplois de cols blancs délocalisés et un examen de 90 jours des marchés publics fédéraux afin de voir comment décourager ou interdire la délocalisation par les contractants fédéraux. Le département américain du Travail a dit travailler avec le Conseil des conseillers économiques et le département du Commerce pour traiter la délocalisation par les entreprises des emplois de cols blancs.",
+          "why": "Le mémorandum fait de la délocalisation des emplois de cols blancs un objet d’examen de la politique fédérale et pourrait affecter les effectifs à l’étranger des grandes entreprises et les règles des marchés fédéraux.",
+          "tags": [
+            "États-Unis",
+            "Trump",
+            "Délocalisation",
+            "Emploi"
+          ]
+        },
+        "ar": {
+          "title": "وقّع الرئيس الأمريكي دونالد ترامب مذكرة رئاسية تستهدف نقل وظائف ذوي الياقات البيضاء إلى الخارج، وذكر خطة كروجر لإلغاء نحو 3000 وظيفة في مقر الشركة، أي 37 في المئة من قوتها العاملة في المقر",
+          "location": "الولايات المتحدة · واشنطن",
+          "summary": "وقّع الرئيس الأمريكي دونالد ترامب مذكرة رئاسية تستهدف نقل الشركات الأمريكية وظائف ذوي الياقات البيضاء إلى الخارج. وذكرت المذكرة شركة كروجر، وقالت إنها أعلنت مؤخراً خطة لإلغاء 3000 وظيفة في مقر الشركة، تمثل 37 في المئة من قوتها العاملة في المقر، وإنشاء مركز عالمي جديد للقدرات في الخارج يوظف محللين ماليين ومدققين ومتخصصين في الخدمات اللوجستية ومهنيين عقاريين. وقالت المذكرة إن الشركات الأمريكية تدير الآن نحو 1800 مركز عالمي للقدرات في الخارج يعمل فيها نحو مليوني عامل أجنبي، بزيادة 27 في المئة خلال أربع سنوات. وأمر ترامب بتقييم اقتصادي خلال 45 يوماً لوظائف ذوي الياقات البيضاء المنقولة إلى الخارج، وبمراجعة خلال 90 يوماً للمشتريات الفيدرالية لبحث كيفية تثبيط أو منع المتعاقدين الفيدراليين من نقل العمل إلى الخارج. وقالت وزارة العمل الأمريكية إنها تعمل مع مجلس المستشارين الاقتصاديين ووزارة التجارة لمعالجة نقل الشركات وظائف ذوي الياقات البيضاء إلى الخارج.",
+          "why": "تجعل المذكرة نقل وظائف ذوي الياقات البيضاء إلى الخارج موضوعاً لمراجعة السياسة الفيدرالية، وقد تؤثر في توظيف الشركات الكبرى في الخارج وفي قواعد التعاقد الفيدرالي.",
+          "tags": [
+            "الولايات المتحدة",
+            "ترامب",
+            "نقل الوظائف إلى الخارج",
+            "التوظيف"
+          ]
+        },
+        "ja": {
+          "title": "トランプ米大統領はホワイトカラー職の海外移転を対象とする大統領覚書に署名し、クローガーが本社職約3000人、本社従業員の37パーセントを削減する計画に言及した",
+          "location": "アメリカ · ワシントン",
+          "summary": "ドナルド・トランプ米大統領は、米国企業によるホワイトカラー職の海外移転を対象とする大統領覚書に署名した。覚書はクローガーを挙げ、同社が最近、本社職3000人、本社従業員の37パーセントを削減し、海外に新たなグローバル・ケイパビリティ・センターを設けて財務アナリスト、監査担当、物流専門家、不動産の専門職を雇用する計画を発表したと述べた。覚書は、米国企業が現在、海外で約1800のグローバル・ケイパビリティ・センターを運営し、推定200万人の外国人労働者を雇用しており、4年間で27パーセント増えたとした。トランプは、海外に移転されたホワイトカラー職について45日以内に経済評価を行い、連邦調達について90日以内に見直し、連邦契約業者による海外移転をどう抑制または禁止するかを検討するよう命じた。米労働省は、ホワイトカラー職の企業による海外移転に対処するため、経済諮問委員会および商務省と連携していると述べた。",
+          "why": "この覚書はホワイトカラー職の海外移転を連邦政策の見直し対象とし、大企業の海外での雇用や連邦契約の規則に影響する可能性がある。",
+          "tags": [
+            "アメリカ",
+            "トランプ",
+            "海外移転",
+            "雇用"
+          ]
+        },
+        "ko": {
+          "title": "도널드 트럼프 미국 대통령이 화이트칼라 일자리의 해외 이전을 겨냥한 대통령 각서에 서명하고, 크로거가 본사 인력의 37퍼센트인 약 3000개 본사 일자리를 줄이려는 계획을 지목했다",
+          "location": "미국 · 워싱턴",
+          "summary": "도널드 트럼프 미국 대통령은 미국 기업이 화이트칼라 일자리를 해외로 이전하는 것을 겨냥한 대통령 각서에 서명했다. 각서는 크로거를 지목하며, 이 회사가 최근 본사 인력의 37퍼센트인 본사 일자리 3000개를 줄이고 해외에 새로운 글로벌 역량 센터를 세워 재무 분석가, 감사 담당자, 물류 전문가, 부동산 전문가를 고용할 계획을 발표했다고 밝혔다. 각서는 미국 기업들이 현재 해외에서 약 1800개의 글로벌 역량 센터를 운영하며 추정 200만 명의 외국인 노동자를 고용하고 있고, 4년 동안 27퍼센트 늘었다고 했다. 트럼프는 해외로 이전된 화이트칼라 일자리에 대해 45일 안에 경제 평가를 하고, 연방 조달에 대해 90일 안에 검토해 연방 계약업체의 해외 이전을 어떻게 억제하거나 금지할지 살피라고 지시했다. 미국 노동부는 기업의 화이트칼라 일자리 해외 이전에 대응하기 위해 경제자문위원회 및 상무부와 협력하고 있다고 밝혔다.",
+          "why": "이 각서는 화이트칼라 일자리의 해외 이전을 연방 정책 검토 대상으로 삼으며, 대기업의 해외 고용과 연방 계약 규칙에 영향을 줄 수 있다.",
+          "tags": [
+            "미국",
+            "트럼프",
+            "해외 이전",
+            "고용"
+          ]
+        },
+        "id": {
+          "title": "Presiden AS Donald Trump menandatangani memorandum presiden yang menyasar pemindahan pekerjaan kerah putih ke luar negeri, dan menyebut rencana Kroger menghapus sekitar 3.000 posisi korporat, 37 persen tenaga kerja korporatnya",
+          "location": "Amerika Serikat · Washington",
+          "summary": "Presiden AS Donald Trump menandatangani memorandum presiden yang menyasar pemindahan pekerjaan kerah putih Amerika oleh perusahaan ke luar negeri. Memorandum itu menyebut Kroger, mengatakan perusahaan tersebut baru-baru ini mengumumkan rencana menghapus 3.000 posisi korporat, yang mewakili 37 persen tenaga kerja korporatnya, dan mendirikan pusat kapabilitas global baru di luar negeri yang mempekerjakan analis keuangan, auditor, spesialis logistik, dan profesional properti. Memorandum itu mengatakan perusahaan AS kini menjalankan hampir 1.800 pusat kapabilitas global di luar negeri yang mempekerjakan sekitar 2 juta pekerja asing, naik 27 persen dalam empat tahun. Trump memerintahkan penilaian ekonomi selama 45 hari atas pekerjaan kerah putih yang dipindahkan ke luar negeri dan tinjauan pengadaan federal selama 90 hari untuk melihat bagaimana mencegah atau melarang kontraktor federal memindahkan pekerjaan ke luar negeri. Departemen Tenaga Kerja AS mengatakan pihaknya bekerja sama dengan Dewan Penasihat Ekonomi dan Departemen Perdagangan untuk menangani pemindahan pekerjaan kerah putih oleh perusahaan ke luar negeri.",
+          "why": "Memorandum ini menjadikan pemindahan pekerjaan kerah putih ke luar negeri sebagai bahan tinjauan kebijakan federal dan dapat memengaruhi penempatan tenaga kerja luar negeri perusahaan besar serta aturan kontrak federal.",
+          "tags": [
+            "Amerika Serikat",
+            "Trump",
+            "Pemindahan ke luar negeri",
+            "Ketenagakerjaan"
+          ]
+        }
+      }
+    },
     {
       "region": "欧洲",
       "source": "X 热点",
