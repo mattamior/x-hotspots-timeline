@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-26T08:05:00+08:00",
+  "updatedAt": "2026-12-26T12:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "拉美",
+      "source": "X 热点",
+      "tags": [
+        "古巴",
+        "美国",
+        "军事",
+        "加勒比"
+      ],
+      "why": "美舰靠近古巴海岸，加上特朗普未排除军事行动，使美古紧张从经济和外交施压进一步转向军事层面。",
+      "id": "2136633129691419126",
+      "title": "【古巴·哈瓦那】路透社报道，美国海军远征海上基地舰“赫舍尔·伍迪·威廉斯”号出现在古巴北部沿海，视频显示该舰距普拉亚科瓦鲁维亚斯约12公里；特朗普表示将在“未来几周内”决定是否有必要对古巴采取军事行动",
+      "location": "古巴·哈瓦那",
+      "summary": "路透社报道，美国海军远征海上基地舰“赫舍尔·伍迪·威廉斯”号出现在古巴北部沿海。半岛电视台援引路透社称，一艘邮轮乘客周四拍摄的视频显示，该舰距普拉亚科瓦鲁维亚斯约12公里，路透社已核实这段视频。美国总统特朗普周四表示，将在“未来几周内”决定是否有必要对古巴发起军事行动，并称这个由共产党领导的岛国不能拥有威胁美国的进攻性武器。华盛顿数月来切断对古巴的燃料供应，加深经济危机并冲击旅游业，岛上持续停电。特立尼达和多巴哥周四宣布撤回驻古巴外交人员。",
+      "publishedAt": "2026-12-26T12:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2136633129691419126",
+      "lat": 23.1136,
+      "lng": -82.3666,
+      "i18n": {
+        "en": {
+          "title": "Reuters reported that the US Navy expeditionary sea base USS Hershel \"Woody\" Williams was seen off Cuba's northern coast, with video showing it about 12 kilometers from Playa Covarrubias; Trump said he would decide in the \"next couple of weeks\" whether military operations against Cuba were necessary",
+          "location": "Cuba · Havana",
+          "summary": "Reuters reported that the US Navy expeditionary sea base USS Hershel \"Woody\" Williams was seen off Cuba's northern coast. Al Jazeera, citing Reuters, said video filmed on Thursday by passengers on a cruise ship showed the vessel about 12 kilometers from Playa Covarrubias, and Reuters verified the video. US President Donald Trump said on Thursday that he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, and insisted the communist-led island cannot have offensive weapons that threaten the United States. Washington has cut off fuel supplies to Cuba for months, deepening an economic crisis, hitting tourism and leaving the island with rolling blackouts. Trinidad and Tobago announced on Thursday that it was withdrawing its diplomatic personnel from Cuba.",
+          "why": "A US warship close to Cuba's coast, together with Trump not ruling out military action, pushes US-Cuba tensions from economic and diplomatic pressure further toward the military sphere.",
+          "tags": [
+            "Cuba",
+            "United States",
+            "military",
+            "Caribbean"
+          ]
+        },
+        "hi": {
+          "title": "रॉयटर्स ने बताया कि अमेरिकी नौसेना का एक्सपेडिशनरी सी बेस यूएसएस हर्शेल \"वुडी\" विलियम्स क्यूबा के उत्तरी तट के पास दिखा, वीडियो में यह प्लाया कोवारुबियास से लगभग 12 किलोमीटर दूर था; ट्रंप ने कहा कि वे \"अगले कुछ हफ्तों\" में तय करेंगे कि क्यूबा के खिलाफ सैन्य कार्रवाई जरूरी है या नहीं",
+          "location": "क्यूबा · हवाना",
+          "summary": "रॉयटर्स ने बताया कि अमेरिकी नौसेना का एक्सपेडिशनरी सी बेस यूएसएस हर्शेल \"वुडी\" विलियम्स क्यूबा के उत्तरी तट के पास दिखा। अल जजीरा ने रॉयटर्स के हवाले से कहा कि गुरुवार को एक क्रूज जहाज के यात्रियों द्वारा लिया गया वीडियो दिखाता है कि यह पोत प्लाया कोवारुबियास से लगभग 12 किलोमीटर दूर था, और रॉयटर्स ने वीडियो की पुष्टि की। अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने गुरुवार को कहा कि वे \"अगले कुछ हफ्तों\" में तय करेंगे कि क्यूबा के खिलाफ सैन्य अभियान शुरू करना जरूरी है या नहीं, और कहा कि कम्युनिस्ट नेतृत्व वाला यह द्वीप अमेरिका को धमकी देने वाले आक्रामक हथियार नहीं रख सकता। वाशिंगटन ने महीनों से क्यूबा को ईंधन आपूर्ति काट रखी है, जिससे आर्थिक संकट गहराया, पर्यटन प्रभावित हुआ और द्वीप पर बार-बार बिजली कटौती हो रही है। त्रिनिदाद और टोबैगो ने गुरुवार को क्यूबा से अपने राजनयिक कर्मियों को वापस बुलाने की घोषणा की।",
+          "why": "क्यूबा के तट के पास अमेरिकी युद्धपोत और ट्रंप द्वारा सैन्य कार्रवाई से इनकार न करना, अमेरिका-क्यूबा तनाव को आर्थिक और राजनयिक दबाव से सैन्य स्तर की ओर आगे बढ़ाता है।",
+          "tags": [
+            "क्यूबा",
+            "अमेरिका",
+            "सैन्य",
+            "कैरेबियाई"
+          ]
+        },
+        "es": {
+          "title": "Reuters informó que la base marítima expedicionaria de la Armada de Estados Unidos USS Hershel \"Woody\" Williams fue vista frente a la costa norte de Cuba, y un video la muestra a unos 12 kilómetros de Playa Covarrubias; Trump dijo que decidirá en las \"próximas semanas\" si son necesarias operaciones militares contra Cuba",
+          "location": "Cuba · La Habana",
+          "summary": "Reuters informó que la base marítima expedicionaria de la Armada de Estados Unidos USS Hershel \"Woody\" Williams fue vista frente a la costa norte de Cuba. Al Jazeera, citando a Reuters, dijo que un video grabado el jueves por pasajeros de un crucero mostraba el buque a unos 12 kilómetros de Playa Covarrubias, y Reuters verificó el video. El presidente estadounidense Donald Trump dijo el jueves que decidiría en las \"próximas semanas\" si era necesario lanzar operaciones militares contra Cuba, e insistió en que la isla gobernada por los comunistas no puede tener armas ofensivas que amenacen a Estados Unidos. Washington lleva meses cortando el suministro de combustible a Cuba, lo que ha profundizado la crisis económica, golpeado el turismo y dejado a la isla con apagones recurrentes. Trinidad y Tobago anunció el jueves que retiraba a su personal diplomático de Cuba.",
+          "why": "Un buque de guerra estadounidense cerca de la costa de Cuba, junto con que Trump no descarte una acción militar, lleva la tensión entre Estados Unidos y Cuba de la presión económica y diplomática hacia el plano militar.",
+          "tags": [
+            "Cuba",
+            "Estados Unidos",
+            "militar",
+            "Caribe"
+          ]
+        },
+        "fr": {
+          "title": "Reuters a rapporté que la base maritime expéditionnaire de la marine américaine USS Hershel \"Woody\" Williams a été aperçue au large de la côte nord de Cuba, une vidéo la montrant à environ 12 kilomètres de Playa Covarrubias ; Trump a dit qu'il déciderait dans les \"prochaines semaines\" si des opérations militaires contre Cuba étaient nécessaires",
+          "location": "Cuba · La Havane",
+          "summary": "Reuters a rapporté que la base maritime expéditionnaire de la marine américaine USS Hershel \"Woody\" Williams a été aperçue au large de la côte nord de Cuba. Al Jazeera, citant Reuters, a indiqué qu'une vidéo filmée jeudi par des passagers d'un navire de croisière montrait le bâtiment à environ 12 kilomètres de Playa Covarrubias, et Reuters a vérifié la vidéo. Le président américain Donald Trump a déclaré jeudi qu'il déciderait dans les \"prochaines semaines\" s'il était nécessaire de lancer des opérations militaires contre Cuba, et a affirmé que l'île dirigée par les communistes ne peut pas posséder d'armes offensives menaçant les États-Unis. Washington coupe depuis des mois les livraisons de carburant à Cuba, aggravant la crise économique, frappant le tourisme et laissant l'île confrontée à des coupures d'électricité répétées. Trinité-et-Tobago a annoncé jeudi le retrait de son personnel diplomatique de Cuba.",
+          "why": "Un navire de guerre américain près des côtes cubaines, alors que Trump n'exclut pas une action militaire, fait passer les tensions entre Washington et La Havane de la pression économique et diplomatique vers le terrain militaire.",
+          "tags": [
+            "Cuba",
+            "États-Unis",
+            "militaire",
+            "Caraïbes"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت رويترز أن قاعدة البحر الاستكشافية التابعة للبحرية الأمريكية \"يو إس إس هيرشل وودي ويليامز\" شوهدت قبالة الساحل الشمالي لكوبا، وأظهر فيديو أنها على بعد نحو 12 كيلومترا من بلايا كوفاروبياس؛ وقال ترامب إنه سيقرر خلال \"الأسابيع القليلة المقبلة\" ما إذا كانت العمليات العسكرية ضد كوبا ضرورية",
+          "location": "كوبا · هافانا",
+          "summary": "ذكرت رويترز أن قاعدة البحر الاستكشافية التابعة للبحرية الأمريكية \"يو إس إس هيرشل وودي ويليامز\" شوهدت قبالة الساحل الشمالي لكوبا. وقالت الجزيرة نقلا عن رويترز إن فيديو صوره ركاب سفينة سياحية يوم الخميس أظهر السفينة على بعد نحو 12 كيلومترا من بلايا كوفاروبياس، وإن رويترز تحققت من الفيديو. وقال الرئيس الأمريكي دونالد ترامب يوم الخميس إنه سيقرر خلال \"الأسابيع القليلة المقبلة\" ما إذا كان شن عمليات عسكرية ضد كوبا ضروريا، وأكد أن الجزيرة التي يقودها الشيوعيون لا يمكن أن تمتلك أسلحة هجومية تهدد الولايات المتحدة. وتقطع واشنطن منذ أشهر إمدادات الوقود عن كوبا، ما عمق الأزمة الاقتصادية وأضر بالسياحة وترك الجزيرة تواجه انقطاعات متكررة للكهرباء. وأعلنت ترينيداد وتوباغو يوم الخميس سحب موظفيها الدبلوماسيين من كوبا.",
+          "why": "وجود سفينة حربية أمريكية قرب ساحل كوبا، مع عدم استبعاد ترامب عملا عسكريا، يدفع التوتر بين الولايات المتحدة وكوبا من الضغط الاقتصادي والدبلوماسي نحو المستوى العسكري.",
+          "tags": [
+            "كوبا",
+            "الولايات المتحدة",
+            "عسكري",
+            "الكاريبي"
+          ]
+        },
+        "ja": {
+          "title": "ロイター通信は、米海軍の遠征海上基地艦「ハーシェル・ウッディ・ウィリアムズ」がキューバ北部沿岸沖で確認され、映像ではプラヤ・コバルビアスから約12キロの位置にいたと報じた。トランプ氏はキューバへの軍事作戦が必要かどうかを「今後数週間」で決めると述べた",
+          "location": "キューバ · ハバナ",
+          "summary": "ロイター通信は、米海軍の遠征海上基地艦「ハーシェル・ウッディ・ウィリアムズ」がキューバ北部沿岸沖で確認されたと報じた。アルジャジーラはロイターを引用し、クルーズ船の乗客が木曜日に撮影した映像で、同艦がプラヤ・コバルビアスから約12キロの位置にいたと伝え、ロイターはこの映像を検証したとした。ドナルド・トランプ米大統領は木曜日、キューバに対する軍事作戦の開始が必要かどうかを「今後数週間」で決めると述べ、共産党が指導するこの島が米国を脅かす攻撃兵器を持ってはならないと主張した。ワシントンは数カ月にわたりキューバへの燃料供給を止めており、経済危機を深め、観光業を打撃し、島では停電が続いている。トリニダード・トバゴは木曜日、キューバから外交要員を引き揚げると発表した。",
+          "why": "キューバ沿岸近くの米軍艦と、トランプ氏が軍事行動を排除していないことは、米キューバ関係の緊張を経済・外交圧力から軍事面へさらに押し上げている。",
+          "tags": [
+            "キューバ",
+            "米国",
+            "軍事",
+            "カリブ海"
+          ]
+        },
+        "ko": {
+          "title": "로이터는 미 해군 원정 해상기지함 '허셜 우디 윌리엄스'가 쿠바 북부 해안 앞바다에서 포착됐고, 영상에는 이 함이 플라야 코바루비아스에서 약 12km 떨어진 모습이 담겼다고 보도했다. 트럼프는 쿠바에 대한 군사 작전이 필요한지 '앞으로 몇 주 안에' 결정하겠다고 말했다",
+          "location": "쿠바 · 아바나",
+          "summary": "로이터는 미 해군 원정 해상기지함 '허셜 우디 윌리엄스'가 쿠바 북부 해안 앞바다에서 포착됐다고 보도했다. 알자지라는 로이터를 인용해, 크루즈선 승객들이 목요일 촬영한 영상에 이 함이 플라야 코바루비아스에서 약 12km 떨어진 모습이 담겼으며 로이터가 이 영상을 검증했다고 전했다. 도널드 트럼프 미국 대통령은 목요일 쿠바에 대한 군사 작전 개시가 필요한지 '앞으로 몇 주 안에' 결정하겠다고 말했고, 공산당이 이끄는 이 섬이 미국을 위협하는 공격 무기를 가져서는 안 된다고 주장했다. 워싱턴은 수개월째 쿠바에 대한 연료 공급을 끊어 경제 위기를 깊게 하고 관광업을 타격했으며, 섬에서는 정전이 이어지고 있다. 트리니다드토바고는 목요일 쿠바 주재 외교 인력을 철수한다고 발표했다.",
+          "why": "쿠바 해안 근처의 미 군함과 트럼프가 군사 행동을 배제하지 않은 점은 미국과 쿠바의 긴장을 경제·외교 압박에서 군사 차원으로 더 밀어 올리고 있다.",
+          "tags": [
+            "쿠바",
+            "미국",
+            "군사",
+            "카리브해"
+          ]
+        },
+        "id": {
+          "title": "Reuters melaporkan kapal pangkalan laut ekspedisi Angkatan Laut AS USS Hershel \"Woody\" Williams terlihat di lepas pantai utara Kuba, dan video menunjukkan kapal itu sekitar 12 kilometer dari Playa Covarrubias; Trump mengatakan ia akan memutuskan dalam \"beberapa minggu ke depan\" apakah operasi militer terhadap Kuba diperlukan",
+          "location": "Kuba · Havana",
+          "summary": "Reuters melaporkan kapal pangkalan laut ekspedisi Angkatan Laut AS USS Hershel \"Woody\" Williams terlihat di lepas pantai utara Kuba. Al Jazeera, mengutip Reuters, mengatakan video yang direkam pada hari Kamis oleh penumpang kapal pesiar menunjukkan kapal itu sekitar 12 kilometer dari Playa Covarrubias, dan Reuters telah memverifikasi video tersebut. Presiden AS Donald Trump mengatakan pada hari Kamis bahwa ia akan memutuskan dalam \"beberapa minggu ke depan\" apakah peluncuran operasi militer terhadap Kuba diperlukan, dan menegaskan pulau yang dipimpin komunis itu tidak boleh memiliki senjata ofensif yang mengancam Amerika Serikat. Washington telah memutus pasokan bahan bakar ke Kuba selama berbulan-bulan, memperdalam krisis ekonomi, memukul pariwisata, dan membuat pulau itu mengalami pemadaman listrik berulang. Trinidad dan Tobago mengumumkan pada hari Kamis penarikan personel diplomatiknya dari Kuba.",
+          "why": "Kapal perang AS di dekat pantai Kuba, bersama sikap Trump yang tidak menyingkirkan tindakan militer, mendorong ketegangan AS-Kuba dari tekanan ekonomi dan diplomatik lebih jauh ke ranah militer.",
+          "tags": [
+            "Kuba",
+            "Amerika Serikat",
+            "militer",
+            "Karibia"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "芬兰",
+        "俄罗斯",
+        "巡航导弹",
+        "北约"
+      ],
+      "why": "北约成员国芬兰领空出现并被击落疑似俄罗斯巡航导弹，关系到北欧安全；赫尔辛基虽未认定其为蓄意攻击，但事件仍引发盟友谴责。",
+      "id": "2136597938327769185",
+      "title": "【芬兰·赫尔辛基】芬兰总统亚历山大·斯图布表示，周三在芬兰领空被拦截的一枚巡航导弹“极有可能”由俄罗斯发射，并称没有理由认为这是针对芬兰的蓄意行为",
+      "location": "芬兰·赫尔辛基",
+      "summary": "半岛电视台报道，芬兰总统亚历山大·斯图布表示，周三在芬兰领空被拦截的一枚巡航导弹“极有可能”由俄罗斯发射。他说调查仍在进行，并表示“没有理由认为这是针对芬兰的蓄意行为”。阿纳多卢通讯社报道，加拿大谴责莫斯科的相关行动，此前芬兰部队本周早些时候在芬兰领空击落一枚疑似俄罗斯巡航导弹。芬兰是北约成员国，与俄罗斯接壤。",
+      "publishedAt": "2026-12-26T12:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2136597938327769185",
+      "lat": 60.1699,
+      "lng": 24.9384,
+      "i18n": {
+        "en": {
+          "title": "Finnish President Alexander Stubb said it was \"highly likely\" that Russia fired a cruise missile intercepted in Finnish airspace on Wednesday, and said there was no reason to believe it was a deliberate act against Finland",
+          "location": "Finland · Helsinki",
+          "summary": "Al Jazeera reported that Finnish President Alexander Stubb said it was \"highly likely\" that Russia fired a cruise missile intercepted in Finnish airspace on Wednesday. He said investigations were ongoing and that there was \"no reason to believe it was a deliberate act against Finland\". Anadolu Agency reported that Canada condemned Moscow's actions after Finnish forces earlier this week shot down a suspected Russian cruise missile in Finnish airspace. Finland is a NATO member and borders Russia.",
+          "why": "A suspected Russian cruise missile entering and being shot down in the airspace of NATO member Finland bears on Nordic security; although Helsinki did not call it a deliberate attack, the incident still drew condemnation from an ally.",
+          "tags": [
+            "Finland",
+            "Russia",
+            "cruise missile",
+            "NATO"
+          ]
+        },
+        "hi": {
+          "title": "फिनलैंड के राष्ट्रपति अलेक्जेंडर स्टब ने कहा कि बुधवार को फिनलैंड के हवाई क्षेत्र में रोकी गई क्रूज मिसाइल \"अत्यधिक संभावना\" है कि रूस ने दागी थी, और कहा कि यह मानने का कोई कारण नहीं है कि यह फिनलैंड के खिलाफ जानबूझकर किया गया कृत्य था",
+          "location": "फिनलैंड · हेलसिंकी",
+          "summary": "अल जजीरा ने बताया कि फिनलैंड के राष्ट्रपति अलेक्जेंडर स्टब ने कहा कि बुधवार को फिनलैंड के हवाई क्षेत्र में रोकी गई क्रूज मिसाइल \"अत्यधिक संभावना\" है कि रूस ने दागी थी। उन्होंने कहा कि जांच जारी है और \"यह मानने का कोई कारण नहीं है कि यह फिनलैंड के खिलाफ जानबूझकर किया गया कृत्य था\"। अनादोलु एजेंसी ने बताया कि कनाडा ने मॉस्को की कार्रवाइयों की निंदा की, इसके पहले इस सप्ताह फिनलैंड के बलों ने फिनलैंड के हवाई क्षेत्र में एक संदिग्ध रूसी क्रूज मिसाइल मार गिराई थी। फिनलैंड नाटो सदस्य है और रूस की सीमा से लगा है।",
+          "why": "नाटो सदस्य फिनलैंड के हवाई क्षेत्र में संदिग्ध रूसी क्रूज मिसाइल का आना और मार गिराया जाना नॉर्डिक सुरक्षा से जुड़ा है; हालांकि हेलसिंकी ने इसे जानबूझकर हमला नहीं कहा, घटना पर एक सहयोगी ने फिर भी निंदा की।",
+          "tags": [
+            "फिनलैंड",
+            "रूस",
+            "क्रूज मिसाइल",
+            "नाटो"
+          ]
+        },
+        "es": {
+          "title": "El presidente finlandés Alexander Stubb dijo que era \"muy probable\" que Rusia disparara un misil de crucero interceptado el miércoles en el espacio aéreo finlandés, y afirmó que no había razón para creer que fuera un acto deliberado contra Finlandia",
+          "location": "Finlandia · Helsinki",
+          "summary": "Al Jazeera informó que el presidente finlandés Alexander Stubb dijo que era \"muy probable\" que Rusia disparara un misil de crucero interceptado el miércoles en el espacio aéreo finlandés. Dijo que las investigaciones continúan y que \"no hay razón para creer que fuera un acto deliberado contra Finlandia\". La agencia Anadolu informó que Canadá condenó las acciones de Moscú después de que fuerzas finlandesas derribaran a principios de esta semana un presunto misil de crucero ruso en el espacio aéreo de Finlandia. Finlandia es miembro de la OTAN y limita con Rusia.",
+          "why": "Que un presunto misil de crucero ruso entrara y fuera derribado en el espacio aéreo de Finlandia, miembro de la OTAN, afecta a la seguridad nórdica; aunque Helsinki no lo calificó de ataque deliberado, el incidente provocó la condena de un aliado.",
+          "tags": [
+            "Finlandia",
+            "Rusia",
+            "misil de crucero",
+            "OTAN"
+          ]
+        },
+        "fr": {
+          "title": "Le président finlandais Alexander Stubb a déclaré qu'il était \"hautement probable\" que la Russie ait tiré un missile de croisière intercepté mercredi dans l'espace aérien finlandais, et a dit qu'il n'y avait aucune raison de croire qu'il s'agissait d'un acte délibéré contre la Finlande",
+          "location": "Finlande · Helsinki",
+          "summary": "Al Jazeera a rapporté que le président finlandais Alexander Stubb a déclaré qu'il était \"hautement probable\" que la Russie ait tiré un missile de croisière intercepté mercredi dans l'espace aérien finlandais. Il a dit que les enquêtes se poursuivaient et qu'il n'y avait \"aucune raison de croire qu'il s'agissait d'un acte délibéré contre la Finlande\". L'agence Anadolu a rapporté que le Canada a condamné les actions de Moscou après que les forces finlandaises ont abattu plus tôt cette semaine un missile de croisière présumé russe dans l'espace aérien finlandais. La Finlande est membre de l'OTAN et partage une frontière avec la Russie.",
+          "why": "L'entrée puis la destruction d'un missile de croisière présumé russe dans l'espace aérien de la Finlande, membre de l'OTAN, concernent la sécurité nordique ; même si Helsinki ne l'a pas qualifié d'attaque délibérée, l'incident a suscité la condamnation d'un allié.",
+          "tags": [
+            "Finlande",
+            "Russie",
+            "missile de croisière",
+            "OTAN"
+          ]
+        },
+        "ar": {
+          "title": "قال الرئيس الفنلندي ألكسندر ستوب إنه \"مرجح للغاية\" أن روسيا أطلقت صاروخا جوالا تم اعتراضه يوم الأربعاء في المجال الجوي الفنلندي، وقال إنه لا يوجد سبب للاعتقاد بأنه كان عملا متعمدا ضد فنلندا",
+          "location": "فنلندا · هلسنكي",
+          "summary": "ذكرت الجزيرة أن الرئيس الفنلندي ألكسندر ستوب قال إنه \"مرجح للغاية\" أن روسيا أطلقت صاروخا جوالا تم اعتراضه يوم الأربعاء في المجال الجوي الفنلندي. وقال إن التحقيقات مستمرة وإنه \"لا يوجد سبب للاعتقاد بأنه كان عملا متعمدا ضد فنلندا\". وذكرت وكالة الأناضول أن كندا أدانت تصرفات موسكو بعد أن أسقطت القوات الفنلندية في وقت سابق من هذا الأسبوع صاروخا جوالا روسيا مشتبها به في المجال الجوي الفنلندي. وفنلندا عضو في حلف شمال الأطلسي وتحد روسيا.",
+          "why": "دخول صاروخ جوال روسي مشتبه به إلى المجال الجوي لفنلندا العضو في الناتو وإسقاطه يمس أمن الشمال الأوروبي؛ ورغم أن هلسنكي لم تصفه بهجوم متعمد، فإن الحادث أثار إدانة من حليف.",
+          "tags": [
+            "فنلندا",
+            "روسيا",
+            "صاروخ جوال",
+            "الناتو"
+          ]
+        },
+        "ja": {
+          "title": "フィンランドのアレクサンデル・ストゥブ大統領は、水曜日にフィンランド領空で迎撃された巡航ミサイルについて、ロシアが発射した「可能性が非常に高い」と述べ、フィンランドに対する意図的な行為だと考える理由はないと述べた",
+          "location": "フィンランド · ヘルシンキ",
+          "summary": "アルジャジーラは、フィンランドのアレクサンデル・ストゥブ大統領が、水曜日にフィンランド領空で迎撃された巡航ミサイルについて、ロシアが発射した「可能性が非常に高い」と述べたと報じた。同大統領は調査が続いているとし、「フィンランドに対する意図的な行為だと考える理由はない」と述べた。アナドル通信は、フィンランド部隊が今週初めにフィンランド領空でロシアのものとみられる巡航ミサイルを撃墜した後、カナダがモスクワの行動を非難したと報じた。フィンランドはNATO加盟国で、ロシアと国境を接している。",
+          "why": "NATO加盟国フィンランドの領空にロシアのものとみられる巡航ミサイルが入り撃墜されたことは北欧の安全保障に関わる。ヘルシンキは意図的な攻撃とは認定していないが、同盟国から非難が出た。",
+          "tags": [
+            "フィンランド",
+            "ロシア",
+            "巡航ミサイル",
+            "NATO"
+          ]
+        },
+        "ko": {
+          "title": "핀란드 알렉산데르 스투브 대통령은 수요일 핀란드 영공에서 요격된 순항미사일이 러시아가 발사했을 \"가능성이 매우 높다\"고 말했고, 이것이 핀란드를 겨냥한 고의적 행위라고 볼 이유는 없다고 말했다",
+          "location": "핀란드 · 헬싱키",
+          "summary": "알자지라는 핀란드 알렉산데르 스투브 대통령이 수요일 핀란드 영공에서 요격된 순항미사일이 러시아가 발사했을 \"가능성이 매우 높다\"고 말했다고 보도했다. 그는 조사가 진행 중이며 \"이것이 핀란드를 겨냥한 고의적 행위라고 볼 이유는 없다\"고 말했다. 아나돌루 통신은 핀란드군이 이번 주 초 핀란드 영공에서 러시아의 것으로 추정되는 순항미사일을 격추한 뒤 캐나다가 모스크바의 행동을 규탄했다고 보도했다. 핀란드는 나토 회원국이며 러시아와 국경을 접하고 있다.",
+          "why": "나토 회원국 핀란드 영공에 러시아의 것으로 추정되는 순항미사일이 들어와 격추된 일은 북유럽 안보와 관련된다. 헬싱키는 고의적 공격으로 보지 않았지만, 동맹국이 이 사건을 규탄했다.",
+          "tags": [
+            "핀란드",
+            "러시아",
+            "순항미사일",
+            "나토"
+          ]
+        },
+        "id": {
+          "title": "Presiden Finlandia Alexander Stubb mengatakan \"sangat mungkin\" Rusia menembakkan rudal jelajah yang dicegat di wilayah udara Finlandia pada hari Rabu, dan mengatakan tidak ada alasan untuk percaya itu adalah tindakan yang disengaja terhadap Finlandia",
+          "location": "Finlandia · Helsinki",
+          "summary": "Al Jazeera melaporkan Presiden Finlandia Alexander Stubb mengatakan \"sangat mungkin\" Rusia menembakkan rudal jelajah yang dicegat di wilayah udara Finlandia pada hari Rabu. Ia mengatakan penyelidikan masih berlangsung dan \"tidak ada alasan untuk percaya itu adalah tindakan yang disengaja terhadap Finlandia\". Kantor berita Anadolu melaporkan Kanada mengutuk tindakan Moskwa setelah pasukan Finlandia awal pekan ini menembak jatuh rudal jelajah yang diduga milik Rusia di wilayah udara Finlandia. Finlandia adalah anggota NATO dan berbatasan dengan Rusia.",
+          "why": "Rudal jelajah yang diduga milik Rusia masuk dan ditembak jatuh di wilayah udara Finlandia, anggota NATO, menyangkut keamanan Nordik; meski Helsinki tidak menyebutnya serangan yang disengaja, insiden itu tetap memicu kecaman dari sekutu.",
+          "tags": [
+            "Finlandia",
+            "Rusia",
+            "rudal jelajah",
+            "NATO"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "塞浦路斯",
+        "北塞浦路斯",
+        "统一",
+        "组阁"
+      ],
+      "why": "北塞浦路斯行政当局与总统在统一方案上重新站到同一立场，可能影响联合国框架下停滞多年的塞浦路斯问题。",
+      "id": "2136658265820024939",
+      "title": "【塞浦路斯·尼科西亚】支持塞浦路斯统一的政党同意在北塞浦路斯组建新政府，由即将就任总理的西拉·乌萨尔·因吉尔利领导；这是2019年以来北塞浦路斯总统和总理首次同时支持联邦解决方案",
+      "location": "塞浦路斯·尼科西亚",
+      "summary": "半岛电视台报道，支持塞浦路斯统一的政党周五同意在北塞浦路斯土耳其共和国组建新政府，由即将就任总理的西拉·乌萨尔·因吉尔利领导。因吉尔利说，她领导的中间偏左共和土耳其党在12月初选举中获得50个议席中的25席，并将与另一政党的三名议员联合组阁。她表示，这个国家不再需要通过对抗前进，而应通过共识前进，新政府将是“长期政府”。塞浦路斯自1974年分裂，北塞浦路斯仅获土耳其承认。去年共和土耳其党的图凡·埃尔许尔曼赢得负责联合国主持谈判的总统职位；此次是2019年以来总统和总理首次同时支持联邦解决方案，此前的民族主义政府支持两国方案。最近一次正式统一谈判于2017年破裂。",
+      "publishedAt": "2026-12-26T12:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2136658265820024939",
+      "lat": 35.1856,
+      "lng": 33.3823,
+      "i18n": {
+        "en": {
+          "title": "Parties backing Cyprus's reunification agreed to form a new government in Northern Cyprus, led by incoming Prime Minister Sila Usar Incirli; it is the first time since 2019 that Northern Cyprus's president and prime minister both favour a federal solution",
+          "location": "Cyprus · Nicosia",
+          "summary": "Al Jazeera reported that parties supporting the reunification of Cyprus agreed on Friday to form a new government in the Turkish Republic of Northern Cyprus, led by incoming Prime Minister Sila Usar Incirli. Incirli said her centre-left Republican Turkish Party, which won 25 of 50 seats in an early December election, would be joined by three lawmakers from another party. She said the country no longer needs to move forward through conflict, but through consensus, and that the new administration will be a long-term government. Cyprus has been divided since 1974, and Northern Cyprus is recognised only by Turkiye. Last year the Republican Turkish Party's Tufan Erhurman won the presidency, which conducts UN-sponsored negotiations; this is the first time since 2019 that the president and prime minister both favour a federal solution, while the previous nationalist government supported a two-state solution. The most recent formal reunification talks collapsed in 2017.",
+          "why": "Northern Cyprus's executive and president are again aligned on reunification, which may affect the Cyprus issue that has been stalled for years under the UN framework.",
+          "tags": [
+            "Cyprus",
+            "Northern Cyprus",
+            "reunification",
+            "government formation"
+          ]
+        },
+        "hi": {
+          "title": "साइप्रस के पुनर्मिलन का समर्थन करने वाली पार्टियों ने उत्तरी साइप्रस में नई सरकार बनाने पर सहमति जताई, जिसका नेतृत्व होने वाली प्रधानमंत्री सिला उसार इंजिरली करेंगी; 2019 के बाद यह पहली बार है कि उत्तरी साइप्रस के राष्ट्रपति और प्रधानमंत्री दोनों संघीय समाधान का समर्थन करते हैं",
+          "location": "साइप्रस · निकोसिया",
+          "summary": "अल जजीरा ने बताया कि साइप्रस के पुनर्मिलन का समर्थन करने वाली पार्टियों ने शुक्रवार को उत्तरी साइप्रस तुर्की गणराज्य में नई सरकार बनाने पर सहमति जताई, जिसका नेतृत्व होने वाली प्रधानमंत्री सिला उसार इंजिरली करेंगी। इंजिरली ने कहा कि उनकी मध्य-वाम रिपब्लिकन तुर्की पार्टी ने दिसंबर की शुरुआत के चुनाव में 50 में से 25 सीटें जीतीं और दूसरी पार्टी के तीन सांसद उनके साथ सरकार में शामिल होंगे। उन्होंने कहा कि इस देश को अब टकराव से नहीं, बल्कि सहमति से आगे बढ़ना है, और नई सरकार दीर्घकालिक सरकार होगी। साइप्रस 1974 से विभाजित है और उत्तरी साइप्रस को केवल तुर्किये मान्यता देता है। पिछले साल रिपब्लिकन तुर्की पार्टी के तुफान एरहुरमान ने राष्ट्रपति पद जीता, जो संयुक्त राष्ट्र प्रायोजित वार्ता चलाता है; 2019 के बाद यह पहली बार है कि राष्ट्रपति और प्रधानमंत्री दोनों संघीय समाधान का समर्थन करते हैं, जबकि पिछली राष्ट्रवादी सरकार दो-राज्य समाधान का समर्थन करती थी। सबसे हाल की औपचारिक पुनर्मिलन वार्ता 2017 में टूट गई थी।",
+          "why": "उत्तरी साइप्रस की कार्यपालिका और राष्ट्रपति पुनर्मिलन पर फिर एक ही रुख पर हैं, जिससे संयुक्त राष्ट्र ढांचे में वर्षों से रुका साइप्रस मुद्दा प्रभावित हो सकता है।",
+          "tags": [
+            "साइप्रस",
+            "उत्तरी साइप्रस",
+            "पुनर्मिलन",
+            "सरकार गठन"
+          ]
+        },
+        "es": {
+          "title": "Los partidos que apoyan la reunificación de Chipre acordaron formar un nuevo gobierno en el norte de Chipre, encabezado por la futura primera ministra Sila Usar Incirli; es la primera vez desde 2019 que el presidente y el primer ministro del norte de Chipre favorecen ambos una solución federal",
+          "location": "Chipre · Nicosia",
+          "summary": "Al Jazeera informó que los partidos que apoyan la reunificación de Chipre acordaron el viernes formar un nuevo gobierno en la República Turca del Norte de Chipre, encabezado por la futura primera ministra Sila Usar Incirli. Incirli dijo que su Partido Republicano Turco, de centroizquierda, que ganó 25 de 50 escaños en las elecciones de principios de diciembre, se uniría a tres diputados de otro partido. Afirmó que el país ya no necesita avanzar mediante el conflicto, sino mediante el consenso, y que la nueva administración será un gobierno a largo plazo. Chipre está dividido desde 1974, y el norte de Chipre solo es reconocido por Turquía. El año pasado, Tufan Erhurman, del Partido Republicano Turco, ganó la presidencia, encargada de las negociaciones auspiciadas por la ONU; es la primera vez desde 2019 que el presidente y el primer ministro favorecen ambos una solución federal, mientras el anterior gobierno nacionalista apoyaba una solución de dos Estados. Las últimas negociaciones formales de reunificación fracasaron en 2017.",
+          "why": "El ejecutivo y el presidente del norte de Chipre vuelven a coincidir sobre la reunificación, lo que puede influir en la cuestión chipriota, estancada durante años bajo el marco de la ONU.",
+          "tags": [
+            "Chipre",
+            "Norte de Chipre",
+            "reunificación",
+            "formación de gobierno"
+          ]
+        },
+        "fr": {
+          "title": "Les partis favorables à la réunification de Chypre ont convenu de former un nouveau gouvernement à Chypre du Nord, dirigé par la future Première ministre Sila Usar Incirli ; c'est la première fois depuis 2019 que le président et le Premier ministre de Chypre du Nord sont tous deux favorables à une solution fédérale",
+          "location": "Chypre · Nicosie",
+          "summary": "Al Jazeera a rapporté que les partis favorables à la réunification de Chypre ont convenu vendredi de former un nouveau gouvernement dans la République turque de Chypre du Nord, dirigé par la future Première ministre Sila Usar Incirli. Incirli a dit que son Parti républicain turc, de centre-gauche, qui a remporté 25 des 50 sièges lors des élections du début décembre, serait rejoint par trois députés d'un autre parti. Elle a affirmé que le pays n'a plus besoin d'avancer par le conflit, mais par le consensus, et que la nouvelle administration sera un gouvernement de long terme. Chypre est divisée depuis 1974, et Chypre du Nord n'est reconnue que par la Turquie. L'an dernier, Tufan Erhurman, du Parti républicain turc, a remporté la présidence, chargée des négociations sous l'égide de l'ONU ; c'est la première fois depuis 2019 que le président et le Premier ministre sont tous deux favorables à une solution fédérale, alors que le précédent gouvernement nationaliste soutenait une solution à deux États. Les dernières négociations formelles de réunification ont échoué en 2017.",
+          "why": "L'exécutif et le président de Chypre du Nord sont de nouveau alignés sur la réunification, ce qui peut influer sur la question chypriote, bloquée depuis des années dans le cadre de l'ONU.",
+          "tags": [
+            "Chypre",
+            "Chypre du Nord",
+            "réunification",
+            "formation du gouvernement"
+          ]
+        },
+        "ar": {
+          "title": "اتفقت أحزاب تؤيد إعادة توحيد قبرص على تشكيل حكومة جديدة في شمال قبرص برئاسة رئيسة الوزراء المقبلة سيلا أوسار إنجيرلي؛ وهذه أول مرة منذ 2019 يتفق فيها رئيس شمال قبرص ورئيس وزرائه على حل فيدرالي",
+          "location": "قبرص · نيقوسيا",
+          "summary": "ذكرت الجزيرة أن الأحزاب المؤيدة لإعادة توحيد قبرص اتفقت يوم الجمعة على تشكيل حكومة جديدة في جمهورية شمال قبرص التركية برئاسة رئيسة الوزراء المقبلة سيلا أوسار إنجيرلي. وقالت إنجيرلي إن حزبها الجمهوري التركي، وهو حزب يسار الوسط، فاز بـ25 مقعدا من أصل 50 في انتخابات أوائل ديسمبر، وسينضم إليه ثلاثة نواب من حزب آخر. وقالت إن هذا البلد لم يعد بحاجة إلى التقدم عبر الصراع بل عبر التوافق، وإن الإدارة الجديدة ستكون حكومة طويلة الأمد. وقبرص مقسمة منذ 1974، ولا يعترف بشمال قبرص سوى تركيا. وفي العام الماضي فاز طوفان إرهورمان من الحزب الجمهوري التركي بالرئاسة المسؤولة عن المفاوضات برعاية الأمم المتحدة؛ وهذه أول مرة منذ 2019 يؤيد فيها الرئيس ورئيس الوزراء معا حلا فيدراليا، بينما كانت الحكومة القومية السابقة تؤيد حل الدولتين. وانهارت آخر مفاوضات رسمية لإعادة التوحيد في 2017.",
+          "why": "عودة توافق السلطة التنفيذية والرئيس في شمال قبرص على إعادة التوحيد قد تؤثر في قضية قبرص المتعثرة منذ سنوات في إطار الأمم المتحدة.",
+          "tags": [
+            "قبرص",
+            "شمال قبرص",
+            "إعادة التوحيد",
+            "تشكيل الحكومة"
+          ]
+        },
+        "ja": {
+          "title": "キプロス再統一を支持する政党が北キプロスで新政府を樹立することで合意し、次期首相となるスィラ・ウサル・インジルリ氏が率いる。北キプロスの大統領と首相がともに連邦による解決を支持するのは2019年以来初めて",
+          "location": "キプロス · ニコシア",
+          "summary": "アルジャジーラは、キプロス再統一を支持する政党が金曜日、北キプロス・トルコ共和国で新政府を樹立することで合意し、次期首相となるスィラ・ウサル・インジルリ氏が率いると報じた。インジルリ氏は、中道左派の共和トルコ党が12月初めの選挙で50議席中25議席を獲得し、別の政党の議員3人が加わる予定だと述べた。同氏は、この国はもはや対立ではなく合意によって前進する必要があり、新政権は長期政権になると述べた。キプロスは1974年から分断されており、北キプロスを承認しているのはトルコだけである。昨年、共和トルコ党のトゥファン・エルヒュルマン氏が国連仲介の交渉を担う大統領に当選した。大統領と首相がともに連邦による解決を支持するのは2019年以来初めてで、以前の民族主義政権は二国家解決を支持していた。直近の正式な再統一交渉は2017年に決裂した。",
+          "why": "北キプロスの行政府と大統領が再統一で再び同じ立場に立ったことは、国連の枠組みで長年停滞しているキプロス問題に影響しうる。",
+          "tags": [
+            "キプロス",
+            "北キプロス",
+            "再統一",
+            "組閣"
+          ]
+        },
+        "ko": {
+          "title": "키프로스 재통일을 지지하는 정당들이 북키프로스에서 새 정부를 구성하기로 합의했으며, 차기 총리가 될 실라 우사르 인지를리가 이끈다. 북키프로스 대통령과 총리가 모두 연방 해법을 지지하는 것은 2019년 이후 처음이다",
+          "location": "키프로스 · 니코시아",
+          "summary": "알자지라는 키프로스 재통일을 지지하는 정당들이 금요일 북키프로스 터키공화국에서 새 정부를 구성하기로 합의했으며, 차기 총리가 될 실라 우사르 인지를리가 이끈다고 보도했다. 인지를리는 중도좌파 공화터키당이 12월 초 선거에서 50석 중 25석을 얻었고, 다른 정당 의원 3명이 함께할 예정이라고 말했다. 그는 이 나라가 더 이상 갈등이 아니라 합의를 통해 나아가야 하며, 새 정부는 장기 정부가 될 것이라고 말했다. 키프로스는 1974년부터 분단돼 있고, 북키프로스를 승인하는 나라는 튀르키예뿐이다. 지난해 공화터키당의 투판 에르휘르만이 유엔 주관 협상을 담당하는 대통령에 당선됐다. 대통령과 총리가 모두 연방 해법을 지지하는 것은 2019년 이후 처음이며, 이전 민족주의 정부는 두 국가 해법을 지지했다. 가장 최근의 공식 재통일 협상은 2017년에 결렬됐다.",
+          "why": "북키프로스 행정부와 대통령이 재통일에서 다시 같은 입장에 선 것은 유엔 틀에서 수년간 멈춰 있는 키프로스 문제에 영향을 줄 수 있다.",
+          "tags": [
+            "키프로스",
+            "북키프로스",
+            "재통일",
+            "내각 구성"
+          ]
+        },
+        "id": {
+          "title": "Partai-partai yang mendukung penyatuan kembali Siprus sepakat membentuk pemerintahan baru di Siprus Utara, dipimpin calon perdana menteri Sila Usar Incirli; ini pertama kalinya sejak 2019 presiden dan perdana menteri Siprus Utara sama-sama mendukung solusi federal",
+          "location": "Siprus · Nikosia",
+          "summary": "Al Jazeera melaporkan partai-partai yang mendukung penyatuan kembali Siprus sepakat pada hari Jumat membentuk pemerintahan baru di Republik Turki Siprus Utara, dipimpin calon perdana menteri Sila Usar Incirli. Incirli mengatakan Partai Republik Turki yang berhaluan kiri-tengah, yang memenangkan 25 dari 50 kursi dalam pemilu awal Desember, akan bergabung dengan tiga anggota parlemen dari partai lain. Ia mengatakan negara ini tidak lagi perlu maju melalui konflik, melainkan melalui konsensus, dan pemerintahan baru itu akan menjadi pemerintahan jangka panjang. Siprus terbagi sejak 1974, dan Siprus Utara hanya diakui oleh Turki. Tahun lalu Tufan Erhurman dari Partai Republik Turki memenangkan kepresidenan yang menangani perundingan di bawah naungan PBB; ini pertama kalinya sejak 2019 presiden dan perdana menteri sama-sama mendukung solusi federal, sementara pemerintahan nasionalis sebelumnya mendukung solusi dua negara. Perundingan formal penyatuan kembali terakhir runtuh pada 2017.",
+          "why": "Eksekutif dan presiden Siprus Utara kembali selaras soal penyatuan kembali, yang dapat memengaruhi masalah Siprus yang telah mandek bertahun-tahun dalam kerangka PBB.",
+          "tags": [
+            "Siprus",
+            "Siprus Utara",
+            "penyatuan kembali",
+            "pembentukan pemerintahan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "缅甸",
+        "中国",
+        "敏昂莱",
+        "和平会议"
+      ],
+      "why": "敏昂莱在和平会议前访华，显示中国在缅甸冲突和政治安排中的角色，也关系到该国和平进程能否推进。",
+      "id": "2136648226937704954",
+      "title": "【缅甸·内比都】路透社报道，缅甸军方支持的领导人敏昂莱将访问中国，出席地区峰会并与中国官员会谈，时间在计划中的和平会议之前",
+      "location": "缅甸·内比都",
+      "summary": "路透社报道，缅甸军方支持的领导人敏昂莱将访问中国，时间在计划中的和平会议之前。《海峡时报》称，他定于12月27日至29日访华，出席地区峰会并与中国官员会谈，预计出席桂林峰会，并会见香港行政长官和商界代表。报道还称，缅甸军方宣布暂停进攻行动两天，政府计划明年2月在内比都举行和平谈判。",
+      "publishedAt": "2026-12-26T12:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2136648226937704954",
+      "lat": 19.7633,
+      "lng": 96.0785,
+      "i18n": {
+        "en": {
+          "title": "Reuters reported that Myanmar's military-backed leader Min Aung Hlaing will visit China for a regional summit and talks with Chinese officials, ahead of a planned peace conference",
+          "location": "Myanmar · Naypyidaw",
+          "summary": "Reuters reported that Myanmar's military-backed leader Min Aung Hlaing will visit China ahead of a planned peace conference. The Straits Times said he is due to visit China from December 27 to 29 for a regional summit and talks with Chinese officials, and is expected to attend the summit in Guilin and meet Hong Kong's chief executive and business representatives. The report also said Myanmar's military has announced a two-day halt to offensive operations, while the government plans peace talks in Naypyidaw in February.",
+          "why": "Min Aung Hlaing's visit to China before a peace conference highlights China's role in Myanmar's conflict and political arrangements, and bears on whether the country's peace process can move forward.",
+          "tags": [
+            "Myanmar",
+            "China",
+            "Min Aung Hlaing",
+            "peace conference"
+          ]
+        },
+        "hi": {
+          "title": "रॉयटर्स ने बताया कि म्यांमार के सैन्य-समर्थित नेता मिन आंग हलिंग चीन का दौरा करेंगे, क्षेत्रीय शिखर सम्मेलन में भाग लेंगे और चीनी अधिकारियों से बातचीत करेंगे, यह योजनाबद्ध शांति सम्मेलन से पहले होगा",
+          "location": "म्यांमार · नेपीडॉ",
+          "summary": "रॉयटर्स ने बताया कि म्यांमार के सैन्य-समर्थित नेता मिन आंग हलिंग योजनाबद्ध शांति सम्मेलन से पहले चीन का दौरा करेंगे। स्ट्रेट्स टाइम्स ने कहा कि वे 27 से 29 दिसंबर तक चीन जाएंगे, क्षेत्रीय शिखर सम्मेलन में भाग लेंगे और चीनी अधिकारियों से बातचीत करेंगे, और उम्मीद है कि वे गुइलिन शिखर सम्मेलन में शामिल होंगे तथा हांगकांग के मुख्य कार्यकारी और व्यापार प्रतिनिधियों से मिलेंगे। रिपोर्ट में यह भी कहा गया कि म्यांमार की सेना ने आक्रामक अभियानों को दो दिन रोकने की घोषणा की है, जबकि सरकार फरवरी में नेपीडॉ में शांति वार्ता की योजना बना रही है।",
+          "why": "शांति सम्मेलन से पहले मिन आंग हलिंग की चीन यात्रा म्यांमार के संघर्ष और राजनीतिक व्यवस्था में चीन की भूमिका को दिखाती है, और इससे जुड़ी है कि देश की शांति प्रक्रिया आगे बढ़ पाएगी या नहीं।",
+          "tags": [
+            "म्यांमार",
+            "चीन",
+            "मिन आंग हलिंग",
+            "शांति सम्मेलन"
+          ]
+        },
+        "es": {
+          "title": "Reuters informó que el líder de Myanmar respaldado por los militares, Min Aung Hlaing, visitará China para una cumbre regional y conversaciones con funcionarios chinos, antes de una conferencia de paz prevista",
+          "location": "Myanmar · Naipyidó",
+          "summary": "Reuters informó que el líder de Myanmar respaldado por los militares, Min Aung Hlaing, visitará China antes de una conferencia de paz prevista. The Straits Times dijo que tiene previsto visitar China del 27 al 29 de diciembre para una cumbre regional y conversaciones con funcionarios chinos, y se espera que asista a la cumbre en Guilin y se reúna con el jefe ejecutivo de Hong Kong y representantes empresariales. El informe también dijo que el ejército de Myanmar anunció una pausa de dos días en las operaciones ofensivas, mientras el gobierno planea conversaciones de paz en Naipyidó en febrero.",
+          "why": "La visita de Min Aung Hlaing a China antes de una conferencia de paz muestra el papel de China en el conflicto y los arreglos políticos de Myanmar, y se relaciona con si el proceso de paz del país puede avanzar.",
+          "tags": [
+            "Myanmar",
+            "China",
+            "Min Aung Hlaing",
+            "conferencia de paz"
+          ]
+        },
+        "fr": {
+          "title": "Reuters a rapporté que le dirigeant du Myanmar soutenu par l'armée, Min Aung Hlaing, se rendra en Chine pour un sommet régional et des entretiens avec des responsables chinois, avant une conférence de paix prévue",
+          "location": "Myanmar · Naypyidaw",
+          "summary": "Reuters a rapporté que le dirigeant du Myanmar soutenu par l'armée, Min Aung Hlaing, se rendra en Chine avant une conférence de paix prévue. Le Straits Times a indiqué qu'il doit visiter la Chine du 27 au 29 décembre pour un sommet régional et des entretiens avec des responsables chinois, et qu'il devrait assister au sommet de Guilin et rencontrer le chef de l'exécutif de Hong Kong ainsi que des représentants d'affaires. Le reportage a aussi indiqué que l'armée du Myanmar a annoncé une pause de deux jours des opérations offensives, tandis que le gouvernement prévoit des pourparlers de paix à Naypyidaw en février.",
+          "why": "La visite de Min Aung Hlaing en Chine avant une conférence de paix met en lumière le rôle de la Chine dans le conflit et les arrangements politiques du Myanmar, et concerne la possibilité de faire avancer le processus de paix du pays.",
+          "tags": [
+            "Myanmar",
+            "Chine",
+            "Min Aung Hlaing",
+            "conférence de paix"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت رويترز أن زعيم ميانمار المدعوم من الجيش مين أونغ هلاينغ سيزور الصين لحضور قمة إقليمية وإجراء محادثات مع مسؤولين صينيين، قبل مؤتمر سلام مخطط له",
+          "location": "ميانمار · نايبيداو",
+          "summary": "ذكرت رويترز أن زعيم ميانمار المدعوم من الجيش مين أونغ هلاينغ سيزور الصين قبل مؤتمر سلام مخطط له. وقالت ستريتس تايمز إنه من المقرر أن يزور الصين من 27 إلى 29 ديسمبر لحضور قمة إقليمية وإجراء محادثات مع مسؤولين صينيين، ومن المتوقع أن يحضر القمة في قويلين ويلتقي الرئيس التنفيذي لهونغ كونغ وممثلين عن قطاع الأعمال. وأضاف التقرير أن جيش ميانمار أعلن وقفا لمدة يومين للعمليات الهجومية، بينما تخطط الحكومة لمحادثات سلام في نايبيداو في فبراير.",
+          "why": "زيارة مين أونغ هلاينغ للصين قبل مؤتمر سلام تبرز دور الصين في صراع ميانمار وترتيباتها السياسية، وتتصل بإمكان تقدم عملية السلام في البلاد.",
+          "tags": [
+            "ميانمار",
+            "الصين",
+            "مين أونغ هلاينغ",
+            "مؤتمر السلام"
+          ]
+        },
+        "ja": {
+          "title": "ロイター通信は、ミャンマーの軍部支持の指導者ミンアウンフライン氏が、予定されている和平会議に先立ち中国を訪問し、地域サミットに出席して中国当局者と会談すると報じた",
+          "location": "ミャンマー · ネピドー",
+          "summary": "ロイター通信は、ミャンマーの軍部支持の指導者ミンアウンフライン氏が、予定されている和平会議に先立ち中国を訪問すると報じた。ストレーツ・タイムズは、同氏が12月27日から29日まで中国を訪れ、地域サミットに出席して中国当局者と会談する予定で、桂林でのサミットに出席し、香港の行政長官や財界代表と会う見込みだと伝えた。同報道はまた、ミャンマー軍が攻撃作戦を2日間停止すると発表し、政府は2月にネピドーで和平交渉を計画していると述べた。",
+          "why": "和平会議前のミンアウンフライン氏の訪中は、ミャンマーの紛争と政治的取り決めにおける中国の役割を示し、同国の和平プロセスが進むかどうかにも関わる。",
+          "tags": [
+            "ミャンマー",
+            "中国",
+            "ミンアウンフライン",
+            "和平会議"
+          ]
+        },
+        "ko": {
+          "title": "로이터는 미얀마의 군부 지원 지도자 민 아웅 흘라잉이 예정된 평화회의에 앞서 중국을 방문해 지역 정상회의에 참석하고 중국 관리들과 회담할 예정이라고 보도했다",
+          "location": "미얀마 · 네피도",
+          "summary": "로이터는 미얀마의 군부 지원 지도자 민 아웅 흘라잉이 예정된 평화회의에 앞서 중국을 방문할 예정이라고 보도했다. 스트레이츠 타임스는 그가 12월 27일부터 29일까지 중국을 방문해 지역 정상회의에 참석하고 중국 관리들과 회담할 예정이며, 구이린 정상회의에 참석하고 홍콩 행정장관 및 재계 대표들을 만날 것으로 예상된다고 전했다. 보도는 또한 미얀마 군이 공격 작전을 이틀간 중단한다고 발표했고, 정부는 2월 네피도에서 평화 회담을 계획하고 있다고 밝혔다.",
+          "why": "평화회의 전 민 아웅 흘라잉의 중국 방문은 미얀마 분쟁과 정치 일정에서 중국의 역할을 보여 주며, 이 나라 평화 과정이 진전될 수 있는지와도 관련된다.",
+          "tags": [
+            "미얀마",
+            "중국",
+            "민 아웅 흘라잉",
+            "평화회의"
+          ]
+        },
+        "id": {
+          "title": "Reuters melaporkan pemimpin Myanmar yang didukung militer Min Aung Hlaing akan mengunjungi China untuk KTT regional dan pembicaraan dengan pejabat China, menjelang konferensi perdamaian yang direncanakan",
+          "location": "Myanmar · Naypyidaw",
+          "summary": "Reuters melaporkan pemimpin Myanmar yang didukung militer Min Aung Hlaing akan mengunjungi China menjelang konferensi perdamaian yang direncanakan. The Straits Times mengatakan ia dijadwalkan mengunjungi China dari 27 hingga 29 Desember untuk KTT regional dan pembicaraan dengan pejabat China, dan diperkirakan menghadiri KTT di Guilin serta bertemu kepala eksekutif Hong Kong dan perwakilan bisnis. Laporan itu juga mengatakan militer Myanmar mengumumkan penghentian operasi ofensif selama dua hari, sementara pemerintah merencanakan pembicaraan perdamaian di Naypyidaw pada Februari.",
+          "why": "Kunjungan Min Aung Hlaing ke China sebelum konferensi perdamaian menyoroti peran China dalam konflik dan pengaturan politik Myanmar, serta terkait apakah proses perdamaian negara itu dapat maju.",
+          "tags": [
+            "Myanmar",
+            "China",
+            "Min Aung Hlaing",
+            "konferensi perdamaian"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "俄罗斯",
+        "征兵",
+        "普京",
+        "乌克兰"
+      ],
+      "why": "征兵规模上升发生在俄乌战争持续之际，反映俄方维持兵力的压力，也关系到战争能否长期延续。",
+      "id": "2136493988026753164",
+      "title": "【俄罗斯·莫斯科】俄罗斯总统普京签署法令，命令在2027年征召28.6万名18至30岁男性服义务兵役，比2026年的目标多2.5万人",
+      "location": "俄罗斯·莫斯科",
+      "summary": "梅杜扎报道，俄罗斯总统普京签署法令，命令在2027年征召28.6万名18至30岁男性服义务兵役，高于今年的26.1万人。莫斯科时报称，这一数字比2026年的目标多2.5万人，2027年征召将是俄罗斯新的全年征兵模式下的第二次。梅杜扎指出，根据2025年通过的法律，俄罗斯现在全年办理征兵手续。莫斯科时报称，俄罗斯当局坚持认为征兵变化与乌克兰战争无关，并否认义务兵参与实战；英国广播公司和Mediazona的独立统计则显示，自2022年10月以来至少有350名义务兵在敌对行动中死亡。",
+      "publishedAt": "2026-12-26T12:05:00+08:00",
+      "url": "https://x.com/meduza_en/status/2136493988026753164",
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "i18n": {
+        "en": {
+          "title": "Russian President Vladimir Putin signed a decree ordering the conscription of 286,000 men aged 18 to 30 for compulsory military service in 2027, 25,000 more than the 2026 target",
+          "location": "Russia · Moscow",
+          "summary": "Meduza reported that Russian President Vladimir Putin signed a decree ordering the conscription of 286,000 men aged 18 to 30 for compulsory military service in 2027, up from 261,000 this year. The Moscow Times said the figure is 25,000 higher than the 2026 target, and that the 2027 call-up will be the second under Russia's new year-round conscription model. Meduza noted that under a law passed in 2025, Russia now conducts conscription procedures year-round. The Moscow Times said Russian authorities maintain that changes to the draft are unrelated to the war in Ukraine and deny that conscripts take part in active combat; an independent tally by the BBC and Mediazona suggests at least 350 conscripts have been killed in hostilities since October 2022.",
+          "why": "The rise in the conscription target comes as the war in Ukraine continues, reflecting pressure on Russia to sustain its forces and bearing on whether the war can be prolonged.",
+          "tags": [
+            "Russia",
+            "conscription",
+            "Putin",
+            "Ukraine"
+          ]
+        },
+        "hi": {
+          "title": "रूसी राष्ट्रपति व्लादिमीर पुतिन ने 2027 में 18 से 30 वर्ष के 286,000 पुरुषों को अनिवार्य सैन्य सेवा के लिए भर्ती करने का आदेश देने वाला फरमान जारी किया, जो 2026 के लक्ष्य से 25,000 अधिक है",
+          "location": "रूस · मॉस्को",
+          "summary": "मेदुजा ने बताया कि रूसी राष्ट्रपति व्लादिमीर पुतिन ने 2027 में 18 से 30 वर्ष के 286,000 पुरुषों को अनिवार्य सैन्य सेवा के लिए भर्ती करने का आदेश देने वाला फरमान जारी किया, जो इस वर्ष के 261,000 से अधिक है। मॉस्को टाइम्स ने कहा कि यह आंकड़ा 2026 के लक्ष्य से 25,000 अधिक है, और 2027 की भर्ती रूस के नए साल भर चलने वाले भर्ती मॉडल के तहत दूसरी होगी। मेदुजा ने बताया कि 2025 में पारित कानून के तहत रूस अब साल भर भर्ती प्रक्रियाएं चलाता है। मॉस्को टाइम्स ने कहा कि रूसी अधिकारी कहते हैं कि भर्ती में बदलाव यूक्रेन युद्ध से असंबंधित हैं और इनकार करते हैं कि अनिवार्य सैनिक सक्रिय युद्ध में भाग लेते हैं; बीबीसी और मीडियाज़ोना की स्वतंत्र गिनती बताती है कि अक्टूबर 2022 के बाद से कम से कम 350 अनिवार्य सैनिक शत्रुता में मारे गए हैं।",
+          "why": "भर्ती लक्ष्य में वृद्धि यूक्रेन युद्ध के जारी रहने के समय हुई है, जो सेना बनाए रखने के रूस के दबाव को दिखाती है और इस बात से जुड़ी है कि युद्ध लंबे समय तक चल सकता है या नहीं।",
+          "tags": [
+            "रूस",
+            "भर्ती",
+            "पुतिन",
+            "यूक्रेन"
+          ]
+        },
+        "es": {
+          "title": "El presidente ruso Vladímir Putin firmó un decreto que ordena reclutar en 2027 a 286.000 hombres de 18 a 30 años para el servicio militar obligatorio, 25.000 más que el objetivo de 2026",
+          "location": "Rusia · Moscú",
+          "summary": "Meduza informó que el presidente ruso Vladímir Putin firmó un decreto que ordena reclutar en 2027 a 286.000 hombres de 18 a 30 años para el servicio militar obligatorio, frente a 261.000 este año. The Moscow Times dijo que la cifra es 25.000 superior al objetivo de 2026, y que el llamamiento de 2027 será el segundo bajo el nuevo modelo de reclutamiento durante todo el año de Rusia. Meduza señaló que, según una ley aprobada en 2025, Rusia ahora realiza los trámites de reclutamiento durante todo el año. The Moscow Times dijo que las autoridades rusas sostienen que los cambios en el reclutamiento no están relacionados con la guerra en Ucrania y niegan que los reclutas participen en combates activos; un recuento independiente de la BBC y Mediazona indica que al menos 350 reclutas han muerto en hostilidades desde octubre de 2022.",
+          "why": "El aumento del objetivo de reclutamiento ocurre mientras continúa la guerra en Ucrania, refleja la presión sobre Rusia para sostener sus fuerzas y se relaciona con si la guerra puede prolongarse.",
+          "tags": [
+            "Rusia",
+            "reclutamiento",
+            "Putin",
+            "Ucrania"
+          ]
+        },
+        "fr": {
+          "title": "Le président russe Vladimir Poutine a signé un décret ordonnant d'appeler en 2027 286 000 hommes âgés de 18 à 30 ans pour le service militaire obligatoire, soit 25 000 de plus que l'objectif de 2026",
+          "location": "Russie · Moscou",
+          "summary": "Meduza a rapporté que le président russe Vladimir Poutine a signé un décret ordonnant d'appeler en 2027 286 000 hommes âgés de 18 à 30 ans pour le service militaire obligatoire, contre 261 000 cette année. The Moscow Times a indiqué que ce chiffre dépasse de 25 000 l'objectif de 2026, et que l'appel de 2027 sera le deuxième sous le nouveau modèle russe de conscription tout au long de l'année. Meduza a noté qu'en vertu d'une loi adoptée en 2025, la Russie mène désormais les procédures de conscription tout au long de l'année. The Moscow Times a indiqué que les autorités russes maintiennent que les changements de conscription sont sans lien avec la guerre en Ukraine et nient que les conscrits participent aux combats ; un décompte indépendant de la BBC et de Mediazona suggère qu'au moins 350 conscrits ont été tués dans les hostilités depuis octobre 2022.",
+          "why": "La hausse de l'objectif de conscription intervient alors que la guerre en Ukraine se poursuit, reflète la pression sur la Russie pour maintenir ses forces et concerne la possibilité que la guerre se prolonge.",
+          "tags": [
+            "Russie",
+            "conscription",
+            "Poutine",
+            "Ukraine"
+          ]
+        },
+        "ar": {
+          "title": "وقع الرئيس الروسي فلاديمير بوتين مرسوما يأمر بتجنيد 286 ألف رجل تتراوح أعمارهم بين 18 و30 عاما للخدمة العسكرية الإلزامية في 2027، أي بزيادة 25 ألفا عن هدف 2026",
+          "location": "روسيا · موسكو",
+          "summary": "ذكرت ميدوزا أن الرئيس الروسي فلاديمير بوتين وقع مرسوما يأمر بتجنيد 286 ألف رجل تتراوح أعمارهم بين 18 و30 عاما للخدمة العسكرية الإلزامية في 2027، ارتفاعا من 261 ألفا هذا العام. وقالت موسكو تايمز إن الرقم يزيد 25 ألفا عن هدف 2026، وإن تجنيد 2027 سيكون الثاني في إطار نموذج التجنيد الروسي الجديد على مدار العام. وأشارت ميدوزا إلى أنه بموجب قانون أقر في 2025، تجري روسيا الآن إجراءات التجنيد على مدار العام. وقالت موسكو تايمز إن السلطات الروسية تؤكد أن تغييرات التجنيد لا علاقة لها بالحرب في أوكرانيا وتنفي مشاركة المجندين في القتال الفعلي؛ ويشير إحصاء مستقل لهيئة الإذاعة البريطانية وميديازونا إلى مقتل ما لا يقل عن 350 مجندا في الأعمال العدائية منذ أكتوبر 2022.",
+          "why": "ارتفاع هدف التجنيد يأتي مع استمرار الحرب في أوكرانيا، ويعكس الضغط على روسيا للحفاظ على قواتها، ويتصل بإمكان إطالة أمد الحرب.",
+          "tags": [
+            "روسيا",
+            "التجنيد",
+            "بوتين",
+            "أوكرانيا"
+          ]
+        },
+        "ja": {
+          "title": "ロシアのウラジーミル・プーチン大統領は、2027年に18歳から30歳の男性28万6000人を義務兵役に徴集するよう命じる大統領令に署名した。2026年の目標より2万5000人多い",
+          "location": "ロシア · モスクワ",
+          "summary": "メドゥーザは、ロシアのウラジーミル・プーチン大統領が、2027年に18歳から30歳の男性28万6000人を義務兵役に徴集するよう命じる大統領令に署名したと報じた。今年の26万1000人を上回る。モスクワ・タイムズは、この数字が2026年の目標より2万5000人多く、2027年の徴集はロシアの新しい通年徴兵制度の下で2回目になると伝えた。メドゥーザは、2025年に成立した法律により、ロシアは現在、徴兵手続きを年間を通じて行っていると指摘した。モスクワ・タイムズは、ロシア当局が徴兵の変更はウクライナ戦争とは無関係だとし、義務兵が実戦に参加していることを否定していると伝えた。BBCとメディアゾナの独立集計では、2022年10月以降、少なくとも350人の義務兵が戦闘で死亡したとされる。",
+          "why": "徴兵目標の増加はウクライナ戦争が続く中で起きており、兵力を維持するロシアの圧力を示し、戦争が長期化しうるかにも関わる。",
+          "tags": [
+            "ロシア",
+            "徴兵",
+            "プーチン",
+            "ウクライナ"
+          ]
+        },
+        "ko": {
+          "title": "러시아 블라디미르 푸틴 대통령이 2027년 18세에서 30세 남성 28만6000명을 의무 병역에 징집하도록 명령하는 법령에 서명했다. 2026년 목표보다 2만5000명 많다",
+          "location": "러시아 · 모스크바",
+          "summary": "메두자는 러시아 블라디미르 푸틴 대통령이 2027년 18세에서 30세 남성 28만6000명을 의무 병역에 징집하도록 명령하는 법령에 서명했다고 보도했다. 올해의 26만1000명보다 많다. 모스크바 타임스는 이 숫자가 2026년 목표보다 2만5000명 많고, 2027년 징집은 러시아의 새로운 연중 징병 방식 아래 두 번째가 될 것이라고 전했다. 메두자는 2025년 통과된 법에 따라 러시아가 이제 연중 징병 절차를 진행한다고 지적했다. 모스크바 타임스는 러시아 당국이 징병 변경이 우크라이나 전쟁과 무관하다고 주장하고 의무병의 실전 참여를 부인한다고 전했다. BBC와 메디아조나의 독립 집계는 2022년 10월 이후 최소 350명의 의무병이 교전에서 숨졌다고 본다.",
+          "why": "징집 목표 증가는 우크라이나 전쟁이 이어지는 가운데 나왔고, 병력을 유지하려는 러시아의 압박을 보여 주며 전쟁이 장기화될 수 있는지와도 관련된다.",
+          "tags": [
+            "러시아",
+            "징병",
+            "푸틴",
+            "우크라이나"
+          ]
+        },
+        "id": {
+          "title": "Presiden Rusia Vladimir Putin menandatangani dekret yang memerintahkan wajib militer 286.000 pria berusia 18 hingga 30 tahun pada 2027, 25.000 lebih banyak daripada target 2026",
+          "location": "Rusia · Moskwa",
+          "summary": "Meduza melaporkan Presiden Rusia Vladimir Putin menandatangani dekret yang memerintahkan wajib militer 286.000 pria berusia 18 hingga 30 tahun pada 2027, naik dari 261.000 tahun ini. The Moscow Times mengatakan angka itu 25.000 lebih tinggi daripada target 2026, dan pemanggilan 2027 akan menjadi yang kedua di bawah model wajib militer sepanjang tahun yang baru di Rusia. Meduza mencatat bahwa berdasarkan undang-undang yang disahkan pada 2025, Rusia kini menjalankan prosedur wajib militer sepanjang tahun. The Moscow Times mengatakan otoritas Rusia tetap menyatakan perubahan wajib militer tidak terkait dengan perang di Ukraina dan membantah wajib militer ikut bertempur; hitungan independen BBC dan Mediazona menunjukkan setidaknya 350 wajib militer tewas dalam permusuhan sejak Oktober 2022.",
+          "why": "Kenaikan target wajib militer terjadi saat perang di Ukraina berlanjut, mencerminkan tekanan pada Rusia untuk mempertahankan pasukannya dan terkait apakah perang dapat berlarut-larut.",
+          "tags": [
+            "Rusia",
+            "wajib militer",
+            "Putin",
+            "Ukraina"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊朗",
+        "澳大利亚",
+        "革命卫队",
+        "恐怖组织"
+      ],
+      "why": "双方以恐怖组织认定相互报复，显示伊朗与澳大利亚关系进一步恶化，并与中东安全紧张相互叠加。",
+      "id": "2136429820624162862",
+      "title": "【伊朗·德黑兰】伊朗政府宣布将澳大利亚皇家海军列为恐怖组织，以回应澳大利亚把伊朗伊斯兰革命卫队列为恐怖主义支持者；伊朗外长称澳大利亚违反国际法基本原则",
+      "location": "伊朗·德黑兰",
+      "summary": "半岛电视台报道，德黑兰将澳大利亚海军认定为“恐怖组织”，并称此举发生在堪培拉上个月把伊朗伊斯兰革命卫队列为恐怖主义支持者之后。英国《卫报》则称，澳大利亚政府于2025年11月首次将革命卫队列为恐怖主义支持者；两处对时间的表述并不相同。伊朗外交部长周五发表声明，指澳大利亚此举违反“国际法基本原则”，是其反伊朗做法的延续，并称澳大利亚政府将承担这一决定带来的一切后果。澳大利亚外交贸易部发言人回应称，伊朗仍是破坏稳定的力量，包括通过其核计划、支持地区代理力量以及跨国镇压行动。《卫报》称，此前总理安东尼·阿尔巴尼斯表示伊朗在2024年至少指挥了两起澳大利亚纵火袭击。",
+      "publishedAt": "2026-12-26T12:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2136429820624162862",
+      "lat": 35.6892,
+      "lng": 51.389,
+      "i18n": {
+        "en": {
+          "title": "Iran's government declared the Royal Australian Navy a terrorist organisation in response to Australia listing Iran's Islamic Revolutionary Guard Corps as a state sponsor of terrorism; Iran's foreign minister said Australia violated the fundamental principles of international law",
+          "location": "Iran · Tehran",
+          "summary": "Al Jazeera reported that Tehran designated the Australian navy as a terrorist organisation, and said this followed Canberra assigning Iran's Islamic Revolutionary Guard Corps as a state sponsor of terrorism last month. The Guardian said instead that the Australian government first listed the IRGC as a state sponsor of terrorism in November 2025; the two accounts of the timing differ. The Guardian said Iran's foreign minister stated on Friday that Australia's move violated the fundamental principles of international law and constitutes a continuation of its anti-Iranian approach, and that the Australian government shall bear all consequences arising from this decision. A spokesperson for Australia's Department of Foreign Affairs and Trade responded that Iran remains a destabilising force, including through its nuclear program, support for regional proxies and a campaign of transnational repression. Australia first listed the IRGC as a state sponsor of terrorism in November 2025, after Prime Minister Anthony Albanese said Iran had directed at least two arson attacks in Australia in 2024.",
+          "why": "The two sides are retaliating with terrorist designations, showing a further deterioration in Iran-Australia relations and adding to wider Middle East security tensions.",
+          "tags": [
+            "Iran",
+            "Australia",
+            "IRGC",
+            "terrorist organisation"
+          ]
+        },
+        "hi": {
+          "title": "ईरान सरकार ने ऑस्ट्रेलिया द्वारा ईरान की इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स को आतंकवाद का राज्य प्रायोजक घोषित करने के जवाब में रॉयल ऑस्ट्रेलियन नेवी को आतंकवादी संगठन घोषित किया; ईरान के विदेश मंत्री ने कहा कि ऑस्ट्रेलिया ने अंतरराष्ट्रीय कानून के मूल सिद्धांतों का उल्लंघन किया",
+          "location": "ईरान · तेहरान",
+          "summary": "अल जजीरा ने बताया कि तेहरान ने ऑस्ट्रेलियाई नौसेना को आतंकवादी संगठन घोषित किया, और कहा कि यह तब हुआ जब कैनबरा ने पिछले महीने ईरान की इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स को आतंकवाद का राज्य प्रायोजक ठहराया था। गार्जियन ने इसके बजाय कहा कि ऑस्ट्रेलिया सरकार ने नवंबर 2025 में पहली बार आईआरजीसी को आतंकवाद का राज्य प्रायोजक सूचीबद्ध किया था; समय के बारे में दोनों विवरण अलग हैं। गार्जियन ने कहा कि ईरान के विदेश मंत्री ने शुक्रवार को बयान दिया कि ऑस्ट्रेलिया का कदम अंतरराष्ट्रीय कानून के मूल सिद्धांतों का उल्लंघन है और उसके ईरान-विरोधी रुख की निरंतरता है, और ऑस्ट्रेलिया सरकार इस फैसले से पैदा होने वाले सभी परिणामों की जिम्मेदार होगी। ऑस्ट्रेलिया के विदेश मामलों और व्यापार विभाग के प्रवक्ता ने जवाब दिया कि ईरान अब भी अस्थिर करने वाली शक्ति है, जिसमें उसका परमाणु कार्यक्रम, क्षेत्रीय सहयोगियों का समर्थन और सीमापार दमन अभियान शामिल है। ऑस्ट्रेलिया ने नवंबर 2025 में पहली बार आईआरजीसी को आतंकवाद का राज्य प्रायोजक सूचीबद्ध किया था, जब प्रधानमंत्री एंथनी अल्बनीज ने कहा था कि ईरान ने 2024 में ऑस्ट्रेलिया में कम से कम दो आगजनी हमलों का निर्देश दिया था।",
+          "why": "दोनों पक्ष आतंकवादी घोषणाओं से जवाबी कार्रवाई कर रहे हैं, जिससे ईरान-ऑस्ट्रेलिया संबंधों में और गिरावट दिखती है और मध्य पूर्व की सुरक्षा तनाव बढ़ती है।",
+          "tags": [
+            "ईरान",
+            "ऑस्ट्रेलिया",
+            "आईआरजीसी",
+            "आतंकवादी संगठन"
+          ]
+        },
+        "es": {
+          "title": "El gobierno de Irán declaró a la Real Armada Australiana organización terrorista en respuesta a que Australia clasificara al Cuerpo de la Guardia Revolucionaria Islámica de Irán como patrocinador estatal del terrorismo; el canciller iraní dijo que Australia violó los principios fundamentales del derecho internacional",
+          "location": "Irán · Teherán",
+          "summary": "Al Jazeera informó que Teherán designó a la armada australiana como organización terrorista, y dijo que esto ocurrió después de que Canberra asignara el mes pasado al Cuerpo de la Guardia Revolucionaria Islámica de Irán como patrocinador estatal del terrorismo. The Guardian dijo en cambio que el gobierno australiano incluyó por primera vez a la Guardia Revolucionaria como patrocinador estatal del terrorismo en noviembre de 2025; los dos relatos sobre el momento difieren. The Guardian dijo que el ministro de Asuntos Exteriores de Irán declaró el viernes que la medida de Australia violaba los principios fundamentales del derecho internacional y constituye una continuación de su enfoque antiiraní, y que el gobierno australiano asumirá todas las consecuencias derivadas de esa decisión. Un portavoz del Departamento de Asuntos Exteriores y Comercio de Australia respondió que Irán sigue siendo una fuerza desestabilizadora, incluso mediante su programa nuclear, el apoyo a grupos regionales afines y una campaña de represión transnacional. Australia incluyó por primera vez a la Guardia Revolucionaria como patrocinador estatal del terrorismo en noviembre de 2025, después de que el primer ministro Anthony Albanese dijera que Irán había dirigido al menos dos ataques incendiarios en Australia en 2024.",
+          "why": "Ambas partes responden con designaciones terroristas, lo que muestra un mayor deterioro de las relaciones entre Irán y Australia y se suma a las tensiones de seguridad en Oriente Medio.",
+          "tags": [
+            "Irán",
+            "Australia",
+            "Guardia Revolucionaria",
+            "organización terrorista"
+          ]
+        },
+        "fr": {
+          "title": "Le gouvernement iranien a déclaré la marine royale australienne organisation terroriste en réponse au classement par l'Australie du Corps des gardiens de la révolution islamique d'Iran comme soutien étatique du terrorisme ; le ministre iranien des Affaires étrangères a dit que l'Australie avait violé les principes fondamentaux du droit international",
+          "location": "Iran · Téhéran",
+          "summary": "Al Jazeera a rapporté que Téhéran a désigné la marine australienne comme organisation terroriste, et a dit que cela faisait suite au classement par Canberra, le mois dernier, du Corps des gardiens de la révolution islamique d'Iran comme soutien étatique du terrorisme. The Guardian a indiqué au contraire que le gouvernement australien avait inscrit pour la première fois les Gardiens de la révolution comme soutien étatique du terrorisme en novembre 2025 ; les deux récits sur le moment diffèrent. The Guardian a indiqué que le ministre iranien des Affaires étrangères a déclaré vendredi que la décision australienne violait les principes fondamentaux du droit international et constitue la poursuite de son approche anti-iranienne, et que le gouvernement australien devra assumer toutes les conséquences de cette décision. Un porte-parole du ministère australien des Affaires étrangères et du Commerce a répondu que l'Iran reste une force déstabilisatrice, notamment par son programme nucléaire, son soutien à des relais régionaux et une campagne de répression transnationale. L'Australie a inscrit pour la première fois les Gardiens de la révolution comme soutien étatique du terrorisme en novembre 2025, après que le Premier ministre Anthony Albanese a dit que l'Iran avait dirigé au moins deux attaques incendiaires en Australie en 2024.",
+          "why": "Les deux parties ripostent par des désignations terroristes, ce qui montre une nouvelle détérioration des relations entre l'Iran et l'Australie et s'ajoute aux tensions de sécurité au Moyen-Orient.",
+          "tags": [
+            "Iran",
+            "Australie",
+            "Gardiens de la révolution",
+            "organisation terroriste"
+          ]
+        },
+        "ar": {
+          "title": "أعلنت الحكومة الإيرانية البحرية الملكية الأسترالية منظمة إرهابية ردا على تصنيف أستراليا الحرس الثوري الإسلامي الإيراني راعيا دولة للإرهاب؛ وقال وزير الخارجية الإيراني إن أستراليا انتهكت المبادئ الأساسية للقانون الدولي",
+          "location": "إيران · طهران",
+          "summary": "ذكرت الجزيرة أن طهران صنفت البحرية الأسترالية منظمة إرهابية، وقالت إن ذلك جاء بعد أن صنفت كانبرا الشهر الماضي الحرس الثوري الإسلامي الإيراني راعيا دولة للإرهاب. أما الغارديان فقالت إن الحكومة الأسترالية أدرجت الحرس الثوري لأول مرة راعيا دولة للإرهاب في نوفمبر 2025؛ والروايتان حول التوقيت مختلفتان. وقالت الغارديان إن وزير الخارجية الإيراني قال في بيان يوم الجمعة إن خطوة أستراليا انتهكت المبادئ الأساسية للقانون الدولي وتشكل استمرارا لنهجها المعادي لإيران، وإن الحكومة الأسترالية ستتحمل كل العواقب الناشئة عن هذا القرار. ورد متحدث باسم وزارة الخارجية والتجارة الأسترالية بأن إيران لا تزال قوة مزعزعة للاستقرار، بما في ذلك عبر برنامجها النووي ودعمها لوكلاء إقليميين وحملة قمع عابرة للحدود. وأدرجت أستراليا الحرس الثوري لأول مرة راعيا دولة للإرهاب في نوفمبر 2025، بعد أن قال رئيس الوزراء أنتوني ألبانيزي إن إيران وجهت ما لا يقل عن هجومين بالحرق في أستراليا عام 2024.",
+          "why": "يرد الطرفان بتصنيفات إرهابية متبادلة، ما يظهر مزيدا من التدهور في العلاقات بين إيران وأستراليا ويضاف إلى توترات الأمن في الشرق الأوسط.",
+          "tags": [
+            "إيران",
+            "أستراليا",
+            "الحرس الثوري",
+            "منظمة إرهابية"
+          ]
+        },
+        "ja": {
+          "title": "イラン政府は、オーストラリアがイランのイスラム革命防衛隊をテロ支援国家主体に指定したことへの対抗として、オーストラリア海軍をテロ組織に指定した。イラン外相はオーストラリアが国際法の基本原則に違反したと述べた",
+          "location": "イラン · テヘラン",
+          "summary": "アルジャジーラは、テヘランがオーストラリア海軍をテロ組織に指定したと報じ、これはキャンベラが先月イランのイスラム革命防衛隊をテロ支援国家主体に指定した後のことだとした。一方ガーディアンは、オーストラリア政府が2025年11月に初めて革命防衛隊をテロ支援国家主体に指定したと伝えており、時期についての両者の記述は異なる。ガーディアンは、イラン外相が金曜日の声明で、オーストラリアの措置は国際法の基本原則に違反し、反イラン的姿勢の継続だとし、オーストラリア政府はこの決定から生じるすべての結果を負うと述べたと伝えた。オーストラリア外務貿易省の報道官は、イランは核計画、地域の代理勢力への支援、国境を越えた弾圧などを通じて、依然として不安定化要因だと応じた。オーストラリアは2025年11月、アンソニー・アルバニージー首相がイランは2024年にオーストラリアで少なくとも2件の放火攻撃を指示したと述べた後、初めて革命防衛隊をテロ支援国家主体に指定した。",
+          "why": "双方がテロ指定で報復し合っており、イランとオーストラリアの関係がさらに悪化していることを示し、中東の安全保障上の緊張にも重なる。",
+          "tags": [
+            "イラン",
+            "オーストラリア",
+            "革命防衛隊",
+            "テロ組織"
+          ]
+        },
+        "ko": {
+          "title": "이란 정부는 호주가 이란 이슬람혁명수비대를 테러 지원 국가 세력으로 지정한 데 대한 대응으로 호주 해군을 테러 조직으로 선언했다. 이란 외무장관은 호주가 국제법의 기본 원칙을 위반했다고 말했다",
+          "location": "이란 · 테헤란",
+          "summary": "알자지라는 테헤란이 호주 해군을 테러 조직으로 지정했다고 보도하며, 이는 캔버라가 지난달 이란 이슬람혁명수비대를 테러 지원 국가 세력으로 지정한 뒤의 일이라고 했다. 반면 가디언은 호주 정부가 2025년 11월 처음으로 혁명수비대를 테러 지원 국가 세력으로 지정했다고 전해, 시점에 대한 두 설명은 다르다. 가디언은 이란 외무장관이 금요일 성명에서 호주의 조치가 국제법의 기본 원칙을 위반했으며 반이란 접근의 연속이라고 했고, 호주 정부가 이 결정에서 비롯되는 모든 결과를 져야 한다고 말했다고 전했다. 호주 외교무역부 대변인은 이란이 핵 프로그램, 지역 대리 세력 지원, 초국가적 탄압 등을 통해 여전히 불안정을 초래하는 세력이라고 답했다. 호주는 2025년 11월 앤서니 앨버니지 총리가 이란이 2024년 호주에서 최소 두 건의 방화 공격을 지시했다고 말한 뒤 처음으로 혁명수비대를 테러 지원 국가 세력으로 지정했다.",
+          "why": "양측이 테러 지정으로 맞대응하고 있어 이란과 호주 관계가 더 악화됐음을 보여 주며, 중동 안보 긴장과도 겹친다.",
+          "tags": [
+            "이란",
+            "호주",
+            "혁명수비대",
+            "테러 조직"
+          ]
+        },
+        "id": {
+          "title": "Pemerintah Iran menyatakan Angkatan Laut Kerajaan Australia sebagai organisasi teroris sebagai tanggapan atas penetapan Australia terhadap Korps Garda Revolusi Islam Iran sebagai sponsor negara terorisme; menteri luar negeri Iran mengatakan Australia melanggar prinsip-prinsip dasar hukum internasional",
+          "location": "Iran · Teheran",
+          "summary": "Al Jazeera melaporkan Teheran menetapkan angkatan laut Australia sebagai organisasi teroris, dan mengatakan hal itu terjadi setelah Canberra menetapkan Korps Garda Revolusi Islam Iran sebagai sponsor negara terorisme bulan lalu. The Guardian justru mengatakan pemerintah Australia pertama kali memasukkan Garda Revolusi sebagai sponsor negara terorisme pada November 2025; kedua keterangan tentang waktu itu berbeda. The Guardian mengatakan menteri luar negeri Iran menyatakan pada hari Jumat bahwa langkah Australia melanggar prinsip-prinsip dasar hukum internasional dan merupakan kelanjutan pendekatan anti-Iran, serta bahwa pemerintah Australia akan menanggung semua konsekuensi dari keputusan itu. Juru bicara Departemen Luar Negeri dan Perdagangan Australia menanggapi bahwa Iran tetap menjadi kekuatan yang menggoyahkan stabilitas, termasuk melalui program nuklirnya, dukungan bagi proksi regional, dan kampanye represi lintas negara. Australia pertama kali memasukkan Garda Revolusi sebagai sponsor negara terorisme pada November 2025, setelah Perdana Menteri Anthony Albanese mengatakan Iran mengarahkan setidaknya dua serangan pembakaran di Australia pada 2024.",
+          "why": "Kedua pihak membalas dengan penetapan teroris, menunjukkan memburuknya hubungan Iran-Australia dan menambah ketegangan keamanan Timur Tengah.",
+          "tags": [
+            "Iran",
+            "Australia",
+            "Garda Revolusi",
+            "organisasi teroris"
+          ]
+        }
+      }
+    },
+    {
+      "region": "拉美",
+      "source": "X 热点",
+      "tags": [
+        "厄瓜多尔",
+        "山体滑坡",
+        "洪水",
+        "厄尔尼诺"
+      ],
+      "why": "厄尔尼诺相关强降雨连续造成人员死亡，地方官员称灾情超出地方能力，救援和道路恢复压力上升。",
+      "id": "2136653260018593919",
+      "title": "【厄瓜多尔·埃斯梅拉达斯】路透社报道，厄瓜多尔强降雨引发的山体滑坡造成17人死亡；官员称死者来自北部沿海埃斯梅拉达斯省的埃斯梅拉达斯和阿塔卡梅斯两个县",
+      "location": "厄瓜多尔·埃斯梅拉达斯",
+      "summary": "路透社报道，厄瓜多尔强降雨引发的山体滑坡造成17人死亡。半岛电视台援引官员称，至少17人在北部沿海埃斯梅拉达斯省因暴雨引发的洪水和山体滑坡中死亡。基础设施和技术部长罗伯托·卢克周五表示，死者来自埃斯梅拉达斯和阿塔卡梅斯两个县。强降雨从周四持续到周五，多条道路被倒伏树木或坍塌涵洞阻断。国防部周五晚表示已向该地区部署部队协助救灾；埃斯梅拉达斯县候任市长劳尔·乌略亚紧急呼吁中央政府提供更多援助，称灾情超出地方应对能力。上周，西部圣维森特和曼塔的山洪已造成19人死亡，厄瓜多尔数月来持续受到强厄尔尼诺带来的暴雨和洪水影响。",
+      "publishedAt": "2026-12-26T12:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2136653260018593919",
+      "lat": 0.9592,
+      "lng": -79.6539,
+      "i18n": {
+        "en": {
+          "title": "Reuters reported that landslides triggered by heavy rains in Ecuador killed 17 people; officials said the deaths occurred in the cantons of Esmeraldas and Atacames in the northern coastal province of Esmeraldas",
+          "location": "Ecuador · Esmeraldas",
+          "summary": "Reuters reported that landslides triggered by heavy rains in Ecuador killed 17 people. Al Jazeera, citing officials, said at least 17 people died after heavy rains caused flooding and landslides in the northern coastal province of Esmeraldas. Roberto Luque, Ecuador's minister for infrastructure and technology, said on Friday that the deaths occurred in the cantons of Esmeraldas and Atacames. The heavy rains began on Thursday and continued into Friday, and several roads in the province were blocked by fallen trees or collapsed culverts. The Ministry of National Defence said late on Friday that it had deployed troops to the region to aid the flood response. Raul Ulloa, the mayor-elect of Esmeraldas canton, made an urgent appeal to the central government for further assistance, saying the emergency exceeds local capacities. Last week, 19 people were killed in flash flooding in the western towns of San Vicente and Manta, and Ecuador has faced months of heavy rains and flooding fuelled by a powerful El Nino.",
+          "why": "Heavy rains linked to El Nino have repeatedly caused deaths, and local officials say the disaster exceeds local capacity, increasing pressure on rescue work and road recovery.",
+          "tags": [
+            "Ecuador",
+            "landslides",
+            "floods",
+            "El Nino"
+          ]
+        },
+        "hi": {
+          "title": "रॉयटर्स ने बताया कि इक्वाडोर में भारी बारिश से हुए भूस्खलन में 17 लोग मारे गए; अधिकारियों ने कहा कि मौतें उत्तरी तटीय प्रांत एस्मेराल्दास के एस्मेराल्दास और अताकामेस जिलों में हुईं",
+          "location": "इक्वाडोर · एस्मेराल्दास",
+          "summary": "रॉयटर्स ने बताया कि इक्वाडोर में भारी बारिश से हुए भूस्खलन में 17 लोग मारे गए। अल जजीरा ने अधिकारियों के हवाले से कहा कि उत्तरी तटीय प्रांत एस्मेराल्दास में भारी बारिश से बाढ़ और भूस्खलन के बाद कम से कम 17 लोग मारे गए। बुनियादी ढांचा और प्रौद्योगिकी मंत्री रोबेर्तो लुके ने शुक्रवार को कहा कि मौतें एस्मेराल्दास और अताकामेस जिलों में हुईं। भारी बारिश गुरुवार को शुरू हुई और शुक्रवार तक जारी रही, और प्रांत की कई सड़कें गिरे पेड़ों या ढहे पुलियों से अवरुद्ध हो गईं। रक्षा मंत्रालय ने शुक्रवार देर रात कहा कि उसने बाढ़ राहत के लिए क्षेत्र में सैनिक तैनात किए हैं। एस्मेराल्दास जिले के निर्वाचित मेयर राउल उल्योआ ने केंद्र सरकार से और सहायता की तत्काल अपील की और कहा कि आपदा स्थानीय क्षमता से अधिक है। पिछले सप्ताह पश्चिमी कस्बों सैन विसेंटे और मांता में अचानक आई बाढ़ में 19 लोग मारे गए थे, और इक्वाडोर कई महीनों से शक्तिशाली अल नीनो के कारण भारी बारिश और बाढ़ झेल रहा है।",
+          "why": "अल नीनो से जुड़ी भारी बारिश ने बार-बार जानें ली हैं, और स्थानीय अधिकारी कहते हैं कि आपदा स्थानीय क्षमता से अधिक है, जिससे राहत और सड़क बहाली का दबाव बढ़ रहा है।",
+          "tags": [
+            "इक्वाडोर",
+            "भूस्खलन",
+            "बाढ़",
+            "अल नीनो"
+          ]
+        },
+        "es": {
+          "title": "Reuters informó que los deslizamientos provocados por fuertes lluvias en Ecuador mataron a 17 personas; funcionarios dijeron que las muertes ocurrieron en los cantones de Esmeraldas y Atacames, en la provincia costera norte de Esmeraldas",
+          "location": "Ecuador · Esmeraldas",
+          "summary": "Reuters informó que los deslizamientos provocados por fuertes lluvias en Ecuador mataron a 17 personas. Al Jazeera, citando a funcionarios, dijo que al menos 17 personas murieron después de que fuertes lluvias causaran inundaciones y deslizamientos en la provincia costera norte de Esmeraldas. Roberto Luque, ministro de Infraestructura y Tecnología de Ecuador, dijo el viernes que las muertes ocurrieron en los cantones de Esmeraldas y Atacames. Las fuertes lluvias comenzaron el jueves y continuaron el viernes, y varias carreteras de la provincia quedaron bloqueadas por árboles caídos o alcantarillas colapsadas. El Ministerio de Defensa Nacional dijo a última hora del viernes que había desplegado tropas en la región para ayudar en la respuesta a las inundaciones. Raúl Ulloa, alcalde electo del cantón Esmeraldas, hizo un llamado urgente al gobierno central para obtener más ayuda, y dijo que la emergencia supera las capacidades locales. La semana pasada, 19 personas murieron en inundaciones repentinas en las localidades occidentales de San Vicente y Manta, y Ecuador lleva meses enfrentando fuertes lluvias e inundaciones impulsadas por un potente El Niño.",
+          "why": "Las fuertes lluvias vinculadas a El Niño han causado muertes de forma reiterada, y funcionarios locales dicen que el desastre supera la capacidad local, lo que aumenta la presión sobre el rescate y la recuperación de carreteras.",
+          "tags": [
+            "Ecuador",
+            "deslizamientos",
+            "inundaciones",
+            "El Niño"
+          ]
+        },
+        "fr": {
+          "title": "Reuters a rapporté que des glissements de terrain provoqués par de fortes pluies en Équateur ont tué 17 personnes ; des responsables ont dit que les décès sont survenus dans les cantons d'Esmeraldas et d'Atacames, dans la province côtière nord d'Esmeraldas",
+          "location": "Équateur · Esmeraldas",
+          "summary": "Reuters a rapporté que des glissements de terrain provoqués par de fortes pluies en Équateur ont tué 17 personnes. Al Jazeera, citant des responsables, a indiqué qu'au moins 17 personnes sont mortes après que de fortes pluies ont provoqué des inondations et des glissements de terrain dans la province côtière nord d'Esmeraldas. Roberto Luque, ministre équatorien des Infrastructures et de la Technologie, a dit vendredi que les décès sont survenus dans les cantons d'Esmeraldas et d'Atacames. Les fortes pluies ont commencé jeudi et se sont poursuivies vendredi, et plusieurs routes de la province ont été bloquées par des arbres tombés ou des ponceaux effondrés. Le ministère de la Défense nationale a indiqué tard vendredi avoir déployé des troupes dans la région pour aider à la réponse aux inondations. Raul Ulloa, maire élu du canton d'Esmeraldas, a lancé un appel urgent au gouvernement central pour obtenir davantage d'aide, affirmant que l'urgence dépasse les capacités locales. La semaine dernière, 19 personnes ont été tuées par des crues soudaines dans les villes occidentales de San Vicente et Manta, et l'Équateur subit depuis des mois de fortes pluies et des inondations alimentées par un puissant El Nino.",
+          "why": "Les fortes pluies liées à El Nino ont causé des morts à répétition, et des responsables locaux disent que la catastrophe dépasse les capacités locales, ce qui accroît la pression sur les secours et la remise en état des routes.",
+          "tags": [
+            "Équateur",
+            "glissements de terrain",
+            "inondations",
+            "El Nino"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت رويترز أن انهيارات أرضية سببتها أمطار غزيرة في الإكوادور قتلت 17 شخصا؛ وقال مسؤولون إن الوفيات وقعت في كانتوني إسمرالداس وأتاكاميس في مقاطعة إسمرالداس الساحلية الشمالية",
+          "location": "الإكوادور · إسمرالداس",
+          "summary": "ذكرت رويترز أن انهيارات أرضية سببتها أمطار غزيرة في الإكوادور قتلت 17 شخصا. وقالت الجزيرة نقلا عن مسؤولين إن ما لا يقل عن 17 شخصا قتلوا بعد أن تسببت أمطار غزيرة في فيضانات وانهيارات أرضية في مقاطعة إسمرالداس الساحلية الشمالية. وقال روبرتو لوكي، وزير البنية التحتية والتكنولوجيا في الإكوادور، يوم الجمعة إن الوفيات وقعت في كانتوني إسمرالداس وأتاكاميس. وبدأت الأمطار الغزيرة يوم الخميس واستمرت حتى الجمعة، وأغلقت عدة طرق في المقاطعة بسبب أشجار ساقطة أو عبارات منهارة. وقالت وزارة الدفاع الوطني في وقت متأخر من الجمعة إنها نشرت قوات في المنطقة للمساعدة في الاستجابة للفيضانات. ووجه راؤول أولوا، رئيس بلدية كانتون إسمرالداس المنتخب، نداء عاجلا إلى الحكومة المركزية لمزيد من المساعدة، قائلا إن الطوارئ تتجاوز القدرات المحلية. وفي الأسبوع الماضي قتل 19 شخصا في فيضانات مفاجئة في بلدتي سان فيسنتي ومانتا غربا، وتواجه الإكوادور منذ أشهر أمطارا غزيرة وفيضانات يغذيها ظاهرة النينيو القوية.",
+          "why": "تسببت الأمطار الغزيرة المرتبطة بالنينيو في وفيات متكررة، ويقول مسؤولون محليون إن الكارثة تتجاوز القدرة المحلية، ما يزيد الضغط على جهود الإنقاذ وإعادة فتح الطرق.",
+          "tags": [
+            "الإكوادور",
+            "انهيارات أرضية",
+            "فيضانات",
+            "النينيو"
+          ]
+        },
+        "ja": {
+          "title": "ロイター通信は、エクアドルで大雨による地滑りが発生し17人が死亡したと報じた。当局者は、死者は北部沿岸のエスメラルダス県エスメラルダス郡とアタカメス郡で出たと述べた",
+          "location": "エクアドル · エスメラルダス",
+          "summary": "ロイター通信は、エクアドルで大雨による地滑りが発生し17人が死亡したと報じた。アルジャジーラは当局者の話として、北部沿岸のエスメラルダス県で大雨による洪水と地滑りが起き、少なくとも17人が死亡したと伝えた。インフラ・技術相ロベルト・ルケ氏は金曜日、死者はエスメラルダス郡とアタカメス郡で出たと述べた。大雨は木曜日に始まり金曜日まで続き、県内の複数の道路が倒木や崩れた暗渠でふさがれた。国防省は金曜日遅く、洪水対応のため同地域に部隊を派遣したと述べた。エスメラルダス郡の次期市長ラウル・ウジョア氏は中央政府に追加支援を緊急に求め、災害が地方の対応能力を超えていると述べた。先週、西部のサンビセンテとマンタで鉄砲水により19人が死亡しており、エクアドルは数カ月にわたり強いエルニーニョによる大雨と洪水に見舞われている。",
+          "why": "エルニーニョに関連する大雨が繰り返し死者を出しており、地方当局者は災害が地方の能力を超えていると述べ、救助と道路復旧への圧力が高まっている。",
+          "tags": [
+            "エクアドル",
+            "地滑り",
+            "洪水",
+            "エルニーニョ"
+          ]
+        },
+        "ko": {
+          "title": "로이터는 에콰도르에서 폭우로 인한 산사태로 17명이 숨졌다고 보도했다. 당국자는 사망자가 북부 해안 에스메랄다스주의 에스메랄다스군과 아타카메스군에서 발생했다고 말했다",
+          "location": "에콰도르 · 에스메랄다스",
+          "summary": "로이터는 에콰도르에서 폭우로 인한 산사태로 17명이 숨졌다고 보도했다. 알자지라는 당국자를 인용해 북부 해안 에스메랄다스주에서 폭우로 홍수와 산사태가 나 최소 17명이 숨졌다고 전했다. 기반시설·기술부 장관 로베르토 루케는 금요일 사망자가 에스메랄다스군과 아타카메스군에서 발생했다고 말했다. 폭우는 목요일 시작돼 금요일까지 이어졌고, 주의 여러 도로가 쓰러진 나무나 무너진 암거로 막혔다. 국방부는 금요일 늦게 홍수 대응을 돕기 위해 이 지역에 병력을 배치했다고 밝혔다. 에스메랄다스군 당선 시장 라울 울요아는 중앙정부에 추가 지원을 긴급 요청하며 재난이 지방 대응 능력을 넘어선다고 말했다. 지난주 서부 산비센테와 만타에서 돌발 홍수로 19명이 숨졌고, 에콰도르는 수개월째 강한 엘니뇨로 인한 폭우와 홍수를 겪고 있다.",
+          "why": "엘니뇨와 관련된 폭우가 잇따라 인명 피해를 냈고, 지방 당국자는 재난이 지방 능력을 넘어선다고 말해 구조와 도로 복구 압박이 커지고 있다.",
+          "tags": [
+            "에콰도르",
+            "산사태",
+            "홍수",
+            "엘니뇨"
+          ]
+        },
+        "id": {
+          "title": "Reuters melaporkan tanah longsor yang dipicu hujan lebat di Ekuador menewaskan 17 orang; pejabat mengatakan kematian terjadi di kanton Esmeraldas dan Atacames di provinsi pesisir utara Esmeraldas",
+          "location": "Ekuador · Esmeraldas",
+          "summary": "Reuters melaporkan tanah longsor yang dipicu hujan lebat di Ekuador menewaskan 17 orang. Al Jazeera, mengutip pejabat, mengatakan sedikitnya 17 orang tewas setelah hujan lebat menyebabkan banjir dan tanah longsor di provinsi pesisir utara Esmeraldas. Roberto Luque, menteri infrastruktur dan teknologi Ekuador, mengatakan pada hari Jumat bahwa kematian terjadi di kanton Esmeraldas dan Atacames. Hujan lebat dimulai pada hari Kamis dan berlanjut hingga Jumat, dan beberapa jalan di provinsi itu terhalang pohon tumbang atau gorong-gorong yang runtuh. Kementerian Pertahanan Nasional mengatakan pada Jumat malam bahwa pihaknya telah mengerahkan pasukan ke wilayah itu untuk membantu penanganan banjir. Raul Ulloa, wali kota terpilih kanton Esmeraldas, mengajukan seruan mendesak kepada pemerintah pusat untuk bantuan lebih lanjut, dengan mengatakan keadaan darurat itu melampaui kapasitas lokal. Pekan lalu, 19 orang tewas dalam banjir bandang di kota-kota barat San Vicente dan Manta, dan Ekuador telah menghadapi hujan lebat dan banjir selama berbulan-bulan yang dipicu El Nino yang kuat.",
+          "why": "Hujan lebat yang terkait El Nino berulang kali menimbulkan korban jiwa, dan pejabat lokal mengatakan bencana itu melampaui kapasitas lokal, sehingga tekanan pada penyelamatan dan pemulihan jalan meningkat.",
+          "tags": [
+            "Ekuador",
+            "tanah longsor",
+            "banjir",
+            "El Nino"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "苏丹",
+        "埃塞俄比亚",
+        "联合国安理会",
+        "快速支援部队"
+      ],
+      "why": "边境冲突被提交安理会，可能把苏丹内战的地区外溢变成国际外交议题，并检验埃塞俄比亚与苏丹之间的关系。",
+      "id": "2136598417765732647",
+      "title": "【苏丹·加拉巴特】苏丹国家通讯社苏纳报道，联合国安理会将于周一12月28日应苏丹请求举行紧急会议，讨论苏丹与埃塞俄比亚边境局势升级",
+      "location": "苏丹·加拉巴特",
+      "summary": "阿纳多卢通讯社援引苏丹国家通讯社苏纳报道，联合国安理会将于周一就苏丹与埃塞俄比亚边境紧张局势举行紧急会议。苏丹请求召开会议，并指责埃塞俄比亚允许其领土被用于对苏丹的无人机袭击和武装越境。此前苏丹武装部队称，快速支援部队武装人员周五黎明以来从埃塞俄比亚越过边境，袭击苏丹东部加达里夫州的阵地，军方已予以反击。埃塞俄比亚否认支持快速支援部队。有关快速支援部队从埃塞俄比亚越境的说法来自苏丹军方，相关指控仍有争议。",
+      "publishedAt": "2026-12-26T12:05:00+08:00",
+      "url": "https://x.com/anadoluagency/status/2136598417765732647",
+      "lat": 12.965,
+      "lng": 36.166,
+      "i18n": {
+        "en": {
+          "title": "Sudan's state news agency SUNA reported that the UN Security Council will hold an emergency meeting on Monday, December 28, at Sudan's request, to discuss escalating tensions on the Sudan-Ethiopia border",
+          "location": "Sudan · Gallabat",
+          "summary": "Anadolu Agency, citing Sudan's state news agency SUNA, reported that the UN Security Council will hold an emergency meeting on Monday on tensions along the Sudan-Ethiopia border. Sudan requested the meeting and accused Ethiopia of allowing its territory to be used for drone attacks and armed incursions into Sudan. Earlier, the Sudanese Armed Forces said Rapid Support Forces fighters had crossed the border from Ethiopia since dawn on Friday and attacked positions in eastern Sudan's Gedaref state, and that the army had counterattacked. Ethiopia denies supporting the Rapid Support Forces. The claim that RSF fighters crossed from Ethiopia comes from the Sudanese military, and the related accusations remain disputed.",
+          "why": "Taking the border clashes to the Security Council could turn the regional spillover of Sudan's civil war into an international diplomatic issue, and tests relations between Ethiopia and Sudan.",
+          "tags": [
+            "Sudan",
+            "Ethiopia",
+            "UN Security Council",
+            "Rapid Support Forces"
+          ]
+        },
+        "hi": {
+          "title": "सूडान की सरकारी समाचार एजेंसी सूना ने बताया कि संयुक्त राष्ट्र सुरक्षा परिषद सूडान के अनुरोध पर सोमवार 28 दिसंबर को आपात बैठक करेगी, ताकि सूडान-इथियोपिया सीमा पर बढ़ते तनाव पर चर्चा हो",
+          "location": "सूडान · गल्लाबात",
+          "summary": "अनादोलु एजेंसी ने सूडान की सरकारी समाचार एजेंसी सूना के हवाले से बताया कि संयुक्त राष्ट्र सुरक्षा परिषद सोमवार को सूडान-इथियोपिया सीमा पर तनाव को लेकर आपात बैठक करेगी। सूडान ने बैठक का अनुरोध किया और इथियोपिया पर आरोप लगाया कि उसने अपने क्षेत्र को सूडान पर ड्रोन हमलों और सशस्त्र घुसपैठ के लिए इस्तेमाल होने दिया। इससे पहले सूडानी सशस्त्र बलों ने कहा था कि रैपिड सपोर्ट फोर्सेस के लड़ाके शुक्रवार भोर से इथियोपिया से सीमा पार कर पूर्वी सूडान के गेदारेफ राज्य में ठिकानों पर हमला कर रहे हैं, और सेना ने जवाबी कार्रवाई की है। इथियोपिया रैपिड सपोर्ट फोर्सेस का समर्थन करने से इनकार करता है। इथियोपिया से आरएसएफ लड़ाकों के सीमा पार करने का दावा सूडानी सेना का है, और संबंधित आरोप विवादित बने हुए हैं।",
+          "why": "सीमा झड़पों को सुरक्षा परिषद तक ले जाना सूडान के गृहयुद्ध के क्षेत्रीय फैलाव को अंतरराष्ट्रीय राजनयिक मुद्दा बना सकता है, और इथियोपिया तथा सूडान के संबंधों की परीक्षा है।",
+          "tags": [
+            "सूडान",
+            "इथियोपिया",
+            "संयुक्त राष्ट्र सुरक्षा परिषद",
+            "रैपिड सपोर्ट फोर्सेस"
+          ]
+        },
+        "es": {
+          "title": "La agencia estatal de noticias de Sudán, SUNA, informó que el Consejo de Seguridad de la ONU celebrará una reunión de emergencia el lunes 28 de diciembre, a petición de Sudán, para tratar la escalada de tensiones en la frontera entre Sudán y Etiopía",
+          "location": "Sudán · Gallabat",
+          "summary": "La agencia Anadolu, citando a la agencia estatal de noticias de Sudán, SUNA, informó que el Consejo de Seguridad de la ONU celebrará el lunes una reunión de emergencia sobre las tensiones en la frontera entre Sudán y Etiopía. Sudán solicitó la reunión y acusó a Etiopía de permitir que su territorio se usara para ataques con drones e incursiones armadas en Sudán. Antes, las Fuerzas Armadas Sudanesas dijeron que combatientes de las Fuerzas de Apoyo Rápido habían cruzado la frontera desde Etiopía desde el amanecer del viernes y atacado posiciones en el estado oriental de Gedaref, y que el ejército había contraatacado. Etiopía niega apoyar a las Fuerzas de Apoyo Rápido. La afirmación de que combatientes de las FAR cruzaron desde Etiopía procede del ejército sudanés, y las acusaciones relacionadas siguen siendo controvertidas.",
+          "why": "Llevar los enfrentamientos fronterizos al Consejo de Seguridad puede convertir el desbordamiento regional de la guerra civil sudanesa en un asunto diplomático internacional, y pone a prueba las relaciones entre Etiopía y Sudán.",
+          "tags": [
+            "Sudán",
+            "Etiopía",
+            "Consejo de Seguridad de la ONU",
+            "Fuerzas de Apoyo Rápido"
+          ]
+        },
+        "fr": {
+          "title": "L'agence de presse officielle soudanaise SUNA a rapporté que le Conseil de sécurité de l'ONU tiendra une réunion d'urgence le lundi 28 décembre, à la demande du Soudan, pour discuter de l'escalade des tensions à la frontière entre le Soudan et l'Éthiopie",
+          "location": "Soudan · Gallabat",
+          "summary": "L'agence Anadolu, citant l'agence de presse officielle soudanaise SUNA, a rapporté que le Conseil de sécurité de l'ONU tiendra lundi une réunion d'urgence sur les tensions à la frontière entre le Soudan et l'Éthiopie. Le Soudan a demandé la réunion et a accusé l'Éthiopie d'avoir permis que son territoire soit utilisé pour des attaques de drones et des incursions armées au Soudan. Auparavant, les Forces armées soudanaises avaient dit que des combattants des Forces de soutien rapide avaient franchi la frontière depuis l'Éthiopie depuis l'aube de vendredi et attaqué des positions dans l'État oriental de Gedaref, et que l'armée avait riposté. L'Éthiopie nie soutenir les Forces de soutien rapide. L'affirmation selon laquelle des combattants des FSR ont traversé depuis l'Éthiopie vient de l'armée soudanaise, et les accusations associées restent contestées.",
+          "why": "Porter les affrontements frontaliers devant le Conseil de sécurité peut transformer le débordement régional de la guerre civile soudanaise en question diplomatique internationale, et met à l'épreuve les relations entre l'Éthiopie et le Soudan.",
+          "tags": [
+            "Soudan",
+            "Éthiopie",
+            "Conseil de sécurité de l'ONU",
+            "Forces de soutien rapide"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت وكالة السودان للأنباء سونا أن مجلس الأمن الدولي سيعقد اجتماعا طارئا يوم الاثنين 28 ديسمبر بناء على طلب السودان لمناقشة تصاعد التوتر على الحدود بين السودان وإثيوبيا",
+          "location": "السودان · القلابات",
+          "summary": "ذكرت وكالة الأناضول نقلا عن وكالة السودان للأنباء سونا أن مجلس الأمن الدولي سيعقد يوم الاثنين اجتماعا طارئا بشأن التوتر على الحدود بين السودان وإثيوبيا. وطلب السودان عقد الاجتماع واتهم إثيوبيا بالسماح باستخدام أراضيها في هجمات بطائرات مسيرة وتوغلات مسلحة داخل السودان. وفي وقت سابق قالت القوات المسلحة السودانية إن مقاتلين من قوات الدعم السريع عبروا الحدود من إثيوبيا منذ فجر الجمعة وهاجموا مواقع في ولاية القضارف شرق السودان، وإن الجيش رد على الهجوم. وتنفي إثيوبيا دعم قوات الدعم السريع. وادعاء عبور مقاتلي الدعم السريع من إثيوبيا صادر عن الجيش السوداني، ولا تزال الاتهامات المرتبطة به محل خلاف.",
+          "why": "إحالة الاشتباكات الحدودية إلى مجلس الأمن قد تحول الامتداد الإقليمي للحرب الأهلية السودانية إلى قضية دبلوماسية دولية، وتختبر العلاقات بين إثيوبيا والسودان.",
+          "tags": [
+            "السودان",
+            "إثيوبيا",
+            "مجلس الأمن الدولي",
+            "قوات الدعم السريع"
+          ]
+        },
+        "ja": {
+          "title": "スーダン国営通信SUNAは、国連安全保障理事会がスーダンの要請を受け、12月28日月曜日に緊急会合を開き、スーダンとエチオピアの国境で高まる緊張を協議すると報じた",
+          "location": "スーダン · ガラバット",
+          "summary": "アナドル通信はスーダン国営通信SUNAを引用し、国連安全保障理事会が月曜日にスーダンとエチオピアの国境の緊張について緊急会合を開くと報じた。スーダンは会合を要請し、エチオピアが自国領土をスーダンへのドローン攻撃や武装越境に使わせたと非難した。これに先立ちスーダン軍は、即応支援部隊の戦闘員が金曜日の夜明け以降エチオピアから国境を越え、東部ゲダレフ州の陣地を攻撃し、軍が反撃したと述べた。エチオピアは即応支援部隊への支援を否定している。即応支援部隊がエチオピアから越境したという主張はスーダン軍によるもので、関連する非難はなお争われている。",
+          "why": "国境衝突が安保理に持ち込まれることで、スーダン内戦の地域への波及が国際的な外交課題になりうる。エチオピアとスーダンの関係も試される。",
+          "tags": [
+            "スーダン",
+            "エチオピア",
+            "国連安全保障理事会",
+            "即応支援部隊"
+          ]
+        },
+        "ko": {
+          "title": "수단 국영 통신사 수나는 유엔 안전보장이사회가 수단의 요청으로 12월 28일 월요일 긴급회의를 열고 수단-에티오피아 국경의 긴장 고조를 논의할 예정이라고 보도했다",
+          "location": "수단 · 갈라바트",
+          "summary": "아나돌루 통신은 수단 국영 통신사 수나를 인용해 유엔 안전보장이사회가 월요일 수단과 에티오피아 국경 긴장에 관한 긴급회의를 열 예정이라고 보도했다. 수단은 회의를 요청했고, 에티오피아가 자국 영토가 수단에 대한 드론 공격과 무장 월경에 사용되도록 허용했다고 비난했다. 앞서 수단군은 신속지원군 전투원들이 금요일 새벽부터 에티오피아에서 국경을 넘어 수단 동부 게다레프주의 진지를 공격했고 군이 반격했다고 밝혔다. 에티오피아는 신속지원군 지원을 부인한다. 신속지원군이 에티오피아에서 넘어왔다는 주장은 수단군에서 나온 것이며, 관련 비난은 여전히 논란이 있다.",
+          "why": "국경 충돌이 안보리에 회부되면 수단 내전의 지역 확산이 국제 외교 현안이 될 수 있고, 에티오피아와 수단의 관계도 시험대에 오른다.",
+          "tags": [
+            "수단",
+            "에티오피아",
+            "유엔 안전보장이사회",
+            "신속지원군"
+          ]
+        },
+        "id": {
+          "title": "Kantor berita negara Sudan SUNA melaporkan Dewan Keamanan PBB akan mengadakan pertemuan darurat pada Senin, 28 Desember, atas permintaan Sudan, untuk membahas meningkatnya ketegangan di perbatasan Sudan-Etiopia",
+          "location": "Sudan · Gallabat",
+          "summary": "Kantor berita Anadolu, mengutip kantor berita negara Sudan SUNA, melaporkan Dewan Keamanan PBB akan mengadakan pertemuan darurat pada hari Senin mengenai ketegangan di perbatasan Sudan-Etiopia. Sudan meminta pertemuan itu dan menuduh Etiopia membiarkan wilayahnya digunakan untuk serangan drone dan penyusupan bersenjata ke Sudan. Sebelumnya, Angkatan Bersenjata Sudan mengatakan pejuang Pasukan Dukungan Cepat telah menyeberangi perbatasan dari Etiopia sejak fajar Jumat dan menyerang posisi di negara bagian Gedaref di Sudan timur, dan tentara telah membalas. Etiopia membantah mendukung Pasukan Dukungan Cepat. Klaim bahwa pejuang RSF menyeberang dari Etiopia berasal dari militer Sudan, dan tuduhan terkait masih dipersengketakan.",
+          "why": "Membawa bentrokan perbatasan ke Dewan Keamanan dapat mengubah limpahan regional perang saudara Sudan menjadi isu diplomatik internasional, dan menguji hubungan Etiopia dan Sudan.",
+          "tags": [
+            "Sudan",
+            "Etiopia",
+            "Dewan Keamanan PBB",
+            "Pasukan Dukungan Cepat"
+          ]
+        }
+      }
+    },
     {
       "region": "欧洲",
       "source": "X 热点",
