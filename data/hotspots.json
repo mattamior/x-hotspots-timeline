@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-26T20:05:00+08:00",
+  "updatedAt": "2026-12-27T08:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "黎巴嫩",
+        "真主党",
+        "以色列",
+        "停火"
+      ],
+      "why": "这是6月停火以来最接近贝鲁特的以色列打击，又叠加真主党与黎巴嫩政府围绕解除武装的对峙，可能进一步冲击黎以停火和黎巴嫩国内局势。",
+      "id": "2136930573906001984",
+      "title": "【黎巴嫩·贝鲁特】以色列国防军称在贝鲁特以南的黎巴嫩山区打击真主党参谋长比拉勒·阿布·伊萨，以方称此举是为消除直接威胁；这是6月停火以来最接近黎巴嫩首都的一次以色列打击",
+      "location": "黎巴嫩·贝鲁特",
+      "summary": "以色列国防军周六晚表示，在黎巴嫩山区一处藏身点打击了真主党参谋长比拉勒·阿布·伊萨，称行动是为了消除直接威胁。以军称阿布·伊萨于2025年11月接任参谋长，此前曾任作战主管和拉德万部队副指挥官。黎巴嫩媒体报道称，贝鲁特以南杜哈侯斯一带的公寓楼遇袭，造成包括一名6个月大婴儿和一名女性在内的4人死亡，真主党尚未证实阿布·伊萨死亡。打击发生时，真主党支持者正封锁通往贝鲁特机场的道路，机场方面宣布周日取消部分航班。",
+      "publishedAt": "2026-12-27T08:05:00+08:00",
+      "url": "https://x.com/IDF/status/2136930573906001984",
+      "lat": 33.8547,
+      "lng": 35.5018,
+      "i18n": {
+        "en": {
+          "title": "The Israeli military said it struck Hezbollah chief of staff Bilal Abu Issa in the Mount Lebanon area south of Beirut, saying the strike was meant to remove an immediate threat; it was the closest Israeli strike to the Lebanese capital since the June ceasefire",
+          "location": "Lebanon · Beirut",
+          "summary": "The Israeli military said on Saturday evening that it struck Bilal Abu Issa, Hezbollah’s chief of staff, at a hideout in the Mount Lebanon area, saying the operation was meant to remove an immediate threat. The military said Abu Issa became chief of staff in November 2025 and had previously served as head of operations and deputy commander of the Radwan Force. Lebanese outlets reported that a strike on an apartment building in Dohat al-Hoss, south of Beirut, killed 4 people, including a 6-month-old baby and a woman, and Hezbollah has not confirmed Abu Issa’s death. The strike came as Hezbollah supporters were blocking roads to Beirut’s airport, and the airport announced that some flights would be cancelled on Sunday.",
+          "why": "This was the closest Israeli strike to Beirut since the June ceasefire, and it comes amid Hezbollah’s standoff with the Lebanese government over disarmament, which could further strain the Israel-Lebanon ceasefire and Lebanon’s domestic situation.",
+          "tags": [
+            "Lebanon",
+            "Hezbollah",
+            "Israel",
+            "ceasefire"
+          ]
+        },
+        "hi": {
+          "title": "इजरायली सेना ने कहा कि उसने बेरूत के दक्षिण में माउंट लेबनान क्षेत्र में हिजबुल्लाह के चीफ ऑफ स्टाफ बिलाल अबू ईसा पर हमला किया, और इसे तत्काल खतरे को हटाने के लिए बताया; जून के युद्धविराम के बाद यह लेबनान की राजधानी के सबसे करीब इजरायली हमला था",
+          "location": "लेबनान · बेरूत",
+          "summary": "इजरायली सेना ने शनिवार शाम कहा कि उसने माउंट लेबनान क्षेत्र में एक ठिकाने पर हिजबुल्लाह के चीफ ऑफ स्टाफ बिलाल अबू ईसा पर हमला किया, और कहा कि यह कार्रवाई तत्काल खतरे को हटाने के लिए थी। सेना के अनुसार अबू ईसा नवंबर 2025 में चीफ ऑफ स्टाफ बने थे और इससे पहले ऑपरेशन प्रमुख तथा रदवान फोर्स के उप कमांडर रह चुके थे। लेबनानी मीडिया ने बताया कि बेरूत के दक्षिण दोहात अल-होस में एक अपार्टमेंट इमारत पर हमले में 6 महीने के शिशु और एक महिला समेत 4 लोग मारे गए, और हिजबुल्लाह ने अबू ईसा की मौत की पुष्टि नहीं की है। हमले के समय हिजबुल्लाह समर्थक बेरूत हवाई अड्डे की सड़कें बंद किए हुए थे, और हवाई अड्डे ने रविवार को कुछ उड़ानें रद्द करने की घोषणा की।",
+          "why": "जून के युद्धविराम के बाद यह बेरूत के सबसे करीब इजरायली हमला है, और यह हिजबुल्लाह तथा लेबनान सरकार के बीच निरस्त्रीकरण को लेकर टकराव के बीच हुआ है, जिससे इजरायल-लेबनान युद्धविराम और लेबनान की घरेलू स्थिति और दबाव में आ सकती है।",
+          "tags": [
+            "लेबनान",
+            "हिजबुल्लाह",
+            "इजरायल",
+            "युद्धविराम"
+          ]
+        },
+        "es": {
+          "title": "El ejército israelí dijo que atacó al jefe de Estado Mayor de Hezbolá, Bilal Abu Issa, en la zona del Monte Líbano al sur de Beirut, y afirmó que buscaba eliminar una amenaza inmediata; fue el ataque israelí más cercano a la capital libanesa desde el alto el fuego de junio",
+          "location": "Líbano · Beirut",
+          "summary": "El ejército israelí dijo el sábado por la noche que atacó a Bilal Abu Issa, jefe de Estado Mayor de Hezbolá, en un escondite en la zona del Monte Líbano, y afirmó que la operación buscaba eliminar una amenaza inmediata. El ejército dijo que Abu Issa asumió como jefe de Estado Mayor en noviembre de 2025 y que antes había sido jefe de operaciones y subcomandante de la Fuerza Radwan. Medios libaneses informaron de que un ataque contra un edificio de apartamentos en Dohat al-Hoss, al sur de Beirut, mató a 4 personas, entre ellas un bebé de 6 meses y una mujer, y Hezbolá no ha confirmado la muerte de Abu Issa. El ataque ocurrió mientras simpatizantes de Hezbolá bloqueaban las carreteras hacia el aeropuerto de Beirut, y el aeropuerto anunció la cancelación de algunos vuelos el domingo.",
+          "why": "Fue el ataque israelí más cercano a Beirut desde el alto el fuego de junio, y coincide con el enfrentamiento entre Hezbolá y el Gobierno libanés por el desarme, lo que podría tensar aún más el alto el fuego entre Israel y Líbano y la situación interna libanesa.",
+          "tags": [
+            "Líbano",
+            "Hezbolá",
+            "Israel",
+            "alto el fuego"
+          ]
+        },
+        "fr": {
+          "title": "L’armée israélienne a dit avoir frappé le chef d’état-major du Hezbollah, Bilal Abou Issa, dans la région du Mont-Liban au sud de Beyrouth, affirmant vouloir écarter une menace immédiate ; c’était la frappe israélienne la plus proche de la capitale libanaise depuis le cessez-le-feu de juin",
+          "location": "Liban · Beyrouth",
+          "summary": "L’armée israélienne a déclaré samedi soir avoir frappé Bilal Abou Issa, chef d’état-major du Hezbollah, dans une cache de la région du Mont-Liban, affirmant que l’opération visait à écarter une menace immédiate. L’armée a indiqué qu’Abou Issa était devenu chef d’état-major en novembre 2025 et avait auparavant été chef des opérations et commandant adjoint de la force Radwan. Des médias libanais ont rapporté qu’une frappe contre un immeuble d’habitation à Dohat al-Hoss, au sud de Beyrouth, avait tué 4 personnes, dont un bébé de 6 mois et une femme, et le Hezbollah n’a pas confirmé la mort d’Abou Issa. La frappe est intervenue alors que des partisans du Hezbollah bloquaient les routes menant à l’aéroport de Beyrouth, et l’aéroport a annoncé l’annulation de certains vols dimanche.",
+          "why": "C’était la frappe israélienne la plus proche de Beyrouth depuis le cessez-le-feu de juin, et elle survient alors que le Hezbollah s’oppose au gouvernement libanais sur le désarmement, ce qui pourrait fragiliser davantage le cessez-le-feu israélo-libanais et la situation intérieure au Liban.",
+          "tags": [
+            "Liban",
+            "Hezbollah",
+            "Israël",
+            "cessez-le-feu"
+          ]
+        },
+        "ar": {
+          "title": "قال الجيش الإسرائيلي إنه استهدف رئيس أركان حزب الله بلال أبو عيسى في منطقة جبل لبنان جنوب بيروت، وزعم أن الضربة هدفت إلى إزالة تهديد مباشر؛ وكانت أقرب ضربة إسرائيلية إلى العاصمة اللبنانية منذ وقف إطلاق النار في يونيو",
+          "location": "لبنان · بيروت",
+          "summary": "قال الجيش الإسرائيلي مساء السبت إنه استهدف بلال أبو عيسى، رئيس أركان حزب الله، في مخبأ بمنطقة جبل لبنان، وزعم أن العملية هدفت إلى إزالة تهديد مباشر. وقال الجيش إن أبو عيسى تولى منصب رئيس الأركان في نوفمبر 2025، وشغل سابقا منصب رئيس العمليات ونائب قائد قوة الرضوان. وأفادت وسائل إعلام لبنانية بأن ضربة على مبنى سكني في دوحة الحص جنوب بيروت قتلت 4 أشخاص، بينهم رضيع عمره 6 أشهر وامرأة، ولم يؤكد حزب الله مقتل أبو عيسى. وجاءت الضربة بينما كان أنصار حزب الله يغلقون الطرق المؤدية إلى مطار بيروت، وأعلن المطار إلغاء بعض الرحلات يوم الأحد.",
+          "why": "كانت هذه أقرب ضربة إسرائيلية إلى بيروت منذ وقف إطلاق النار في يونيو، وتأتي وسط مواجهة بين حزب الله والحكومة اللبنانية بشأن نزع السلاح، ما قد يزيد الضغط على وقف إطلاق النار بين إسرائيل ولبنان وعلى الوضع الداخلي في لبنان.",
+          "tags": [
+            "لبنان",
+            "حزب الله",
+            "إسرائيل",
+            "وقف إطلاق النار"
+          ]
+        },
+        "ja": {
+          "title": "イスラエル国防軍は、ベイルート南方のレバノン山地でヒズボラ参謀長ビラル・アブ・イッサを攻撃したと発表し、差し迫った脅威を除去するためだったと述べた。6月の停戦以降、レバノンの首都に最も近いイスラエルの攻撃となった",
+          "location": "レバノン · ベイルート",
+          "summary": "イスラエル国防軍は土曜夜、レバノン山地の潜伏先でヒズボラ参謀長ビラル・アブ・イッサを攻撃したと発表し、差し迫った脅威を除去するための作戦だったと述べた。軍によると、アブ・イッサは2025年11月に参謀長に就任し、それ以前は作戦部長やラドゥワン部隊の副司令官を務めていた。レバノンメディアは、ベイルート南方のドーハト・アル＝ホスにある集合住宅への攻撃で、生後6か月の乳児と女性を含む4人が死亡したと報じ、ヒズボラはアブ・イッサの死亡を確認していない。攻撃当時、ヒズボラ支持者はベイルート空港へ向かう道路を封鎖しており、空港は日曜に一部便を欠航すると発表した。",
+          "why": "6月の停戦以降、ベイルートに最も近いイスラエルの攻撃であり、武装解除をめぐるヒズボラとレバノン政府の対立にも重なるため、イスラエルとレバノンの停戦およびレバノン国内情勢をさらに揺るがす可能性がある。",
+          "tags": [
+            "レバノン",
+            "ヒズボラ",
+            "イスラエル",
+            "停戦"
+          ]
+        },
+        "ko": {
+          "title": "이스라엘군은 베이루트 남쪽 레바논 산악 지역에서 헤즈볼라 참모장 빌랄 아부 이사를 공격했다고 밝히며 즉각적인 위협을 제거하기 위한 것이라고 했다. 6월 휴전 이후 레바논 수도에 가장 가까운 이스라엘의 공격이었다",
+          "location": "레바논 · 베이루트",
+          "summary": "이스라엘군은 토요일 저녁 레바논 산악 지역의 은신처에서 헤즈볼라 참모장 빌랄 아부 이사를 공격했다고 밝히며, 즉각적인 위협을 제거하기 위한 작전이라고 했다. 군은 아부 이사가 2025년 11월 참모장에 올랐고 이전에는 작전 책임자와 라드완 부대 부사령관을 지냈다고 했다. 레바논 언론은 베이루트 남쪽 도하트알아스호의 아파트 건물이 공격받아 생후 6개월 아기와 여성을 포함해 4명이 숨졌다고 보도했으며, 헤즈볼라는 아부 이사의 사망을 확인하지 않았다. 공격 당시 헤즈볼라 지지자들은 베이루트 공항으로 가는 도로를 봉쇄하고 있었고, 공항은 일요일 일부 항공편을 취소한다고 발표했다.",
+          "why": "6월 휴전 이후 베이루트에 가장 가까운 이스라엘 공격이며, 무장 해제 문제를 둘러싼 헤즈볼라와 레바논 정부의 대치와 겹쳐 이스라엘-레바논 휴전과 레바논 국내 정세를 더 흔들 수 있다.",
+          "tags": [
+            "레바논",
+            "헤즈볼라",
+            "이스라엘",
+            "휴전"
+          ]
+        },
+        "id": {
+          "title": "Militer Israel mengatakan telah menyerang kepala staf Hizbullah Bilal Abu Issa di kawasan Gunung Lebanon sebelah selatan Beirut, dan menyebut serangan itu untuk menghilangkan ancaman langsung; ini serangan Israel terdekat ke ibu kota Lebanon sejak gencatan senjata Juni",
+          "location": "Lebanon · Beirut",
+          "summary": "Militer Israel mengatakan pada Sabtu malam bahwa mereka menyerang Bilal Abu Issa, kepala staf Hizbullah, di sebuah tempat persembunyian di kawasan Gunung Lebanon, dan menyebut operasi itu untuk menghilangkan ancaman langsung. Militer mengatakan Abu Issa menjadi kepala staf pada November 2025 dan sebelumnya menjabat kepala operasi serta wakil komandan Pasukan Radwan. Media Lebanon melaporkan serangan terhadap gedung apartemen di Dohat al-Hoss, sebelah selatan Beirut, menewaskan 4 orang, termasuk bayi berusia 6 bulan dan seorang perempuan, dan Hizbullah belum mengonfirmasi kematian Abu Issa. Serangan terjadi saat pendukung Hizbullah memblokir jalan menuju bandara Beirut, dan pihak bandara mengumumkan pembatalan sebagian penerbangan pada Minggu.",
+          "why": "Ini serangan Israel terdekat ke Beirut sejak gencatan senjata Juni, dan terjadi di tengah konfrontasi Hizbullah dengan pemerintah Lebanon soal pelucutan senjata, sehingga dapat semakin mengguncang gencatan senjata Israel-Lebanon dan situasi dalam negeri Lebanon.",
+          "tags": [
+            "Lebanon",
+            "Hizbullah",
+            "Israel",
+            "gencatan senjata"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "波兰",
+        "俄罗斯",
+        "无人机",
+        "北约"
+      ],
+      "why": "北约东翼再次出现俄罗斯无人机入境，关系到波兰及盟友如何判断此类事件是意外偏航还是蓄意挑衅。",
+      "id": "2136903029332783260",
+      "title": "【波兰·赫鲁别舒夫】波兰武装部队作战司令部称，一架俄罗斯无人机周六19时24分进入波兰领空，初步判断可能是受乌克兰电子战影响而偏航，军方已向赫鲁别舒夫以南约12公里的疑似坠落地点派出搜索力量",
+      "location": "波兰·赫鲁别舒夫",
+      "summary": "波兰武装部队作战司令部周六表示，当地时间19时24分，一架俄罗斯无人机进入波兰领空。司令部称，初步判断该无人机进入波兰领空，很可能是受到乌克兰无线电电子战手段影响。领土防卫部队的地面搜索救援组已被派往赫鲁别舒夫以南约12公里的疑似坠落地点，警察和宪兵也参与行动。此事与芬兰周五报告的一起疑似俄罗斯军机侵犯领空事件同期发生，再次引发外界对俄乌战争外溢到北约国家的担忧。",
+      "publishedAt": "2026-12-27T08:05:00+08:00",
+      "url": "https://x.com/DowOperSZ/status/2136903029332783260",
+      "lat": 50.805,
+      "lng": 23.892,
+      "i18n": {
+        "en": {
+          "title": "Poland’s Operational Command of the Armed Forces said a Russian drone entered Polish airspace at 19:24 on Saturday, with preliminary findings suggesting it was likely diverted by Ukrainian electronic warfare, and search teams were sent to a suspected crash site about 12 km south of Hrubieszów",
+          "location": "Poland · Hrubieszów",
+          "summary": "Poland’s Operational Command of the Armed Forces said on Saturday that a Russian drone entered Polish airspace at 19:24 local time. The command said preliminary findings indicated the drone most likely entered Polish airspace because of Ukrainian electronic warfare. A ground search-and-rescue team from the Territorial Defence Forces was sent to a suspected crash site about 12 km south of Hrubieszów, and police and military police also took part. The incident came around the same time Finland reported a suspected violation of its airspace by a Russian military aircraft on Friday, again raising concern that Russia’s war in Ukraine could spill into NATO countries.",
+          "why": "Another Russian drone entering NATO’s eastern flank matters for how Poland and its allies judge whether such incidents are accidental diversions or deliberate provocations.",
+          "tags": [
+            "Poland",
+            "Russia",
+            "drone",
+            "NATO"
+          ]
+        },
+        "hi": {
+          "title": "पोलैंड के सशस्त्र बलों के ऑपरेशनल कमांड ने कहा कि शनिवार को 19:24 बजे एक रूसी ड्रोन पोलैंड के हवाई क्षेत्र में दाखिल हुआ, शुरुआती निष्कर्षों के अनुसार यह संभवतः यूक्रेनी इलेक्ट्रॉनिक युद्ध के कारण भटका, और हरुबिएशुव से लगभग 12 किलोमीटर दक्षिण में संदिग्ध गिरने के स्थान पर खोज दल भेजे गए",
+          "location": "पोलैंड · हरुबिएशुव",
+          "summary": "पोलैंड के सशस्त्र बलों के ऑपरेशनल कमांड ने शनिवार को कहा कि स्थानीय समय 19:24 बजे एक रूसी ड्रोन पोलैंड के हवाई क्षेत्र में दाखिल हुआ। कमांड ने कहा कि शुरुआती निष्कर्षों के अनुसार ड्रोन का पोलैंड के हवाई क्षेत्र में आना संभवतः यूक्रेनी रेडियो-इलेक्ट्रॉनिक युद्ध के कारण हुआ। क्षेत्रीय रक्षा बलों की जमीनी खोज एवं बचाव टीम को हरुबिएशुव से लगभग 12 किलोमीटर दक्षिण में संदिग्ध गिरने के स्थान पर भेजा गया, और पुलिस तथा सैन्य पुलिस भी कार्रवाई में शामिल हुईं। यह घटना उसी समय के आसपास हुई जब फिनलैंड ने शुक्रवार को एक रूसी सैन्य विमान द्वारा अपने हवाई क्षेत्र के संदिग्ध उल्लंघन की सूचना दी थी, जिससे रूस-यूक्रेन युद्ध के नाटो देशों तक फैलने की चिंता फिर बढ़ी।",
+          "why": "नाटो के पूर्वी हिस्से में एक और रूसी ड्रोन का प्रवेश इस मायने में महत्वपूर्ण है कि पोलैंड और उसके सहयोगी ऐसी घटनाओं को आकस्मिक भटकाव मानते हैं या जानबूझकर की गई उकसावे की कार्रवाई।",
+          "tags": [
+            "पोलैंड",
+            "रूस",
+            "ड्रोन",
+            "नाटो"
+          ]
+        },
+        "es": {
+          "title": "El Mando Operativo de las Fuerzas Armadas de Polonia dijo que un dron ruso entró en el espacio aéreo polaco a las 19:24 del sábado; los hallazgos preliminares apuntan a que probablemente fue desviado por la guerra electrónica ucraniana, y se enviaron equipos de búsqueda a un posible lugar de caída a unos 12 km al sur de Hrubieszów",
+          "location": "Polonia · Hrubieszów",
+          "summary": "El Mando Operativo de las Fuerzas Armadas de Polonia dijo el sábado que un dron ruso entró en el espacio aéreo polaco a las 19:24 hora local. El mando indicó que los hallazgos preliminares señalaban que el dron entró muy probablemente en el espacio aéreo polaco por efecto de medios ucranianos de guerra radioelectrónica. Un equipo terrestre de búsqueda y rescate de las Fuerzas de Defensa Territorial fue enviado a un posible lugar de caída a unos 12 km al sur de Hrubieszów, y también participaron la policía y la policía militar. El incidente ocurrió cerca del momento en que Finlandia informó el viernes de una sospecha de violación de su espacio aéreo por un avión militar ruso, lo que volvió a avivar la preocupación de que la guerra de Rusia en Ucrania se extienda a países de la OTAN.",
+          "why": "Otra entrada de un dron ruso en el flanco oriental de la OTAN importa para ver si Polonia y sus aliados consideran estos incidentes desvíos accidentales o provocaciones deliberadas.",
+          "tags": [
+            "Polonia",
+            "Rusia",
+            "dron",
+            "OTAN"
+          ]
+        },
+        "fr": {
+          "title": "Le commandement opérationnel des forces armées polonaises a indiqué qu’un drone russe était entré dans l’espace aérien polonais samedi à 19 h 24 ; selon les premières conclusions, il aurait probablement été dévié par la guerre électronique ukrainienne, et des équipes de recherche ont été envoyées vers un lieu de chute présumé à environ 12 km au sud de Hrubieszów",
+          "location": "Pologne · Hrubieszów",
+          "summary": "Le commandement opérationnel des forces armées polonaises a déclaré samedi qu’un drone russe était entré dans l’espace aérien polonais à 19 h 24, heure locale. Le commandement a indiqué que, selon les premières conclusions, l’entrée du drone dans l’espace aérien polonais était très probablement due à des moyens ukrainiens de guerre radioélectronique. Une équipe terrestre de recherche et de sauvetage des forces de défense territoriale a été envoyée vers un lieu de chute présumé à environ 12 km au sud de Hrubieszów, et la police ainsi que la gendarmerie militaire participaient aussi aux opérations. L’incident est survenu à peu près au moment où la Finlande a signalé vendredi une violation présumée de son espace aérien par un avion militaire russe, ravivant les craintes que la guerre de la Russie en Ukraine ne s’étende aux pays de l’OTAN.",
+          "why": "Une nouvelle entrée d’un drone russe sur le flanc oriental de l’OTAN compte pour la manière dont la Pologne et ses alliés jugeront s’il s’agit de déviations accidentelles ou de provocations délibérées.",
+          "tags": [
+            "Pologne",
+            "Russie",
+            "drone",
+            "OTAN"
+          ]
+        },
+        "ar": {
+          "title": "قالت القيادة العملياتية للقوات المسلحة البولندية إن مسيرة روسية دخلت المجال الجوي البولندي الساعة 19:24 يوم السبت، وأشارت النتائج الأولية إلى أنها ربما انحرفت بفعل الحرب الإلكترونية الأوكرانية، وأُرسلت فرق بحث إلى موقع سقوط مشتبه به على بعد نحو 12 كيلومترا جنوب هروبيشوف",
+          "location": "بولندا · هروبيشوف",
+          "summary": "قالت القيادة العملياتية للقوات المسلحة البولندية يوم السبت إن مسيرة روسية دخلت المجال الجوي البولندي الساعة 19:24 بالتوقيت المحلي. وقالت القيادة إن النتائج الأولية تشير إلى أن دخول المسيرة المجال الجوي البولندي حدث على الأرجح بسبب وسائل الحرب الإلكترونية اللاسلكية الأوكرانية. وأُرسل فريق بحث وإنقاذ بري من قوات الدفاع الإقليمي إلى موقع سقوط مشتبه به على بعد نحو 12 كيلومترا جنوب هروبيشوف، وشاركت الشرطة والشرطة العسكرية أيضا. وجاءت الحادثة في وقت قريب من إعلان فنلندا يوم الجمعة عن انتهاك مشتبه به لمجالها الجوي من طائرة عسكرية روسية، ما أعاد إثارة القلق من امتداد حرب روسيا في أوكرانيا إلى دول الناتو.",
+          "why": "دخول مسيرة روسية أخرى إلى الجناح الشرقي للناتو مهم لمعرفة ما إذا كانت بولندا وحلفاؤها يعتبرون مثل هذه الحوادث انحرافا عرضيا أم استفزازا متعمدا.",
+          "tags": [
+            "بولندا",
+            "روسيا",
+            "مسيرة",
+            "الناتو"
+          ]
+        },
+        "ja": {
+          "title": "ポーランド軍作戦司令部は、ロシアの無人機が土曜19時24分にポーランド領空に入ったと発表し、初期調査ではウクライナの電子戦の影響で進路がそれた可能性が高いとし、フルビエシュフの南約12キロの墜落推定地点に捜索部隊を派遣した",
+          "location": "ポーランド · フルビエシュフ",
+          "summary": "ポーランド軍作戦司令部は土曜日、現地時間19時24分にロシアの無人機がポーランド領空に入ったと発表した。司令部は、初期調査では無人機がポーランド領空に入ったのはウクライナの電波電子戦の影響による可能性が高いとした。領土防衛部隊の地上捜索救助チームがフルビエシュフの南約12キロの墜落推定地点に派遣され、警察と憲兵隊も活動に加わった。この出来事は、フィンランドが金曜にロシア軍機による領空侵犯の疑いを報告した時期と重なり、ロシアのウクライナ戦争がNATO諸国に広がることへの懸念を再び高めた。",
+          "why": "NATO東側で再びロシアの無人機が領空に入ったことは、ポーランドと同盟国がこうした事案を偶発的な逸脱と見るか、意図的な挑発と見るかに関わる。",
+          "tags": [
+            "ポーランド",
+            "ロシア",
+            "無人機",
+            "NATO"
+          ]
+        },
+        "ko": {
+          "title": "폴란드 군 작전사령부는 러시아 드론이 토요일 19시 24분 폴란드 영공에 들어왔다고 밝히며, 초기 판단으로는 우크라이나 전자전의 영향으로 경로가 벗어났을 가능성이 크다고 했고, 흐루비에슈프 남쪽 약 12km의 추정 추락 지점에 수색 병력을 보냈다",
+          "location": "폴란드 · 흐루비에슈프",
+          "summary": "폴란드 군 작전사령부는 토요일 현지시간 19시 24분에 러시아 드론이 폴란드 영공에 들어왔다고 밝혔다. 사령부는 초기 판단으로 드론이 폴란드 영공에 들어온 것은 우크라이나의 무선 전자전 수단 때문일 가능성이 크다고 했다. 영토방위군의 지상 수색구조팀이 흐루비에슈프 남쪽 약 12km의 추정 추락 지점으로 보내졌고, 경찰과 헌병도 작전에 참여했다. 이 사건은 핀란드가 금요일 러시아 군용기의 영공 침범 의혹을 보고한 시기와 맞물려, 러시아의 우크라이나 전쟁이 나토 국가로 번질 수 있다는 우려를 다시 키웠다.",
+          "why": "나토 동부에서 러시아 드론이 다시 영공에 들어온 일은 폴란드와 동맹국이 이런 사건을 우연한 경로 이탈로 볼지 고의적 도발로 볼지와 관련된다.",
+          "tags": [
+            "폴란드",
+            "러시아",
+            "드론",
+            "나토"
+          ]
+        },
+        "id": {
+          "title": "Komando Operasional Angkatan Bersenjata Polandia mengatakan sebuah drone Rusia memasuki wilayah udara Polandia pukul 19.24 pada Sabtu; temuan awal menunjukkan drone itu kemungkinan besar dibelokkan oleh peperangan elektronik Ukraina, dan tim pencari dikirim ke lokasi jatuh yang diduga sekitar 12 km di selatan Hrubieszów",
+          "location": "Polandia · Hrubieszów",
+          "summary": "Komando Operasional Angkatan Bersenjata Polandia mengatakan pada Sabtu bahwa sebuah drone Rusia memasuki wilayah udara Polandia pukul 19.24 waktu setempat. Komando mengatakan temuan awal menunjukkan drone itu kemungkinan besar memasuki wilayah udara Polandia akibat sarana peperangan radioelektronik Ukraina. Tim pencarian dan penyelamatan darat dari Pasukan Pertahanan Teritorial dikirim ke lokasi jatuh yang diduga sekitar 12 km di selatan Hrubieszów, dan polisi serta polisi militer juga ikut serta. Insiden ini terjadi sekitar waktu Finlandia melaporkan dugaan pelanggaran wilayah udaranya oleh pesawat militer Rusia pada Jumat, sehingga kembali memunculkan kekhawatiran bahwa perang Rusia di Ukraina dapat meluas ke negara-negara NATO.",
+          "why": "Masuknya lagi drone Rusia ke sayap timur NATO penting bagi cara Polandia dan sekutunya menilai apakah insiden semacam ini merupakan penyimpangan tidak disengaja atau provokasi yang disengaja.",
+          "tags": [
+            "Polandia",
+            "Rusia",
+            "drone",
+            "NATO"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "沙特阿拉伯",
+        "胡塞武装",
+        "利雅得",
+        "导弹"
+      ],
+      "why": "拦截后的导弹残骸仍造成平民死亡，说明胡塞武装与沙特的交火已直接波及利雅得居民，并牵动海湾航运和地区安全。",
+      "id": "2136840262001254677",
+      "title": "【沙特阿拉伯·利雅得】沙特民防部门称，一枚被拦截的胡塞武装巡航导弹残骸在利雅得地区坠落，造成2名女性死亡、24人受伤，并造成民用设施有限损坏",
+      "location": "沙特阿拉伯·利雅得",
+      "summary": "沙特民防部门周六表示，也门胡塞武装发射的一枚巡航导弹被拦截后，残骸落在利雅得地区，造成2名女性死亡、24人受伤。死者分别为一名埃及女性和一名叙利亚女性；伤者包括8名沙特公民，以及来自也门、叙利亚、埃及、孟加拉国、菲律宾、印度和埃塞俄比亚的16名外国人。民防部门称民用设施仅受到有限物质损坏。这是胡塞武装近期再次把打击指向沙特首都一带，此前联军曾称拦截射向利雅得地区的无人机。",
+      "publishedAt": "2026-12-27T08:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2136840262001254677",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "i18n": {
+        "en": {
+          "title": "Saudi Civil Defence said debris from an intercepted Houthi cruise missile fell in the Riyadh region, killing 2 women and injuring 24 people and causing limited damage to civilian facilities",
+          "location": "Saudi Arabia · Riyadh",
+          "summary": "Saudi Civil Defence said on Saturday that debris from a cruise missile launched by Yemen’s Houthis and then intercepted fell in the Riyadh region, killing 2 women and injuring 24 people. The dead were an Egyptian woman and a Syrian woman; the injured included 8 Saudi citizens and 16 foreign nationals from Yemen, Syria, Egypt, Bangladesh, the Philippines, India and Ethiopia. Civil Defence said civilian facilities suffered only limited material damage. This is another recent Houthi strike directed at the Saudi capital area, after the coalition had said it intercepted a drone aimed at the Riyadh region.",
+          "why": "Debris from an intercepted missile still killed civilians, showing that fighting between the Houthis and Saudi Arabia has directly reached residents of Riyadh and bears on Gulf shipping and regional security.",
+          "tags": [
+            "Saudi Arabia",
+            "Houthis",
+            "Riyadh",
+            "missile"
+          ]
+        },
+        "hi": {
+          "title": "सऊदी नागरिक सुरक्षा ने कहा कि इंटरसेप्ट की गई हूती क्रूज मिसाइल का मलबा रियाद क्षेत्र में गिरा, जिससे 2 महिलाओं की मौत और 24 लोग घायल हुए तथा नागरिक सुविधाओं को सीमित नुकसान हुआ",
+          "location": "सऊदी अरब · रियाद",
+          "summary": "सऊदी नागरिक सुरक्षा ने शनिवार को कहा कि यमन के हूतियों द्वारा दागी गई और फिर इंटरसेप्ट की गई एक क्रूज मिसाइल का मलबा रियाद क्षेत्र में गिरा, जिससे 2 महिलाओं की मौत हुई और 24 लोग घायल हुए। मृतक एक मिस्री महिला और एक सीरियाई महिला थीं; घायलों में 8 सऊदी नागरिक तथा यमन, सीरिया, मिस्र, बांग्लादेश, फिलीपींस, भारत और इथियोपिया के 16 विदेशी शामिल थे। नागरिक सुरक्षा ने कहा कि नागरिक सुविधाओं को केवल सीमित भौतिक नुकसान हुआ। यह हाल में हूतियों का सऊदी राजधानी क्षेत्र की ओर एक और हमला है, इससे पहले गठबंधन ने रियाद क्षेत्र की ओर दागे गए ड्रोन को इंटरसेप्ट करने का दावा किया था।",
+          "why": "इंटरसेप्ट की गई मिसाइल के मलबे से भी नागरिक मारे गए, जिससे पता चलता है कि हूती और सऊदी अरब की झड़प सीधे रियाद के निवासियों तक पहुंच गई है और खाड़ी की नौवहन तथा क्षेत्रीय सुरक्षा से जुड़ी है।",
+          "tags": [
+            "सऊदी अरब",
+            "हूती",
+            "रियाद",
+            "मिसाइल"
+          ]
+        },
+        "es": {
+          "title": "La Defensa Civil saudí dijo que restos de un misil de crucero hutí interceptado cayeron en la región de Riad, matando a 2 mujeres e hiriendo a 24 personas, con daños limitados a instalaciones civiles",
+          "location": "Arabia Saudí · Riad",
+          "summary": "La Defensa Civil saudí dijo el sábado que restos de un misil de crucero lanzado por los hutíes de Yemen y luego interceptado cayeron en la región de Riad, matando a 2 mujeres e hiriendo a 24 personas. Las fallecidas eran una mujer egipcia y una mujer siria; entre los heridos había 8 ciudadanos saudíes y 16 extranjeros de Yemen, Siria, Egipto, Bangladesh, Filipinas, India y Etiopía. Defensa Civil dijo que las instalaciones civiles solo sufrieron daños materiales limitados. Es otro ataque reciente de los hutíes dirigido a la zona de la capital saudí, después de que la coalición dijera haber interceptado un dron dirigido a la región de Riad.",
+          "why": "Los restos de un misil interceptado aun así mataron a civiles, lo que muestra que los enfrentamientos entre los hutíes y Arabia Saudí han alcanzado directamente a residentes de Riad y afectan a la navegación del Golfo y a la seguridad regional.",
+          "tags": [
+            "Arabia Saudí",
+            "hutíes",
+            "Riad",
+            "misil"
+          ]
+        },
+        "fr": {
+          "title": "La Défense civile saoudienne a indiqué que des débris d’un missile de croisière houthi intercepté sont tombés dans la région de Riyad, tuant 2 femmes et blessant 24 personnes, avec des dégâts limités à des installations civiles",
+          "location": "Arabie saoudite · Riyad",
+          "summary": "La Défense civile saoudienne a déclaré samedi que des débris d’un missile de croisière tiré par les houthistes du Yémen puis intercepté étaient tombés dans la région de Riyad, tuant 2 femmes et blessant 24 personnes. Les victimes étaient une femme égyptienne et une femme syrienne ; parmi les blessés figuraient 8 citoyens saoudiens et 16 étrangers originaires du Yémen, de Syrie, d’Égypte, du Bangladesh, des Philippines, d’Inde et d’Éthiopie. La Défense civile a indiqué que les installations civiles n’avaient subi que des dégâts matériels limités. Il s’agit d’une nouvelle frappe récente des houthistes visant la zone de la capitale saoudienne, après que la coalition a dit avoir intercepté un drone dirigé vers la région de Riyad.",
+          "why": "Les débris d’un missile intercepté ont tout de même tué des civils, ce qui montre que les affrontements entre les houthistes et l’Arabie saoudite ont directement atteint des habitants de Riyad et concernent la navigation dans le Golfe et la sécurité régionale.",
+          "tags": [
+            "Arabie saoudite",
+            "houthistes",
+            "Riyad",
+            "missile"
+          ]
+        },
+        "ar": {
+          "title": "قال الدفاع المدني السعودي إن حطام صاروخ كروز حوثي تم اعتراضه سقط في منطقة الرياض، ما أسفر عن مقتل امرأتين وإصابة 24 شخصا وأضرار محدودة في منشآت مدنية",
+          "location": "السعودية · الرياض",
+          "summary": "قال الدفاع المدني السعودي يوم السبت إن حطام صاروخ كروز أطلقه الحوثيون في اليمن ثم تم اعتراضه سقط في منطقة الرياض، ما أسفر عن مقتل امرأتين وإصابة 24 شخصا. والقتيلتان امرأة مصرية وامرأة سورية؛ وشمل المصابون 8 مواطنين سعوديين و16 أجنبيا من اليمن وسوريا ومصر وبنغلاديش والفلبين والهند وإثيوبيا. وقال الدفاع المدني إن المنشآت المدنية تعرضت لأضرار مادية محدودة فقط. وهذا هجوم حوثي حديث آخر باتجاه منطقة العاصمة السعودية، بعدما قالت قوات التحالف إنها اعترضت مسيرة كانت متجهة إلى منطقة الرياض.",
+          "why": "حطام صاروخ تم اعتراضه قتل مدنيين رغم ذلك، ما يظهر أن المواجهات بين الحوثيين والسعودية وصلت مباشرة إلى سكان الرياض وترتبط بالملاحة في الخليج والأمن الإقليمي.",
+          "tags": [
+            "السعودية",
+            "الحوثيون",
+            "الرياض",
+            "صاروخ"
+          ]
+        },
+        "ja": {
+          "title": "サウジ民間防衛は、迎撃されたフーシ派の巡航ミサイルの破片がリヤド地域に落下し、女性2人が死亡、24人が負傷し、民間施設に限定的な被害が出たと発表した",
+          "location": "サウジアラビア · リヤド",
+          "summary": "サウジ民間防衛は土曜日、イエメンのフーシ派が発射し迎撃された巡航ミサイルの破片がリヤド地域に落下し、女性2人が死亡、24人が負傷したと発表した。死者はエジプト人女性とシリア人女性で、負傷者にはサウジ国民8人と、イエメン、シリア、エジプト、バングラデシュ、フィリピン、インド、エチオピア出身の外国人16人が含まれた。民間防衛は、民間施設の物的被害は限定的だったとした。これは、連合軍がリヤド地域に向けられた無人機を迎撃したと発表した後に、フーシ派がサウジの首都圏を再び狙った最近の攻撃である。",
+          "why": "迎撃されたミサイルの破片でも民間人が死亡しており、フーシ派とサウジアラビアの交戦がリヤドの住民に直接及び、湾岸の海運と地域の安全に関わることを示している。",
+          "tags": [
+            "サウジアラビア",
+            "フーシ派",
+            "リヤド",
+            "ミサイル"
+          ]
+        },
+        "ko": {
+          "title": "사우디 민방위는 요격된 후티 순항미사일 잔해가 리야드 지역에 떨어져 여성 2명이 숨지고 24명이 다쳤으며 민간 시설에 제한적인 피해가 났다고 밝혔다",
+          "location": "사우디아라비아 · 리야드",
+          "summary": "사우디 민방위는 토요일 예멘 후티가 발사한 뒤 요격된 순항미사일 잔해가 리야드 지역에 떨어져 여성 2명이 숨지고 24명이 다쳤다고 밝혔다. 사망자는 이집트인 여성과 시리아인 여성이었고, 부상자는 사우디 국민 8명과 예멘, 시리아, 이집트, 방글라데시, 필리핀, 인도, 에티오피아 출신 외국인 16명이었다. 민방위는 민간 시설의 물적 피해는 제한적이었다고 했다. 이는 연합군이 리야드 지역을 향한 드론을 요격했다고 밝힌 뒤, 후티가 사우디 수도권을 다시 겨냥한 최근 공격이다.",
+          "why": "요격된 미사일 잔해로도 민간인이 숨져, 후티와 사우디아라비아의 교전이 리야드 주민에게 직접 미쳤고 걸프 해운과 지역 안보와 맞닿아 있음을 보여 준다.",
+          "tags": [
+            "사우디아라비아",
+            "후티",
+            "리야드",
+            "미사일"
+          ]
+        },
+        "id": {
+          "title": "Pertahanan Sipil Saudi mengatakan puing rudal jelajah Houthi yang dicegat jatuh di wilayah Riyadh, menewaskan 2 perempuan dan melukai 24 orang serta menyebabkan kerusakan terbatas pada fasilitas sipil",
+          "location": "Arab Saudi · Riyadh",
+          "summary": "Pertahanan Sipil Saudi mengatakan pada Sabtu bahwa puing rudal jelajah yang diluncurkan Houthi Yaman lalu dicegat jatuh di wilayah Riyadh, menewaskan 2 perempuan dan melukai 24 orang. Korban tewas adalah seorang perempuan Mesir dan seorang perempuan Suriah; yang terluka mencakup 8 warga Saudi dan 16 warga asing dari Yaman, Suriah, Mesir, Bangladesh, Filipina, India, dan Etiopia. Pertahanan Sipil mengatakan fasilitas sipil hanya mengalami kerusakan material terbatas. Ini serangan Houthi terbaru lainnya yang diarahkan ke kawasan ibu kota Saudi, setelah koalisi mengatakan telah mencegat drone yang menuju wilayah Riyadh.",
+          "why": "Puing rudal yang sudah dicegat tetap menewaskan warga sipil, menunjukkan pertempuran antara Houthi dan Arab Saudi telah langsung mengenai penduduk Riyadh serta terkait pelayaran Teluk dan keamanan kawasan.",
+          "tags": [
+            "Arab Saudi",
+            "Houthi",
+            "Riyadh",
+            "rudal"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊拉克",
+        "真主党旅",
+        "美国大使馆",
+        "安全"
+      ],
+      "why": "政府收缴非正规武装武器的行动与亲伊朗民兵的公开威胁正面相撞，关系到伊拉克能否避免更大规模的内部冲突，以及美国使馆周边安全。",
+      "id": "2136889804163842456",
+      "title": "【伊拉克·巴格达】伊拉克在真主党旅发出威胁后，将全国安全部队戒备提升至最高级别；该组织要求美国驻巴格达大使馆附近居民撤离至少250米，并威胁与总理阿里·扎伊迪有关的银行和企业",
+      "location": "伊拉克·巴格达",
+      "summary": "路透社报道，伊拉克在真主党旅发出威胁后，将全国安全部队置于最高戒备状态。半岛电视台报道，这个亲伊朗武装组织要求美国驻巴格达大使馆附近居民从周六当地时间18时起保持至少250米距离，并给与总理阿里·扎伊迪有关的一家银行的储户三天期限取出存款，还要求相关企业员工离职。一名伊拉克官员告诉半岛电视台，安全部队此前逮捕了真主党旅和与其结盟的议会阵营“权利运动”的一些领导人，这是扎伊迪打击非正规武装的一部分。安全媒体小组称，扎伊迪下令把戒备和作战准备提升到全国最高级别，并加强情报和实地行动，以发现可能威胁民众安全或关键基础设施的可疑活动。",
+      "publishedAt": "2026-12-27T08:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2136889804163842456",
+      "lat": 33.3152,
+      "lng": 44.3661,
+      "i18n": {
+        "en": {
+          "title": "Iraq raised security forces nationwide to the highest alert after threats by Kataib Hezbollah; the group told residents near the US Embassy in Baghdad to move at least 250 metres away and threatened banks and businesses linked to Prime Minister Ali al-Zaidi",
+          "location": "Iraq · Baghdad",
+          "summary": "Reuters reported that Iraq put security forces nationwide on the highest alert after threats by Kataib Hezbollah. Al Jazeera reported that the Iran-aligned armed group told residents near the US Embassy in Baghdad to stay at least 250 metres away from 6pm local time on Saturday, gave depositors at a bank it linked to Prime Minister Ali al-Zaidi three days to withdraw their funds, and told employees at related companies to quit. An Iraqi official told Al Jazeera that security forces had earlier arrested leaders of Kataib Hezbollah and the Huqooq Movement, a parliamentary bloc aligned with it, as part of al-Zaidi’s crackdown on unofficial armed groups. The Security Media Cell said al-Zaidi ordered alert and combat readiness raised to the highest levels nationwide and intelligence and field operations intensified to detect suspicious activity that could threaten citizens’ safety or critical infrastructure.",
+          "why": "The government’s campaign to bring unofficial armed groups’ weapons under state control is colliding with open threats from an Iran-aligned militia, which bears on whether Iraq can avoid wider internal conflict and on security around the US Embassy.",
+          "tags": [
+            "Iraq",
+            "Kataib Hezbollah",
+            "US Embassy",
+            "security"
+          ]
+        },
+        "hi": {
+          "title": "कताइब हिजबुल्लाह की धमकियों के बाद इराक ने देशभर में सुरक्षा बलों को सर्वोच्च अलर्ट पर रखा; समूह ने बगदाद में अमेरिकी दूतावास के पास रहने वालों से कम से कम 250 मीटर दूर जाने को कहा और प्रधानमंत्री अली अल-जैदी से जुड़े बैंकों और कारोबारों को धमकी दी",
+          "location": "इराक · बगदाद",
+          "summary": "रॉयटर्स ने बताया कि कताइब हिजबुल्लाह की धमकियों के बाद इराक ने देशभर के सुरक्षा बलों को सर्वोच्च अलर्ट पर रखा। अल जजीरा ने बताया कि ईरान समर्थित इस सशस्त्र समूह ने बगदाद में अमेरिकी दूतावास के पास रहने वालों से शनिवार को स्थानीय समय 18 बजे से कम से कम 250 मीटर दूर रहने को कहा, प्रधानमंत्री अली अल-जैदी से जुड़े बताए गए एक बैंक के जमाकर्ताओं को तीन दिन में राशि निकालने की समयसीमा दी, और संबंधित कंपनियों के कर्मचारियों से नौकरी छोड़ने को कहा। एक इराकी अधिकारी ने अल जजीरा को बताया कि सुरक्षा बलों ने पहले कताइब हिजबुल्लाह और उससे जुड़े संसदीय गुट “हुकूक आंदोलन” के कुछ नेताओं को गिरफ्तार किया था, जो अनौपचारिक सशस्त्र समूहों के खिलाफ अल-जैदी की कार्रवाई का हिस्सा था। सुरक्षा मीडिया सेल ने कहा कि अल-जैदी ने देशभर में अलर्ट और युद्ध तैयारी को सर्वोच्च स्तर पर ले जाने और नागरिकों की सुरक्षा या महत्वपूर्ण बुनियादी ढांचे को खतरा पहुंचाने वाली संदिग्ध गतिविधि का पता लगाने के लिए खुफिया और जमीनी अभियान तेज करने का आदेश दिया।",
+          "why": "अनौपचारिक सशस्त्र समूहों के हथियार राज्य के नियंत्रण में लाने की सरकारी मुहिम ईरान समर्थित मिलिशिया की खुली धमकियों से टकरा रही है, जिससे जुड़ा है कि इराक बड़े आंतरिक संघर्ष से बच पाता है या नहीं और अमेरिकी दूतावास के आसपास की सुरक्षा।",
+          "tags": [
+            "इराक",
+            "कताइब हिजबुल्लाह",
+            "अमेरिकी दूतावास",
+            "सुरक्षा"
+          ]
+        },
+        "es": {
+          "title": "Irak elevó a sus fuerzas de seguridad en todo el país al máximo nivel de alerta tras las amenazas de Kataib Hezbolá; el grupo pidió a los residentes cercanos a la embajada de Estados Unidos en Bagdad que se alejaran al menos 250 metros y amenazó a bancos y empresas vinculados al primer ministro Ali al-Zaidi",
+          "location": "Irak · Bagdad",
+          "summary": "Reuters informó de que Irak puso a las fuerzas de seguridad de todo el país en el máximo nivel de alerta tras las amenazas de Kataib Hezbolá. Al Jazeera informó de que el grupo armado alineado con Irán pidió a los residentes cercanos a la embajada de Estados Unidos en Bagdad que se mantuvieran al menos a 250 metros desde las 18:00 hora local del sábado, dio a los depositantes de un banco que vinculó con el primer ministro Ali al-Zaidi un plazo de tres días para retirar sus fondos, y pidió a empleados de empresas relacionadas que dejaran sus trabajos. Un funcionario iraquí dijo a Al Jazeera que las fuerzas de seguridad habían arrestado antes a líderes de Kataib Hezbolá y del Movimiento Huqooq, un bloque parlamentario alineado con el grupo, como parte de la ofensiva de al-Zaidi contra los grupos armados no oficiales. La Célula de Medios de Seguridad dijo que al-Zaidi ordenó elevar la alerta y la preparación de combate al máximo nivel en todo el país e intensificar las operaciones de inteligencia y de campo para detectar actividades sospechosas que pudieran amenazar la seguridad de los ciudadanos o infraestructuras críticas.",
+          "why": "La campaña del Gobierno para poner bajo control estatal las armas de los grupos armados no oficiales choca con amenazas abiertas de una milicia alineada con Irán, lo que afecta a si Irak puede evitar un conflicto interno más amplio y a la seguridad alrededor de la embajada de Estados Unidos.",
+          "tags": [
+            "Irak",
+            "Kataib Hezbolá",
+            "embajada de Estados Unidos",
+            "seguridad"
+          ]
+        },
+        "fr": {
+          "title": "L’Irak a placé ses forces de sécurité dans tout le pays en alerte maximale après des menaces des Kataeb Hezbollah ; le groupe a demandé aux habitants proches de l’ambassade des États-Unis à Bagdad de s’éloigner d’au moins 250 mètres et a menacé des banques et entreprises liées au Premier ministre Ali al-Zaidi",
+          "location": "Irak · Bagdad",
+          "summary": "Reuters a rapporté que l’Irak avait placé les forces de sécurité dans tout le pays en alerte maximale après des menaces des Kataeb Hezbollah. Al Jazeera a rapporté que ce groupe armé aligné sur l’Iran avait demandé aux habitants proches de l’ambassade des États-Unis à Bagdad de rester à au moins 250 mètres à partir de 18 heures, heure locale, samedi, avait donné aux déposants d’une banque qu’il liait au Premier ministre Ali al-Zaidi un délai de trois jours pour retirer leurs fonds, et avait demandé aux employés d’entreprises liées de quitter leur emploi. Un responsable irakien a dit à Al Jazeera que les forces de sécurité avaient auparavant arrêté des dirigeants des Kataeb Hezbollah et du mouvement Huqooq, un bloc parlementaire aligné sur le groupe, dans le cadre de la campagne d’al-Zaidi contre les groupes armés non officiels. La cellule des médias de sécurité a indiqué qu’al-Zaidi avait ordonné de porter l’alerte et la préparation au combat au niveau maximal dans tout le pays et d’intensifier les opérations de renseignement et de terrain pour détecter toute activité suspecte pouvant menacer la sécurité des citoyens ou des infrastructures critiques.",
+          "why": "La campagne du gouvernement pour placer sous contrôle de l’État les armes des groupes armés non officiels se heurte aux menaces ouvertes d’une milice alignée sur l’Iran, ce qui concerne la capacité de l’Irak à éviter un conflit intérieur plus large et la sécurité autour de l’ambassade des États-Unis.",
+          "tags": [
+            "Irak",
+            "Kataeb Hezbollah",
+            "ambassade des États-Unis",
+            "sécurité"
+          ]
+        },
+        "ar": {
+          "title": "رفع العراق قواته الأمنية في أنحاء البلاد إلى أعلى درجات التأهب بعد تهديدات كتائب حزب الله؛ وطلبت الجماعة من السكان قرب السفارة الأمريكية في بغداد الابتعاد مسافة لا تقل عن 250 مترا وهددت مصارف وشركات مرتبطة برئيس الوزراء علي الزيدي",
+          "location": "العراق · بغداد",
+          "summary": "أفادت رويترز بأن العراق وضع قواته الأمنية في أنحاء البلاد على أعلى درجات التأهب بعد تهديدات كتائب حزب الله. وأفادت الجزيرة بأن الجماعة المسلحة الموالية لإيران طلبت من السكان قرب السفارة الأمريكية في بغداد الابتعاد مسافة لا تقل عن 250 مترا بدءا من الساعة 18:00 بالتوقيت المحلي يوم السبت، ومنحت المودعين في مصرف نسبته إلى رئيس الوزراء علي الزيدي مهلة ثلاثة أيام لسحب أموالهم، وطالبت موظفي شركات مرتبطة بترك وظائفهم. وقال مسؤول عراقي للجزيرة إن القوات الأمنية كانت قد اعتقلت قادة من كتائب حزب الله ومن حركة حقوق، وهي كتلة برلمانية متحالفة معها، ضمن حملة الزيدي على الجماعات المسلحة غير الرسمية. وقالت خلية الإعلام الأمني إن الزيدي أمر برفع التأهب والاستعداد القتالي إلى أعلى المستويات في أنحاء البلاد وتكثيف العمليات الاستخبارية والميدانية لكشف أي نشاط مشبوه قد يهدد سلامة المواطنين أو البنى التحتية الحيوية.",
+          "why": "حملة الحكومة لوضع أسلحة الجماعات المسلحة غير الرسمية تحت سيطرة الدولة تصطدم بتهديدات علنية من ميليشيا موالية لإيران، وهو ما يتصل بما إذا كان العراق يستطيع تجنب صراع داخلي أوسع وبأمن محيط السفارة الأمريكية.",
+          "tags": [
+            "العراق",
+            "كتائب حزب الله",
+            "السفارة الأمريكية",
+            "الأمن"
+          ]
+        },
+        "ja": {
+          "title": "イラクはカタイブ・ヒズボラの威嚇を受け、全国の治安部隊を最高警戒態勢に引き上げた。同組織はバグダッドの米国大使館付近の住民に少なくとも250メートル離れるよう求め、アリ・ザイディ首相に関係する銀行や企業を威嚇した",
+          "location": "イラク · バグダッド",
+          "summary": "ロイターは、カタイブ・ヒズボラの威嚇を受けてイラクが全国の治安部隊を最高警戒態勢に置いたと報じた。アルジャジーラは、イラン寄りのこの武装組織がバグダッドの米国大使館付近の住民に土曜の現地時間18時以降、少なくとも250メートル離れるよう求め、ザイディ首相に関係するとした銀行の預金者に3日以内の引き出しを求め、関連企業の従業員に退職を求めたと報じた。イラク当局者はアルジャジーラに、治安部隊がそれ以前にカタイブ・ヒズボラと、これに同調する議会会派「フクーク運動」の指導者らを逮捕しており、非公式武装組織へのザイディ氏の取り締まりの一環だったと述べた。治安メディア部門は、ザイディ氏が全国で警戒と戦闘準備を最高水準に引き上げ、市民の安全や重要インフラを脅かしうる不審な活動を探知するため情報活動と現場作戦を強化するよう命じたと述べた。",
+          "why": "非公式武装組織の武器を国家の管理下に置こうとする政府の動きが、イラン寄りの民兵の公然たる威嚇と正面からぶつかっており、イラクがより大きな国内衝突を避けられるか、また米国大使館周辺の安全に関わる。",
+          "tags": [
+            "イラク",
+            "カタイブ・ヒズボラ",
+            "米国大使館",
+            "安全保障"
+          ]
+        },
+        "ko": {
+          "title": "이라크는 카타이브 헤즈볼라의 위협 이후 전국 보안군을 최고 경계 태세로 올렸다. 이 조직은 바그다드 미국 대사관 인근 주민에게 최소 250미터 떨어지라고 요구했고, 알리 알자이디 총리와 관련된 은행과 기업을 위협했다",
+          "location": "이라크 · 바그다드",
+          "summary": "로이터는 카타이브 헤즈볼라의 위협 이후 이라크가 전국 보안군을 최고 경계 태세에 두었다고 보도했다. 알자지라는 이란 연계 무장조직이 바그다드 미국 대사관 인근 주민에게 토요일 현지시간 18시부터 최소 250미터 떨어지라고 요구했고, 알자이디 총리와 관련됐다고 한 은행 예금자에게 사흘 안에 돈을 찾으라고 했으며, 관련 기업 직원에게 그만두라고 요구했다고 보도했다. 이라크 관리들은 알자지라에 보안군이 앞서 카타이브 헤즈볼라와 이와 연계된 의회 블록 ‘후쿠크 운동’의 지도자들을 체포했으며, 이는 비공식 무장조직에 대한 알자이디의 단속의 일부였다고 말했다. 보안 미디어 셀은 알자이디가 전국적으로 경계와 전투 준비 태세를 최고 수준으로 올리고, 시민 안전이나 핵심 기반시설을 위협할 수 있는 의심 활동을 찾아내기 위해 정보 및 현장 작전을 강화하라고 지시했다고 밝혔다.",
+          "why": "비공식 무장조직의 무기를 국가 통제 아래 두려는 정부 움직임이 이란 연계 민병대의 공개 위협과 정면으로 부딪히고 있어, 이라크가 더 큰 내부 충돌을 피할 수 있는지와 미국 대사관 주변 안전에 관련된다.",
+          "tags": [
+            "이라크",
+            "카타이브 헤즈볼라",
+            "미국 대사관",
+            "안보"
+          ]
+        },
+        "id": {
+          "title": "Irak menaikkan pasukan keamanan di seluruh negeri ke siaga tertinggi setelah ancaman Kataib Hizbullah; kelompok itu meminta warga di dekat Kedutaan AS di Baghdad menjauh setidaknya 250 meter dan mengancam bank serta bisnis yang terkait Perdana Menteri Ali al-Zaidi",
+          "location": "Irak · Baghdad",
+          "summary": "Reuters melaporkan Irak menempatkan pasukan keamanan di seluruh negeri pada siaga tertinggi setelah ancaman Kataib Hizbullah. Al Jazeera melaporkan kelompok bersenjata yang selaras dengan Iran itu meminta warga di dekat Kedutaan AS di Baghdad menjaga jarak setidaknya 250 meter mulai pukul 18.00 waktu setempat pada Sabtu, memberi nasabah bank yang dikaitkannya dengan Perdana Menteri Ali al-Zaidi tenggat tiga hari untuk menarik dana, dan meminta karyawan perusahaan terkait meninggalkan pekerjaan. Seorang pejabat Irak mengatakan kepada Al Jazeera bahwa pasukan keamanan sebelumnya menangkap pemimpin Kataib Hizbullah dan Gerakan Huqooq, blok parlemen yang selaras dengannya, sebagai bagian dari penindakan al-Zaidi terhadap kelompok bersenjata tidak resmi. Sel Media Keamanan mengatakan al-Zaidi memerintahkan siaga dan kesiapan tempur dinaikkan ke tingkat tertinggi di seluruh negeri serta operasi intelijen dan lapangan ditingkatkan untuk mendeteksi aktivitas mencurigakan yang dapat mengancam keselamatan warga atau infrastruktur penting.",
+          "why": "Kampanye pemerintah untuk menempatkan senjata kelompok bersenjata tidak resmi di bawah kendali negara berbenturan dengan ancaman terbuka milisi yang selaras dengan Iran, yang berkaitan dengan apakah Irak dapat menghindari konflik internal yang lebih luas dan keamanan di sekitar Kedutaan AS.",
+          "tags": [
+            "Irak",
+            "Kataib Hizbullah",
+            "Kedutaan AS",
+            "keamanan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "乍得",
+        "博科圣地",
+        "乍得湖",
+        "安全"
+      ],
+      "why": "一次造成数十名士兵死亡的袭击，显示博科圣地仍能重创地区国家军队，并关系到乍得湖盆地的跨境安全。",
+      "id": "2136774046134022576",
+      "title": "【乍得·乍得湖】乍得军方称，博科圣地武装分子袭击乍得湖地区一支巡逻队，造成56名乍得士兵死亡、145人受伤，这是该国军队近年遭受的最严重打击之一",
+      "location": "乍得·乍得湖",
+      "summary": "路透社援引乍得军方周五晚间的声明报道，博科圣地武装分子的袭击造成56名乍得士兵死亡、145人受伤，这是这个以尼日利亚为基地的圣战组织近年最致命的跨境袭击之一。法国国际广播电台报道，冲突发生在12月24日乍得湖省，军方称打死200名圣战分子、打伤79人，并称已击退对方。军方还称从12月24日至25日持续追击，并得到乍得空军空袭支援。袭击反映出乍得湖盆地圣战暴力再度上升。",
+      "publishedAt": "2026-12-27T08:05:00+08:00",
+      "url": "https://x.com/ReutersAfrica/status/2136774046134022576",
+      "lat": 13.45,
+      "lng": 14.3,
+      "i18n": {
+        "en": {
+          "title": "Chad’s army said Boko Haram fighters attacked a patrol in the Lake Chad region, killing 56 Chadian soldiers and injuring 145, one of the deadliest recent blows to the country’s forces",
+          "location": "Chad · Lake Chad",
+          "summary": "Reuters, citing a statement by Chad’s army late on Friday, reported that an attack by Boko Haram militants killed 56 Chadian soldiers and injured 145 others, one of the deadliest recent cross-border attacks by the Nigeria-based jihadist group. Radio France Internationale reported that the fighting took place on December 24 in Lake Chad province, and that the army said it had killed 200 jihadists, wounded 79 and routed the fighters. The army also said it pursued the insurgents from December 24 to 25 with support from air strikes by the Chadian Air Force. The attack reflects a renewed rise in jihadist violence in the Lake Chad basin.",
+          "why": "An attack that killed dozens of soldiers shows Boko Haram can still badly damage a regional army, and it bears on cross-border security in the Lake Chad basin.",
+          "tags": [
+            "Chad",
+            "Boko Haram",
+            "Lake Chad",
+            "security"
+          ]
+        },
+        "hi": {
+          "title": "चाड की सेना ने कहा कि बोको हराम के लड़ाकों ने चाड झील क्षेत्र में एक गश्ती दल पर हमला किया, जिसमें 56 चाडियन सैनिक मारे गए और 145 घायल हुए; यह देश की सेना पर हाल के सबसे घातक हमलों में से एक है",
+          "location": "चाड · चाड झील",
+          "summary": "रॉयटर्स ने शुक्रवार देर रात चाड की सेना के बयान के हवाले से बताया कि बोको हराम के हमले में 56 चाडियन सैनिक मारे गए और 145 अन्य घायल हुए; यह नाइजीरिया स्थित इस जिहादी समूह का हाल के सबसे घातक सीमापार हमलों में से एक है। रेडियो फ्रांस इंटरनेशनल ने बताया कि लड़ाई 24 दिसंबर को चाड झील प्रांत में हुई, और सेना ने कहा कि उसने 200 जिहादियों को मार गिराया, 79 को घायल किया और लड़ाकों को खदेड़ दिया। सेना ने यह भी कहा कि 24 से 25 दिसंबर तक पीछा जारी रहा और चाड वायुसेना के हवाई हमलों का समर्थन मिला। यह हमला चाड झील बेसिन में जिहादी हिंसा के फिर बढ़ने को दर्शाता है।",
+          "why": "दर्जनों सैनिकों की मौत वाला हमला दिखाता है कि बोको हराम अब भी क्षेत्रीय सेना को भारी नुकसान पहुंचा सकता है, और यह चाड झील बेसिन की सीमापार सुरक्षा से जुड़ा है।",
+          "tags": [
+            "चाड",
+            "बोको हराम",
+            "चाड झील",
+            "सुरक्षा"
+          ]
+        },
+        "es": {
+          "title": "El ejército de Chad dijo que combatientes de Boko Haram atacaron una patrulla en la región del lago Chad, matando a 56 soldados chadianos e hiriendo a 145, uno de los golpes recientes más mortíferos contra las fuerzas del país",
+          "location": "Chad · lago Chad",
+          "summary": "Reuters, citando un comunicado del ejército de Chad emitido el viernes por la noche, informó de que un ataque de militantes de Boko Haram mató a 56 soldados chadianos e hirió a otros 145, uno de los ataques transfronterizos recientes más mortíferos de este grupo yihadista con base en Nigeria. Radio Francia Internacional informó de que los combates ocurrieron el 24 de diciembre en la provincia del lago Chad, y de que el ejército dijo haber matado a 200 yihadistas, herido a 79 y puesto en fuga a los combatientes. El ejército también dijo que persiguió a los insurgentes del 24 al 25 de diciembre con apoyo de ataques aéreos de la fuerza aérea chadiana. El ataque refleja un nuevo aumento de la violencia yihadista en la cuenca del lago Chad.",
+          "why": "Un ataque que mató a decenas de soldados muestra que Boko Haram todavía puede golpear duramente a un ejército regional, y afecta a la seguridad transfronteriza en la cuenca del lago Chad.",
+          "tags": [
+            "Chad",
+            "Boko Haram",
+            "lago Chad",
+            "seguridad"
+          ]
+        },
+        "fr": {
+          "title": "L’armée tchadienne a indiqué que des combattants de Boko Haram avaient attaqué une patrouille dans la région du lac Tchad, tuant 56 soldats tchadiens et en blessant 145, l’un des coups récents les plus meurtriers contre les forces du pays",
+          "location": "Tchad · lac Tchad",
+          "summary": "Reuters, citant un communiqué de l’armée tchadienne publié tard vendredi, a rapporté qu’une attaque de militants de Boko Haram avait tué 56 soldats tchadiens et blessé 145 autres, l’une des attaques transfrontalières récentes les plus meurtrières de ce groupe djihadiste basé au Nigeria. Radio France Internationale a rapporté que les affrontements avaient eu lieu le 24 décembre dans la province du Lac, et que l’armée affirmait avoir tué 200 djihadistes, en avoir blessé 79 et avoir mis les combattants en déroute. L’armée a aussi indiqué avoir poursuivi les insurgés du 24 au 25 décembre avec l’appui de frappes aériennes de l’armée de l’air tchadienne. L’attaque reflète une nouvelle hausse de la violence djihadiste dans le bassin du lac Tchad.",
+          "why": "Une attaque qui a tué des dizaines de soldats montre que Boko Haram peut encore infliger de lourdes pertes à une armée régionale, et elle concerne la sécurité transfrontalière dans le bassin du lac Tchad.",
+          "tags": [
+            "Tchad",
+            "Boko Haram",
+            "lac Tchad",
+            "sécurité"
+          ]
+        },
+        "ar": {
+          "title": "قال الجيش التشادي إن مسلحي بوكو حرام هاجموا دورية في منطقة بحيرة تشاد، ما أسفر عن مقتل 56 جنديا تشاديا وإصابة 145، في واحدة من أشد الضربات الأخيرة على قوات البلاد",
+          "location": "تشاد · بحيرة تشاد",
+          "summary": "أفادت رويترز، نقلا عن بيان للجيش التشادي صدر مساء الجمعة، بأن هجوما لمسلحي بوكو حرام أسفر عن مقتل 56 جنديا تشاديا وإصابة 145 آخرين، في واحدة من أشد الهجمات العابرة للحدود الأخيرة لهذه الجماعة الجهادية المتمركزة في نيجيريا. وأفادت إذاعة فرنسا الدولية بأن القتال وقع في 24 ديسمبر في ولاية بحيرة تشاد، وأن الجيش قال إنه قتل 200 جهادي وأصاب 79 وهزم المقاتلين. وقال الجيش أيضا إنه واصل مطاردة المسلحين من 24 إلى 25 ديسمبر بدعم من غارات جوية نفذها سلاح الجو التشادي. ويعكس الهجوم تصاعدا جديدا للعنف الجهادي في حوض بحيرة تشاد.",
+          "why": "هجوم قتل عشرات الجنود يظهر أن بوكو حرام ما زالت قادرة على إلحاق ضرر كبير بجيش إقليمي، ويرتبط بالأمن العابر للحدود في حوض بحيرة تشاد.",
+          "tags": [
+            "تشاد",
+            "بوكو حرام",
+            "بحيرة تشاد",
+            "الأمن"
+          ]
+        },
+        "ja": {
+          "title": "チャド軍は、ボコ・ハラムの戦闘員がチャド湖地域のパトロール隊を攻撃し、チャド兵56人が死亡、145人が負傷したと発表した。同国軍が近年受けた最も大きな打撃の一つである",
+          "location": "チャド · チャド湖",
+          "summary": "ロイターは金曜夜のチャド軍声明を引用し、ボコ・ハラムの攻撃でチャド兵56人が死亡、145人が負傷したと報じた。ナイジェリアを拠点とするこのジハード主義組織による近年で最も致死的な越境攻撃の一つである。ラジオ・フランス・アンテルナショナルは、戦闘は12月24日にチャド湖州で起き、軍はジハード主義者200人を殺害し79人を負傷させ、戦闘員を撃退したと主張したと報じた。軍はまた、12月24日から25日まで追跡を続け、チャド空軍の空爆の支援を受けたとした。この攻撃は、チャド湖盆地でジハード主義暴力が再び高まっていることを示している。",
+          "why": "数十人の兵士が死亡した攻撃は、ボコ・ハラムがなお地域の国の軍に大きな損害を与えられることを示し、チャド湖盆地の越境安全保障に関わる。",
+          "tags": [
+            "チャド",
+            "ボコ・ハラム",
+            "チャド湖",
+            "安全保障"
+          ]
+        },
+        "ko": {
+          "title": "차드 군은 보코하람 전투원들이 차드호 지역의 순찰대를 공격해 차드 군인 56명이 숨지고 145명이 다쳤다고 밝혔으며, 이는 최근 이 나라 군대가 입은 가장 치명적인 타격 가운데 하나다",
+          "location": "차드 · 차드호",
+          "summary": "로이터는 금요일 밤 차드 군의 성명을 인용해 보코하람의 공격으로 차드 군인 56명이 숨지고 145명이 다쳤다고 보도했다. 나이지리아에 기반을 둔 이 지하디스트 조직의 최근 국경 간 공격 가운데 가장 치명적인 사례 중 하나다. 프랑스 국제방송은 전투가 12월 24일 차드호 주에서 벌어졌고, 군은 지하디스트 200명을 사살하고 79명에게 부상을 입혔으며 전투원들을 격퇴했다고 주장했다고 보도했다. 군은 또 12월 24일부터 25일까지 추격을 이어갔고 차드 공군의 공습 지원을 받았다고 했다. 이번 공격은 차드호 유역에서 지하디스트 폭력이 다시 높아지고 있음을 보여 준다.",
+          "why": "수십 명의 군인이 숨진 공격은 보코하람이 여전히 지역 국가의 군대에 큰 피해를 줄 수 있음을 보여 주며, 차드호 유역의 국경 안보와 관련된다.",
+          "tags": [
+            "차드",
+            "보코하람",
+            "차드호",
+            "안보"
+          ]
+        },
+        "id": {
+          "title": "Tentara Chad mengatakan pejuang Boko Haram menyerang patroli di kawasan Danau Chad, menewaskan 56 tentara Chad dan melukai 145 orang, salah satu pukulan terbaru paling mematikan terhadap pasukan negara itu",
+          "location": "Chad · Danau Chad",
+          "summary": "Reuters, mengutip pernyataan tentara Chad pada Jumat malam, melaporkan serangan militan Boko Haram menewaskan 56 tentara Chad dan melukai 145 lainnya, salah satu serangan lintas batas terbaru paling mematikan oleh kelompok jihad yang berbasis di Nigeria itu. Radio France Internationale melaporkan pertempuran terjadi pada 24 Desember di provinsi Danau Chad, dan tentara mengatakan telah menewaskan 200 jihadis, melukai 79, serta memukul mundur para pejuang. Tentara juga mengatakan terus mengejar pemberontak dari 24 hingga 25 Desember dengan dukungan serangan udara Angkatan Udara Chad. Serangan itu mencerminkan kenaikan baru kekerasan jihad di cekungan Danau Chad.",
+          "why": "Serangan yang menewaskan puluhan tentara menunjukkan Boko Haram masih mampu menghantam keras tentara negara kawasan, dan berkaitan dengan keamanan lintas batas di cekungan Danau Chad.",
+          "tags": [
+            "Chad",
+            "Boko Haram",
+            "Danau Chad",
+            "keamanan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "韩国",
+        "核动力潜艇",
+        "李在明",
+        "国防"
+      ],
+      "why": "核动力潜艇将显著改变韩国水下作战能力，燃料仍依赖美国，进展会受到朝鲜、中国及其他地区国家关注。",
+      "id": "2136652270775460109",
+      "title": "【韩国·首尔】韩国总统李在明周六表示，韩国已开始推进自主建造核动力潜艇，正在为此确保预算并着手详细设计，但潜艇用浓缩铀须从美国引进，相关燃料程序仍在协商",
+      "location": "韩国·首尔",
+      "summary": "韩国总统李在明周六在社交媒体上表示，韩国可以用自主技术建造核动力潜艇，并且已经开始建造程序，目前正作为该程序的一部分确保预算、着手详细设计。他说，潜艇燃料用核材料的使用限制来自韩美双边协议，但2025年10月两国元首的庆州共识已允许核材料用于潜艇。他同时表示，由于潜艇原料用浓缩铀须从美国引进，双方正在协商核燃料引进程序。李在明称国防依赖他国等于把国家存亡交给他国，并表示要开启强有力的自主国防时代。韩联社报道，该项目5月公布，目标是自主研发并建造核动力、常规武装的攻击潜艇，首艇计划在2030年代中期下水。",
+      "publishedAt": "2026-12-27T08:05:00+08:00",
+      "url": "https://x.com/Jaemyung_Lee/status/2136652270775460109",
+      "lat": 37.5665,
+      "lng": 126.978,
+      "i18n": {
+        "en": {
+          "title": "South Korean President Lee Jae Myung said on Saturday that South Korea has begun the process of building nuclear-powered submarines with its own technology, is securing the budget and starting detailed design, but enriched uranium for the submarines must come from the United States and fuel procedures are still under discussion",
+          "location": "South Korea · Seoul",
+          "summary": "South Korean President Lee Jae Myung said on social media on Saturday that South Korea can build nuclear-powered submarines with homegrown technology and has already begun the construction process, and is now securing the budget and starting detailed design as part of that process. He said restrictions on using nuclear material as submarine fuel stem from a bilateral agreement between South Korea and the United States, but that the Gyeongju agreement between the two leaders in October 2025 allowed nuclear material to be used for submarines. He also said that because enriched uranium for submarine fuel must be imported from the United States, the two sides are discussing procedures for bringing in the fuel. Lee said relying on another country for defense is tantamount to depending on that country for the nation’s survival, and said he would open an era of strong self-reliant defense. Yonhap reported that the project was unveiled in May and aims to domestically develop and build nuclear-propelled, conventionally armed attack submarines, with the first vessel to be launched in the mid-2030s.",
+          "why": "Nuclear-powered submarines would significantly change South Korea’s underwater capabilities, while the fuel still depends on the United States, and progress will be watched by North Korea, China and other regional powers.",
+          "tags": [
+            "South Korea",
+            "nuclear-powered submarine",
+            "Lee Jae Myung",
+            "defense"
+          ]
+        },
+        "hi": {
+          "title": "दक्षिण कोरिया के राष्ट्रपति ली जे म्युंग ने शनिवार को कहा कि दक्षिण कोरिया ने अपनी तकनीक से परमाणु-शक्ति चालित पनडुब्बी बनाने की प्रक्रिया शुरू कर दी है, बजट जुटाया जा रहा है और विस्तृत डिजाइन शुरू हो रहा है, लेकिन पनडुब्बी के लिए समृद्ध यूरेनियम अमेरिका से लाना होगा और ईंधन प्रक्रिया पर अभी बातचीत जारी है",
+          "location": "दक्षिण कोरिया · सियोल",
+          "summary": "दक्षिण कोरिया के राष्ट्रपति ली जे म्युंग ने शनिवार को सोशल मीडिया पर कहा कि दक्षिण कोरिया स्वदेशी तकनीक से परमाणु-शक्ति चालित पनडुब्बियां बना सकता है और निर्माण प्रक्रिया पहले ही शुरू हो चुकी है, और अब उस प्रक्रिया के हिस्से के रूप में बजट जुटाया जा रहा है तथा विस्तृत डिजाइन शुरू किया जा रहा है। उन्होंने कहा कि पनडुब्बी ईंधन के रूप में परमाणु सामग्री के उपयोग पर प्रतिबंध दक्षिण कोरिया और अमेरिका के द्विपक्षीय समझौते से आते हैं, लेकिन अक्टूबर 2025 में दोनों नेताओं के ग्योंगजू समझौते ने पनडुब्बियों के लिए परमाणु सामग्री के उपयोग की अनुमति दी। उन्होंने यह भी कहा कि पनडुब्बी ईंधन के लिए समृद्ध यूरेनियम अमेरिका से आयात करना होगा, इसलिए दोनों पक्ष ईंधन लाने की प्रक्रिया पर बातचीत कर रहे हैं। ली ने कहा कि रक्षा के लिए दूसरे देश पर निर्भर रहना देश के अस्तित्व को उस देश पर निर्भर करने जैसा है, और कहा कि वे मजबूत आत्मनिर्भर रक्षा का युग खोलेंगे। योनहाप ने बताया कि परियोजना मई में सामने आई थी और इसका लक्ष्य परमाणु प्रणोदन वाली, पारंपरिक हथियारों से लैस हमलावर पनडुब्बियों का स्वदेशी विकास और निर्माण है, पहली पनडुब्बी 2030 के दशक के मध्य में लॉन्च होने की योजना है।",
+          "why": "परमाणु-शक्ति चालित पनडुब्बियां दक्षिण कोरिया की पानी के नीचे की क्षमता को काफी बदल देंगी, जबकि ईंधन अभी भी अमेरिका पर निर्भर है, और प्रगति पर उत्तर कोरिया, चीन तथा अन्य क्षेत्रीय शक्तियों की नजर रहेगी।",
+          "tags": [
+            "दक्षिण कोरिया",
+            "परमाणु-शक्ति चालित पनडुब्बी",
+            "ली जे म्युंग",
+            "रक्षा"
+          ]
+        },
+        "es": {
+          "title": "El presidente surcoreano Lee Jae Myung dijo el sábado que Corea del Sur ha iniciado el proceso para construir submarinos de propulsión nuclear con tecnología propia, está asegurando el presupuesto y comenzando el diseño detallado, pero el uranio enriquecido para los submarinos debe venir de Estados Unidos y los procedimientos del combustible siguen en negociación",
+          "location": "Corea del Sur · Seúl",
+          "summary": "El presidente surcoreano Lee Jae Myung dijo el sábado en redes sociales que Corea del Sur puede construir submarinos de propulsión nuclear con tecnología propia y que ya ha iniciado el proceso de construcción, y que ahora está asegurando el presupuesto y comenzando el diseño detallado como parte de ese proceso. Dijo que las restricciones al uso de material nuclear como combustible de submarinos derivan de un acuerdo bilateral entre Corea del Sur y Estados Unidos, pero que el acuerdo de Gyeongju entre ambos líderes en octubre de 2025 permitió usar material nuclear en submarinos. También dijo que, como el uranio enriquecido para el combustible de los submarinos debe importarse de Estados Unidos, ambas partes están negociando los procedimientos para traer el combustible. Lee dijo que depender de otro país para la defensa equivale a depender de ese país para la supervivencia nacional, y afirmó que abrirá una era de defensa autónoma fuerte. Yonhap informó de que el proyecto se presentó en mayo y busca desarrollar y construir en el país submarinos de ataque de propulsión nuclear y armamento convencional, con el primer buque previsto para ser botado a mediados de la década de 2030.",
+          "why": "Los submarinos de propulsión nuclear cambiarían de forma significativa la capacidad submarina de Corea del Sur, mientras el combustible sigue dependiendo de Estados Unidos, y el avance será observado por Corea del Norte, China y otras potencias regionales.",
+          "tags": [
+            "Corea del Sur",
+            "submarino de propulsión nuclear",
+            "Lee Jae Myung",
+            "defensa"
+          ]
+        },
+        "fr": {
+          "title": "Le président sud-coréen Lee Jae Myung a déclaré samedi que la Corée du Sud a engagé le processus de construction de sous-marins à propulsion nucléaire avec sa propre technologie, qu’elle sécurise le budget et commence la conception détaillée, mais que l’uranium enrichi des sous-marins doit venir des États-Unis et que les procédures de combustible sont encore en discussion",
+          "location": "Corée du Sud · Séoul",
+          "summary": "Le président sud-coréen Lee Jae Myung a déclaré samedi sur les réseaux sociaux que la Corée du Sud peut construire des sous-marins à propulsion nucléaire avec une technologie nationale et a déjà engagé le processus de construction, et qu’elle sécurise maintenant le budget et commence la conception détaillée dans le cadre de ce processus. Il a dit que les restrictions à l’utilisation de matières nucléaires comme combustible de sous-marin découlent d’un accord bilatéral entre la Corée du Sud et les États-Unis, mais que l’accord de Gyeongju entre les deux dirigeants en octobre 2025 a autorisé l’usage de matières nucléaires pour les sous-marins. Il a aussi indiqué que, l’uranium enrichi destiné au combustible des sous-marins devant être importé des États-Unis, les deux parties discutent des procédures d’approvisionnement. Lee a affirmé que dépendre d’un autre pays pour la défense revient à dépendre de ce pays pour la survie nationale, et a dit vouloir ouvrir une ère de défense autonome forte. Yonhap a rapporté que le projet a été dévoilé en mai et vise à développer et construire dans le pays des sous-marins d’attaque à propulsion nucléaire et à armement conventionnel, le premier devant être lancé au milieu des années 2030.",
+          "why": "Des sous-marins à propulsion nucléaire changeraient nettement les capacités sous-marines de la Corée du Sud, alors que le combustible dépend encore des États-Unis, et l’avancement sera suivi par la Corée du Nord, la Chine et d’autres puissances régionales.",
+          "tags": [
+            "Corée du Sud",
+            "sous-marin à propulsion nucléaire",
+            "Lee Jae Myung",
+            "défense"
+          ]
+        },
+        "ar": {
+          "title": "قال الرئيس الكوري الجنوبي لي جاي ميونغ يوم السبت إن كوريا الجنوبية بدأت إجراءات بناء غواصات تعمل بالدفع النووي بتقنيتها الخاصة، وهي تؤمن الميزانية وتبدأ التصميم التفصيلي، لكن اليورانيوم المخصب للغواصات يجب أن يأتي من الولايات المتحدة وإجراءات الوقود لا تزال قيد التفاوض",
+          "location": "كوريا الجنوبية · سيول",
+          "summary": "قال الرئيس الكوري الجنوبي لي جاي ميونغ يوم السبت على وسائل التواصل إن كوريا الجنوبية تستطيع بناء غواصات تعمل بالدفع النووي بتقنية محلية وإنها بدأت بالفعل إجراءات البناء، وإنها تؤمن الآن الميزانية وتبدأ التصميم التفصيلي كجزء من تلك الإجراءات. وقال إن القيود على استخدام المواد النووية وقودا للغواصات نابعة من اتفاق ثنائي بين كوريا الجنوبية والولايات المتحدة، لكن اتفاق غيونغجو بين الزعيمين في أكتوبر 2025 سمح باستخدام المواد النووية للغواصات. وقال أيضا إنه نظرا لأن اليورانيوم المخصب لوقود الغواصات يجب استيراده من الولايات المتحدة، فإن الجانبين يناقشان إجراءات جلب الوقود. وقال لي إن الاعتماد على دولة أخرى في الدفاع يعادل الاعتماد عليها في بقاء الوطن، وإنه سيفتح عهدا من الدفاع الذاتي القوي. وأفادت يونهاب بأن المشروع أُعلن في مايو ويستهدف تطوير وبناء غواصات هجومية محلية الدفع النووي وذات تسليح تقليدي، على أن تُنزل أول غواصة في منتصف ثلاثينيات القرن الحالي.",
+          "why": "ستغير الغواصات النووية بشكل كبير قدرات كوريا الجنوبية تحت الماء، بينما لا يزال الوقود يعتمد على الولايات المتحدة، وستتابع كوريا الشمالية والصين وقوى إقليمية أخرى التقدم.",
+          "tags": [
+            "كوريا الجنوبية",
+            "غواصة نووية",
+            "لي جاي ميونغ",
+            "الدفاع"
+          ]
+        },
+        "ja": {
+          "title": "韓国の李在明大統領は土曜日、韓国が独自技術で原子力潜水艦を建造する手続きをすでに始め、予算を確保して詳細設計に着手していると述べた一方、潜水艦用の濃縮ウランは米国から導入する必要があり、燃料手続きは協議中だとした",
+          "location": "韓国 · ソウル",
+          "summary": "韓国の李在明大統領は土曜日、SNSで、韓国は独自技術で原子力潜水艦を建造でき、すでに建造手続きを始めており、その手続きの一環として予算を確保し詳細設計に着手していると述べた。潜水艦燃料としての核物質の利用制限は韓米の二国間合意によるものだが、2025年10月の両首脳による慶州合意で核物質の潜水艦利用は認められたと述べた。また、潜水艦原料用の濃縮ウランを米国から導入する必要があるため、核燃料の導入手続きを協議中だとした。李氏は、国防を他国に頼ることは国家の存亡をその国に頼ることと同じだとし、強力な自力防衛の時代を開くと述べた。聯合ニュースは、この計画は5月に公表され、原子力推進で通常兵器を搭載する攻撃型潜水艦を国内で開発・建造し、1番艦を2030年代半ばに進水させる目標だと報じた。",
+          "why": "原子力潜水艦は韓国の水中戦力を大きく変えうる一方、燃料はなお米国に依存しており、進展は北朝鮮、中国など地域の国々から注目される。",
+          "tags": [
+            "韓国",
+            "原子力潜水艦",
+            "李在明",
+            "国防"
+          ]
+        },
+        "ko": {
+          "title": "이재명 대통령은 토요일 한국이 독자 기술로 핵추진잠수함을 건조하는 절차를 이미 시작했고 예산을 확보해 상세설계에 착수하고 있다고 밝혔지만, 잠수함용 농축 우라늄은 미국에서 도입해야 해 핵연료 도입 절차를 협의 중이라고 했다",
+          "location": "한국 · 서울",
+          "summary": "이재명 대통령은 토요일 소셜미디어에서 핵추진잠수함은 우리 독자기술로 건조할 수 있고 이미 건조절차를 시작했으며, 그 절차의 일부로 예산을 확보해 상세설계에 착수하는 것이라고 밝혔다. 그는 잠수함 연료용 핵물질 이용 제한은 한미 양국 간 양자합의에 따른 것이지만 2025년 10월 한미 정상 간 경주합의에 따라 핵물질의 잠수함 사용은 용인됐다고 했다. 다만 잠수함 원료용 농축 우라늄을 미국에서 도입해야 하기 때문에 핵연료 도입 절차를 협의 중이라고 했다. 이 대통령은 국방을 타국에 의지하는 것은 국가 존망을 의지하는 것과 같다며 강력한 자력방위 시대를 열겠다고 했다. 연합뉴스는 이 사업이 5월 공개됐고 핵추진에 재래식 무장을 한 공격잠수함을 국내에서 개발·건조하며 첫 함을 2030년대 중반에 진수하는 것을 목표로 한다고 보도했다.",
+          "why": "핵추진잠수함은 한국의 수중 전력을 크게 바꿀 수 있는 반면 연료는 여전히 미국에 의존하며, 진행 상황은 북한과 중국 등 역내 국가들이 주시할 사안이다.",
+          "tags": [
+            "한국",
+            "핵추진잠수함",
+            "이재명",
+            "국방"
+          ]
+        },
+        "id": {
+          "title": "Presiden Korea Selatan Lee Jae Myung mengatakan pada Sabtu bahwa Korea Selatan telah memulai proses membangun kapal selam bertenaga nuklir dengan teknologi sendiri, sedang mengamankan anggaran dan memulai desain rinci, tetapi uranium yang diperkaya untuk kapal selam harus datang dari Amerika Serikat dan prosedur bahan bakar masih dinegosiasikan",
+          "location": "Korea Selatan · Seoul",
+          "summary": "Presiden Korea Selatan Lee Jae Myung mengatakan di media sosial pada Sabtu bahwa Korea Selatan dapat membangun kapal selam bertenaga nuklir dengan teknologi dalam negeri dan telah memulai proses pembangunannya, serta kini mengamankan anggaran dan memulai desain rinci sebagai bagian dari proses itu. Ia mengatakan pembatasan penggunaan bahan nuklir sebagai bahan bakar kapal selam berasal dari perjanjian bilateral Korea Selatan dan Amerika Serikat, tetapi kesepakatan Gyeongju antara kedua pemimpin pada Oktober 2025 mengizinkan bahan nuklir digunakan untuk kapal selam. Ia juga mengatakan karena uranium yang diperkaya untuk bahan bakar kapal selam harus diimpor dari Amerika Serikat, kedua pihak sedang membahas prosedur mendatangkan bahan bakar itu. Lee mengatakan bergantung pada negara lain untuk pertahanan sama dengan menggantungkan kelangsungan bangsa pada negara itu, dan mengatakan akan membuka era pertahanan mandiri yang kuat. Yonhap melaporkan proyek itu diumumkan pada Mei dan bertujuan mengembangkan serta membangun di dalam negeri kapal selam serang bertenaga nuklir dengan persenjataan konvensional, dengan kapal pertama direncanakan diluncurkan pada pertengahan 2030-an.",
+          "why": "Kapal selam bertenaga nuklir akan mengubah secara signifikan kemampuan bawah air Korea Selatan, sementara bahan bakarnya masih bergantung pada Amerika Serikat, dan kemajuannya akan diawasi Korea Utara, China, serta kekuatan kawasan lainnya.",
+          "tags": [
+            "Korea Selatan",
+            "kapal selam nuklir",
+            "Lee Jae Myung",
+            "pertahanan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "刚果民主共和国",
+        "埃博拉",
+        "公共卫生",
+        "疫情"
+      ],
+      "why": "死亡人数突破7000人，使这次疫情成为有记录以来最严重的埃博拉疫情之一，东部冲突又让防控更难，关系到地区公共卫生安全。",
+      "id": "2136748921535824103",
+      "title": "【刚果民主共和国·金沙萨】路透社援引政府周六公布的数据报道，刚果（金）埃博拉疫情死亡人数已超过7000人，疫情蔓延速度快于防控努力",
+      "location": "刚果民主共和国·金沙萨",
+      "summary": "路透社报道，刚果民主共和国政府周六公布的数据显示，该国埃博拉疫情死亡人数已超过7000人，疾病蔓延速度快于防控努力。其他报道援引政府数据称，自5月15日宣布疫情以来，确诊病例接近1.4万例，死亡7021人。半岛电视台称，这是刚果（金）最严重的埃博拉疫情，当前流行的本迪布焦毒株尚无获批疫苗或治疗方法。东部武装冲突阻碍了疫情控制，此前死亡人数在12月20日前后约为6767人。",
+      "publishedAt": "2026-12-27T08:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2136748921535824103",
+      "lat": -4.4419,
+      "lng": 15.2663,
+      "i18n": {
+        "en": {
+          "title": "Reuters, citing government data released on Saturday, reported that the Ebola outbreak in the Democratic Republic of Congo has killed more than 7,000 people, as the disease spreads faster than containment efforts",
+          "location": "Democratic Republic of the Congo · Kinshasa",
+          "summary": "Reuters reported that government data released on Saturday showed the Ebola outbreak in the Democratic Republic of Congo has killed more than 7,000 people, and that the disease is spreading faster than containment efforts. Other reports citing government figures said that since the outbreak was declared on May 15, there have been nearly 14,000 confirmed cases and 7,021 deaths. Al Jazeera said this is Congo’s worst Ebola outbreak, and that there is no approved vaccine or treatment for the Bundibugyo strain now circulating. Armed conflict in the east has hampered containment, and the death toll around December 20 was about 6,767.",
+          "why": "Passing 7,000 deaths makes this one of the worst recorded Ebola outbreaks, and conflict in the east makes containment harder, which bears on regional public-health security.",
+          "tags": [
+            "Democratic Republic of the Congo",
+            "Ebola",
+            "public health",
+            "outbreak"
+          ]
+        },
+        "hi": {
+          "title": "रॉयटर्स ने शनिवार को जारी सरकारी आंकड़ों के हवाले से बताया कि कांगो लोकतांत्रिक गणराज्य में इबोला प्रकोप से 7,000 से अधिक लोगों की मौत हो चुकी है, और बीमारी रोकथाम के प्रयासों से तेज फैल रही है",
+          "location": "कांगो लोकतांत्रिक गणराज्य · किंशासा",
+          "summary": "रॉयटर्स ने बताया कि शनिवार को जारी सरकारी आंकड़ों के अनुसार कांगो लोकतांत्रिक गणराज्य में इबोला प्रकोप से 7,000 से अधिक लोगों की मौत हो चुकी है, और बीमारी रोकथाम के प्रयासों से तेज फैल रही है। सरकारी आंकड़ों के हवाले वाली अन्य रिपोर्टों में कहा गया कि 15 मई को प्रकोप घोषित होने के बाद से लगभग 14,000 पुष्ट मामले और 7,021 मौतें हुई हैं। अल जजीरा ने कहा कि यह कांगो का सबसे गंभीर इबोला प्रकोप है, और वर्तमान में फैल रहे बुंडीबुग्यो स्ट्रेन के लिए कोई स्वीकृत टीका या उपचार नहीं है। पूर्व में सशस्त्र संघर्ष ने नियंत्रण को बाधित किया है, और 20 दिसंबर के आसपास मौतों की संख्या लगभग 6,767 थी।",
+          "why": "7,000 मौतों को पार करना इस प्रकोप को दर्ज सबसे गंभीर इबोला प्रकोपों में से एक बनाता है, और पूर्व का संघर्ष नियंत्रण को और कठिन बनाता है, जो क्षेत्रीय जनस्वास्थ्य सुरक्षा से जुड़ा है।",
+          "tags": [
+            "कांगो लोकतांत्रिक गणराज्य",
+            "इबोला",
+            "जन स्वास्थ्य",
+            "प्रकोप"
+          ]
+        },
+        "es": {
+          "title": "Reuters, citando datos del Gobierno publicados el sábado, informó de que el brote de ébola en la República Democrática del Congo ha matado a más de 7.000 personas, mientras la enfermedad se propaga más rápido que los esfuerzos de contención",
+          "location": "República Democrática del Congo · Kinsasa",
+          "summary": "Reuters informó de que datos del Gobierno publicados el sábado mostraban que el brote de ébola en la República Democrática del Congo ha matado a más de 7.000 personas, y que la enfermedad se propaga más rápido que los esfuerzos de contención. Otros informes que citan cifras oficiales dijeron que, desde que se declaró el brote el 15 de mayo, ha habido cerca de 14.000 casos confirmados y 7.021 muertes. Al Jazeera dijo que es el peor brote de ébola del Congo, y que no hay vacuna ni tratamiento aprobados para la cepa Bundibugyo que circula ahora. El conflicto armado en el este ha dificultado la contención, y el número de muertos alrededor del 20 de diciembre era de unos 6.767.",
+          "why": "Superar las 7.000 muertes convierte este brote en uno de los peores de ébola registrados, y el conflicto en el este dificulta la contención, lo que afecta a la seguridad sanitaria regional.",
+          "tags": [
+            "República Democrática del Congo",
+            "ébola",
+            "salud pública",
+            "brote"
+          ]
+        },
+        "fr": {
+          "title": "Reuters, citant des données gouvernementales publiées samedi, a rapporté que l’épidémie d’Ebola en République démocratique du Congo a tué plus de 7 000 personnes, la maladie se propageant plus vite que les efforts d’endiguement",
+          "location": "République démocratique du Congo · Kinshasa",
+          "summary": "Reuters a rapporté que des données gouvernementales publiées samedi montraient que l’épidémie d’Ebola en République démocratique du Congo avait tué plus de 7 000 personnes, et que la maladie se propage plus vite que les efforts d’endiguement. D’autres comptes rendus citant des chiffres officiels indiquaient que, depuis la déclaration de l’épidémie le 15 mai, il y a eu près de 14 000 cas confirmés et 7 021 décès. Al Jazeera a indiqué qu’il s’agit de la pire épidémie d’Ebola du Congo, et qu’il n’existe ni vaccin ni traitement approuvé pour la souche Bundibugyo actuellement en circulation. Le conflit armé dans l’est a entravé l’endiguement, et le bilan autour du 20 décembre était d’environ 6 767 morts.",
+          "why": "Le passage des 7 000 morts fait de cette épidémie l’une des plus graves d’Ebola jamais enregistrées, et le conflit dans l’est rend l’endiguement plus difficile, ce qui concerne la sécurité sanitaire régionale.",
+          "tags": [
+            "République démocratique du Congo",
+            "Ebola",
+            "santé publique",
+            "épidémie"
+          ]
+        },
+        "ar": {
+          "title": "أفادت رويترز، نقلا عن بيانات حكومية صدرت يوم السبت، بأن تفشي إيبولا في جمهورية الكونغو الديمقراطية أودى بحياة أكثر من 7000 شخص، وأن المرض ينتشر أسرع من جهود الاحتواء",
+          "location": "جمهورية الكونغو الديمقراطية · كينشاسا",
+          "summary": "أفادت رويترز بأن بيانات حكومية صدرت يوم السبت أظهرت أن تفشي إيبولا في جمهورية الكونغو الديمقراطية أودى بحياة أكثر من 7000 شخص، وأن المرض ينتشر أسرع من جهود الاحتواء. وقالت تقارير أخرى نقلت أرقاما حكومية إنه منذ إعلان التفشي في 15 مايو سُجل ما يقرب من 14000 حالة مؤكدة و7021 وفاة. وقالت الجزيرة إن هذا أسوأ تفش لإيبولا في الكونغو، وإنه لا يوجد لقاح أو علاج معتمد لسلالة بونديبوجيو المنتشرة حاليا. وأعاق النزاع المسلح في الشرق جهود الاحتواء، وكان عدد الوفيات نحو 6767 حوالي 20 ديسمبر.",
+          "why": "تجاوز 7000 وفاة يجعل هذا التفشي واحدا من أسوأ أوبئة إيبولا المسجلة، والنزاع في الشرق يزيد صعوبة الاحتواء، وهو ما يتصل بالأمن الصحي العام في المنطقة.",
+          "tags": [
+            "جمهورية الكونغو الديمقراطية",
+            "إيبولا",
+            "الصحة العامة",
+            "تفش"
+          ]
+        },
+        "ja": {
+          "title": "ロイターは土曜に公表された政府データを引用し、コンゴ民主共和国のエボラ出血熱の流行による死者が7000人を超え、感染拡大が封じ込めの取り組みを上回っていると報じた",
+          "location": "コンゴ民主共和国 · キンシャサ",
+          "summary": "ロイターは、土曜に公表された政府データによるとコンゴ民主共和国のエボラ出血熱の流行による死者が7000人を超え、病気の拡大が封じ込めの取り組みより速いと報じた。政府データを引用した他の報道では、5月15日に流行が宣言されて以降、確定症例は1万4000件近く、死者は7021人だとされた。アルジャジーラは、これがコンゴ最悪のエボラ流行であり、現在流行しているブンディブギョ株には承認されたワクチンも治療法もないと伝えた。東部の武力紛争が封じ込めを妨げており、12月20日前後の死者数は約6767人だった。",
+          "why": "死者が7000人を超えたことで、この流行は記録上最悪級のエボラ流行の一つとなり、東部の紛争が封じ込めをさらに難しくしているため、地域の公衆衛生上の安全に関わる。",
+          "tags": [
+            "コンゴ民主共和国",
+            "エボラ",
+            "公衆衛生",
+            "流行"
+          ]
+        },
+        "ko": {
+          "title": "로이터는 토요일 공개된 정부 자료를 인용해 콩고민주공화국 에볼라 발생으로 7000명 이상이 숨졌고, 확산 속도가 억제 노력을 앞지르고 있다고 보도했다",
+          "location": "콩고민주공화국 · 킨샤사",
+          "summary": "로이터는 토요일 공개된 정부 자료에 따르면 콩고민주공화국 에볼라 발생으로 7000명 이상이 숨졌고, 병이 억제 노력보다 빠르게 퍼지고 있다고 보도했다. 정부 수치를 인용한 다른 보도는 5월 15일 발생이 선언된 뒤 확진자가 1만4000명에 가깝고 사망자는 7021명이라고 전했다. 알자지라는 이것이 콩고 최악의 에볼라 발생이며, 현재 유행 중인 분디부교 균주에 대해 승인된 백신이나 치료제가 없다고 전했다. 동부의 무력 충돌이 억제를 가로막았고, 12월 20일 무렵 사망자는 약 6767명이었다.",
+          "why": "사망자가 7000명을 넘으면서 이번 발생은 기록된 최악의 에볼라 발생 가운데 하나가 됐고, 동부 분쟁이 억제를 더 어렵게 해 지역 공중보건 안전과 관련된다.",
+          "tags": [
+            "콩고민주공화국",
+            "에볼라",
+            "공중보건",
+            "발생"
+          ]
+        },
+        "id": {
+          "title": "Reuters, mengutip data pemerintah yang dirilis pada Sabtu, melaporkan wabah Ebola di Republik Demokratik Kongo telah menewaskan lebih dari 7.000 orang, sementara penyakit itu menyebar lebih cepat daripada upaya penanggulangan",
+          "location": "Republik Demokratik Kongo · Kinshasa",
+          "summary": "Reuters melaporkan data pemerintah yang dirilis pada Sabtu menunjukkan wabah Ebola di Republik Demokratik Kongo telah menewaskan lebih dari 7.000 orang, dan penyakit itu menyebar lebih cepat daripada upaya penanggulangan. Laporan lain yang mengutip angka pemerintah mengatakan sejak wabah dinyatakan pada 15 Mei terdapat hampir 14.000 kasus terkonfirmasi dan 7.021 kematian. Al Jazeera mengatakan ini wabah Ebola terburuk di Kongo, dan tidak ada vaksin atau pengobatan yang disetujui untuk galur Bundibugyo yang sedang beredar. Konflik bersenjata di timur menghambat penanggulangan, dan jumlah kematian sekitar 20 Desember sekitar 6.767.",
+          "why": "Melewati 7.000 kematian menjadikan wabah ini salah satu wabah Ebola terburuk yang tercatat, dan konflik di timur membuat penanggulangan lebih sulit, yang berkaitan dengan keamanan kesehatan masyarakat kawasan.",
+          "tags": [
+            "Republik Demokratik Kongo",
+            "Ebola",
+            "kesehatan masyarakat",
+            "wabah"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "孟加拉国",
+        "谢赫·哈西娜",
+        "抗议",
+        "人民联盟"
+      ],
+      "why": "哈西娜计划周一回国前支持者已出现暴力集会，可能加剧孟加拉国国内对立，并考验达卡与收留她的印度之间的关系。",
+      "id": "2136763980102197664",
+      "title": "【孟加拉国·法里德布尔】法新社援引警方报道，被罢黜的孟加拉国前总理谢赫·哈西娜的数千名支持者周六走上街头，其中一些人投掷燃烧瓶，距她计划从印度返回还有数日",
+      "location": "孟加拉国·法里德布尔",
+      "summary": "法新社援引警方报道，被罢黜的孟加拉国前总理谢赫·哈西娜的数千名支持者周六走上街头，其中一些人投掷燃烧瓶，距她计划从印度流亡地返回还有数日。警方称，约1.5万名人民联盟支持者在哈西娜的重要支持地、南部法里德布尔县聚集，一些人持砍刀和燃烧瓶。法里德布尔高级警官穆罕默德·赖汉·加富尔对法新社说，示威者投掷燃烧瓶、焚烧轮胎、破坏收费站和其他设施并纵火。哈西娜表示不会被死刑判决吓倒，并将于周一经贝纳波尔陆路口岸回国；政府则称她的回国计划是政治表演。",
+      "publishedAt": "2026-12-27T08:05:00+08:00",
+      "url": "https://x.com/AFP/status/2136763980102197664",
+      "lat": 23.607,
+      "lng": 89.8429,
+      "i18n": {
+        "en": {
+          "title": "AFP, citing police, reported that thousands of supporters of ousted Bangladeshi prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, days before her planned return from India",
+          "location": "Bangladesh · Faridpur",
+          "summary": "AFP, citing police, reported that thousands of supporters of ousted Bangladeshi prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, days before her planned return from exile in India. Police said about 15,000 Awami League supporters, some armed with machetes and Molotov cocktails, gathered in southern Faridpur district, one of Hasina’s strongholds. Senior police officer Mohammed Raihan Gafur told AFP that the protesters detonated Molotov cocktails, set tyres on fire, vandalised toll booths and other establishments, and set them ablaze. Hasina said a death warrant would not frighten her and that she would return on Monday via the Benapole land border; the government dismissed her return plan as political theatre.",
+          "why": "Violent rallies by supporters ahead of Hasina’s planned return on Monday could deepen political confrontation in Bangladesh and test ties between Dhaka and India, which has hosted her.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "protest",
+            "Awami League"
+          ]
+        },
+        "hi": {
+          "title": "एएफपी ने पुलिस के हवाले से बताया कि अपदस्थ बांग्लादेशी प्रधानमंत्री शेख हसीना के हजारों समर्थक शनिवार को सड़कों पर उतरे और कुछ ने पेट्रोल बम फेंके, उनके भारत से लौटने की योजना से कुछ दिन पहले",
+          "location": "बांग्लादेश · फरीदपुर",
+          "summary": "एएफपी ने पुलिस के हवाले से बताया कि अपदस्थ बांग्लादेशी प्रधानमंत्री शेख हसीना के हजारों समर्थक शनिवार को सड़कों पर उतरे और कुछ ने पेट्रोल बम फेंके, उनके भारत में निर्वासन से लौटने की योजना से कुछ दिन पहले। पुलिस ने कहा कि लगभग 15,000 अवामी लीग समर्थक, जिनमें कुछ के पास चाकू और पेट्रोल बम थे, हसीना के गढ़ दक्षिणी फरीदपुर जिले में जमा हुए। वरिष्ठ पुलिस अधिकारी मोहम्मद रैहान गफूर ने एएफपी को बताया कि प्रदर्शनकारियों ने पेट्रोल बम फेंके, टायर जलाए, टोल बूथ और अन्य प्रतिष्ठानों में तोड़फोड़ की और उन्हें आग लगा दी। हसीना ने कहा कि मौत का वारंट उन्हें नहीं डराएगा और वे सोमवार को बेनापोल स्थल सीमा से लौटेंगी; सरकार ने उनकी वापसी योजना को राजनीतिक नाटक बताया।",
+          "why": "हसीना की सोमवार को लौटने की योजना से पहले समर्थकों की हिंसक रैलियां बांग्लादेश में राजनीतिक टकराव बढ़ा सकती हैं और ढाका तथा उन्हें शरण देने वाले भारत के संबंधों की परीक्षा ले सकती हैं।",
+          "tags": [
+            "बांग्लादेश",
+            "शेख हसीना",
+            "विरोध",
+            "अवामी लीग"
+          ]
+        },
+        "es": {
+          "title": "AFP, citando a la policía, informó de que miles de seguidores de la destituida primera ministra de Bangladesh, Sheikh Hasina, salieron a las calles el sábado y algunos lanzaron cócteles molotov, días antes de su previsto regreso desde India",
+          "location": "Bangladesh · Faridpur",
+          "summary": "AFP, citando a la policía, informó de que miles de seguidores de la destituida primera ministra de Bangladesh, Sheikh Hasina, salieron a las calles el sábado y algunos lanzaron cócteles molotov, días antes de su previsto regreso del exilio en India. La policía dijo que unos 15.000 seguidores de la Liga Awami, algunos armados con machetes y cócteles molotov, se reunieron en el distrito sureño de Faridpur, uno de los bastiones de Hasina. El alto oficial de policía Mohammed Raihan Gafur dijo a AFP que los manifestantes detonaron cócteles molotov, quemaron neumáticos, vandalizaron cabinas de peaje y otros establecimientos, y les prendieron fuego. Hasina dijo que una orden de muerte no la asustaría y que regresaría el lunes por el paso fronterizo terrestre de Benapole; el Gobierno calificó su plan de regreso de teatro político.",
+          "why": "Las concentraciones violentas de seguidores antes del regreso previsto de Hasina el lunes podrían agravar el enfrentamiento político en Bangladesh y poner a prueba la relación entre Daca e India, que la ha acogido.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "protesta",
+            "Liga Awami"
+          ]
+        },
+        "fr": {
+          "title": "L’AFP, citant la police, a rapporté que des milliers de partisans de l’ancienne Première ministre bangladaise Sheikh Hasina, destituée, étaient descendus dans la rue samedi et que certains avaient lancé des cocktails Molotov, quelques jours avant son retour prévu depuis l’Inde",
+          "location": "Bangladesh · Faridpur",
+          "summary": "L’AFP, citant la police, a rapporté que des milliers de partisans de l’ancienne Première ministre bangladaise Sheikh Hasina, destituée, étaient descendus dans la rue samedi et que certains avaient lancé des cocktails Molotov, quelques jours avant son retour prévu de son exil en Inde. La police a indiqué qu’environ 15 000 partisans de la Ligue Awami, dont certains armés de machettes et de cocktails Molotov, s’étaient rassemblés dans le district méridional de Faridpur, l’un des bastions de Hasina. Le haut responsable de police Mohammed Raihan Gafur a dit à l’AFP que les manifestants avaient fait exploser des cocktails Molotov, brûlé des pneus, vandalisé des postes de péage et d’autres établissements, et y avaient mis le feu. Hasina a déclaré qu’un mandat de mort ne l’effraierait pas et qu’elle rentrerait lundi par le poste frontière terrestre de Benapole ; le gouvernement a qualifié son projet de retour de théâtre politique.",
+          "why": "Des rassemblements violents de partisans avant le retour prévu de Hasina lundi pourraient aggraver l’affrontement politique au Bangladesh et mettre à l’épreuve les relations entre Dacca et l’Inde, qui l’a accueillie.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "manifestation",
+            "Ligue Awami"
+          ]
+        },
+        "ar": {
+          "title": "أفادت وكالة فرانس برس، نقلا عن الشرطة، بأن آلاف المؤيدين لرئيسة وزراء بنغلاديش السابقة المعزولة الشيخة حسينة نزلوا إلى الشوارع يوم السبت وألقى بعضهم زجاجات حارقة، قبل أيام من عودتها المزمعة من الهند",
+          "location": "بنغلاديش · فريدبور",
+          "summary": "أفادت وكالة فرانس برس، نقلا عن الشرطة، بأن آلاف المؤيدين لرئيسة وزراء بنغلاديش السابقة المعزولة الشيخة حسينة نزلوا إلى الشوارع يوم السبت وألقى بعضهم زجاجات حارقة، قبل أيام من عودتها المزمعة من المنفى في الهند. وقالت الشرطة إن نحو 15 ألف مؤيد لرابطة عوامي، بعضهم مسلح بسواطير وزجاجات حارقة، تجمعوا في منطقة فريدبور الجنوبية، وهي أحد معاقل حسينة. وقال ضابط الشرطة الكبير محمد ريحان غفور لفرانس برس إن المتظاهرين فجروا زجاجات حارقة وأحرقوا إطارات وخربوا أكشاك رسوم ومنشآت أخرى وأضرموا فيها النار. وقالت حسينة إن مذكرة إعدام لن تخيفها وإنها ستعود يوم الاثنين عبر معبر بينابول البري؛ ووصفت الحكومة خطة عودتها بأنها مسرحية سياسية.",
+          "why": "تجمعات عنيفة للمؤيدين قبل عودة حسينة المزمعة يوم الاثنين قد تعمق المواجهة السياسية في بنغلاديش وتختبر العلاقة بين دكا والهند التي استضافتها.",
+          "tags": [
+            "بنغلاديش",
+            "الشيخة حسينة",
+            "احتجاج",
+            "رابطة عوامي"
+          ]
+        },
+        "ja": {
+          "title": "AFPは警察の発表を引用し、失脚したバングラデシュのシェイク・ハシナ前首相の支持者数千人が土曜日に街頭に出て、一部が火炎瓶を投げたと報じた。インドからの帰国予定の数日前だった",
+          "location": "バングラデシュ · フォリドプル",
+          "summary": "AFPは警察の発表を引用し、失脚したバングラデシュのシェイク・ハシナ前首相の支持者数千人が土曜日に街頭に出て、一部が火炎瓶を投げたと報じた。インドでの亡命先から帰国する予定の数日前だった。警察によると、ハシナの支持基盤の一つである南部フォリドプル県に、一部が鉈や火炎瓶を持ったアワミ連盟支持者約1万5000人が集まった。上級警察官モハメド・ライハン・ガフールはAFPに、デモ隊が火炎瓶を投げ、タイヤを燃やし、料金所などの施設を破壊して放火したと述べた。ハシナ氏は死刑判決にひるまないとし、月曜にベナポルの陸路国境から帰国すると述べた。政府は帰国計画を政治的なパフォーマンスだとした。",
+          "why": "ハシナ氏の月曜帰国予定を前に支持者の集会が暴力を伴ったことは、バングラデシュ国内の対立を深め、彼女を受け入れてきたインドとダッカの関係を試す可能性がある。",
+          "tags": [
+            "バングラデシュ",
+            "シェイク・ハシナ",
+            "抗議",
+            "アワミ連盟"
+          ]
+        },
+        "ko": {
+          "title": "AFP는 경찰을 인용해 축출된 방글라데시 셰이크 하시나 전 총리의 지지자 수천 명이 토요일 거리로 나섰고 일부는 화염병을 던졌다고 보도했다. 인도에서 돌아올 계획까지 며칠 전이었다",
+          "location": "방글라데시 · 파리드푸르",
+          "summary": "AFP는 경찰을 인용해 축출된 방글라데시 셰이크 하시나 전 총리의 지지자 수천 명이 토요일 거리로 나섰고 일부는 화염병을 던졌다고 보도했다. 인도 망명지에서 돌아올 계획까지 며칠 전이었다. 경찰은 하시나의 지지 기반 가운데 하나인 남부 파리드푸르 지구에 일부는 마체테와 화염병을 든 아와미 연맹 지지자 약 1만5000명이 모였다고 했다. 고위 경찰관 모하메드 라이한 가푸르는 AFP에 시위대가 화염병을 터뜨리고 타이어를 불태웠으며 통행료 징수소 등 시설을 파손하고 불을 질렀다고 말했다. 하시나는 사형 영장이 두렵지 않다며 월요일 베나폴 육로 국경을 통해 귀국하겠다고 했고, 정부는 귀국 계획을 정치적 쇼라고 일축했다.",
+          "why": "하시나의 월요일 귀국 계획을 앞두고 지지자들의 집회가 폭력적으로 변한 것은 방글라데시 국내 대립을 키우고, 그녀를 받아들여 온 인도와 다카의 관계를 시험할 수 있다.",
+          "tags": [
+            "방글라데시",
+            "셰이크 하시나",
+            "시위",
+            "아와미 연맹"
+          ]
+        },
+        "id": {
+          "title": "AFP, mengutip polisi, melaporkan ribuan pendukung mantan perdana menteri Bangladesh Sheikh Hasina yang digulingkan turun ke jalan pada Sabtu dan sebagian melempar bom molotov, beberapa hari sebelum rencana kepulangannya dari India",
+          "location": "Bangladesh · Faridpur",
+          "summary": "AFP, mengutip polisi, melaporkan ribuan pendukung mantan perdana menteri Bangladesh Sheikh Hasina yang digulingkan turun ke jalan pada Sabtu dan sebagian melempar bom molotov, beberapa hari sebelum rencana kepulangannya dari pengasingan di India. Polisi mengatakan sekitar 15.000 pendukung Liga Awami, sebagian bersenjata parang dan bom molotov, berkumpul di distrik Faridpur selatan, salah satu basis Hasina. Perwira polisi senior Mohammed Raihan Gafur mengatakan kepada AFP bahwa para demonstran meledakkan bom molotov, membakar ban, merusak gardu tol dan bangunan lain, serta membakarnya. Hasina mengatakan surat perintah hukuman mati tidak akan membuatnya takut dan ia akan kembali pada Senin melalui perbatasan darat Benapole; pemerintah menyebut rencana kepulangannya sebagai sandiwara politik.",
+          "why": "Aksi pendukung yang disertai kekerasan menjelang rencana kepulangan Hasina pada Senin dapat memperdalam konfrontasi politik di Bangladesh dan menguji hubungan Dhaka dengan India yang telah menampungnya.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "protes",
+            "Liga Awami"
+          ]
+        }
+      }
+    },
     {
       "region": "中东",
       "source": "X 热点",
