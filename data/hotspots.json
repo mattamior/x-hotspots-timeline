@@ -1,7 +1,826 @@
 {
-  "updatedAt": "2026-12-27T08:05:00+08:00",
+  "updatedAt": "2026-12-27T12:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "以色列",
+        "特拉维夫",
+        "内塔尼亚胡",
+        "抗议"
+      ],
+      "why": "右翼抗议再次在特拉维夫演变成大规模冲突，关系到艾森科特联合政府的稳定，以及以色列国内围绕政府组成和族群关系的对立。",
+      "id": "2136997995082023002",
+      "title": "【以色列·特拉维夫】半岛电视台报道，数千人周六应前总理本雅明·内塔尼亚胡号召，在特拉维夫集会反对总理加迪·艾森科特的新政府；警方称31名警察受伤、29人被捕",
+      "location": "以色列·特拉维夫",
+      "summary": "半岛电视台报道，数千人周六在特拉维夫集会，反对以色列总理加迪·艾森科特的新政府，集会由前总理本雅明·内塔尼亚胡号召。警方称，抗议者冲破隔离设施并封锁主要道路后与安全部队冲突，造成31名警察受伤、29人被捕。英国广播公司援引以色列急救组织红色大卫盾称，现场共救治123人，其中74人需进一步送院。内塔尼亚胡说集会将持续到艾森科特政府下台；艾森科特表示支持抗议权利，但必须区分合法集会与“危险、虚假的煽动”。",
+      "publishedAt": "2026-12-27T12:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2136997995082023002",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "i18n": {
+        "en": {
+          "title": "Al Jazeera reported that thousands rallied in Tel Aviv on Saturday at the call of former prime minister Benjamin Netanyahu against Prime Minister Gadi Eisenkot’s new government; police said 31 officers were injured and 29 people were arrested",
+          "location": "Israel · Tel Aviv",
+          "summary": "Al Jazeera reported that thousands rallied in Tel Aviv on Saturday against Israeli Prime Minister Gadi Eisenkot’s new government, at the call of former prime minister Benjamin Netanyahu. Police said protesters broke through barriers and blocked main roads before clashing with security forces, leaving 31 officers injured and 29 people arrested. The BBC, citing Israel’s Magen David Adom ambulance service, said 123 people were treated at the scene, 74 of whom needed further hospital care. Netanyahu said the rallies would continue until Eisenkot’s government fell; Eisenkot said he supported the right to protest but that a line must be drawn between legitimate rallies and “dangerous, false incitement”.",
+          "why": "Right-wing protests again turned into large-scale clashes in Tel Aviv, bearing on the stability of Eisenkot’s coalition and on Israel’s domestic divide over the government’s makeup and communal relations.",
+          "tags": [
+            "Israel",
+            "Tel Aviv",
+            "Netanyahu",
+            "protest"
+          ]
+        },
+        "hi": {
+          "title": "अल जज़ीरा ने बताया कि पूर्व प्रधानमंत्री बेंजामिन नेतन्याहू के आह्वान पर शनिवार को तेल अवीव में हजारों लोग प्रधानमंत्री गादी आइज़ेनकोट की नई सरकार के खिलाफ जुटे; पुलिस ने कहा कि 31 अधिकारी घायल हुए और 29 लोग गिरफ्तार किए गए",
+          "location": "इज़राइल · तेल अवीव",
+          "summary": "अल जज़ीरा ने बताया कि पूर्व प्रधानमंत्री बेंजामिन नेतन्याहू के आह्वान पर शनिवार को तेल अवीव में हजारों लोग इज़राइल के प्रधानमंत्री गादी आइज़ेनकोट की नई सरकार के खिलाफ जुटे। पुलिस ने कहा कि प्रदर्शनकारियों ने अवरोध तोड़े और मुख्य सड़कें बंद कीं, फिर सुरक्षा बलों से झड़प हुई, जिसमें 31 पुलिस अधिकारी घायल हुए और 29 लोग गिरफ्तार किए गए। बीबीसी ने इज़राइल की एम्बुलेंस सेवा मागेन डेविड एडोम के हवाले से कहा कि मौके पर 123 लोगों का इलाज हुआ, जिनमें से 74 को आगे अस्पताल ले जाना पड़ा। नेतन्याहू ने कहा कि रैलियां तब तक जारी रहेंगी जब तक आइज़ेनकोट सरकार नहीं गिरती; आइज़ेनकोट ने कहा कि वे विरोध के अधिकार का समर्थन करते हैं, लेकिन वैध रैलियों और “खतरनाक, झूठे उकसावे” के बीच रेखा खींचनी होगी।",
+          "why": "दक्षिणपंथी विरोध फिर तेल अवीव में बड़े पैमाने की झड़पों में बदल गया, जिसका असर आइज़ेनकोट की गठबंधन सरकार की स्थिरता और सरकार के गठन तथा सामुदायिक संबंधों पर इज़राइल के घरेलू विभाजन पर पड़ता है।",
+          "tags": [
+            "इज़राइल",
+            "तेल अवीव",
+            "नेतन्याहू",
+            "विरोध"
+          ]
+        },
+        "es": {
+          "title": "Al Jazeera informó de que miles de personas se manifestaron el sábado en Tel Aviv, convocadas por el ex primer ministro Benjamin Netanyahu, contra el nuevo gobierno del primer ministro Gadi Eisenkot; la policía dijo que 31 agentes resultaron heridos y 29 personas fueron detenidas",
+          "location": "Israel · Tel Aviv",
+          "summary": "Al Jazeera informó de que miles de personas se manifestaron el sábado en Tel Aviv contra el nuevo gobierno del primer ministro israelí Gadi Eisenkot, convocadas por el ex primer ministro Benjamin Netanyahu. La policía dijo que los manifestantes rompieron las barreras y bloquearon vías principales antes de enfrentarse a las fuerzas de seguridad, con 31 agentes heridos y 29 personas detenidas. La BBC, citando al servicio de ambulancias israelí Magen David Adom, dijo que 123 personas fueron atendidas en el lugar, de las cuales 74 necesitaron atención hospitalaria posterior. Netanyahu dijo que las protestas continuarían hasta que cayera el gobierno de Eisenkot; Eisenkot dijo que apoyaba el derecho a protestar, pero que debía trazarse una línea entre las manifestaciones legítimas y la “incitación peligrosa y falsa”.",
+          "why": "Las protestas de derecha volvieron a convertirse en enfrentamientos a gran escala en Tel Aviv, lo que afecta a la estabilidad de la coalición de Eisenkot y a la división interna de Israel sobre la composición del gobierno y las relaciones comunitarias.",
+          "tags": [
+            "Israel",
+            "Tel Aviv",
+            "Netanyahu",
+            "protesta"
+          ]
+        },
+        "fr": {
+          "title": "Al Jazeera a rapporté que des milliers de personnes se sont rassemblées samedi à Tel-Aviv, à l’appel de l’ancien Premier ministre Benjamin Netanyahu, contre le nouveau gouvernement du Premier ministre Gadi Eisenkot ; la police a indiqué que 31 policiers avaient été blessés et 29 personnes arrêtées",
+          "location": "Israël · Tel-Aviv",
+          "summary": "Al Jazeera a rapporté que des milliers de personnes se sont rassemblées samedi à Tel-Aviv contre le nouveau gouvernement du Premier ministre israélien Gadi Eisenkot, à l’appel de l’ancien Premier ministre Benjamin Netanyahu. La police a indiqué que des manifestants avaient forcé des barrages et bloqué des axes principaux avant d’affronter les forces de sécurité, faisant 31 policiers blessés et 29 personnes arrêtées. La BBC, citant le service d’ambulance israélien Magen David Adom, a indiqué que 123 personnes avaient été soignées sur place, dont 74 nécessitaient une prise en charge hospitalière. Netanyahu a dit que les rassemblements continueraient jusqu’à la chute du gouvernement Eisenkot ; Eisenkot a dit soutenir le droit de manifester, mais qu’une ligne claire devait être tracée entre les rassemblements légitimes et une « incitation dangereuse et mensongère ».",
+          "why": "Les protestations de droite ont de nouveau dégénéré en affrontements de grande ampleur à Tel-Aviv, ce qui pèse sur la stabilité de la coalition d’Eisenkot et sur la division intérieure d’Israël autour de la composition du gouvernement et des relations communautaires.",
+          "tags": [
+            "Israël",
+            "Tel-Aviv",
+            "Netanyahu",
+            "manifestation"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت الجزيرة أن آلافاً احتشدوا يوم السبت في تل أبيب بدعوة من رئيس الوزراء السابق بنيامين نتنياهو ضد الحكومة الجديدة لرئيس الوزراء غادي آيزنكوت؛ وقالت الشرطة إن 31 شرطياً أصيبوا واعتُقل 29 شخصاً",
+          "location": "إسرائيل · تل أبيب",
+          "summary": "ذكرت الجزيرة أن آلافاً احتشدوا يوم السبت في تل أبيب ضد الحكومة الجديدة لرئيس الوزراء الإسرائيلي غادي آيزنكوت، بدعوة من رئيس الوزراء السابق بنيامين نتنياهو. وقالت الشرطة إن المحتجين اخترقوا الحواجز وأغلقوا طرقاً رئيسية ثم اشتبكوا مع قوات الأمن، ما أدى إلى إصابة 31 شرطياً واعتقال 29 شخصاً. ونقلت بي بي سي عن خدمة الإسعاف الإسرائيلية نجمة داود الحمراء أن 123 شخصاً عولجوا في المكان، بينهم 74 احتاجوا إلى مزيد من العلاج في المستشفى. وقال نتنياهو إن التجمعات ستستمر حتى سقوط حكومة آيزنكوت؛ وقال آيزنكوت إنه يؤيد حق الاحتجاج، لكن يجب رسم خط واضح بين التجمعات المشروعة و«التحريض الخطير والكاذب».",
+          "why": "تحولت احتجاجات اليمين مجدداً إلى اشتباكات واسعة في تل أبيب، وهو ما يتصل باستقرار حكومة آيزنكوت الائتلافية وبالانقسام الداخلي في إسرائيل حول تشكيل الحكومة والعلاقات بين الجماعات.",
+          "tags": [
+            "إسرائيل",
+            "تل أبيب",
+            "نتنياهو",
+            "احتجاج"
+          ]
+        },
+        "ja": {
+          "title": "アルジャジーラは、ネタニヤフ前首相の呼びかけで土曜日にテルアビブで数千人がアイゼンコット首相の新政権に反対して集会したと報じた。警察は警察官31人が負傷し、29人が逮捕されたと発表した",
+          "location": "イスラエル · テルアビブ",
+          "summary": "アルジャジーラは、ネタニヤフ前首相の呼びかけで土曜日にテルアビブで数千人がイスラエルのアイゼンコット首相の新政権に反対して集会したと報じた。警察によると、抗議者は障壁を突破して主要道路を封鎖した後、治安部隊と衝突し、警察官31人が負傷、29人が逮捕された。BBCはイスラエルの救急組織マゼン・ダビド・アドムの話として、現場で123人が手当てを受け、そのうち74人がさらに病院での治療を必要としたと伝えた。ネタニヤフ氏はアイゼンコット政権が倒れるまで集会を続けると述べ、アイゼンコット氏は抗議する権利を支持するが、正当な集会と「危険で虚偽の扇動」は区別しなければならないと述べた。",
+          "why": "右派の抗議が再びテルアビブで大規模な衝突に発展し、アイゼンコット連立政権の安定と、政権の構成や共同体関係をめぐるイスラエル国内の対立に関わる。",
+          "tags": [
+            "イスラエル",
+            "テルアビブ",
+            "ネタニヤフ",
+            "抗議"
+          ]
+        },
+        "ko": {
+          "title": "알자지라는 베냐민 네타냐후 전 총리의 호소로 토요일 텔아비브에서 수천 명이 가디 아이젠코트 총리의 새 정부에 반대하는 집회를 열었다고 보도했다. 경찰은 경찰관 31명이 다치고 29명이 체포됐다고 밝혔다",
+          "location": "이스라엘 · 텔아비브",
+          "summary": "알자지라는 베냐민 네타냐후 전 총리의 호소로 토요일 텔아비브에서 수천 명이 이스라엘 가디 아이젠코트 총리의 새 정부에 반대하는 집회를 열었다고 보도했다. 경찰은 시위대가 차단 시설을 뚫고 주요 도로를 막은 뒤 치안 부대와 충돌해 경찰관 31명이 다치고 29명이 체포됐다고 밝혔다. BBC는 이스라엘 응급 구조 단체 마겐 다비드 아돔을 인용해 현장에서 123명이 치료를 받았고 그중 74명이 추가 병원 치료가 필요했다고 전했다. 네타냐후는 아이젠코트 정부가 무너질 때까지 집회를 이어가겠다고 했고, 아이젠코트는 시위할 권리를 지지하지만 정당한 집회와 “위험하고 거짓된 선동”은 구분해야 한다고 말했다.",
+          "why": "우파 시위가 다시 텔아비브에서 대규모 충돌로 번졌으며, 아이젠코트 연립정부의 안정과 정부 구성 및 공동체 관계를 둘러싼 이스라엘 내부 대립과 관련된다.",
+          "tags": [
+            "이스라엘",
+            "텔아비브",
+            "네타냐후",
+            "시위"
+          ]
+        },
+        "id": {
+          "title": "Al Jazeera melaporkan ribuan orang berkumpul di Tel Aviv pada Sabtu atas seruan mantan perdana menteri Benjamin Netanyahu untuk menentang pemerintahan baru Perdana Menteri Gadi Eisenkot; polisi mengatakan 31 petugas terluka dan 29 orang ditangkap",
+          "location": "Israel · Tel Aviv",
+          "summary": "Al Jazeera melaporkan ribuan orang berkumpul di Tel Aviv pada Sabtu untuk menentang pemerintahan baru Perdana Menteri Israel Gadi Eisenkot, atas seruan mantan perdana menteri Benjamin Netanyahu. Polisi mengatakan para pengunjuk rasa menerobos pembatas dan memblokir jalan utama sebelum bentrok dengan pasukan keamanan, sehingga 31 petugas terluka dan 29 orang ditangkap. BBC, mengutip layanan ambulans Israel Magen David Adom, mengatakan 123 orang dirawat di lokasi, 74 di antaranya memerlukan perawatan rumah sakit lebih lanjut. Netanyahu mengatakan unjuk rasa akan berlanjut sampai pemerintahan Eisenkot jatuh; Eisenkot mengatakan ia mendukung hak untuk berunjuk rasa, tetapi garis harus ditarik antara unjuk rasa yang sah dan “hasutan yang berbahaya dan palsu”.",
+          "why": "Protes sayap kanan kembali berubah menjadi bentrokan berskala besar di Tel Aviv, yang berkaitan dengan stabilitas koalisi Eisenkot serta perpecahan dalam negeri Israel soal susunan pemerintahan dan hubungan antarkomunitas.",
+          "tags": [
+            "Israel",
+            "Tel Aviv",
+            "Netanyahu",
+            "protes"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "加沙",
+        "哈马斯",
+        "以色列",
+        "停火"
+      ],
+      "why": "以军点名清除负责西岸行动的哈马斯高级指挥官，关系到加沙停火能否维持，以及西岸袭击网络是否因此受挫。",
+      "id": "2136944632101536180",
+      "title": "【巴勒斯坦·加沙】以色列国防军称在加沙城打击并打死哈马斯军事翼“犹地亚和撒马利亚总部”负责人沙基布·奥韦维，以方称他参与造成7名以色列平民死亡的袭击",
+      "location": "巴勒斯坦·加沙",
+      "summary": "以色列国防军周六表示，哈马斯军事翼负责约旦河西岸行动的“犹地亚和撒马利亚总部”负责人沙基布·奥韦维在加沙城一次打击中被打死。以军称，奥韦维在2011年吉拉德·沙利特换囚中获释，2024年5月就任该职，参与造成7名以色列平民死亡的袭击和袭击图谋，并负责连接加沙的哈马斯军事翼与西岸行动。以军还称，他近期推进袭击计划并试图恢复哈马斯军事能力，系统性违反停火协议，打击是为消除其构成的威胁。",
+      "publishedAt": "2026-12-27T12:05:00+08:00",
+      "url": "https://x.com/IDF/status/2136944632101536180",
+      "lat": 31.5017,
+      "lng": 34.4668,
+      "i18n": {
+        "en": {
+          "title": "The Israeli military said it struck and killed Shakeeb Owewi, head of the Judea and Samaria headquarters of Hamas’s military wing, in Gaza City, saying he was involved in attacks in which 7 Israeli civilians were killed",
+          "location": "Palestine · Gaza",
+          "summary": "The Israeli military said on Saturday that Shakeeb Owewi, who headed the Judea and Samaria headquarters of Hamas’s military wing responsible for operations in the West Bank, was killed in a strike in Gaza City. The military said Owewi was released in the 2011 Gilad Shalit prisoner exchange, was appointed to the post in May 2024, was involved in attacks and plots in which 7 Israeli civilians were killed, and maintained the link between Hamas’s military wing in Gaza and its operations in the West Bank. It also said he had recently advanced plans for attacks and worked to restore Hamas’s military capabilities, in systematic violation of the ceasefire agreement, and that he was killed to remove the threat he posed.",
+          "why": "Israel’s targeting of a senior Hamas commander responsible for West Bank operations bears on whether the Gaza ceasefire can hold and whether the West Bank attack network is set back.",
+          "tags": [
+            "Gaza",
+            "Hamas",
+            "Israel",
+            "ceasefire"
+          ]
+        },
+        "hi": {
+          "title": "इज़राइली सेना ने कहा कि उसने गाज़ा शहर में हमला कर हमास की सैन्य शाखा के जुडिया और सामरिया मुख्यालय के प्रमुख शकीब ओवेवी को मार डाला, और कहा कि वह उन हमलों में शामिल था जिनमें 7 इज़राइली नागरिक मारे गए",
+          "location": "फ़िलिस्तीन · गाज़ा",
+          "summary": "इज़राइली सेना ने शनिवार को कहा कि हमास की सैन्य शाखा के जुडिया और सामरिया मुख्यालय के प्रमुख शकीब ओवेवी, जो वेस्ट बैंक में अभियानों के लिए जिम्मेदार थे, गाज़ा शहर में एक हमले में मारे गए। सेना ने कहा कि ओवेवी को 2011 के गिलाद शालित कैदी विनिमय में रिहा किया गया था, मई 2024 में इस पद पर नियुक्त किया गया था, वे उन हमलों और साजिशों में शामिल थे जिनमें 7 इज़राइली नागरिक मारे गए, और गाज़ा में हमास की सैन्य शाखा तथा वेस्ट बैंक के अभियानों के बीच संपर्क बनाए रखते थे। सेना ने यह भी कहा कि उन्होंने हाल में हमलों की योजनाएं आगे बढ़ाईं और हमास की सैन्य क्षमता बहाल करने की कोशिश की, जो युद्धविराम समझौते का व्यवस्थित उल्लंघन था, और उन्हें उनके खतरे को खत्म करने के लिए मारा गया।",
+          "why": "वेस्ट बैंक अभियानों के लिए जिम्मेदार हमास के वरिष्ठ कमांडर को इज़राइल द्वारा निशाना बनाना इस बात से जुड़ा है कि गाज़ा युद्धविराम टिक सकता है या नहीं और वेस्ट बैंक का हमला नेटवर्क कमजोर पड़ता है या नहीं।",
+          "tags": [
+            "गाज़ा",
+            "हमास",
+            "इज़राइल",
+            "युद्धविराम"
+          ]
+        },
+        "es": {
+          "title": "El ejército israelí dijo que atacó y mató en la ciudad de Gaza a Shakeeb Owewi, jefe del cuartel general de Judea y Samaria del brazo militar de Hamás, y afirmó que participó en ataques en los que murieron 7 civiles israelíes",
+          "location": "Palestina · Gaza",
+          "summary": "El ejército israelí dijo el sábado que Shakeeb Owewi, jefe del cuartel general de Judea y Samaria del brazo militar de Hamás, responsable de las operaciones en Cisjordania, murió en un ataque en la ciudad de Gaza. El ejército dijo que Owewi fue liberado en el intercambio de prisioneros de Gilad Shalit en 2011, fue nombrado para el cargo en mayo de 2024, participó en ataques y planes en los que murieron 7 civiles israelíes, y mantenía el vínculo entre el brazo militar de Hamás en Gaza y sus operaciones en Cisjordania. También dijo que recientemente impulsó planes de ataques y trabajó para restaurar las capacidades militares de Hamás, en violación sistemática del acuerdo de alto el fuego, y que fue eliminado para suprimir la amenaza que representaba.",
+          "why": "El ataque de Israel contra un alto comandante de Hamás responsable de las operaciones en Cisjordania afecta a si el alto el fuego en Gaza puede mantenerse y a si la red de ataques en Cisjordania queda debilitada.",
+          "tags": [
+            "Gaza",
+            "Hamás",
+            "Israel",
+            "alto el fuego"
+          ]
+        },
+        "fr": {
+          "title": "L’armée israélienne a dit avoir frappé et tué à Gaza-ville Shakeeb Owewi, chef du quartier général de Judée et Samarie de la branche militaire du Hamas, affirmant qu’il était impliqué dans des attaques ayant tué 7 civils israéliens",
+          "location": "Palestine · Gaza",
+          "summary": "L’armée israélienne a indiqué samedi que Shakeeb Owewi, chef du quartier général de Judée et Samarie de la branche militaire du Hamas, chargé des opérations en Cisjordanie, avait été tué dans une frappe à Gaza-ville. L’armée a dit qu’Owewi avait été libéré lors de l’échange de prisonniers de Gilad Shalit en 2011, nommé à ce poste en mai 2024, impliqué dans des attaques et des projets ayant tué 7 civils israéliens, et qu’il assurait le lien entre la branche militaire du Hamas à Gaza et ses opérations en Cisjordanie. Elle a aussi dit qu’il avait récemment fait avancer des projets d’attaques et cherché à restaurer les capacités militaires du Hamas, en violation systématique de l’accord de cessez-le-feu, et qu’il avait été tué pour écarter la menace qu’il représentait.",
+          "why": "La cible israélienne d’un haut commandant du Hamas chargé des opérations en Cisjordanie concerne la tenue du cessez-le-feu à Gaza et un éventuel affaiblissement du réseau d’attaques en Cisjordanie.",
+          "tags": [
+            "Gaza",
+            "Hamas",
+            "Israël",
+            "cessez-le-feu"
+          ]
+        },
+        "ar": {
+          "title": "قال الجيش الإسرائيلي إنه استهدف وقتل في مدينة غزة شكيب عويوي، رئيس مقر يهودا والسامرة في الجناح العسكري لحماس، وقال إنه تورط في هجمات قُتل فيها 7 مدنيين إسرائيليين",
+          "location": "فلسطين · غزة",
+          "summary": "قال الجيش الإسرائيلي يوم السبت إن شكيب عويوي، الذي ترأس مقر يهودا والسامرة في الجناح العسكري لحماس والمسؤول عن العمليات في الضفة الغربية، قُتل في غارة في مدينة غزة. وقال الجيش إن عويوي أُفرج عنه في صفقة تبادل الأسرى الخاصة بجلعاد شاليط عام 2011، وعُيّن في منصبه في مايو 2024، وتورط في هجمات ومخططات قُتل فيها 7 مدنيين إسرائيليين، وكان يحافظ على الصلة بين الجناح العسكري لحماس في غزة وعملياته في الضفة الغربية. وأضاف الجيش أنه دفع مؤخراً خططاً لهجمات وعمل على استعادة القدرات العسكرية لحماس، في خرق منهجي لاتفاق وقف إطلاق النار، وأنه قُتل لإزالة التهديد الذي شكله.",
+          "why": "استهداف إسرائيل لقائد كبير في حماس مسؤول عن عمليات الضفة الغربية يتصل بإمكان صمود وقف إطلاق النار في غزة وبما إذا كانت شبكة الهجمات في الضفة ستتضرر.",
+          "tags": [
+            "غزة",
+            "حماس",
+            "إسرائيل",
+            "وقف إطلاق النار"
+          ]
+        },
+        "ja": {
+          "title": "イスラエル国防軍は、ガザ市への攻撃でハマス軍事部門のユダヤ・サマリア本部の責任者シャキーブ・オウェイウィを殺害したと発表し、イスラエル人民間人7人が死亡した攻撃に関与していたと述べた",
+          "location": "パレスチナ · ガザ",
+          "summary": "イスラエル国防軍は土曜日、ヨルダン川西岸での作戦を担うハマス軍事部門のユダヤ・サマリア本部の責任者シャキーブ・オウェイウィが、ガザ市への攻撃で殺害されたと発表した。軍によると、オウェイウィは2011年のギラド・シャリート捕虜交換で釈放され、2024年5月にこの職に就き、イスラエル人民間人7人が殺害された攻撃や計画に関与し、ガザのハマス軍事部門と西岸での作戦をつなぐ役割を担っていた。軍はまた、彼が最近攻撃計画を進め、ハマスの軍事能力の回復を図り、停戦合意に体系的に違反していたとし、その脅威を取り除くために殺害したと述べた。",
+          "why": "西岸での作戦を担うハマスの上級指揮官をイスラエルが標的にしたことは、ガザの停戦が維持できるか、西岸の攻撃網が打撃を受けるかに関わる。",
+          "tags": [
+            "ガザ",
+            "ハマス",
+            "イスラエル",
+            "停戦"
+          ]
+        },
+        "ko": {
+          "title": "이스라엘군은 가자시티 공격으로 하마스 군사 조직의 유대·사마리아 본부 책임자 샤키브 오웨이위를 사살했다고 밝혔으며, 그가 이스라엘 민간인 7명이 숨진 공격에 관여했다고 말했다",
+          "location": "팔레스타인 · 가자",
+          "summary": "이스라엘군은 토요일, 요르단강 서안 작전을 맡은 하마스 군사 조직의 유대·사마리아 본부 책임자 샤키브 오웨이위가 가자시티 공격으로 숨졌다고 밝혔다. 군은 오웨이위가 2011년 길라드 샬리트 포로 교환으로 석방됐고 2024년 5월 이 직책에 임명됐으며, 이스라엘 민간인 7명이 숨진 공격과 계획에 관여했고 가자에 있는 하마스 군사 조직과 서안 작전을 연결하는 역할을 했다고 말했다. 군은 또 그가 최근 공격 계획을 추진하고 하마스의 군사 능력 회복을 꾀하며 휴전 협정을 체계적으로 위반했다며, 그가 제기한 위협을 제거하기 위해 사살했다고 밝혔다.",
+          "why": "서안 작전을 맡은 하마스 고위 지휘관을 이스라엘이 겨냥한 것은 가자 휴전이 유지될 수 있는지, 서안 공격망이 타격을 받는지와 관련된다.",
+          "tags": [
+            "가자",
+            "하마스",
+            "이스라엘",
+            "휴전"
+          ]
+        },
+        "id": {
+          "title": "Militer Israel mengatakan telah menyerang dan menewaskan Shakeeb Owewi, kepala markas Yudea dan Samaria sayap militer Hamas, di Kota Gaza, dan mengatakan ia terlibat dalam serangan yang menewaskan 7 warga sipil Israel",
+          "location": "Palestina · Gaza",
+          "summary": "Militer Israel mengatakan pada Sabtu bahwa Shakeeb Owewi, yang memimpin markas Yudea dan Samaria sayap militer Hamas dan bertanggung jawab atas operasi di Tepi Barat, tewas dalam serangan di Kota Gaza. Militer mengatakan Owewi dibebaskan dalam pertukaran tahanan Gilad Shalit pada 2011, diangkat ke jabatan itu pada Mei 2024, terlibat dalam serangan dan rencana yang menewaskan 7 warga sipil Israel, serta menjaga hubungan antara sayap militer Hamas di Gaza dan operasinya di Tepi Barat. Militer juga mengatakan ia baru-baru ini memajukan rencana serangan dan berupaya memulihkan kemampuan militer Hamas, secara sistematis melanggar perjanjian gencatan senjata, dan ia dibunuh untuk menghilangkan ancaman yang ditimbulkannya.",
+          "why": "Penargetan Israel terhadap komandan senior Hamas yang bertanggung jawab atas operasi Tepi Barat berkaitan dengan apakah gencatan senjata Gaza dapat bertahan dan apakah jaringan serangan di Tepi Barat melemah.",
+          "tags": [
+            "Gaza",
+            "Hamas",
+            "Israel",
+            "gencatan senjata"
+          ]
+        }
+      }
+    },
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "美国",
+        "古巴",
+        "佛罗里达",
+        "军事"
+      ],
+      "why": "加油机集结可为空中行动提供支援，叠加特朗普称将在未来几周决定是否有必要对古巴动武，使加勒比地区的军事紧张进一步受到关注。",
+      "id": "2136914967236317305",
+      "title": "【美国·佛罗里达】法新社分析称，美军过去一天把近20架加油机从美国各地调往佛罗里达，该州距古巴仅约90英里；南方司令部以作战安全为由拒绝说明原因",
+      "location": "美国·佛罗里达",
+      "summary": "法新社周六援引航班数据分析称，美军过去一天把近20架加油机从美国各地调往佛罗里达，该州距古巴仅约90英里。法新社随后更新的分析称，调动的加油机至少有22架，落在坦帕的麦克迪尔空军基地和杰克逊维尔的塞西尔机场，机型包括KC-135和KC-46A。航班数据还显示，3架美国空军HC-130J搜救机周六飞往佛罗里达礁岛群，一艘美国海军舰艇位于古巴东南海岸约32公里外。古巴国家主席迪亚斯-卡内尔周六表示古巴不会在美国的侵略面前投降；南方司令部发言人说，出于作战安全原因，不确认也不否认美军资产的位置或调动。",
+      "publishedAt": "2026-12-27T12:05:00+08:00",
+      "url": "https://x.com/AFP/status/2136914967236317305",
+      "lat": 27.9506,
+      "lng": -82.4572,
+      "i18n": {
+        "en": {
+          "title": "An AFP analysis said the US military had repositioned almost 20 tanker planes from around the country to Florida, just a stone's throw from Cuba, over the last day; Southern Command declined to explain why, citing operational security",
+          "location": "United States · Florida",
+          "summary": "AFP said on Saturday, citing an analysis of flight data, that the US military had repositioned almost 20 tanker planes from around the country to Florida over the last day, a state about 90 miles from Cuba. A later AFP analysis said at least 22 tankers had been moved, landing at MacDill Air Force Base in Tampa and Cecil Airport in Jacksonville, including KC-135 and KC-46A aircraft. Flight data also showed three US Air Force HC-130J search-and-rescue planes flying to the Florida Keys on Saturday, and a US Navy ship positioned about 32 kilometers off Cuba's southeast coast. Cuban President Miguel Diaz-Canel said on Saturday that Cuba would not surrender in the face of US aggression; a Southern Command spokesperson said that, for operational security reasons, it does not confirm or deny the location or movements of US military assets.",
+          "why": "A concentration of tankers can support air operations, and together with Trump's statement that he would decide in the coming weeks whether military action against Cuba was necessary, it has drawn further attention to military tension in the Caribbean.",
+          "tags": [
+            "United States",
+            "Cuba",
+            "Florida",
+            "military"
+          ]
+        },
+        "es": {
+          "title": "Un analisis de AFP dijo que el ejercito de Estados Unidos habia reposicionado casi 20 aviones cisterna desde distintos puntos del pais hacia Florida, muy cerca de Cuba, en el ultimo dia; el Comando Sur se nego a explicar el motivo, alegando seguridad operacional",
+          "location": "Estados Unidos · Florida",
+          "summary": "AFP dijo el sabado, citando un analisis de datos de vuelo, que el ejercito de Estados Unidos habia reposicionado casi 20 aviones cisterna desde distintos puntos del pais hacia Florida en el ultimo dia, un estado a unas 90 millas de Cuba. Un analisis posterior de AFP dijo que se habian trasladado al menos 22 cisternas, que aterrizaron en la base aerea MacDill de Tampa y en el aeropuerto Cecil de Jacksonville, incluidos aviones KC-135 y KC-46A. Los datos de vuelo tambien mostraron que tres aviones de busqueda y rescate HC-130J de la Fuerza Aerea estadounidense volaron a los Cayos de Florida el sabado, y que un buque de la Armada estadounidense estaba a unos 32 kilometros de la costa sureste de Cuba. El presidente cubano Miguel Diaz-Canel dijo el sabado que Cuba no se rendiria ante la agresion de Estados Unidos; un portavoz del Comando Sur dijo que, por razones de seguridad operacional, no confirma ni desmiente la ubicacion o los movimientos de activos militares estadounidenses.",
+          "why": "Una concentracion de aviones cisterna puede apoyar operaciones aereas y, junto con la declaracion de Trump de que decidiria en las proximas semanas si era necesaria una accion militar contra Cuba, ha aumentado la atencion sobre la tension militar en el Caribe.",
+          "tags": [
+            "Estados Unidos",
+            "Cuba",
+            "Florida",
+            "militar"
+          ]
+        },
+        "fr": {
+          "title": "Une analyse de l’AFP indique que l’armée américaine a repositionné près de 20 avions ravitailleurs venus de tout le pays vers la Floride, toute proche de Cuba, au cours de la dernière journée ; le Commandement Sud a refusé d’en expliquer la raison, invoquant la sécurité opérationnelle",
+          "location": "États-Unis · Floride",
+          "summary": "L’AFP a indiqué samedi, citant une analyse de données de vol, que l’armée américaine avait repositionné près de 20 avions ravitailleurs venus de tout le pays vers la Floride au cours de la dernière journée, un État situé à environ 90 miles de Cuba. Une analyse ultérieure de l’AFP a indiqué qu’au moins 22 ravitailleurs avaient été déplacés, atterrissant à la base aérienne de MacDill à Tampa et à l’aéroport Cecil de Jacksonville, dont des KC-135 et des KC-46A. Les données de vol montraient aussi que trois avions de recherche et de sauvetage HC-130J de l’armée de l’air américaine avaient volé vers les Keys de Floride samedi, et qu’un navire de la marine américaine se trouvait à environ 32 kilomètres de la côte sud-est de Cuba. Le président cubain Miguel Díaz-Canel a déclaré samedi que Cuba ne se rendrait pas face à l’agression américaine ; un porte-parole du Commandement Sud a dit que, pour des raisons de sécurité opérationnelle, il ne confirme ni ne dément l’emplacement ou les mouvements des moyens militaires américains.",
+          "why": "Une concentration de ravitailleurs peut soutenir des opérations aériennes et, avec la déclaration de Trump selon laquelle il déciderait dans les prochaines semaines si une action militaire contre Cuba était nécessaire, elle attire davantage l’attention sur la tension militaire dans les Caraïbes.",
+          "tags": [
+            "États-Unis",
+            "Cuba",
+            "Floride",
+            "militaire"
+          ]
+        },
+        "hi": {
+          "title": "एएफपी के विश्लेषण ने कहा कि अमेरिकी सेना ने पिछले एक दिन में देश भर से लगभग 20 टैंकर विमान फ्लोरिडा भेजे, जो क्यूबा से बहुत पास है; दक्षिणी कमान ने परिचालन सुरक्षा का हवाला देकर कारण बताने से इनकार किया",
+          "location": "संयुक्त राज्य अमेरिका · फ्लोरिडा",
+          "summary": "एएफपी ने शनिवार को उड़ान आंकड़ों के विश्लेषण के हवाले से कहा कि अमेरिकी सेना ने पिछले एक दिन में देश भर से लगभग 20 टैंकर विमान फ्लोरिडा भेजे, जो क्यूबा से लगभग 90 मील दूर है। एएफपी के बाद के विश्लेषण ने कहा कि कम से कम 22 टैंकर भेजे गए, जो टैम्पा के मैकडिल वायु सेना अड्डे और जैक्सनविल के सेसिल हवाई अड्डे पर उतरे, जिनमें KC-135 और KC-46A शामिल थे। उड़ान आंकड़ों से यह भी दिखा कि अमेरिकी वायु सेना के 3 HC-130J खोज-और-बचाव विमान शनिवार को फ्लोरिडा कीज़ गए, और एक अमेरिकी नौसेना जहाज क्यूबा के दक्षिण-पूर्वी तट से लगभग 32 किलोमीटर दूर था। क्यूबा के राष्ट्रपति मिगुएल दियास-कानेल ने शनिवार को कहा कि क्यूबा अमेरिकी आक्रामकता के सामने आत्मसमर्पण नहीं करेगा; दक्षिणी कमान के प्रवक्ता ने कहा कि परिचालन सुरक्षा के कारण वे अमेरिकी सैन्य संपत्तियों के स्थान या आवाजाही की पुष्टि या खंडन नहीं करते।",
+          "why": "टैंकरों का जमावड़ा हवाई अभियानों का समर्थन कर सकता है, और ट्रंप के इस बयान के साथ कि वे आने वाले हफ्तों में तय करेंगे कि क्यूबा के खिलाफ सैन्य कार्रवाई जरूरी है या नहीं, कैरेबियाई क्षेत्र में सैन्य तनाव पर और ध्यान गया है।",
+          "tags": [
+            "संयुक्त राज्य अमेरिका",
+            "क्यूबा",
+            "फ्लोरिडा",
+            "सैन्य"
+          ]
+        },
+        "ar": {
+          "title": "قال تحليل لوكالة فرانس برس إن الجيش الأمريكي أعاد نشر ما يقرب من 20 طائرة صهريج من أنحاء البلاد إلى فلوريدا، القريبة جداً من كوبا، خلال اليوم الأخير؛ ورفضت القيادة الجنوبية توضيح السبب متذرعة بالأمن العملياتي",
+          "location": "الولايات المتحدة · فلوريدا",
+          "summary": "قالت وكالة فرانس برس يوم السبت، استناداً إلى تحليل لبيانات الرحلات، إن الجيش الأمريكي أعاد نشر ما يقرب من 20 طائرة صهريج من أنحاء البلاد إلى فلوريدا خلال اليوم الأخير، وهي ولاية تبعد نحو 90 ميلاً عن كوبا. وقال تحليل لاحق لفرانس برس إن ما لا يقل عن 22 طائرة صهريج نُقلت، وهبطت في قاعدة ماكديل الجوية في تامبا ومطار سيسيل في جاكسونفيل، بينها طائرات KC-135 وKC-46A. وأظهرت بيانات الرحلات أيضاً أن 3 طائرات بحث وإنقاذ أمريكية من طراز HC-130J توجهت يوم السبت إلى جزر فلوريدا كيز، وأن سفينة تابعة للبحرية الأمريكية كانت على بعد نحو 32 كيلومتراً من الساحل الجنوبي الشرقي لكوبا. وقال الرئيس الكوبي ميغيل دياز كانيل يوم السبت إن كوبا لن تستسلم أمام العدوان الأمريكي؛ وقال متحدث باسم القيادة الجنوبية إنه لأسباب تتعلق بالأمن العملياتي لا يؤكد ولا ينفي موقع الأصول العسكرية الأمريكية أو تحركاتها.",
+          "why": "يمكن لحشد طائرات الصهريج أن يدعم عمليات جوية، ومع تصريح ترامب بأنه سيقرر خلال الأسابيع المقبلة ما إذا كان العمل العسكري ضد كوبا ضرورياً، ازداد الاهتمام بالتوتر العسكري في الكاريبي.",
+          "tags": [
+            "الولايات المتحدة",
+            "كوبا",
+            "فلوريدا",
+            "عسكري"
+          ]
+        },
+        "ja": {
+          "title": "AFPの分析は、米軍が過去1日で全米各地からキューバのすぐ近くのフロリダへ給油機をほぼ20機移したと伝えた。南方軍は作戦上の安全を理由に理由の説明を拒んだ",
+          "location": "アメリカ · フロリダ",
+          "summary": "AFPは土曜日、飛行データの分析を引用し、米軍が過去1日で全米各地からフロリダへ給油機をほぼ20機移したと伝えた。フロリダはキューバから約90マイルの位置にある。AFPのその後の分析は、移された給油機は少なくとも22機で、タンパのマクディール空軍基地とジャクソンビルのセシル空港に着陸し、KC-135とKC-46Aが含まれていたとした。飛行データはまた、米空軍のHC-130J救難機3機が土曜日にフロリダキーズへ飛び、米海軍の艦艇がキューバ南東岸から約32キロの位置にあったことも示した。キューバのディアスカネル国家主席は土曜日、米国の侵略に屈しないと述べた。南方軍の報道官は、作戦上の安全を理由に、米軍資産の位置や移動を確認も否定もしないと述べた。",
+          "why": "給油機の集結は航空作戦を支えうるうえ、キューバへの軍事行動が必要かどうかを今後数週間で決めるとしたトランプ氏の発言と重なり、カリブ海の軍事的緊張への関心をさらに高めている。",
+          "tags": [
+            "アメリカ",
+            "キューバ",
+            "フロリダ",
+            "軍事"
+          ]
+        },
+        "ko": {
+          "title": "AFP 분석은 미군이 지난 하루 동안 미국 전역에서 쿠바와 매우 가까운 플로리다로 급유기 거의 20대를 옮겼다고 전했다. 남부사령부는 작전 보안을 이유로 이유 설명을 거부했다",
+          "location": "미국 · 플로리다",
+          "summary": "AFP는 토요일 비행 데이터 분석을 인용해 미군이 지난 하루 동안 미국 전역에서 플로리다로 급유기 거의 20대를 옮겼다고 전했다. 플로리다는 쿠바에서 약 90마일 떨어져 있다. AFP의 이후 분석은 옮겨진 급유기가 최소 22대이며 탬파의 맥딜 공군기지와 잭슨빌의 세실 공항에 착륙했고 KC-135와 KC-46A가 포함됐다고 밝혔다. 비행 데이터는 또 미 공군 HC-130J 탐색구조기 3대가 토요일 플로리다 키스로 향했고, 미 해군 함정이 쿠바 남동 해안에서 약 32킬로미터 떨어진 곳에 있었다고 보여 주었다. 쿠바의 미겔 디아스카넬 국가주석은 토요일 쿠바가 미국의 침략 앞에 굴복하지 않을 것이라고 말했다. 남부사령부 대변인은 작전 보안상의 이유로 미군 자산의 위치나 이동을 확인하거나 부인하지 않는다고 말했다.",
+          "why": "급유기 집결은 항공 작전을 지원할 수 있고, 쿠바에 대한 군사 행동이 필요한지 앞으로 몇 주 안에 결정하겠다고 한 트럼프의 발언과 맞물려 카리브해의 군사적 긴장에 대한 관심이 더 커졌다.",
+          "tags": [
+            "미국",
+            "쿠바",
+            "플로리다",
+            "군사"
+          ]
+        },
+        "id": {
+          "title": "Analisis AFP mengatakan militer AS telah memindahkan hampir 20 pesawat tanker dari berbagai penjuru negeri ke Florida, yang sangat dekat dengan Kuba, dalam sehari terakhir; Komando Selatan menolak menjelaskan alasannya dengan alasan keamanan operasional",
+          "location": "Amerika Serikat · Florida",
+          "summary": "AFP mengatakan pada Sabtu, mengutip analisis data penerbangan, bahwa militer AS telah memindahkan hampir 20 pesawat tanker dari berbagai penjuru negeri ke Florida dalam sehari terakhir, sebuah negara bagian yang berjarak sekitar 90 mil dari Kuba. Analisis AFP kemudian mengatakan setidaknya 22 tanker dipindahkan, mendarat di Pangkalan Angkatan Udara MacDill di Tampa dan Bandara Cecil di Jacksonville, termasuk pesawat KC-135 dan KC-46A. Data penerbangan juga menunjukkan tiga pesawat pencarian dan penyelamatan HC-130J Angkatan Udara AS terbang ke Florida Keys pada Sabtu, dan sebuah kapal Angkatan Laut AS berada sekitar 32 kilometer dari pantai tenggara Kuba. Presiden Kuba Miguel Díaz-Canel mengatakan pada Sabtu bahwa Kuba tidak akan menyerah menghadapi agresi AS; juru bicara Komando Selatan mengatakan, karena alasan keamanan operasional, pihaknya tidak mengonfirmasi atau membantah lokasi atau pergerakan aset militer AS.",
+          "why": "Konsentrasi pesawat tanker dapat mendukung operasi udara, dan bersama pernyataan Trump bahwa ia akan memutuskan dalam beberapa minggu mendatang apakah tindakan militer terhadap Kuba diperlukan, hal ini semakin menarik perhatian pada ketegangan militer di Karibia.",
+          "tags": [
+            "Amerika Serikat",
+            "Kuba",
+            "Florida",
+            "militer"
+          ]
+        }
+      }
+    },
+    {
+      "region": "拉美",
+      "source": "X 热点",
+      "tags": [
+        "多米尼加",
+        "古巴",
+        "柴油",
+        "制裁"
+      ],
+      "why": "地区国家配合美国扣押运往古巴的燃料，会加重岛上能源短缺，也显示华盛顿对古巴的施压已延伸到加勒比航运环节。",
+      "id": "2137005547937222660",
+      "title": "【多米尼加·海纳】多米尼加工业和贸易部称，在美国两个机构协助下，从驶入海纳港、目的地列为古巴的科摩罗旗船只“格雷斯”号上没收10个集装箱、共265,740升柴油",
+      "location": "多米尼加·海纳",
+      "summary": "半岛电视台援引多米尼加工业和贸易部周六的声明报道，当局在美国国土安全调查局和海关与边境保护局协助下，从科摩罗旗船只“格雷斯”号上没收10个装有柴油的集装箱，共计265,740升，约合70,200加仑。该船驶入多米尼加海纳港，申报目的地为古巴。部方称货物价值3160万多米尼加比索，约51.6万美元，封条被篡改且与舱单不符。此事发生在古巴严重缺油、长时间停电之际，美国政府自1月以来几乎阻断了进入古巴的石油进口。",
+      "publishedAt": "2026-12-27T12:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2137005547937222660",
+      "lat": 18.4153,
+      "lng": -70.0186,
+      "i18n": {
+        "en": {
+          "title": "The Dominican Ministry of Industry and Trade said that, with help from two US agencies, authorities seized 10 containers holding 265,740 litres of diesel from the Comoros-flagged vessel MV Grace, which entered Haina port with Cuba listed as its destination",
+          "location": "Dominican Republic · Haina",
+          "summary": "Al Jazeera, citing a Saturday statement by the Dominican Ministry of Industry and Trade, reported that authorities, assisted by US Homeland Security Investigations and Customs and Border Protection, seized 10 containers of diesel from the Comoros-flagged vessel MV Grace, totaling 265,740 litres, or about 70,200 gallons. The ship entered the Dominican port of Haina with Cuba listed as its destination. The ministry said the cargo was valued at 31.6 million Dominican pesos, about $516,000, and that the seals had been tampered with and did not match the cargo manifest. The seizure came as Cuba faces severe fuel shortages and prolonged blackouts, and as the US government has blocked nearly all oil imports into Cuba since January.",
+          "why": "A regional country working with the United States to seize fuel bound for Cuba would worsen the island's energy shortage, and shows that Washington's pressure on Cuba has extended to Caribbean shipping.",
+          "tags": [
+            "Dominican Republic",
+            "Cuba",
+            "diesel",
+            "sanctions"
+          ]
+        },
+        "es": {
+          "title": "El Ministerio de Industria y Comercio de República Dominicana dijo que, con ayuda de dos agencias de Estados Unidos, las autoridades confiscaron 10 contenedores con 265.740 litros de diésel del buque MV Grace, de bandera de Comoras, que entró al puerto de Haina con Cuba como destino declarado",
+          "location": "República Dominicana · Haina",
+          "summary": "Al Jazeera, citando un comunicado del sábado del Ministerio de Industria y Comercio de República Dominicana, informó de que las autoridades, con asistencia de Investigaciones de Seguridad Nacional y de la Oficina de Aduanas y Protección Fronteriza de Estados Unidos, confiscaron 10 contenedores de diésel del buque MV Grace, de bandera de Comoras, con un total de 265.740 litros, unos 70.200 galones. El barco entró al puerto dominicano de Haina con Cuba como destino declarado. El ministerio dijo que la carga estaba valorada en 31,6 millones de pesos dominicanos, unos 516.000 dólares, y que los precintos habían sido alterados y no coincidían con el manifiesto de carga. La incautación ocurrió mientras Cuba enfrenta una grave escasez de combustible y apagones prolongados, y mientras el gobierno de Estados Unidos ha bloqueado casi todas las importaciones de petróleo a Cuba desde enero.",
+          "why": "Que un país de la región coopere con Estados Unidos para incautar combustible con destino a Cuba agravaría la escasez energética de la isla y muestra que la presión de Washington sobre Cuba se ha extendido al transporte marítimo del Caribe.",
+          "tags": [
+            "República Dominicana",
+            "Cuba",
+            "diésel",
+            "sanciones"
+          ]
+        },
+        "fr": {
+          "title": "Le ministère dominicain de l’Industrie et du Commerce a indiqué que, avec l’aide de deux agences américaines, les autorités avaient saisi 10 conteneurs contenant 265 740 litres de diesel à bord du navire MV Grace, battant pavillon des Comores, entré dans le port de Haina avec Cuba comme destination déclarée",
+          "location": "République dominicaine · Haina",
+          "summary": "Al Jazeera, citant un communiqué de samedi du ministère dominicain de l’Industrie et du Commerce, a rapporté que les autorités, avec l’aide des enquêtes de sécurité intérieure et des douanes et de la protection des frontières des États-Unis, avaient saisi 10 conteneurs de diesel à bord du MV Grace, battant pavillon des Comores, soit 265 740 litres, environ 70 200 gallons. Le navire était entré dans le port dominicain de Haina avec Cuba comme destination déclarée. Le ministère a indiqué que la cargaison était évaluée à 31,6 millions de pesos dominicains, environ 516 000 dollars, et que les scellés avaient été altérés et ne correspondaient pas au manifeste. La saisie intervient alors que Cuba fait face à de graves pénuries de carburant et à des coupures de courant prolongées, et que le gouvernement américain bloque presque toutes les importations de pétrole vers Cuba depuis janvier.",
+          "why": "La coopération d’un pays de la région avec les États-Unis pour saisir du carburant destiné à Cuba aggraverait la pénurie énergétique de l’île et montre que la pression de Washington sur Cuba s’est étendue au transport maritime dans les Caraïbes.",
+          "tags": [
+            "République dominicaine",
+            "Cuba",
+            "diesel",
+            "sanctions"
+          ]
+        },
+        "hi": {
+          "title": "डोमिनिकन गणराज्य के उद्योग और व्यापार मंत्रालय ने कहा कि दो अमेरिकी एजेंसियों की मदद से अधिकारियों ने कोमोरोस ध्वज वाले जहाज एमवी ग्रेस से 10 कंटेनर जब्त किए, जिनमें 265,740 लीटर डीजल था; जहाज हाइना बंदरगाह में दाखिल हुआ था और गंतव्य क्यूबा दर्ज था",
+          "location": "डोमिनिकन गणराज्य · हाइना",
+          "summary": "अल जज़ीरा ने डोमिनिकन गणराज्य के उद्योग और व्यापार मंत्रालय के शनिवार के बयान के हवाले से बताया कि अमेरिकी होमलैंड सिक्योरिटी इन्वेस्टिगेशंस और सीमा शुल्क एवं सीमा सुरक्षा के सहयोग से अधिकारियों ने कोमोरोस ध्वज वाले जहाज एमवी ग्रेस से डीजल के 10 कंटेनर जब्त किए, कुल 265,740 लीटर, यानी लगभग 70,200 गैलन। जहाज डोमिनिकन हाइना बंदरगाह में दाखिल हुआ था और गंतव्य क्यूबा दर्ज था। मंत्रालय ने कहा कि माल की कीमत 3.16 करोड़ डोमिनिकन पेसो, लगभग 516,000 डॉलर थी, और सील से छेड़छाड़ की गई थी तथा वे कार्गो मैनिफेस्ट से मेल नहीं खाती थीं। यह जब्ती ऐसे समय हुई जब क्यूबा गंभीर ईंधन कमी और लंबे बिजली कटौती का सामना कर रहा है, और अमेरिकी सरकार ने जनवरी से क्यूबा में लगभग सभी तेल आयात रोक रखे हैं।",
+          "why": "क्षेत्र के किसी देश का अमेरिका के साथ मिलकर क्यूबा जाने वाला ईंधन जब्त करना द्वीप की ऊर्जा कमी बढ़ा सकता है, और दिखाता है कि क्यूबा पर वाशिंगटन का दबाव कैरेबियाई नौवहन तक फैल गया है।",
+          "tags": [
+            "डोमिनिकन गणराज्य",
+            "क्यूबा",
+            "डीजल",
+            "प्रतिबंध"
+          ]
+        },
+        "ar": {
+          "title": "قالت وزارة الصناعة والتجارة في جمهورية الدومينيكان إن السلطات، بمساعدة وكالتين أمريكيتين، صادرت 10 حاويات تضم 265,740 لتراً من الديزل من السفينة إم في غريس التي ترفع علم جزر القمر، والتي دخلت ميناء هاينا وكانت كوبا مدرجة وجهة لها",
+          "location": "جمهورية الدومينيكان · هاينا",
+          "summary": "ذكرت الجزيرة، نقلاً عن بيان صدر يوم السبت عن وزارة الصناعة والتجارة في جمهورية الدومينيكان، أن السلطات، بمساعدة تحقيقات الأمن الداخلي الأمريكية والجمارك وحماية الحدود، صادرت 10 حاويات ديزل من السفينة إم في غريس التي ترفع علم جزر القمر، بإجمالي 265,740 لتراً، أي نحو 70,200 غالون. ودخلت السفينة ميناء هاينا الدومينيكي وكانت كوبا مدرجة وجهة لها. وقالت الوزارة إن قيمة الشحنة 31.6 مليون بيزو دومينيكي، أي نحو 516,000 دولار، وإن الأختام عُبث بها ولم تطابق بيان الشحنة. وجاءت المصادرة بينما تواجه كوبا نقصاً حاداً في الوقود وانقطاعات طويلة للكهرباء، وفيما منعت الحكومة الأمريكية منذ يناير تقريباً كل واردات النفط إلى كوبا.",
+          "why": "تعاون دولة في المنطقة مع الولايات المتحدة لمصادرة وقود متجه إلى كوبا قد يزيد نقص الطاقة في الجزيرة، ويظهر أن ضغط واشنطن على كوبا امتد إلى الشحن في الكاريبي.",
+          "tags": [
+            "جمهورية الدومينيكان",
+            "كوبا",
+            "ديزل",
+            "عقوبات"
+          ]
+        },
+        "ja": {
+          "title": "ドミニカ共和国の産業貿易省は、米国の2機関の協力を得て、ハイナ港に入り目的地がキューバとされていたコモロ船籍の船MVグレースから、ディーゼル265,740リットルを積んだコンテナ10個を押収したと発表した",
+          "location": "ドミニカ共和国 · ハイナ",
+          "summary": "アルジャジーラは、ドミニカ共和国の産業貿易省が土曜日に出した声明を引用し、当局が米国の国土安全保障捜査局と税関・国境警備局の協力を得て、コモロ船籍の船MVグレースからディーゼルのコンテナ10個、合計265,740リットル、約70,200ガロンを押収したと報じた。船はドミニカのハイナ港に入り、申告された目的地はキューバだった。同省は貨物の価値をドミニカペソ3160万、約51万6000ドルとし、封印が改ざんされ積荷目録と一致しなかったと述べた。押収は、キューバが深刻な燃料不足と長期の停電に直面し、米国政府が1月以降キューバへの石油輸入をほぼ遮断している中で起きた。",
+          "why": "地域の国が米国と協力してキューバ向け燃料を差し押さえることは島のエネルギー不足を悪化させ、キューバへのワシントンの圧力がカリブ海の海運にまで及んでいることを示す。",
+          "tags": [
+            "ドミニカ共和国",
+            "キューバ",
+            "ディーゼル",
+            "制裁"
+          ]
+        },
+        "ko": {
+          "title": "도미니카공화국 산업통상부는 미국 기관 두 곳의 지원을 받아, 아이나 항에 들어왔고 목적지가 쿠바로 기재된 코모로 선적 선박 MV 그레이스에서 디젤 265,740리터가 담긴 컨테이너 10개를 압수했다고 밝혔다",
+          "location": "도미니카공화국 · 아이나",
+          "summary": "알자지라는 도미니카공화국 산업통상부의 토요일 성명을 인용해, 당국이 미국 국토안보수사국과 관세국경보호청의 지원을 받아 코모로 선적 선박 MV 그레이스에서 디젤 컨테이너 10개, 총 265,740리터, 약 70,200갤런을 압수했다고 보도했다. 이 배는 도미니카 아이나 항에 들어왔고 신고된 목적지는 쿠바였다. 정부는 화물 가치가 도미니카 페소 3160만, 약 51만6000달러이며 봉인이 변조돼 적하 목록과 맞지 않았다고 밝혔다. 압수는 쿠바가 심각한 연료 부족과 장기 정전을 겪고 있고, 미국 정부가 1월 이후 쿠바로 가는 석유 수입을 거의 차단한 가운데 이뤄졌다.",
+          "why": "역내 국가가 미국과 협력해 쿠바로 향하는 연료를 압수하면 섬의 에너지 부족이 심해질 수 있고, 쿠바에 대한 워싱턴의 압박이 카리브해 해운으로 확대됐음을 보여 준다.",
+          "tags": [
+            "도미니카공화국",
+            "쿠바",
+            "디젤",
+            "제재"
+          ]
+        },
+        "id": {
+          "title": "Kementerian Perindustrian dan Perdagangan Republik Dominika mengatakan bahwa, dengan bantuan dua lembaga AS, pihak berwenang menyita 10 kontainer berisi 265.740 liter diesel dari kapal MV Grace berbendera Komoro, yang memasuki pelabuhan Haina dengan Kuba tercatat sebagai tujuan",
+          "location": "Republik Dominika · Haina",
+          "summary": "Al Jazeera, mengutip pernyataan Sabtu dari Kementerian Perindustrian dan Perdagangan Republik Dominika, melaporkan bahwa pihak berwenang, dibantu Homeland Security Investigations serta Bea Cukai dan Perlindungan Perbatasan AS, menyita 10 kontainer diesel dari kapal MV Grace berbendera Komoro, total 265.740 liter, atau sekitar 70.200 galon. Kapal itu memasuki pelabuhan Haina di Republik Dominika dengan Kuba tercatat sebagai tujuan. Kementerian mengatakan kargo itu bernilai 31,6 juta peso Dominika, sekitar 516.000 dolar, dan segelnya telah dirusak serta tidak sesuai dengan manifes kargo. Penyitaan terjadi saat Kuba menghadapi kekurangan bahan bakar yang parah dan pemadaman listrik berkepanjangan, serta saat pemerintah AS telah memblokir hampir semua impor minyak ke Kuba sejak Januari.",
+          "why": "Kerja sama negara kawasan dengan Amerika Serikat untuk menyita bahan bakar yang menuju Kuba dapat memperburuk kekurangan energi di pulau itu, dan menunjukkan tekanan Washington terhadap Kuba telah meluas ke pelayaran Karibia.",
+          "tags": [
+            "Republik Dominika",
+            "Kuba",
+            "diesel",
+            "sanksi"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "中国",
+        "工业利润",
+        "人工智能",
+        "经济"
+      ],
+      "why": "工业利润仍保持两位数增长，但11月明显放缓，电子和人工智能相关行业贡献突出，是观察中国工业复苏是否均衡的重要数据。",
+      "id": "2137003055484670048",
+      "title": "【中国·北京】国家统计局周日公布，2026年1至11月全国规模以上工业企业利润同比增长14.8%，增速较1至10月的16%放缓；11月单月同比增长4.9%",
+      "location": "中国·北京",
+      "summary": "中国国家统计局周日公布，年主营业务收入2000万元及以上的工业企业，2026年1至11月利润同比增长14.8%，此前1至10月为增长16%。11月单月利润同比增长4.9%，10月为增长20.1%。统计局统计师于卫宁说，前11个月工业生产总体平稳，新动能较快增长，支撑规模以上工业企业利润实现两位数增长。他指出，电子行业是利润增长的主要贡献力量，人工智能产业链需求上升带动该行业盈利，1至11月电子行业利润同比翻倍，拉动规模以上工业企业利润增长10个百分点。",
+      "publishedAt": "2026-12-27T12:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2137003055484670048",
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "i18n": {
+        "en": {
+          "title": "China's National Bureau of Statistics said on Sunday that profits at major industrial firms rose 14.8% year on year in January-November 2026, slower than the 16% gain in January-October; profits in November alone rose 4.9% year on year",
+          "location": "China · Beijing",
+          "summary": "China's National Bureau of Statistics said on Sunday that industrial enterprises with annual main business revenue of at least 20 million yuan saw profits rise 14.8% year on year in January-November 2026, after a 16% increase in January-October. Profits in November alone rose 4.9% from a year earlier, compared with 20.1% in October. NBS statistician Yu Weining said industrial production remained generally stable in the first 11 months and that new growth drivers expanded rapidly, supporting double-digit profit growth at major industrial firms. He said the electronics sector was a major contributor, as rising demand across the artificial intelligence supply chain lifted earnings there, and that electronics profits doubled year on year in January-November, contributing 10 percentage points to overall profit growth at major industrial firms.",
+          "why": "Industrial profits are still growing at a double-digit pace, but November slowed sharply, and electronics and AI-related industries contributed heavily, making the data important for judging whether China's industrial recovery is balanced.",
+          "tags": [
+            "China",
+            "industrial profits",
+            "artificial intelligence",
+            "economy"
+          ]
+        },
+        "es": {
+          "title": "La Oficina Nacional de Estadísticas de China dijo el domingo que los beneficios de las grandes empresas industriales aumentaron un 14,8% interanual entre enero y noviembre de 2026, más lento que el alza del 16% entre enero y octubre; solo en noviembre subieron un 4,9% interanual",
+          "location": "China · Pekín",
+          "summary": "La Oficina Nacional de Estadísticas de China dijo el domingo que las empresas industriales con ingresos anuales por actividad principal de al menos 20 millones de yuanes registraron un aumento de beneficios del 14,8% interanual entre enero y noviembre de 2026, tras un alza del 16% entre enero y octubre. Solo en noviembre, los beneficios subieron un 4,9% respecto de un año antes, frente al 20,1% de octubre. El estadístico de la oficina Yu Weining dijo que la producción industrial se mantuvo en general estable en los primeros 11 meses y que los nuevos motores de crecimiento se expandieron con rapidez, lo que sostuvo un crecimiento de dos dígitos de los beneficios de las grandes empresas industriales. Señaló que el sector electrónico fue un gran contribuyente, ya que la creciente demanda en la cadena de suministro de inteligencia artificial impulsó sus ganancias, y que los beneficios de la electrónica se duplicaron interanualmente entre enero y noviembre, aportando 10 puntos porcentuales al crecimiento total de los beneficios de las grandes empresas industriales.",
+          "why": "Los beneficios industriales siguen creciendo a un ritmo de dos dígitos, pero noviembre se desaceleró con fuerza, y la electrónica y las industrias ligadas a la inteligencia artificial contribuyeron mucho, por lo que los datos son importantes para juzgar si la recuperación industrial de China es equilibrada.",
+          "tags": [
+            "China",
+            "beneficios industriales",
+            "inteligencia artificial",
+            "economía"
+          ]
+        },
+        "fr": {
+          "title": "Le Bureau national des statistiques de Chine a indiqué dimanche que les bénéfices des grandes entreprises industrielles avaient augmenté de 14,8 % sur un an entre janvier et novembre 2026, un rythme plus lent que la hausse de 16 % entre janvier et octobre ; en novembre seulement, ils ont progressé de 4,9 % sur un an",
+          "location": "Chine · Pékin",
+          "summary": "Le Bureau national des statistiques de Chine a indiqué dimanche que les entreprises industrielles dont le chiffre d'affaires annuel de l'activité principale atteint au moins 20 millions de yuans avaient vu leurs bénéfices augmenter de 14,8 % sur un an entre janvier et novembre 2026, après une hausse de 16 % entre janvier et octobre. En novembre seulement, les bénéfices ont progressé de 4,9 % par rapport à un an plus tôt, contre 20,1 % en octobre. Le statisticien du bureau Yu Weining a dit que la production industrielle était restée globalement stable au cours des 11 premiers mois et que les nouveaux moteurs de croissance s'étaient développés rapidement, soutenant une croissance à deux chiffres des bénéfices des grandes entreprises industrielles. Il a indiqué que le secteur électronique était un contributeur majeur, la demande croissante dans la chaîne d'approvisionnement de l'intelligence artificielle ayant soutenu ses résultats, et que les bénéfices de l'électronique avaient doublé sur un an entre janvier et novembre, contribuant pour 10 points de pourcentage à la croissance globale des bénéfices des grandes entreprises industrielles.",
+          "why": "Les bénéfices industriels progressent encore à un rythme à deux chiffres, mais novembre a nettement ralenti, et l'électronique ainsi que les industries liées à l'intelligence artificielle y ont fortement contribué, ce qui rend ces données importantes pour juger si la reprise industrielle chinoise est équilibrée.",
+          "tags": [
+            "Chine",
+            "bénéfices industriels",
+            "intelligence artificielle",
+            "économie"
+          ]
+        },
+        "hi": {
+          "title": "चीन के राष्ट्रीय सांख्यिकी ब्यूरो ने रविवार को कहा कि 2026 के जनवरी-नवंबर में प्रमुख औद्योगिक उद्यमों का मुनाफा सालाना 14.8% बढ़ा, जो जनवरी-अक्टूबर की 16% वृद्धि से धीमा है; अकेले नवंबर में यह सालाना 4.9% बढ़ा",
+          "location": "चीन · बीजिंग",
+          "summary": "चीन के राष्ट्रीय सांख्यिकी ब्यूरो ने रविवार को कहा कि जिन औद्योगिक उद्यमों की वार्षिक मुख्य कारोबारी आय कम से कम 2 करोड़ युआन है, उनका मुनाफा 2026 के जनवरी-नवंबर में सालाना 14.8% बढ़ा, जबकि जनवरी-अक्टूबर में वृद्धि 16% थी। अकेले नवंबर में मुनाफा एक साल पहले की तुलना में 4.9% बढ़ा, जबकि अक्टूबर में यह 20.1% था। ब्यूरो के सांख्यिकीविद यू वेइनिंग ने कहा कि पहले 11 महीनों में औद्योगिक उत्पादन कुल मिलाकर स्थिर रहा और नए विकास कारक तेजी से बढ़े, जिससे प्रमुख औद्योगिक उद्यमों के मुनाफे में दो अंकों की वृद्धि बनी रही। उन्होंने कहा कि इलेक्ट्रॉनिक्स क्षेत्र मुनाफा वृद्धि का प्रमुख योगदानकर्ता था, क्योंकि कृत्रिम बुद्धिमत्ता आपूर्ति श्रृंखला में बढ़ती मांग ने वहां की कमाई बढ़ाई, और जनवरी-नवंबर में इलेक्ट्रॉनिक्स का मुनाफा सालाना दोगुना हुआ, जिससे प्रमुख औद्योगिक उद्यमों के कुल मुनाफा वृद्धि में 10 प्रतिशत अंक का योगदान मिला।",
+          "why": "औद्योगिक मुनाफा अब भी दो अंकों की दर से बढ़ रहा है, लेकिन नवंबर में वृद्धि साफ धीमी हुई, और इलेक्ट्रॉनिक्स तथा एआई से जुड़े उद्योगों का योगदान बड़ा रहा, इसलिए यह आंकड़ा यह देखने के लिए महत्वपूर्ण है कि चीन की औद्योगिक बहाली संतुलित है या नहीं।",
+          "tags": [
+            "चीन",
+            "औद्योगिक मुनाफा",
+            "कृत्रिम बुद्धिमत्ता",
+            "अर्थव्यवस्था"
+          ]
+        },
+        "ar": {
+          "title": "قال المكتب الوطني للإحصاء في الصين يوم الأحد إن أرباح الشركات الصناعية الكبرى ارتفعت 14.8% على أساس سنوي في الفترة من يناير إلى نوفمبر 2026، وهو أبطأ من زيادة 16% في الفترة من يناير إلى أكتوبر؛ وفي نوفمبر وحده ارتفعت 4.9% على أساس سنوي",
+          "location": "الصين · بكين",
+          "summary": "قال المكتب الوطني للإحصاء في الصين يوم الأحد إن الشركات الصناعية التي لا يقل دخلها السنوي من النشاط الرئيسي عن 20 مليون يوان سجلت زيادة في الأرباح بنسبة 14.8% على أساس سنوي في الفترة من يناير إلى نوفمبر 2026، بعد زيادة 16% في الفترة من يناير إلى أكتوبر. وفي نوفمبر وحده ارتفعت الأرباح 4.9% مقارنة بالعام السابق، مقابل 20.1% في أكتوبر. وقال الإحصائي في المكتب يو وي نينغ إن الإنتاج الصناعي ظل مستقراً عموماً في الأشهر الـ11 الأولى وإن محركات النمو الجديدة توسعت بسرعة، ما دعم نمواً من رقمين في أرباح الشركات الصناعية الكبرى. وأشار إلى أن قطاع الإلكترونيات كان مساهماً رئيسياً، إذ رفعت زيادة الطلب عبر سلسلة توريد الذكاء الاصطناعي أرباحه، وأن أرباح الإلكترونيات تضاعفت على أساس سنوي في الفترة من يناير إلى نوفمبر، مساهمة بـ10 نقاط مئوية في النمو الإجمالي لأرباح الشركات الصناعية الكبرى.",
+          "why": "ما زالت الأرباح الصناعية تنمو بوتيرة من رقمين، لكن نوفمبر تباطأ بوضوح، وكانت مساهمة الإلكترونيات والصناعات المرتبطة بالذكاء الاصطناعي كبيرة، ما يجعل البيانات مهمة لتقييم ما إذا كان التعافي الصناعي في الصين متوازناً.",
+          "tags": [
+            "الصين",
+            "الأرباح الصناعية",
+            "الذكاء الاصطناعي",
+            "الاقتصاد"
+          ]
+        },
+        "ja": {
+          "title": "中国国家統計局は日曜日、2026年1～11月の一定規模以上の工業企業の利益が前年同期比14.8%増えたと発表した。1～10月の16%増より伸びは鈍く、11月単月は前年同月比4.9%増だった",
+          "location": "中国 · 北京",
+          "summary": "中国国家統計局は日曜日、年間の主業務収入が2000万元以上の工業企業について、2026年1～11月の利益が前年同期比14.8%増えたと発表した。1～10月は16%増だった。11月単月の利益は前年同月比4.9%増え、10月は20.1%増だった。同局の統計師、于衛寧氏は、最初の11カ月は工業生産がおおむね安定し、新たな成長動力が速く拡大して、一定規模以上の工業企業の利益の2桁成長を支えたと述べた。同氏は、人工知能のサプライチェーン全体で需要が高まり電子産業の収益を押し上げたとして、電子産業が利益成長の主な寄与要因だったと指摘し、1～11月の電子産業の利益は前年同期比で倍増し、一定規模以上の工業企業の利益成長を10パーセントポイント押し上げたと述べた。",
+          "why": "工業利益はなお2桁の伸びを保っているが、11月は明らかに鈍化し、電子産業や人工知能関連産業の寄与が大きいため、中国の工業回復が均衡しているかを見るうえで重要なデータとなる。",
+          "tags": [
+            "中国",
+            "工業利益",
+            "人工知能",
+            "経済"
+          ]
+        },
+        "ko": {
+          "title": "중국 국가통계국은 일요일 2026년 1~11월 규모 이상 공업기업 이윤이 전년 동기 대비 14.8% 늘었다고 발표했다. 1~10월의 16% 증가보다 둔화했고, 11월 한 달만 보면 전년 동월 대비 4.9% 늘었다",
+          "location": "중국 · 베이징",
+          "summary": "중국 국가통계국은 일요일 연간 주요 사업 수입이 2000만 위안 이상인 공업기업의 2026년 1~11월 이윤이 전년 동기 대비 14.8% 늘었다고 발표했다. 1~10월에는 16% 증가했다. 11월 한 달 이윤은 1년 전보다 4.9% 늘었고, 10월은 20.1% 증가했다. 통계국 통계사 위웨이닝은 첫 11개월 동안 공업 생산이 대체로 안정적이었고 새로운 성장 동력이 빠르게 확대돼 규모 이상 공업기업 이윤의 두 자릿수 증가를 뒷받침했다고 말했다. 그는 인공지능 공급망 전반의 수요 증가가 전자 산업 수익을 끌어올렸다며 전자 산업이 이윤 증가의 주요 기여 요인이었다고 지적했고, 1~11월 전자 산업 이윤은 전년 동기 대비 두 배로 늘어 규모 이상 공업기업 이윤 증가에 10%포인트를 기여했다고 밝혔다.",
+          "why": "공업 이윤은 여전히 두 자릿수 증가를 유지하지만 11월에는 뚜렷이 둔화했고, 전자 및 인공지능 관련 산업의 기여가 커서 중국 공업 회복이 균형적인지 판단하는 데 중요한 자료다.",
+          "tags": [
+            "중국",
+            "공업 이윤",
+            "인공지능",
+            "경제"
+          ]
+        },
+        "id": {
+          "title": "Biro Statistik Nasional China mengatakan pada Minggu bahwa laba perusahaan industri besar naik 14,8% secara tahunan pada Januari-November 2026, lebih lambat daripada kenaikan 16% pada Januari-Oktober; laba pada November saja naik 4,9% secara tahunan",
+          "location": "China · Beijing",
+          "summary": "Biro Statistik Nasional China mengatakan pada Minggu bahwa perusahaan industri dengan pendapatan usaha utama tahunan minimal 20 juta yuan mencatat kenaikan laba 14,8% secara tahunan pada Januari-November 2026, setelah kenaikan 16% pada Januari-Oktober. Laba pada November saja naik 4,9% dibanding setahun sebelumnya, dibandingkan 20,1% pada Oktober. Statistikawan biro Yu Weining mengatakan produksi industri secara umum tetap stabil dalam 11 bulan pertama dan pendorong pertumbuhan baru berkembang cepat, sehingga menopang pertumbuhan laba dua digit pada perusahaan industri besar. Ia mengatakan sektor elektronik menjadi penyumbang utama, karena meningkatnya permintaan di seluruh rantai pasok kecerdasan buatan menaikkan pendapatan di sana, dan laba elektronik berlipat dua secara tahunan pada Januari-November, menyumbang 10 poin persentase terhadap pertumbuhan laba keseluruhan perusahaan industri besar.",
+          "why": "Laba industri masih tumbuh dua digit, tetapi November melambat tajam, dan industri elektronik serta yang terkait kecerdasan buatan menyumbang besar, sehingga data ini penting untuk menilai apakah pemulihan industri China seimbang.",
+          "tags": [
+            "China",
+            "laba industri",
+            "kecerdasan buatan",
+            "ekonomi"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "南苏丹",
+        "直升机",
+        "瓦拉卜",
+        "事故"
+      ],
+      "why": "一次造成15人死亡的军用直升机事故，发生在地方社区暴力背景下，也暴露南苏丹偏远地区伤员后送和航空安全的脆弱。",
+      "id": "2136857986517614682",
+      "title": "【南苏丹·通季】南苏丹人民国防军发言人卢尔·鲁艾·科昂周六确认，一架军方直升机圣诞日在瓦拉卜州通季东县空中爆炸，机上15人全部遇难",
+      "location": "南苏丹·通季",
+      "summary": "南苏丹人民国防军发言人卢尔·鲁艾·科昂少将周六发表声明说，一架军方直升机在瓦拉卜州发生致命坠毁，造成15人死亡。遇难者包括4名机组人员、7名国家安全局内部安全局人员和4名平民。军方称，直升机圣诞日从通季北县阿拉贝克村起飞，运送在当地社区冲突中受伤的士兵和平民返回朱巴，途中出现技术故障，在罗米奇简易机场紧急降落后问题只得到部分处理，再次起飞后在空中爆炸。军方已请求联合国南苏丹特派团协助运回遗体，并称将成立调查委员会查明原因。",
+      "publishedAt": "2026-12-27T12:05:00+08:00",
+      "url": "https://x.com/TGEThGlobalEye/status/2136857986517614682",
+      "lat": 7.2739,
+      "lng": 28.6822,
+      "i18n": {
+        "en": {
+          "title": "South Sudan People's Defence Forces spokesman Lul Ruai Koang confirmed on Saturday that a military helicopter exploded in mid-air on Christmas Day in Tonj East County, Warrap State, killing all 15 people aboard",
+          "location": "South Sudan · Tonj",
+          "summary": "South Sudan People's Defence Forces spokesman Maj. Gen. Lul Ruai Koang said in a statement on Saturday that a military helicopter crash in Warrap State killed 15 people. The dead included 4 crew members, 7 personnel from the Internal Security Bureau of the National Security Service, and 4 civilians. The army said the helicopter took off on Christmas Day from Alabek village in Tonj North County, carrying soldiers and civilians wounded in local communal violence back toward Juba. It developed a technical problem, made an emergency landing at Romic airstrip, and the problem was only partly fixed before it took off again and exploded in mid-air. The army asked the United Nations Mission in South Sudan to help recover the remains and said an investigation committee would be set up to determine the cause.",
+          "why": "A military helicopter accident that killed 15 people occurred against a backdrop of local communal violence, and it also exposes the fragility of casualty evacuation and aviation safety in remote parts of South Sudan.",
+          "tags": [
+            "South Sudan",
+            "helicopter",
+            "Warrap",
+            "accident"
+          ]
+        },
+        "es": {
+          "title": "El portavoz de las Fuerzas de Defensa del Pueblo de Sudán del Sur, Lul Ruai Koang, confirmó el sábado que un helicóptero militar explotó en el aire el día de Navidad en el condado de Tonj East, estado de Warrap, y murieron las 15 personas a bordo",
+          "location": "Sudán del Sur · Tonj",
+          "summary": "El portavoz de las Fuerzas de Defensa del Pueblo de Sudán del Sur, el general de división Lul Ruai Koang, dijo en un comunicado el sábado que el accidente de un helicóptero militar en el estado de Warrap mató a 15 personas. Entre los muertos había 4 miembros de la tripulación, 7 agentes de la Oficina de Seguridad Interna del Servicio Nacional de Seguridad y 4 civiles. El ejército dijo que el helicóptero despegó el día de Navidad de la aldea de Alabek, en el condado de Tonj North, para llevar de regreso hacia Juba a soldados y civiles heridos en violencia comunitaria local. Tuvo un problema técnico, hizo un aterrizaje de emergencia en la pista de Romic, y el problema solo se resolvió en parte antes de despegar de nuevo y explotar en el aire. El ejército pidió a la Misión de las Naciones Unidas en Sudán del Sur ayuda para recuperar los restos y dijo que se crearía un comité de investigación para determinar la causa.",
+          "why": "Un accidente de helicóptero militar que mató a 15 personas ocurrió en un contexto de violencia comunitaria local, y también deja ver la fragilidad de la evacuación de heridos y de la seguridad aérea en zonas remotas de Sudán del Sur.",
+          "tags": [
+            "Sudán del Sur",
+            "helicóptero",
+            "Warrap",
+            "accidente"
+          ]
+        },
+        "fr": {
+          "title": "Le porte-parole des Forces de défense du peuple du Soudan du Sud, Lul Ruai Koang, a confirmé samedi qu’un hélicoptère militaire avait explosé en vol le jour de Noël dans le comté de Tonj East, dans l’État de Warrap, tuant les 15 personnes à bord",
+          "location": "Soudan du Sud · Tonj",
+          "summary": "Le porte-parole des Forces de défense du peuple du Soudan du Sud, le général de division Lul Ruai Koang, a déclaré samedi dans un communiqué qu’un accident d’hélicoptère militaire dans l’État de Warrap avait tué 15 personnes. Parmi les morts figuraient 4 membres d’équipage, 7 personnels du Bureau de la sécurité intérieure du Service national de sécurité et 4 civils. L’armée a dit que l’hélicoptère avait décollé le jour de Noël du village d’Alabek, dans le comté de Tonj North, pour ramener vers Juba des soldats et des civils blessés dans des violences communautaires locales. Il a rencontré un problème technique, a effectué un atterrissage d’urgence sur la piste de Romic, et le problème n’a été que partiellement réglé avant qu’il ne redécolle et n’explose en vol. L’armée a demandé à la Mission des Nations unies au Soudan du Sud d’aider à récupérer les dépouilles et a dit qu’un comité d’enquête serait créé pour déterminer la cause.",
+          "why": "Un accident d’hélicoptère militaire ayant tué 15 personnes s’est produit dans un contexte de violences communautaires locales, et il révèle aussi la fragilité de l’évacuation des blessés et de la sécurité aérienne dans les zones reculées du Soudan du Sud.",
+          "tags": [
+            "Soudan du Sud",
+            "hélicoptère",
+            "Warrap",
+            "accident"
+          ]
+        },
+        "hi": {
+          "title": "दक्षिण सूडान पीपुल्स डिफेंस फोर्सेज के प्रवक्ता लुल रुआई कोआंग ने शनिवार को पुष्टि की कि क्रिसमस के दिन वारराप राज्य के टोंज ईस्ट काउंटी में एक सैन्य हेलीकॉप्टर हवा में फट गया, और उसमें सवार सभी 15 लोग मारे गए",
+          "location": "दक्षिण सूडान · टोंज",
+          "summary": "दक्षिण सूडान पीपुल्स डिफेंस फोर्सेज के प्रवक्ता मेजर जनरल लुल रुआई कोआंग ने शनिवार को एक बयान में कहा कि वारराप राज्य में एक सैन्य हेलीकॉप्टर दुर्घटना में 15 लोग मारे गए। मृतकों में 4 चालक दल के सदस्य, राष्ट्रीय सुरक्षा सेवा के आंतरिक सुरक्षा ब्यूरो के 7 कर्मी और 4 नागरिक शामिल थे। सेना ने कहा कि हेलीकॉप्टर क्रिसमस के दिन टोंज नॉर्थ काउंटी के अलाबेक गांव से उड़ा था और स्थानीय सामुदायिक हिंसा में घायल सैनिकों और नागरिकों को जुबा की ओर ले जा रहा था। रास्ते में तकनीकी खराबी आई, रोमिक हवाई पट्टी पर आपात लैंडिंग हुई, और समस्या केवल आंशिक रूप से ठीक होने के बाद वह फिर उड़ा और हवा में फट गया। सेना ने संयुक्त राष्ट्र दक्षिण सूडान मिशन से शव लाने में मदद मांगी और कहा कि कारण पता लगाने के लिए जांच समिति बनाई जाएगी।",
+          "why": "15 लोगों की जान लेने वाली सैन्य हेलीकॉप्टर दुर्घटना स्थानीय सामुदायिक हिंसा की पृष्ठभूमि में हुई, और यह दक्षिण सूडान के दूरदराज इलाकों में घायलों को निकालने और विमानन सुरक्षा की कमजोरी भी दिखाती है।",
+          "tags": [
+            "दक्षिण सूडान",
+            "हेलीकॉप्टर",
+            "वारराप",
+            "दुर्घटना"
+          ]
+        },
+        "ar": {
+          "title": "أكد المتحدث باسم قوات دفاع شعب جنوب السودان لول رواي كوانغ يوم السبت أن مروحية عسكرية انفجرت في الجو يوم عيد الميلاد في مقاطعة تونج الشرقية بولاية واراب، ما أسفر عن مقتل جميع الأشخاص الـ15 الذين كانوا على متنها",
+          "location": "جنوب السودان · تونج",
+          "summary": "قال المتحدث باسم قوات دفاع شعب جنوب السودان اللواء لول رواي كوانغ في بيان يوم السبت إن تحطم مروحية عسكرية في ولاية واراب أسفر عن مقتل 15 شخصاً. وشمل القتلى 4 من أفراد الطاقم و7 من عناصر مكتب الأمن الداخلي في جهاز الأمن الوطني و4 مدنيين. وقال الجيش إن المروحية أقلعت يوم عيد الميلاد من قرية ألابيك في مقاطعة تونج الشمالية، وكانت تنقل جنوداً ومدنيين أصيبوا في عنف مجتمعي محلي في طريق العودة إلى جوبا. وظهرت مشكلة فنية، فهبطت اضطرارياً في مهبط روميتش، ولم تُعالج المشكلة إلا جزئياً قبل أن تقلع مجدداً وتنفجر في الجو. وطلب الجيش من بعثة الأمم المتحدة في جنوب السودان المساعدة في نقل الجثامين، وقال إنه سيتم تشكيل لجنة تحقيق لتحديد السبب.",
+          "why": "وقع حادث مروحية عسكرية أودى بحياة 15 شخصاً في ظل عنف مجتمعي محلي، وهو يكشف أيضاً هشاشة إجلاء المصابين وسلامة الطيران في المناطق النائية من جنوب السودان.",
+          "tags": [
+            "جنوب السودان",
+            "مروحية",
+            "واراب",
+            "حادث"
+          ]
+        },
+        "ja": {
+          "title": "南スーダン人民防衛軍のルル・ルアイ・コアン報道官は土曜日、クリスマスの日にワラップ州トンジ東部郡で軍のヘリコプターが空中で爆発し、乗っていた15人全員が死亡したと確認した",
+          "location": "南スーダン · トンジ",
+          "summary": "南スーダン人民防衛軍の報道官ルル・ルアイ・コアン少将は土曜日の声明で、ワラップ州で軍のヘリコプターが墜落し15人が死亡したと述べた。死者には乗員4人、国家保安局の国内保安部の職員7人、民間人4人が含まれた。軍によると、ヘリはクリスマスの日にトンジ北部郡のアラベク村を離陸し、地元の共同体間暴力で負傷した兵士と民間人をジュバへ運ぶ途中だった。途中で技術的な問題が生じ、ロミチの滑走路に緊急着陸し、問題は一部しか解消されないまま再び離陸した後、空中で爆発した。軍は国連南スーダン派遣団に遺体の回収支援を求め、原因を調べる調査委員会を設けると述べた。",
+          "why": "15人が死亡した軍用ヘリの事故は地元の共同体間暴力を背景に起きており、南スーダンの遠隔地における負傷者搬送と航空安全の脆弱さも示している。",
+          "tags": [
+            "南スーダン",
+            "ヘリコプター",
+            "ワラップ",
+            "事故"
+          ]
+        },
+        "ko": {
+          "title": "남수단 인민방위군 대변인 룰 루아이 코앙은 토요일, 크리스마스에 와랍주 통지 동부 카운티에서 군 헬리콥터가 공중에서 폭발해 탑승자 15명이 모두 숨졌다고 확인했다",
+          "location": "남수단 · 통지",
+          "summary": "남수단 인민방위군 대변인 룰 루아이 코앙 소장은 토요일 성명에서 와랍주에서 군 헬리콥터가 추락해 15명이 숨졌다고 밝혔다. 사망자에는 승무원 4명, 국가안보국 내부보안국 요원 7명, 민간인 4명이 포함됐다. 군은 헬리콥터가 크리스마스에 통지 북부 카운티 알라베크 마을에서 이륙해 지역 공동체 폭력으로 다친 군인과 민간인을 주바로 옮기던 중이었다고 밝혔다. 도중에 기술적 문제가 생겨 로미치 활주로에 비상 착륙했고, 문제가 일부만 해결된 뒤 다시 이륙한 다음 공중에서 폭발했다. 군은 유엔 남수단 임무단에 시신 수습 지원을 요청했고, 원인을 밝히기 위한 조사위원회를 구성하겠다고 밝혔다.",
+          "why": "15명이 숨진 군용 헬리콥터 사고는 지역 공동체 폭력을 배경으로 일어났고, 남수단 외딴 지역의 부상자 후송과 항공 안전이 취약하다는 점도 드러낸다.",
+          "tags": [
+            "남수단",
+            "헬리콥터",
+            "와랍",
+            "사고"
+          ]
+        },
+        "id": {
+          "title": "Juru bicara Pasukan Pertahanan Rakyat Sudan Selatan Lul Ruai Koang mengonfirmasi pada Sabtu bahwa sebuah helikopter militer meledak di udara pada Hari Natal di County Tonj East, Negara Bagian Warrap, menewaskan seluruh 15 orang di dalamnya",
+          "location": "Sudan Selatan · Tonj",
+          "summary": "Juru bicara Pasukan Pertahanan Rakyat Sudan Selatan Mayor Jenderal Lul Ruai Koang mengatakan dalam pernyataan pada Sabtu bahwa kecelakaan helikopter militer di Negara Bagian Warrap menewaskan 15 orang. Korban termasuk 4 awak, 7 personel Biro Keamanan Internal dari Dinas Keamanan Nasional, dan 4 warga sipil. Militer mengatakan helikopter itu lepas landas pada Hari Natal dari desa Alabek di County Tonj North, membawa tentara dan warga sipil yang terluka dalam kekerasan komunal setempat kembali menuju Juba. Helikopter mengalami masalah teknis, mendarat darurat di landasan Romic, dan masalah itu hanya diperbaiki sebagian sebelum lepas landas lagi lalu meledak di udara. Militer meminta Misi Perserikatan Bangsa-Bangsa di Sudan Selatan membantu mengambil jenazah dan mengatakan komite investigasi akan dibentuk untuk menentukan penyebabnya.",
+          "why": "Kecelakaan helikopter militer yang menewaskan 15 orang terjadi dengan latar kekerasan komunal setempat, dan juga memperlihatkan kerentanan evakuasi korban serta keselamatan penerbangan di wilayah terpencil Sudan Selatan.",
+          "tags": [
+            "Sudan Selatan",
+            "helikopter",
+            "Warrap",
+            "kecelakaan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "尼日利亚",
+        "包奇",
+        "踩踏",
+        "圣诞"
+      ],
+      "why": "节日援助发放现场连续发生致命踩踏，反映出尼日利亚贫困和食品价格压力下人群聚集的安全风险。",
+      "id": "2136923756241240342",
+      "title": "【尼日利亚·包奇】路透社援引州长称，尼日利亚北部包奇州一场准备发放圣诞礼物的集会发生人群挤压，至少20人死亡、多人受伤；英国广播公司援引警方称死亡人数至少21人",
+      "location": "尼日利亚·包奇",
+      "summary": "路透社援引包奇州州长报道，尼日利亚北部包奇州周六一场准备发放礼物的圣诞活动发生人群挤压，至少20人死亡、多人受伤。英国广播公司援引包奇州警察司令部称，至少21人死亡，事发地点在州政府大楼，数千人聚集领取食品和圣诞礼物。尼日利亚北部基督教协会主席约翰·哈亚布牧师对英国广播公司说，入口大门尚未打开时人群开始涌动，多名妇女和儿童死亡。警方已下令调查事发经过并确认伤亡人数；国际特赦组织呼吁调查，并把悲剧部分归因于贫困加剧和食品价格上涨。前一天，南部卡拉巴尔两起挤压事件已造成至少19人死亡。",
+      "publishedAt": "2026-12-27T12:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2136923756241240342",
+      "lat": 10.3158,
+      "lng": 9.8442,
+      "i18n": {
+        "en": {
+          "title": "Reuters, citing the governor, said a crowd crush at a gathering to distribute Christmas gifts in Bauchi State in northern Nigeria killed at least 20 people and injured several; the BBC, citing police, said at least 21 people were killed",
+          "location": "Nigeria · Bauchi",
+          "summary": "Reuters, citing the Bauchi State governor, reported that a crowd crush at a Christmas event where gifts were to be distributed in Bauchi State in northern Nigeria on Saturday killed at least 20 people and injured several. The BBC, citing the Bauchi State Police Command, said at least 21 people were killed, that the incident happened at the state government house, and that thousands had gathered to collect food and Christmas gifts. Rev John Hayab, president of the Christian Association of Nigeria in northern Nigeria, told the BBC that the crowd surged before the entrance gate had been opened, and that several women and children died. Police ordered an investigation into what happened and to confirm the casualties; Amnesty International called for an investigation and partly blamed the tragedy on worsening poverty and rising food prices. A day earlier, two crushes in Calabar in the south had killed at least 19 people.",
+          "why": "Deadly stampedes at holiday aid distributions, coming one after another, reflect the safety risks of crowd gatherings in Nigeria amid poverty and pressure from food prices.",
+          "tags": [
+            "Nigeria",
+            "Bauchi",
+            "stampede",
+            "Christmas"
+          ]
+        },
+        "es": {
+          "title": "Reuters, citando al gobernador, dijo que una avalancha en una reunión para repartir regalos de Navidad en el estado de Bauchi, en el norte de Nigeria, mató al menos a 20 personas e hirió a varias; la BBC, citando a la policía, dijo que murieron al menos 21 personas",
+          "location": "Nigeria · Bauchi",
+          "summary": "Reuters, citando al gobernador del estado de Bauchi, informó de que una avalancha en un acto navideño en el que se iban a repartir regalos en el estado de Bauchi, en el norte de Nigeria, el sábado, mató al menos a 20 personas e hirió a varias. La BBC, citando al mando policial del estado de Bauchi, dijo que murieron al menos 21 personas, que el incidente ocurrió en la casa de gobierno estatal y que miles de personas se habían reunido para recoger alimentos y regalos de Navidad. El reverendo John Hayab, presidente de la Asociación Cristiana de Nigeria en el norte del país, dijo a la BBC que la multitud se precipitó antes de que se abriera la puerta de entrada, y que murieron varias mujeres y niños. La policía ordenó una investigación sobre lo ocurrido y para confirmar las víctimas; Amnistía Internacional pidió una investigación y atribuyó en parte la tragedia al empeoramiento de la pobreza y al alza de los precios de los alimentos. Un día antes, dos avalanchas en Calabar, en el sur, habían matado al menos a 19 personas.",
+          "why": "Las estampidas mortales en repartos de ayuda festiva, una tras otra, reflejan los riesgos de seguridad de las aglomeraciones en Nigeria en medio de la pobreza y la presión de los precios de los alimentos.",
+          "tags": [
+            "Nigeria",
+            "Bauchi",
+            "estampida",
+            "Navidad"
+          ]
+        },
+        "fr": {
+          "title": "Reuters, citant le gouverneur, a indiqué qu’une bousculade lors d’un rassemblement destiné à distribuer des cadeaux de Noël dans l’État de Bauchi, dans le nord du Nigeria, avait tué au moins 20 personnes et en avait blessé plusieurs ; la BBC, citant la police, a indiqué qu’au moins 21 personnes avaient été tuées",
+          "location": "Nigeria · Bauchi",
+          "summary": "Reuters, citant le gouverneur de l’État de Bauchi, a rapporté qu’une bousculade lors d’un événement de Noël où des cadeaux devaient être distribués dans l’État de Bauchi, dans le nord du Nigeria, samedi, avait tué au moins 20 personnes et en avait blessé plusieurs. La BBC, citant le commandement de police de l’État de Bauchi, a indiqué qu’au moins 21 personnes avaient été tuées, que l’incident s’était produit à la résidence du gouvernement de l’État et que des milliers de personnes s’étaient rassemblées pour recevoir de la nourriture et des cadeaux de Noël. Le révérend John Hayab, président de l’Association chrétienne du Nigeria dans le nord du pays, a dit à la BBC que la foule s’était précipitée avant l’ouverture de la porte d’entrée, et que plusieurs femmes et enfants étaient morts. La police a ordonné une enquête sur les circonstances et pour confirmer le nombre de victimes ; Amnesty International a demandé une enquête et a en partie attribué la tragédie à l’aggravation de la pauvreté et à la hausse des prix alimentaires. La veille, deux bousculades à Calabar, dans le sud, avaient tué au moins 19 personnes.",
+          "why": "Des mouvements de foule mortels lors de distributions d’aide pendant les fêtes, survenus coup sur coup, reflètent les risques de sécurité des rassemblements au Nigeria dans un contexte de pauvreté et de pression des prix alimentaires.",
+          "tags": [
+            "Nigeria",
+            "Bauchi",
+            "bousculade",
+            "Noël"
+          ]
+        },
+        "hi": {
+          "title": "रॉयटर्स ने राज्यपाल के हवाले से कहा कि उत्तरी नाइजीरिया के बाउची राज्य में क्रिसमस उपहार बांटने के लिए जुटी भीड़ में भगदड़ से कम से कम 20 लोग मारे गए और कई घायल हुए; बीबीसी ने पुलिस के हवाले से कहा कि कम से कम 21 लोगों की मौत हुई",
+          "location": "नाइजीरिया · बाउची",
+          "summary": "रॉयटर्स ने बाउची राज्य के राज्यपाल के हवाले से बताया कि शनिवार को उत्तरी नाइजीरिया के बाउची राज्य में उपहार बांटने वाले क्रिसमस कार्यक्रम में भगदड़ से कम से कम 20 लोग मारे गए और कई घायल हुए। बीबीसी ने बाउची राज्य पुलिस कमान के हवाले से कहा कि कम से कम 21 लोगों की मौत हुई, घटना राज्य सरकार भवन में हुई, और हजारों लोग भोजन और क्रिसमस उपहार लेने के लिए जुटे थे। उत्तरी नाइजीरिया में क्रिश्चियन एसोसिएशन ऑफ नाइजीरिया के अध्यक्ष रेवरेंड जॉन हयाब ने बीबीसी से कहा कि प्रवेश द्वार खुलने से पहले भीड़ उमड़ पड़ी, और कई महिलाएं और बच्चे मारे गए। पुलिस ने घटना की जांच और हताहतों की संख्या की पुष्टि का आदेश दिया; एमनेस्टी इंटरनेशनल ने जांच की मांग की और त्रासदी का कुछ कारण बढ़ती गरीबी और खाद्य कीमतों को बताया। एक दिन पहले दक्षिण के कैलाबार में दो भगदड़ों में कम से कम 19 लोग मारे गए थे।",
+          "why": "त्योहारों पर सहायता वितरण के दौरान लगातार हुई जानलेवा भगदड़ें, गरीबी और खाद्य कीमतों के दबाव के बीच नाइजीरिया में भीड़ जुटने के सुरक्षा जोखिम को दिखाती हैं।",
+          "tags": [
+            "नाइजीरिया",
+            "बाउची",
+            "भगदड़",
+            "क्रिसमस"
+          ]
+        },
+        "ar": {
+          "title": "قالت رويترز نقلاً عن الحاكم إن تدافعاً في تجمع لتوزيع هدايا عيد الميلاد في ولاية باوتشي شمال نيجيريا أسفر عن مقتل 20 شخصاً على الأقل وإصابة عدة آخرين؛ وقالت بي بي سي نقلاً عن الشرطة إن 21 شخصاً على الأقل قتلوا",
+          "location": "نيجيريا · باوتشي",
+          "summary": "ذكرت رويترز نقلاً عن حاكم ولاية باوتشي أن تدافعاً في فعالية لعيد الميلاد كان مقرراً فيها توزيع هدايا في ولاية باوتشي شمال نيجيريا يوم السبت أسفر عن مقتل 20 شخصاً على الأقل وإصابة عدة آخرين. وقالت بي بي سي نقلاً عن قيادة شرطة ولاية باوتشي إن 21 شخصاً على الأقل قتلوا، وإن الحادث وقع في مقر حكومة الولاية، وإن آلافاً تجمعوا للحصول على طعام وهدايا عيد الميلاد. وقال القس جون هاياب، رئيس الرابطة المسيحية في نيجيريا في شمال البلاد، لبي بي سي إن الحشد اندفع قبل فتح بوابة المدخل، وإن عدة نساء وأطفال قتلوا. وأمرت الشرطة بالتحقيق في ما حدث وبتأكيد عدد الضحايا؛ ودعت منظمة العفو الدولية إلى تحقيق ونسبت المأساة جزئياً إلى تفاقم الفقر وارتفاع أسعار الغذاء. وقبل يوم واحد، أسفر تدافعان في كالابار جنوب البلاد عن مقتل 19 شخصاً على الأقل.",
+          "why": "حوادث التدافع المميتة المتتالية في مواقع توزيع المساعدات خلال الأعياد تعكس مخاطر السلامة عند تجمع الحشود في نيجيريا في ظل الفقر وضغط أسعار الغذاء.",
+          "tags": [
+            "نيجيريا",
+            "باوتشي",
+            "تدافع",
+            "عيد الميلاد"
+          ]
+        },
+        "ja": {
+          "title": "ロイターは州知事の話として、ナイジェリア北部バウチ州でクリスマスの贈り物を配る集まりで群衆の圧迫が起き、少なくとも20人が死亡し数人が負傷したと報じた。BBCは警察の話として死者は少なくとも21人だとした",
+          "location": "ナイジェリア · バウチ",
+          "summary": "ロイターはバウチ州知事の話として、土曜日にナイジェリア北部バウチ州で贈り物を配る予定だったクリスマス行事で群衆の圧迫が起き、少なくとも20人が死亡し数人が負傷したと報じた。BBCはバウチ州警察の話として、少なくとも21人が死亡し、現場は州政府庁舎で、数千人が食料とクリスマスの贈り物を受け取るために集まっていたと伝えた。ナイジェリア北部のナイジェリア・キリスト教協会会長ジョン・ハヤブ牧師はBBCに、入口の門が開く前に群衆が押し寄せ、複数の女性と子どもが死亡したと述べた。警察は経緯の調査と死傷者数の確認を命じた。アムネスティ・インターナショナルは調査を求め、悲劇の一因を貧困の悪化と食料価格の上昇に求めた。その前日、南部カラバルでは2件の圧迫事故で少なくとも19人が死亡していた。",
+          "why": "祝日の支援物資配布の場で致命的な将棋倒しが相次いでおり、貧困と食料価格の圧力の下でナイジェリアの群衆の集まりに安全上のリスクがあることを示している。",
+          "tags": [
+            "ナイジェリア",
+            "バウチ",
+            "将棋倒し",
+            "クリスマス"
+          ]
+        },
+        "ko": {
+          "title": "로이터는 주지사를 인용해 나이지리아 북부 바우치주에서 크리스마스 선물을 나눠 주려던 모임에서 군중 압사가 일어나 최소 20명이 숨지고 여러 명이 다쳤다고 전했다. BBC는 경찰을 인용해 최소 21명이 숨졌다고 보도했다",
+          "location": "나이지리아 · 바우치",
+          "summary": "로이터는 바우치주 주지사를 인용해 토요일 나이지리아 북부 바우치주에서 선물을 나눠 줄 예정이던 크리스마스 행사에서 군중 압사가 일어나 최소 20명이 숨지고 여러 명이 다쳤다고 전했다. BBC는 바우치주 경찰 사령부를 인용해 최소 21명이 숨졌고, 사고는 주 정부 청사에서 났으며, 수천 명이 식량과 크리스마스 선물을 받으러 모였다고 전했다. 나이지리아 북부 나이지리아 기독교협회 회장 존 하야브 목사는 BBC에 입구 문이 열리기 전에 군중이 몰렸고 여러 여성과 어린이가 숨졌다고 말했다. 경찰은 경위 조사와 사상자 수 확인을 지시했다. 국제앰네스티는 조사를 촉구하며 비극의 일부를 악화하는 빈곤과 식량 가격 상승 탓으로 돌렸다. 하루 전 남부 칼라바르에서는 압사 사고 두 건으로 최소 19명이 숨졌다.",
+          "why": "명절 구호품 배급 현장에서 치명적인 압사 사고가 잇따르면서, 빈곤과 식량 가격 압박 속에서 나이지리아의 군중 모임에 안전 위험이 있음을 보여 준다.",
+          "tags": [
+            "나이지리아",
+            "바우치",
+            "압사",
+            "크리스마스"
+          ]
+        },
+        "id": {
+          "title": "Reuters, mengutip gubernur, mengatakan desakan massa di sebuah pertemuan untuk membagikan hadiah Natal di Negara Bagian Bauchi, Nigeria utara, menewaskan sedikitnya 20 orang dan melukai beberapa orang; BBC, mengutip polisi, mengatakan sedikitnya 21 orang tewas",
+          "location": "Nigeria · Bauchi",
+          "summary": "Reuters, mengutip gubernur Negara Bagian Bauchi, melaporkan bahwa desakan massa di sebuah acara Natal yang akan membagikan hadiah di Negara Bagian Bauchi, Nigeria utara, pada Sabtu menewaskan sedikitnya 20 orang dan melukai beberapa orang. BBC, mengutip Komando Kepolisian Negara Bagian Bauchi, mengatakan sedikitnya 21 orang tewas, insiden terjadi di gedung pemerintah negara bagian, dan ribuan orang berkumpul untuk mengambil makanan dan hadiah Natal. Pendeta John Hayab, presiden Christian Association of Nigeria di Nigeria utara, mengatakan kepada BBC bahwa kerumunan bergerak deras sebelum gerbang masuk dibuka, dan beberapa perempuan serta anak-anak meninggal. Polisi memerintahkan penyelidikan tentang apa yang terjadi dan untuk memastikan jumlah korban; Amnesty International menyerukan penyelidikan dan sebagian menyalahkan tragedi itu pada kemiskinan yang memburuk dan kenaikan harga pangan. Sehari sebelumnya, dua desakan massa di Calabar di selatan telah menewaskan sedikitnya 19 orang.",
+          "why": "Injak-injak mematikan di lokasi pembagian bantuan hari raya yang terjadi berturut-turut mencerminkan risiko keselamatan kerumunan di Nigeria di tengah kemiskinan dan tekanan harga pangan.",
+          "tags": [
+            "Nigeria",
+            "Bauchi",
+            "injak-injak",
+            "Natal"
+          ]
+        }
+      }
+    },
     {
       "region": "中东",
       "source": "X 热点",
