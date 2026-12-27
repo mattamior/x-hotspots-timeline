@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-27T12:05:00+08:00",
+  "updatedAt": "2026-12-27T20:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "黎巴嫩",
+        "以色列",
+        "真主党",
+        "贝卡"
+      ],
+      "why": "在真主党军事指挥官遇袭次日，打击扩展到贝卡谷地的城镇区域，关系到停火后黎以局势是否进一步升级。",
+      "id": "2137145468974928290",
+      "title": "【黎巴嫩·贝卡谷地】以色列周日对黎巴嫩东部贝卡谷地发动一轮空袭，此前一天以方在贝鲁特以南打死真主党军事指挥官穆罕默德·阿里·沙拉夫；黎巴嫩总统约瑟夫·奥恩谴责这是“危险升级”",
+      "location": "黎巴嫩·贝卡谷地",
+      "summary": "半岛电视台报道，以色列周日对黎巴嫩东部贝卡谷地发动一轮空袭，此前一天以方在贝鲁特以南的空袭中打死真主党军事指挥官穆罕默德·阿里·沙拉夫，又名“哈吉·阿布·伊萨”，另有两人遇难。其中一次袭击在以军发出撤离令后摧毁贝卡谷地纳比希特镇的一栋建筑，半岛电视台称这是数月来以色列在黎巴嫩首次发出此类警告；记者称三枚导弹将建筑完全摧毁，多名民防人员受伤，周边房屋受损。以色列称打击目标是“真主党设施”，但未提供证据。黎巴嫩总统约瑟夫·奥恩称这些袭击是“危险升级，公然侵犯黎巴嫩主权和领土完整”，并表示黎方仍坚持通过外交途径解决问题。",
+      "publishedAt": "2026-12-27T20:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2137145468974928290",
+      "lat": 33.9167,
+      "lng": 36.1167,
+      "i18n": {
+        "en": {
+          "title": "Israel carried out a wave of airstrikes in Lebanon’s eastern Bekaa Valley on Sunday, a day after killing Hezbollah military commander Mohammad Ali Sharaf south of Beirut; Lebanese President Joseph Aoun condemned the attacks as a “dangerous escalation”",
+          "location": "Lebanon · Bekaa Valley",
+          "summary": "Al Jazeera reported that Israel carried out a wave of airstrikes in Lebanon’s eastern Bekaa Valley on Sunday, a day after an Israeli strike south of Beirut killed Hezbollah military commander Mohammad Ali Sharaf, also known as “Hajj Abu Issa,” and two other people. One attack destroyed a building in the Bekaa town of Nabi Chit after the Israeli army issued a displacement order, which Al Jazeera said was the first such warning in Lebanon in months; its correspondent said three missiles completely destroyed the building, several civil defence workers were wounded and surrounding homes were damaged. Israel said it was targeting “Hezbollah facilities,” without providing evidence. Lebanese President Joseph Aoun called the attacks “a dangerous escalation and a flagrant violation of Lebanon’s sovereignty and territorial integrity,” and said Lebanon remained committed to diplomacy.",
+          "why": "A day after Hezbollah’s military commander was killed, the strikes extended into a town in the Bekaa Valley, bearing on whether the Israel-Lebanon situation escalates further after the ceasefire.",
+          "tags": [
+            "Lebanon",
+            "Israel",
+            "Hezbollah",
+            "Bekaa"
+          ]
+        },
+        "hi": {
+          "title": "इज़राइल ने रविवार को लेबनान की पूर्वी बेका घाटी में हवाई हमलों की एक लहर चलाई, उससे एक दिन पहले बेरूत के दक्षिण में हिज़्बुल्लाह के सैन्य कमांडर मोहम्मद अली शरफ मारे गए थे; लेबनानी राष्ट्रपति जोसेफ औन ने इसे “खतरनाक वृद्धि” बताया",
+          "location": "लेबनान · बेका घाटी",
+          "summary": "अल जज़ीरा ने बताया कि इज़राइल ने रविवार को लेबनान की पूर्वी बेका घाटी में हवाई हमलों की एक लहर चलाई, उससे एक दिन पहले बेरूत के दक्षिण में एक इज़राइली हमले में हिज़्बुल्लाह के सैन्य कमांडर मोहम्मद अली शरफ, जिन्हें “हाजी अबू ईसा” भी कहा जाता है, और दो अन्य लोग मारे गए थे। एक हमले में इज़राइली सेना के विस्थापन आदेश के बाद बेका के नबी शीत कस्बे की एक इमारत नष्ट हो गई; अल जज़ीरा ने कहा कि महीनों में लेबनान में यह पहली ऐसी चेतावनी थी। उसके संवाददाता ने कहा कि तीन मिसाइलों ने इमारत को पूरी तरह नष्ट कर दिया, कई नागरिक सुरक्षा कर्मी घायल हुए और आसपास के घर क्षतिग्रस्त हुए। इज़राइल ने कहा कि वह “हिज़्बुल्लाह सुविधाओं” को निशाना बना रहा था, लेकिन सबूत नहीं दिए। लेबनानी राष्ट्रपति जोसेफ औन ने इन हमलों को “खतरनाक वृद्धि और लेबनान की संप्रभुता तथा क्षेत्रीय अखंडता का खुला उल्लंघन” कहा और कहा कि लेबनान कूटनीति के प्रति प्रतिबद्ध है।",
+          "why": "हिज़्बुल्लाह के सैन्य कमांडर की हत्या के अगले दिन हमले बेका घाटी के एक कस्बे तक फैल गए, जिससे यह सवाल जुड़ा है कि युद्धविराम के बाद इज़राइल-लेबनान स्थिति और बढ़ेगी या नहीं।",
+          "tags": [
+            "लेबनान",
+            "इज़राइल",
+            "हिज़्बुल्लाह",
+            "बेका"
+          ]
+        },
+        "es": {
+          "title": "Israel lanzó el domingo una oleada de ataques aéreos en el valle oriental de la Becá, en Líbano, un día después de matar al comandante militar de Hezbolá Mohammad Ali Sharaf al sur de Beirut; el presidente libanés Joseph Aoun condenó los ataques como una “escalada peligrosa”",
+          "location": "Líbano · Valle de la Becá",
+          "summary": "Al Jazeera informó que Israel lanzó el domingo una oleada de ataques aéreos en el valle oriental de la Becá, en Líbano, un día después de que un ataque israelí al sur de Beirut matara al comandante militar de Hezbolá Mohammad Ali Sharaf, también conocido como “Hajj Abu Issa”, y a otras dos personas. Uno de los ataques destruyó un edificio en la localidad de Nabi Chit, en la Becá, después de que el ejército israelí emitiera una orden de desplazamiento; Al Jazeera dijo que era la primera advertencia de ese tipo en Líbano en meses. Su corresponsal dijo que tres misiles destruyeron por completo el edificio, varios trabajadores de defensa civil resultaron heridos y casas cercanas sufrieron daños. Israel dijo que apuntaba a “instalaciones de Hezbolá”, sin aportar pruebas. El presidente libanés Joseph Aoun calificó los ataques de “escalada peligrosa y flagrante violación de la soberanía y la integridad territorial del Líbano”, y dijo que Líbano seguía comprometido con la diplomacia.",
+          "why": "Un día después de la muerte del comandante militar de Hezbolá, los ataques se extendieron a una localidad del valle de la Becá, lo que incide en si la situación entre Israel y Líbano escala aún más tras el alto el fuego.",
+          "tags": [
+            "Líbano",
+            "Israel",
+            "Hezbolá",
+            "Becá"
+          ]
+        },
+        "fr": {
+          "title": "Israël a mené dimanche une vague de frappes aériennes dans l’est de la Bekaa, au Liban, au lendemain de la mort du commandant militaire du Hezbollah Mohammad Ali Sharaf au sud de Beyrouth ; le président libanais Joseph Aoun a dénoncé une « escalade dangereuse »",
+          "location": "Liban · Bekaa",
+          "summary": "Al Jazeera a rapporté qu’Israël avait mené dimanche une vague de frappes aériennes dans l’est de la Bekaa, au Liban, au lendemain d’une frappe israélienne au sud de Beyrouth qui a tué le commandant militaire du Hezbollah Mohammad Ali Sharaf, également connu sous le nom de « Hajj Abou Issa », et deux autres personnes. L’une des attaques a détruit un bâtiment dans la ville de Nabi Chit, dans la Bekaa, après un ordre d’évacuation de l’armée israélienne ; Al Jazeera a indiqué qu’il s’agissait du premier avertissement de ce type au Liban depuis des mois. Son correspondant a dit que trois missiles avaient entièrement détruit le bâtiment, que plusieurs membres de la défense civile avaient été blessés et que des maisons voisines avaient été endommagées. Israël a affirmé viser des « installations du Hezbollah », sans fournir de preuves. Le président libanais Joseph Aoun a qualifié ces attaques d’« escalade dangereuse et de violation flagrante de la souveraineté et de l’intégrité territoriale du Liban », et a dit que le Liban restait attaché à la diplomatie.",
+          "why": "Au lendemain de la mort du commandant militaire du Hezbollah, les frappes se sont étendues à une localité de la Bekaa, ce qui pèse sur le risque d’une nouvelle escalade entre Israël et le Liban après le cessez-le-feu.",
+          "tags": [
+            "Liban",
+            "Israël",
+            "Hezbollah",
+            "Bekaa"
+          ]
+        },
+        "ar": {
+          "title": "شنّت إسرائيل يوم الأحد موجة غارات جوية على منطقة البقاع شرق لبنان، بعد يوم من مقتل القائد العسكري لحزب الله محمد علي شرف جنوب بيروت؛ وأدان الرئيس اللبناني جوزاف عون الهجمات ووصفها بأنها «تصعيد خطير»",
+          "location": "لبنان · البقاع",
+          "summary": "أفادت الجزيرة بأن إسرائيل شنّت يوم الأحد موجة غارات جوية على منطقة البقاع شرق لبنان، بعد يوم من غارة إسرائيلية جنوب بيروت قتلت القائد العسكري لحزب الله محمد علي شرف، المعروف أيضاً باسم «الحاج أبو عيسى»، وشخصين آخرين. ودمّر أحد الهجمات مبنى في بلدة النبي شيت في البقاع بعد أن أصدر الجيش الإسرائيلي أمراً بالإخلاء، وقالت الجزيرة إن هذا أول إنذار من نوعه في لبنان منذ أشهر. وقال مراسلها إن ثلاثة صواريخ دمّرت المبنى بالكامل، وأُصيب عدد من عناصر الدفاع المدني، وتضررت منازل مجاورة. وقالت إسرائيل إنها استهدفت «منشآت لحزب الله» من دون تقديم أدلة. ووصف الرئيس اللبناني جوزاف عون الهجمات بأنها «تصعيد خطير وانتهاك صارخ لسيادة لبنان وسلامة أراضيه»، وقال إن لبنان لا يزال ملتزماً بالدبلوماسية.",
+          "why": "بعد يوم من مقتل القائد العسكري لحزب الله، امتدت الضربات إلى بلدة في البقاع، وهو ما يتصل باحتمال مزيد من التصعيد بين إسرائيل ولبنان بعد وقف إطلاق النار.",
+          "tags": [
+            "لبنان",
+            "إسرائيل",
+            "حزب الله",
+            "البقاع"
+          ]
+        },
+        "ja": {
+          "title": "イスラエルは日曜日、レバノン東部のベッカー高原で一連の空爆を行った。前日にはベイルート南方でヒズボラの軍事司令官モハンマド・アリ・シャラフが殺害されていた。レバノンのジョセフ・アウン大統領はこれを「危険なエスカレーション」と非難した",
+          "location": "レバノン · ベッカー高原",
+          "summary": "アルジャジーラは、イスラエルが日曜日にレバノン東部のベッカー高原で一連の空爆を行ったと報じた。前日、ベイルート南方へのイスラエルの攻撃で、ヒズボラの軍事司令官モハンマド・アリ・シャラフ（別名「ハッジ・アブ・イッサ」）と他の2人が死亡していた。そのうちの一つの攻撃は、イスラエル軍が避難命令を出した後、ベッカーのナビ・シットの建物を破壊した。アルジャジーラは、レバノンでこうした警告が出されたのは数カ月ぶりだとした。同局記者は、3発のミサイルで建物が完全に破壊され、複数の民間防衛隊員が負傷し、周辺の住宅も損傷したと伝えた。イスラエルは「ヒズボラの施設」を標的にしたと述べたが、証拠は示さなかった。アウン大統領はこれらの攻撃を「危険なエスカレーションであり、レバノンの主権と領土保全に対する明白な侵害」と述べ、レバノンは外交による解決に引き続き取り組むとした。",
+          "why": "ヒズボラの軍事司令官が殺害された翌日、攻撃がベッカー高原の町に及び、停戦後のイスラエルとレバノンの情勢がさらに悪化するかどうかに関わる。",
+          "tags": [
+            "レバノン",
+            "イスラエル",
+            "ヒズボラ",
+            "ベッカー"
+          ]
+        },
+        "ko": {
+          "title": "이스라엘이 일요일 레바논 동부 베카 계곡에 일련의 공습을 가했다. 하루 전 베이루트 남쪽에서 헤즈볼라 군사령관 모하마드 알리 샤라프가 숨졌다. 레바논 조제프 아운 대통령은 이를 “위험한 확전”이라고 규탄했다",
+          "location": "레바논 · 베카 계곡",
+          "summary": "알자지라는 이스라엘이 일요일 레바논 동부 베카 계곡에 일련의 공습을 가했다고 보도했다. 하루 전 베이루트 남쪽에 대한 이스라엘의 공격으로 헤즈볼라 군사령관 모하마드 알리 샤라프(일명 ‘하지 아부 이사’)와 다른 2명이 숨졌다. 그중 한 공격은 이스라엘군이 대피 명령을 내린 뒤 베카의 나비 시트 마을 건물을 파괴했다. 알자지라는 레바논에서 이런 경고가 나온 것은 몇 달 만이라고 전했다. 현지 기자는 미사일 3발이 건물을 완전히 파괴했고, 민방위 대원 여러 명이 다쳤으며 주변 가옥이 파손됐다고 말했다. 이스라엘은 ‘헤즈볼라 시설’을 겨냥했다고 밝혔지만 증거는 제시하지 않았다. 아운 대통령은 이번 공격을 “위험한 확전이자 레바논 주권과 영토 보전에 대한 명백한 침해”라고 하고, 레바논은 외교적 해결에 계속 전념하겠다고 말했다.",
+          "why": "헤즈볼라 군사령관이 숨진 다음 날 공격이 베카 계곡의 마을로 확대돼, 휴전 이후 이스라엘과 레바논 상황이 더 악화할지와 관련된다.",
+          "tags": [
+            "레바논",
+            "이스라엘",
+            "헤즈볼라",
+            "베카"
+          ]
+        },
+        "id": {
+          "title": "Israel melancarkan gelombang serangan udara di Lembah Bekaa, Lebanon timur, pada Minggu, sehari setelah membunuh komandan militer Hizbullah Mohammad Ali Sharaf di selatan Beirut; Presiden Lebanon Joseph Aoun mengecam serangan itu sebagai “eskalasi berbahaya”",
+          "location": "Lebanon · Lembah Bekaa",
+          "summary": "Al Jazeera melaporkan Israel melancarkan gelombang serangan udara di Lembah Bekaa, Lebanon timur, pada Minggu, sehari setelah serangan Israel di selatan Beirut menewaskan komandan militer Hizbullah Mohammad Ali Sharaf, yang juga dikenal sebagai “Hajj Abu Issa”, dan dua orang lainnya. Salah satu serangan menghancurkan sebuah bangunan di kota Nabi Chit di Bekaa setelah tentara Israel mengeluarkan perintah pengungsian; Al Jazeera menyebut itu peringatan semacam itu yang pertama di Lebanon dalam beberapa bulan. Korespondennya mengatakan tiga rudal menghancurkan bangunan itu sepenuhnya, beberapa petugas pertahanan sipil terluka, dan rumah-rumah di sekitarnya rusak. Israel mengatakan sasarannya adalah “fasilitas Hizbullah”, tanpa memberikan bukti. Presiden Lebanon Joseph Aoun menyebut serangan itu “eskalasi berbahaya dan pelanggaran mencolok terhadap kedaulatan serta keutuhan wilayah Lebanon”, dan mengatakan Lebanon tetap berkomitmen pada diplomasi.",
+          "why": "Sehari setelah komandan militer Hizbullah tewas, serangan meluas ke sebuah kota di Lembah Bekaa, yang berkaitan dengan apakah situasi Israel-Lebanon meningkat lagi setelah gencatan senjata.",
+          "tags": [
+            "Lebanon",
+            "Israel",
+            "Hizbullah",
+            "Bekaa"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊朗",
+        "预算",
+        "国防",
+        "经济"
+      ],
+      "why": "在战争挤压财政、通胀高企的情况下，德黑兰仍把国防置于预算优先位置，显示其军事准备与经济压力之间的取舍。",
+      "id": "2137159088538562997",
+      "title": "【伊朗·德黑兰】伊朗总统马苏德·佩泽希齐扬周日向议会提交下一财年预算草案，称用于加强国防的拨款已升至公共预算的12.9%，超过2024年五年发展计划规定的5%最低比例的两倍",
+      "location": "伊朗·德黑兰",
+      "summary": "路透社报道，伊朗总统马苏德·佩泽希齐扬周日在向议会提交预算草案时表示，尽管与美国的战争带来越来越大的财政压力，伊朗仍计划在明年把近13%的公共预算用于加强军事能力。他说：“加强国防结构的拨款已增加到公共预算的12.9%，接近13%。”他还表示，已计划加强国防能力，使导弹和无人机生产能够全天候持续。伊朗媒体公布的下一伊朗财年预算草案显示，政府公共预算为110,162万亿里亚尔，约合380亿美元。官方数据显示，11月消费者价格同比上涨91%，食品、饮料和烟草价格上涨114.1%。",
+      "publishedAt": "2026-12-27T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2137159088538562997",
+      "lat": 35.6892,
+      "lng": 51.389,
+      "i18n": {
+        "en": {
+          "title": "Iranian President Masoud Pezeshkian submitted next year’s draft budget to parliament on Sunday, saying allocations to strengthen defence had risen to 12.9% of the public budget, more than double the 5% minimum set by the five-year development plan adopted in 2024",
+          "location": "Iran · Tehran",
+          "summary": "Reuters reported that Iranian President Masoud Pezeshkian told parliament on Sunday, as he presented the draft budget, that despite mounting financial pressure from the war with the United States, Iran plans to devote almost 13% of its public budget to bolstering its military capabilities next year. “Allocations for strengthening the defense structure have increased to 12.9% of the public budget, or nearly 13%,” he said. He also said Iran had planned to strengthen its defence capabilities so that production of missiles and drones can continue around the clock. A draft budget for the next Iranian fiscal year published by Iranian media puts the government’s public budget at 110,162 trillion rials, about $38 billion. Official data showed consumer prices rose 91% year-on-year in November, while prices of food, beverages and tobacco surged 114.1%.",
+          "why": "With the war squeezing finances and inflation high, Tehran is still giving defence priority in the budget, showing the trade-off between military readiness and economic pressure.",
+          "tags": [
+            "Iran",
+            "budget",
+            "defence",
+            "economy"
+          ]
+        },
+        "hi": {
+          "title": "ईरान के राष्ट्रपति मसूद पेजेश्कियान ने रविवार को संसद में अगले वर्ष का बजट मसौदा पेश किया और कहा कि रक्षा मजबूत करने का आवंटन सार्वजनिक बजट के 12.9% तक बढ़ गया है, जो 2024 में अपनाई गई पंचवर्षीय विकास योजना में तय 5% न्यूनतम से दोगुने से अधिक है",
+          "location": "ईरान · तेहरान",
+          "summary": "रॉयटर्स ने बताया कि ईरान के राष्ट्रपति मसूद पेजेश्कियान ने रविवार को बजट मसौदा पेश करते हुए संसद से कहा कि अमेरिका के साथ युद्ध से बढ़ते वित्तीय दबाव के बावजूद ईरान अगले वर्ष अपने सार्वजनिक बजट का लगभग 13% सैन्य क्षमताओं को मजबूत करने पर खर्च करने की योजना बना रहा है। उन्होंने कहा, “रक्षा ढांचे को मजबूत करने का आवंटन सार्वजनिक बजट के 12.9% तक बढ़ गया है, यानी लगभग 13%।” उन्होंने यह भी कहा कि रक्षा क्षमताओं को इस तरह मजबूत करने की योजना है कि मिसाइलों और ड्रोन का उत्पादन चौबीसों घंटे जारी रह सके। ईरानी मीडिया द्वारा प्रकाशित अगले ईरानी वित्तीय वर्ष के बजट मसौदे में सरकार का सार्वजनिक बजट 110,162 ट्रिलियन रियाल, यानी लगभग 38 अरब डॉलर बताया गया है। आधिकारिक आंकड़ों के अनुसार नवंबर में उपभोक्ता कीमतें सालाना आधार पर 91% बढ़ीं, जबकि खाद्य, पेय और तंबाकू की कीमतें 114.1% बढ़ीं।",
+          "why": "युद्ध से वित्त पर दबाव और ऊंची मुद्रास्फीति के बीच तेहरान बजट में रक्षा को प्राथमिकता दे रहा है, जो सैन्य तैयारी और आर्थिक दबाव के बीच के चुनाव को दिखाता है।",
+          "tags": [
+            "ईरान",
+            "बजट",
+            "रक्षा",
+            "अर्थव्यवस्था"
+          ]
+        },
+        "es": {
+          "title": "El presidente iraní Masoud Pezeshkian presentó el domingo al Parlamento el proyecto de presupuesto del próximo año y dijo que las asignaciones para reforzar la defensa habían subido al 12,9% del presupuesto público, más del doble del mínimo del 5% fijado en el plan quinquenal de desarrollo adoptado en 2024",
+          "location": "Irán · Teherán",
+          "summary": "Reuters informó que el presidente iraní Masoud Pezeshkian dijo el domingo al Parlamento, al presentar el proyecto de presupuesto, que pese a la creciente presión financiera de la guerra con Estados Unidos, Irán planea destinar casi el 13% de su presupuesto público a reforzar sus capacidades militares el próximo año. “Las asignaciones para fortalecer la estructura de defensa han aumentado al 12,9% del presupuesto público, o casi el 13%”, dijo. También afirmó que se había previsto reforzar las capacidades de defensa de modo que la producción de misiles y drones pueda continuar las 24 horas. Un proyecto de presupuesto para el próximo año fiscal iraní publicado por medios iraníes sitúa el presupuesto público del gobierno en 110.162 billones de riales, unos 38.000 millones de dólares. Datos oficiales mostraron que los precios al consumidor subieron un 91% interanual en noviembre, mientras que los de alimentos, bebidas y tabaco aumentaron un 114,1%.",
+          "why": "Con la guerra presionando las finanzas y una inflación elevada, Teherán sigue dando prioridad a la defensa en el presupuesto, lo que muestra el equilibrio entre la preparación militar y la presión económica.",
+          "tags": [
+            "Irán",
+            "presupuesto",
+            "defensa",
+            "economía"
+          ]
+        },
+        "fr": {
+          "title": "Le président iranien Massoud Pezeshkian a présenté dimanche au Parlement le projet de budget de l’année prochaine, affirmant que les crédits destinés à renforcer la défense étaient passés à 12,9 % du budget public, soit plus du double du minimum de 5 % fixé par le plan quinquennal de développement adopté en 2024",
+          "location": "Iran · Téhéran",
+          "summary": "Reuters a rapporté que le président iranien Massoud Pezeshkian a déclaré dimanche au Parlement, en présentant le projet de budget, que malgré la pression financière croissante de la guerre avec les États-Unis, l’Iran prévoit de consacrer près de 13 % de son budget public au renforcement de ses capacités militaires l’année prochaine. « Les crédits destinés à renforcer la structure de défense ont augmenté pour atteindre 12,9 % du budget public, soit près de 13 % », a-t-il dit. Il a aussi affirmé que l’Iran avait prévu de renforcer ses capacités de défense de manière à ce que la production de missiles et de drones puisse se poursuivre 24 heures sur 24. Un projet de budget pour le prochain exercice iranien publié par des médias iraniens fixe le budget public du gouvernement à 110 162 billions de rials, soit environ 38 milliards de dollars. Les données officielles indiquent que les prix à la consommation ont augmenté de 91 % sur un an en novembre, tandis que ceux des denrées alimentaires, des boissons et du tabac ont bondi de 114,1 %.",
+          "why": "Alors que la guerre pèse sur les finances et que l’inflation est élevée, Téhéran donne toujours la priorité à la défense dans le budget, ce qui montre l’arbitrage entre préparation militaire et pression économique.",
+          "tags": [
+            "Iran",
+            "budget",
+            "défense",
+            "économie"
+          ]
+        },
+        "ar": {
+          "title": "قدّم الرئيس الإيراني مسعود بزشكيان يوم الأحد مشروع موازنة العام المقبل إلى البرلمان، وقال إن مخصصات تعزيز الدفاع ارتفعت إلى 12.9% من الموازنة العامة، أي أكثر من ضعف الحد الأدنى البالغ 5% الذي حددته خطة التنمية الخمسية المعتمدة عام 2024",
+          "location": "إيران · طهران",
+          "summary": "أفادت رويترز بأن الرئيس الإيراني مسعود بزشكيان قال يوم الأحد أمام البرلمان وهو يقدّم مشروع الموازنة إنه رغم الضغوط المالية المتزايدة بسبب الحرب مع الولايات المتحدة، تخطط إيران لتخصيص نحو 13% من موازنتها العامة لتعزيز قدراتها العسكرية في العام المقبل. وقال: «ارتفعت المخصصات لتعزيز البنية الدفاعية إلى 12.9% من الموازنة العامة، أي نحو 13%». وأضاف أن إيران خططت لتعزيز قدراتها الدفاعية بحيث يستمر إنتاج الصواريخ والمسيّرات على مدار الساعة. ويُظهر مشروع موازنة السنة المالية الإيرانية المقبلة الذي نشرته وسائل إعلام إيرانية أن الموازنة العامة للحكومة تبلغ 110,162 تريليون ريال، أي نحو 38 مليار دولار. وأظهرت بيانات رسمية أن أسعار المستهلك ارتفعت 91% على أساس سنوي في نوفمبر، بينما قفزت أسعار الأغذية والمشروبات والتبغ 114.1%.",
+          "why": "في ظل ضغط الحرب على المالية وارتفاع التضخم، لا تزال طهران تعطي الأولوية للدفاع في الموازنة، ما يُظهر المفاضلة بين الجاهزية العسكرية والضغوط الاقتصادية.",
+          "tags": [
+            "إيران",
+            "الموازنة",
+            "الدفاع",
+            "الاقتصاد"
+          ]
+        },
+        "ja": {
+          "title": "イランのマスード・ペゼシュキアン大統領は日曜日、次年度予算案を議会に提出し、国防強化への配分が公共予算の12.9%に増えたと述べた。これは2024年に採択された5カ年開発計画が定める最低比率5%の2倍を超える",
+          "location": "イラン · テヘラン",
+          "summary": "ロイターは、ペゼシュキアン大統領が日曜日に予算案を示しながら議会に対し、米国との戦争による財政圧力が高まる中でも、イランは来年、公共予算のほぼ13%を軍事能力の強化に充てる計画だと述べたと報じた。大統領は「国防体制強化への配分は公共予算の12.9%、ほぼ13%に増えた」と述べた。また、ミサイルとドローンの生産を24時間続けられるよう国防能力を強化する計画だと述べた。イランメディアが公表した次のイラン会計年度の予算案では、政府の公共予算は110,162兆リアル、約380億ドルとされている。公式データによると、11月の消費者物価は前年同月比91%上昇し、食品・飲料・たばこは114.1%上昇した。",
+          "why": "戦争が財政を圧迫しインフレが高い中でも、テヘランは予算で国防を優先しており、軍事的備えと経済的圧力の間の選択を示している。",
+          "tags": [
+            "イラン",
+            "予算",
+            "国防",
+            "経済"
+          ]
+        },
+        "ko": {
+          "title": "이란 마수드 페제시키안 대통령이 일요일 의회에 다음 회계연도 예산안을 제출하며 국방 강화 배정이 공공예산의 12.9%로 늘었다고 밝혔다. 이는 2024년 채택된 5개년 개발계획이 정한 최소 비율 5%의 두 배를 넘는다",
+          "location": "이란 · 테헤란",
+          "summary": "로이터는 페제시키안 대통령이 일요일 예산안을 제출하며 의회에, 미국과의 전쟁으로 재정 압박이 커지는 가운데서도 이란이 내년 공공예산의 거의 13%를 군사력 강화에 쓸 계획이라고 말했다고 보도했다. 그는 “국방 구조 강화를 위한 배정이 공공예산의 12.9%, 즉 거의 13%로 늘었다”고 말했다. 또 미사일과 드론 생산이 24시간 이어질 수 있도록 국방 역량을 강화할 계획이라고 밝혔다. 이란 언론이 공개한 다음 이란 회계연도 예산안에 따르면 정부 공공예산은 110,162조 리알, 약 380억 달러다. 공식 통계에 따르면 11월 소비자물가는 전년 동월 대비 91% 올랐고, 식품·음료·담배 가격은 114.1% 뛰었다.",
+          "why": "전쟁이 재정을 압박하고 물가가 높은 상황에서도 테헤란은 예산에서 국방을 우선하고 있어, 군사 대비와 경제 압박 사이의 선택을 보여 준다.",
+          "tags": [
+            "이란",
+            "예산",
+            "국방",
+            "경제"
+          ]
+        },
+        "id": {
+          "title": "Presiden Iran Masoud Pezeshkian menyerahkan rancangan anggaran tahun depan kepada parlemen pada Minggu dan mengatakan alokasi untuk memperkuat pertahanan naik menjadi 12,9% dari anggaran publik, lebih dari dua kali batas minimum 5% yang ditetapkan rencana pembangunan lima tahun yang diadopsi pada 2024",
+          "location": "Iran · Teheran",
+          "summary": "Reuters melaporkan Presiden Iran Masoud Pezeshkian mengatakan kepada parlemen pada Minggu, saat menyampaikan rancangan anggaran, bahwa meskipun tekanan keuangan akibat perang dengan Amerika Serikat meningkat, Iran berencana mengalokasikan hampir 13% anggaran publiknya untuk memperkuat kemampuan militer tahun depan. “Alokasi untuk memperkuat struktur pertahanan telah meningkat menjadi 12,9% dari anggaran publik, atau hampir 13%,” katanya. Ia juga mengatakan Iran telah merencanakan penguatan kemampuan pertahanan sehingga produksi rudal dan drone dapat berlanjut sepanjang waktu. Rancangan anggaran untuk tahun fiskal Iran berikutnya yang diterbitkan media Iran menempatkan anggaran publik pemerintah pada 110.162 triliun rial, sekitar 38 miliar dolar AS. Data resmi menunjukkan harga konsumen naik 91% secara tahunan pada November, sementara harga makanan, minuman, dan tembakau melonjak 114,1%.",
+          "why": "Di tengah perang yang menekan keuangan dan inflasi yang tinggi, Teheran tetap memberi prioritas pada pertahanan dalam anggaran, yang menunjukkan pilihan antara kesiapan militer dan tekanan ekonomi.",
+          "tags": [
+            "Iran",
+            "anggaran",
+            "pertahanan",
+            "ekonomi"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "中国",
+        "美国",
+        "贸易壁垒",
+        "贸易"
+      ],
+      "why": "调查结论尚未公布，但完成时点落在中美延长贸易休战之后，后续公布内容可能影响双方经贸博弈。",
+      "id": "2137135168817185168",
+      "title": "【中国·北京】商务部周日表示，针对美国“破坏全球产供链”和“阻碍绿色产品贸易”的两起贸易壁垒调查已如期完成，已依法得出最终调查结论，将适时公布",
+      "location": "中国·北京",
+      "summary": "商务部新闻发言人周日就对美两起贸易壁垒调查答记者问时表示，作为对美国两起涉华301调查的回应，商务部依据《对外贸易法》和《对外贸易壁垒调查规则》，于今年3月27日宣布对等发起两起贸易壁垒调查，并于9月27日将调查期限延长三个月至12月27日。发言人说，立案后商务部依照法律规定公平、公正、公开地开展调查，两案调查已如期完成，已依法得出最终调查结论，将适时公布。联合早报报道，美国贸易代表办公室今年3月先后以制造业结构性产能过剩、未有效禁止进口强迫劳动产品为由，分别对包括中国在内的16个和60个经济体发起301调查。商务部此前称，相关美方做法可能严重损害中国企业的贸易利益，部分措施涉嫌违反世界贸易组织规则。",
+      "publishedAt": "2026-12-27T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2137135168817185168",
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "i18n": {
+        "en": {
+          "title": "China’s Ministry of Commerce said on Sunday that two trade barrier investigations into US practices that “disrupt global production and supply chains” and “impede trade in green products” had been completed on schedule, that final conclusions had been reached in accordance with the law, and that they would be released at an appropriate time",
+          "location": "China · Beijing",
+          "summary": "A spokesperson for China’s Ministry of Commerce said on Sunday, answering questions about two trade barrier investigations into the United States, that in response to two US Section 301 investigations involving China, the ministry had announced reciprocal trade barrier investigations on March 27 under the Foreign Trade Law and the Rules on Foreign Trade Barrier Investigations, and on September 27 had extended the deadline by three months to December 27. The spokesperson said that after opening the cases, the ministry conducted the investigations fairly, impartially and openly in accordance with the law, that both had been completed on schedule, and that final conclusions had been reached in accordance with the law and would be released at an appropriate time. Lianhe Zaobao reported that in March the Office of the US Trade Representative launched Section 301 investigations into 16 and 60 economies including China, citing structural excess capacity in manufacturing and failure to effectively ban imports of goods made with forced labour. The ministry had previously said the US practices could seriously harm the trade interests of Chinese companies, and that some measures were suspected of violating World Trade Organization rules.",
+          "why": "The findings have not been released, but the investigations were completed after China and the United States extended their trade truce, and what is published later could affect the two sides’ trade bargaining.",
+          "tags": [
+            "China",
+            "United States",
+            "trade barriers",
+            "trade"
+          ]
+        },
+        "hi": {
+          "title": "चीन के वाणिज्य मंत्रालय ने रविवार को कहा कि अमेरिका की उन प्रथाओं पर दो व्यापार बाधा जांच, जो “वैश्विक उत्पादन और आपूर्ति श्रृंखलाओं को बाधित” करती हैं और “हरित उत्पादों के व्यापार में बाधा” डालती हैं, समय पर पूरी हो गई हैं, कानून के अनुसार अंतिम निष्कर्ष निकल चुके हैं और उन्हें उचित समय पर जारी किया जाएगा",
+          "location": "चीन · बीजिंग",
+          "summary": "चीन के वाणिज्य मंत्रालय के प्रवक्ता ने रविवार को अमेरिका के खिलाफ दो व्यापार बाधा जांचों पर सवालों का जवाब देते हुए कहा कि चीन से जुड़ी अमेरिका की दो धारा 301 जांचों के जवाब में मंत्रालय ने विदेश व्यापार कानून और विदेश व्यापार बाधा जांच नियमों के तहत 27 मार्च को समान रूप से दो व्यापार बाधा जांच शुरू करने की घोषणा की थी, और 27 सितंबर को समय सीमा तीन महीने बढ़ाकर 27 दिसंबर कर दी थी। प्रवक्ता ने कहा कि मामला दर्ज होने के बाद मंत्रालय ने कानून के अनुसार निष्पक्ष, न्यायसंगत और खुले ढंग से जांच की, दोनों जांचें समय पर पूरी हो गई हैं, कानून के अनुसार अंतिम निष्कर्ष निकल चुके हैं और उन्हें उचित समय पर जारी किया जाएगा। लिएनहे ज़ाओबाओ ने बताया कि मार्च में अमेरिकी व्यापार प्रतिनिधि कार्यालय ने विनिर्माण में संरचनात्मक अतिरिक्त क्षमता और जबरन श्रम से बने सामान के आयात पर प्रभावी रोक न लगाने का हवाला देते हुए चीन सहित 16 और 60 अर्थव्यवस्थाओं पर धारा 301 जांच शुरू की थी। मंत्रालय ने पहले कहा था कि अमेरिकी कदम चीनी कंपनियों के व्यापार हितों को गंभीर नुकसान पहुंचा सकते हैं और कुछ उपाय विश्व व्यापार संगठन के नियमों का उल्लंघन करने के संदेह में हैं।",
+          "why": "निष्कर्ष अभी जारी नहीं हुए हैं, लेकिन जांच चीन और अमेरिका द्वारा व्यापार युद्धविराम बढ़ाने के बाद पूरी हुई है, और बाद में प्रकाशित सामग्री दोनों पक्षों की व्यापारिक सौदेबाजी को प्रभावित कर सकती है।",
+          "tags": [
+            "चीन",
+            "अमेरिका",
+            "व्यापार बाधाएं",
+            "व्यापार"
+          ]
+        },
+        "es": {
+          "title": "El Ministerio de Comercio de China dijo el domingo que había concluido en plazo dos investigaciones sobre barreras comerciales relativas a prácticas de Estados Unidos que “perturban las cadenas mundiales de producción y suministro” y “obstaculizan el comercio de productos verdes”, que había llegado a conclusiones finales conforme a la ley y que las publicaría en el momento oportuno",
+          "location": "China · Pekín",
+          "summary": "Un portavoz del Ministerio de Comercio de China dijo el domingo, al responder preguntas sobre dos investigaciones de barreras comerciales contra Estados Unidos, que, en respuesta a dos investigaciones estadounidenses de la Sección 301 relacionadas con China, el ministerio anunció el 27 de marzo investigaciones recíprocas conforme a la Ley de Comercio Exterior y las Normas sobre Investigación de Barreras al Comercio Exterior, y el 27 de septiembre prorrogó el plazo tres meses, hasta el 27 de diciembre. El portavoz dijo que, tras abrir los casos, el ministerio realizó las investigaciones de forma justa, imparcial y abierta conforme a la ley, que ambas se completaron en plazo y que se habían alcanzado conclusiones finales conforme a la ley, que se publicarán en el momento oportuno. Lianhe Zaobao informó que en marzo la Oficina del Representante Comercial de Estados Unidos inició investigaciones de la Sección 301 contra 16 y 60 economías, incluida China, alegando exceso de capacidad estructural en la manufactura y no prohibir de forma efectiva la importación de productos hechos con trabajo forzoso. El ministerio había dicho antes que esas prácticas estadounidenses podían perjudicar gravemente los intereses comerciales de empresas chinas y que algunas medidas eran sospechosas de violar normas de la Organización Mundial del Comercio.",
+          "why": "Las conclusiones aún no se han publicado, pero las investigaciones terminaron después de que China y Estados Unidos prorrogaran su tregua comercial, y lo que se publique después podría influir en la negociación comercial entre ambos.",
+          "tags": [
+            "China",
+            "Estados Unidos",
+            "barreras comerciales",
+            "comercio"
+          ]
+        },
+        "fr": {
+          "title": "Le ministère chinois du Commerce a déclaré dimanche que deux enquêtes sur des barrières commerciales visant des pratiques américaines qui « perturbent les chaînes mondiales de production et d’approvisionnement » et « entravent le commerce des produits verts » avaient été achevées dans les délais, que des conclusions finales avaient été tirées conformément à la loi et qu’elles seraient publiées au moment opportun",
+          "location": "Chine · Pékin",
+          "summary": "Un porte-parole du ministère chinois du Commerce a déclaré dimanche, en répondant à des questions sur deux enquêtes relatives à des barrières commerciales visant les États-Unis, qu’en réponse à deux enquêtes américaines au titre de la section 301 concernant la Chine, le ministère avait annoncé le 27 mars l’ouverture d’enquêtes réciproques en vertu de la loi sur le commerce extérieur et des règles d’enquête sur les barrières au commerce extérieur, puis avait prolongé le 27 septembre le délai de trois mois, jusqu’au 27 décembre. Le porte-parole a dit qu’après l’ouverture des dossiers, le ministère avait mené les enquêtes de manière équitable, impartiale et ouverte conformément à la loi, que les deux enquêtes avaient été achevées dans les délais, et que des conclusions finales avaient été tirées conformément à la loi et seraient publiées au moment opportun. Lianhe Zaobao a rapporté qu’en mars le bureau du représentant américain au commerce avait ouvert des enquêtes au titre de la section 301 contre 16 et 60 économies, dont la Chine, en invoquant des surcapacités structurelles dans l’industrie manufacturière et l’absence d’interdiction effective des importations de biens issus du travail forcé. Le ministère avait précédemment affirmé que ces pratiques américaines pouvaient gravement nuire aux intérêts commerciaux des entreprises chinoises et que certaines mesures étaient soupçonnées de violer les règles de l’Organisation mondiale du commerce.",
+          "why": "Les conclusions n’ont pas encore été publiées, mais les enquêtes se sont achevées après la prolongation de la trêve commerciale entre la Chine et les États-Unis, et ce qui sera publié ensuite pourrait peser sur le marchandage commercial entre les deux parties.",
+          "tags": [
+            "Chine",
+            "États-Unis",
+            "barrières commerciales",
+            "commerce"
+          ]
+        },
+        "ar": {
+          "title": "قالت وزارة التجارة الصينية يوم الأحد إن تحقيقين في الحواجز التجارية بشأن ممارسات أمريكية «تعطل سلاسل الإنتاج والإمداد العالمية» و«تعيق تجارة المنتجات الخضراء» قد اكتمل في موعده، وإن الاستنتاجات النهائية صدرت وفقاً للقانون وستُعلن في الوقت المناسب",
+          "location": "الصين · بكين",
+          "summary": "قال متحدث باسم وزارة التجارة الصينية يوم الأحد، رداً على أسئلة حول تحقيقين في الحواجز التجارية ضد الولايات المتحدة، إنه رداً على تحقيقين أمريكيين بموجب المادة 301 يتعلقان بالصين، أعلنت الوزارة في 27 مارس بدء تحقيقين مماثلين في الحواجز التجارية استناداً إلى قانون التجارة الخارجية وقواعد التحقيق في حواجز التجارة الخارجية، وفي 27 سبتمبر مددت المهلة ثلاثة أشهر حتى 27 ديسمبر. وقال المتحدث إن الوزارة أجرت التحقيقين بعد فتحهما بشكل عادل ونزيه وعلني وفقاً للقانون، وإن التحقيقين اكتمل في موعده، وإن الاستنتاجات النهائية صدرت وفقاً للقانون وستُعلن في الوقت المناسب. وذكرت صحيفة ليانخه تساو باو أن مكتب الممثل التجاري الأمريكي بدأ في مارس تحقيقين بموجب المادة 301 ضد 16 و60 اقتصاداً بينها الصين، مستنداً إلى فائض الطاقة الإنتاجية الهيكلي في التصنيع وعدم الحظر الفعال لاستيراد سلع العمل القسري. وكانت الوزارة قد قالت سابقاً إن الممارسات الأمريكية قد تلحق ضرراً جسيماً بالمصالح التجارية للشركات الصينية، وإن بعض الإجراءات يُشتبه في مخالفتها قواعد منظمة التجارة العالمية.",
+          "why": "لم تُعلن الاستنتاجات بعد، لكن التحقيقين اكتمل بعد تمديد الهدنة التجارية بين الصين والولايات المتحدة، وقد يؤثر ما سيُنشر لاحقاً في المساومة التجارية بين الجانبين.",
+          "tags": [
+            "الصين",
+            "الولايات المتحدة",
+            "الحواجز التجارية",
+            "التجارة"
+          ]
+        },
+        "ja": {
+          "title": "中国商務省は日曜日、米国による「世界の生産・供給網の破壊」と「グリーン製品貿易の阻害」に関する2件の貿易障壁調査が予定どおり完了し、法に基づいて最終結論が出ており、適切な時期に公表すると述べた",
+          "location": "中国 · 北京",
+          "summary": "中国商務省の報道官は日曜日、対米の2件の貿易障壁調査について記者の質問に答え、米国による中国関連の2件の301条調査への対抗として、商務省は対外貿易法と対外貿易障壁調査規則に基づき、3月27日に対等な2件の貿易障壁調査の開始を発表し、9月27日に期限を3カ月延長して12月27日までとしたと述べた。報道官は、立件後、商務省は法に基づき公平、公正、公開の原則で調査を進め、2件は予定どおり完了し、法に基づいて最終結論が出ており、適切な時期に公表すると述べた。聯合早報は、米通商代表部が3月、製造業の構造的な過剰生産能力と、強制労働による製品の輸入を実効的に禁止していないことを理由に、中国を含む16と60の経済体に対してそれぞれ301条調査を始めたと報じた。商務省は以前、米国のこうした措置が中国企業の貿易利益を著しく損なう可能性があり、一部の措置は世界貿易機関の規則に違反する疑いがあると述べていた。",
+          "why": "調査結論はまだ公表されていないが、完了の時期は米中が貿易休戦を延長した後であり、今後公表される内容が双方の通商交渉に影響する可能性がある。",
+          "tags": [
+            "中国",
+            "米国",
+            "貿易障壁",
+            "貿易"
+          ]
+        },
+        "ko": {
+          "title": "중국 상무부는 일요일 미국의 ‘글로벌 생산·공급망 교란’과 ‘녹색 제품 무역 저해’에 대한 두 건의 무역장벽 조사가 예정대로 끝났고, 법에 따라 최종 결론이 내려졌으며 적절한 시점에 발표하겠다고 밝혔다",
+          "location": "중국 · 베이징",
+          "summary": "중국 상무부 대변인은 일요일 대미 무역장벽 조사 두 건에 대한 기자 질문에 답하며, 중국과 관련된 미국의 301조 조사 두 건에 대응해 상무부가 대외무역법과 대외무역장벽 조사 규칙에 따라 3월 27일 맞대응으로 무역장벽 조사 두 건을 시작한다고 발표했고, 9월 27일 기한을 석 달 연장해 12월 27일로 정했다고 말했다. 대변인은 입건 이후 상무부가 법에 따라 공정하고 공평하며 공개적으로 조사를 진행했고, 두 조사가 예정대로 끝났으며 법에 따라 최종 결론이 내려져 적절한 시점에 발표할 것이라고 말했다. 롄허자오바오는 미국 무역대표부가 3월 제조업의 구조적 과잉생산과 강제노동 제품 수입을 효과적으로 금지하지 않은 점을 들어 중국을 포함한 16개와 60개 경제권에 각각 301조 조사를 시작했다고 보도했다. 상무부는 앞서 미국의 관련 조치가 중국 기업의 무역 이익을 심각하게 해칠 수 있고, 일부 조치는 세계무역기구 규칙 위반 혐의가 있다고 밝혔다.",
+          "why": "조사 결론은 아직 발표되지 않았지만, 완료 시점이 미중 무역 휴전 연장 이후여서 이후 공개될 내용이 양측의 통상 협상에 영향을 줄 수 있다.",
+          "tags": [
+            "중국",
+            "미국",
+            "무역장벽",
+            "무역"
+          ]
+        },
+        "id": {
+          "title": "Kementerian Perdagangan China mengatakan pada Minggu bahwa dua penyelidikan hambatan perdagangan terhadap praktik Amerika Serikat yang “mengganggu rantai produksi dan pasokan global” serta “menghambat perdagangan produk hijau” telah selesai sesuai jadwal, kesimpulan akhir telah dicapai sesuai hukum, dan akan diumumkan pada waktu yang tepat",
+          "location": "China · Beijing",
+          "summary": "Juru bicara Kementerian Perdagangan China mengatakan pada Minggu, saat menjawab pertanyaan tentang dua penyelidikan hambatan perdagangan terhadap Amerika Serikat, bahwa sebagai tanggapan atas dua penyelidikan Section 301 Amerika yang terkait China, kementerian mengumumkan pada 27 Maret dimulainya dua penyelidikan hambatan perdagangan yang setara berdasarkan Undang-Undang Perdagangan Luar Negeri dan Aturan Penyelidikan Hambatan Perdagangan Luar Negeri, lalu pada 27 September memperpanjang batas waktu tiga bulan hingga 27 Desember. Juru bicara mengatakan setelah perkara dibuka, kementerian menjalankan penyelidikan secara adil, tidak memihak, dan terbuka sesuai hukum, kedua penyelidikan selesai sesuai jadwal, dan kesimpulan akhir telah dicapai sesuai hukum serta akan diumumkan pada waktu yang tepat. Lianhe Zaobao melaporkan bahwa pada Maret Kantor Perwakilan Dagang Amerika Serikat memulai penyelidikan Section 301 terhadap 16 dan 60 perekonomian termasuk China, dengan alasan kelebihan kapasitas struktural di manufaktur dan kegagalan melarang secara efektif impor barang hasil kerja paksa. Kementerian sebelumnya mengatakan praktik Amerika itu dapat sangat merugikan kepentingan perdagangan perusahaan China, dan sebagian langkah diduga melanggar aturan Organisasi Perdagangan Dunia.",
+          "why": "Kesimpulan belum diumumkan, tetapi penyelidikan selesai setelah China dan Amerika Serikat memperpanjang gencatan perdagangan, dan isi yang diumumkan kemudian dapat memengaruhi tawar-menawar perdagangan kedua pihak.",
+          "tags": [
+            "China",
+            "Amerika Serikat",
+            "hambatan perdagangan",
+            "perdagangan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "日本",
+        "宫崎",
+        "选举",
+        "东国原英夫"
+      ],
+      "why": "前知事时隔约16年击败寻求第五个任期的现职，是日本地方政治中少见的元职回归，也反映选民对长期执政的态度。",
+      "id": "2137152572125581737",
+      "title": "【日本·宫崎】日本广播协会报道，宫崎县知事选举27日投开票，元知事东国原英夫击败寻求第五个任期的现职河野俊嗣等人，确定第二次当选，时隔约16年重返知事岗位",
+      "location": "日本·宫崎",
+      "summary": "日本广播协会报道，任期届满后举行的宫崎县知事选举中，元知事、艺人东国原英夫击败寻求第五个任期的现职等人，确定第二次当选，并将在约16年后重返知事岗位。朝日新闻称，元职东山再起是74年来首次。日本经济新闻报道，69岁的无所属东国原英夫击败同样无所属、获公明党和立宪民主党推荐的现职河野俊嗣（62岁）等两人。东国原氏2007年至2011年担任宫崎县知事，竞选中提出重振“宫崎超级推销员”、力争10年内把县内生产总值翻倍，以及提高工资和收入。河野氏强调四个任期、16年的政绩以及与中央政府的联系，但受到多选批评，未能胜出。",
+      "publishedAt": "2026-12-27T20:05:00+08:00",
+      "url": "https://x.com/nhk_news/status/2137152572125581737",
+      "lat": 31.9111,
+      "lng": 131.4239,
+      "i18n": {
+        "en": {
+          "title": "NHK reported that in the Miyazaki gubernatorial election counted on the 27th, former governor Hideo Higashikokubaru defeated incumbent Shunji Kono, who was seeking a fifth term, and others, and was projected to win a second term, returning to the governorship after about 16 years",
+          "location": "Japan · Miyazaki",
+          "summary": "NHK reported that in the Miyazaki gubernatorial election held after the term expired, former governor and television personality Hideo Higashikokubaru defeated the incumbent, who was seeking a fifth term, and others, and was projected to win a second term, returning to the governorship after about 16 years. The Asahi Shimbun said it was the first time in 74 years that a former officeholder had made such a comeback. The Nikkei reported that Higashikokubaru, 69, an independent, defeated incumbent Shunji Kono, 62, also an independent and backed by Komeito and the Constitutional Democratic Party, and one other candidate. Higashikokubaru served as Miyazaki governor from 2007 to 2011, and in the campaign pledged to revive his role as “Miyazaki’s super salesman,” to double the prefecture’s gross product within 10 years, and to raise wages and incomes. Kono stressed his record over four terms and 16 years and his ties with the central government, but faced criticism over long tenure and fell short.",
+          "why": "A former governor’s return after about 16 years, defeating an incumbent seeking a fifth term, is an unusual comeback in Japanese local politics and reflects voters’ attitude toward long incumbency.",
+          "tags": [
+            "Japan",
+            "Miyazaki",
+            "election",
+            "Hideo Higashikokubaru"
+          ]
+        },
+        "hi": {
+          "title": "एनएचके ने बताया कि 27 तारीख को मतगणना वाले मियाज़ाकी गवर्नर चुनाव में पूर्व गवर्नर हिदेओ हिगाशिकोकुबारू ने पांचवें कार्यकाल की कोशिश कर रहे मौजूदा गवर्नर शुनजी कोनो समेत अन्य को हराया और दूसरी बार जीत सुनिश्चित की, तथा लगभग 16 साल बाद गवर्नर पद पर लौटेंगे",
+          "location": "जापान · मियाज़ाकी",
+          "summary": "एनएचके ने बताया कि कार्यकाल समाप्त होने पर हुए मियाज़ाकी गवर्नर चुनाव में पूर्व गवर्नर और टेलीविजन व्यक्तित्व हिदेओ हिगाशिकोकुबारू ने पांचवें कार्यकाल की कोशिश कर रहे मौजूदा गवर्नर समेत अन्य को हराया और दूसरी बार जीत सुनिश्चित की, तथा लगभग 16 साल बाद गवर्नर पद पर लौटेंगे। असाही शिम्बुन ने कहा कि किसी पूर्व पदाधिकारी की ऐसी वापसी 74 साल में पहली बार है। निक्केई ने बताया कि 69 वर्षीय निर्दलीय हिगाशिकोकुबारू ने 62 वर्षीय मौजूदा गवर्नर शुनजी कोनो, जो निर्दलीय हैं और जिन्हें कोमेइतो तथा संवैधानिक लोकतांत्रिक पार्टी का समर्थन था, समेत दो उम्मीदवारों को हराया। हिगाशिकोकुबारू 2007 से 2011 तक मियाज़ाकी के गवर्नर रहे और चुनाव में “मियाज़ाकी के सुपर सेल्समैन” की भूमिका फिर निभाने, 10 साल में प्रांत के सकल उत्पाद को दोगुना करने तथा मजदूरी और आय बढ़ाने का वादा किया। कोनो ने चार कार्यकाल और 16 साल के काम तथा केंद्र सरकार से अपने संबंधों पर जोर दिया, लेकिन लंबे कार्यकाल की आलोचना के बीच वे सफल नहीं हुए।",
+          "why": "लगभग 16 साल बाद पूर्व गवर्नर का पांचवें कार्यकाल की कोशिश कर रहे मौजूदा गवर्नर को हराना जापानी स्थानीय राजनीति में दुर्लभ वापसी है और लंबे शासन के प्रति मतदाताओं के रुख को दिखाता है।",
+          "tags": [
+            "जापान",
+            "मियाज़ाकी",
+            "चुनाव",
+            "हिदेओ हिगाशिकोकुबारू"
+          ]
+        },
+        "es": {
+          "title": "NHK informó que en la elección a gobernador de Miyazaki escrutada el día 27, el exgobernador Hideo Higashikokubaru derrotó al titular Shunji Kono, que buscaba un quinto mandato, y a otros candidatos, y tenía asegurada una segunda victoria, con lo que volverá al cargo unos 16 años después",
+          "location": "Japón · Miyazaki",
+          "summary": "NHK informó que en la elección a gobernador de Miyazaki celebrada al vencer el mandato, el exgobernador y personalidad de televisión Hideo Higashikokubaru derrotó al titular, que buscaba un quinto mandato, y a otros candidatos, y tenía asegurada una segunda victoria, con lo que volverá al cargo unos 16 años después. El Asahi Shimbun dijo que era la primera vez en 74 años que un exmandatario lograba ese regreso. El Nikkei informó que Higashikokubaru, de 69 años e independiente, derrotó al titular Shunji Kono, de 62, también independiente y respaldado por Komeito y el Partido Democrático Constitucional, y a otro candidato. Higashikokubaru fue gobernador de Miyazaki de 2007 a 2011 y en campaña prometió recuperar su papel de “supervendedor de Miyazaki”, duplicar el producto bruto de la prefectura en 10 años y subir salarios e ingresos. Kono destacó su gestión durante cuatro mandatos y 16 años y sus vínculos con el gobierno central, pero afrontó críticas por su larga permanencia y no logró imponerse.",
+          "why": "El regreso de un exgobernador unos 16 años después, al derrotar a un titular que buscaba un quinto mandato, es un retorno poco habitual en la política local japonesa y refleja la actitud de los votantes ante mandatos prolongados.",
+          "tags": [
+            "Japón",
+            "Miyazaki",
+            "elección",
+            "Hideo Higashikokubaru"
+          ]
+        },
+        "fr": {
+          "title": "La NHK a rapporté que, lors de l’élection du gouverneur de Miyazaki dépouillée le 27, l’ancien gouverneur Hideo Higashikokubaru a battu le sortant Shunji Kono, qui briguait un cinquième mandat, ainsi que d’autres candidats, et était assuré d’une deuxième victoire, pour revenir au poste environ 16 ans plus tard",
+          "location": "Japon · Miyazaki",
+          "summary": "La NHK a rapporté que, lors de l’élection du gouverneur de Miyazaki organisée à l’expiration du mandat, l’ancien gouverneur et personnalité de télévision Hideo Higashikokubaru a battu le sortant, qui briguait un cinquième mandat, ainsi que d’autres candidats, et était assuré d’une deuxième victoire, pour revenir au poste environ 16 ans plus tard. L’Asahi Shimbun a indiqué que c’était la première fois en 74 ans qu’un ancien titulaire réussissait un tel retour. Le Nikkei a rapporté que Higashikokubaru, 69 ans, sans étiquette, avait battu le sortant Shunji Kono, 62 ans, lui aussi sans étiquette et soutenu par le Komeito et le Parti démocrate constitutionnel, ainsi qu’un autre candidat. Higashikokubaru a été gouverneur de Miyazaki de 2007 à 2011 et, pendant la campagne, a promis de reprendre son rôle de « super vendeur de Miyazaki », de doubler le produit brut de la préfecture en 10 ans et d’augmenter les salaires et les revenus. Kono a mis en avant son bilan de quatre mandats et 16 ans ainsi que ses liens avec le gouvernement central, mais a été critiqué pour la durée de son mandat et n’a pas réussi à l’emporter.",
+          "why": "Le retour d’un ancien gouverneur environ 16 ans plus tard, en battant un sortant qui briguait un cinquième mandat, est un retour rare dans la politique locale japonaise et reflète l’attitude des électeurs face aux mandats prolongés.",
+          "tags": [
+            "Japon",
+            "Miyazaki",
+            "élection",
+            "Hideo Higashikokubaru"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت هيئة الإذاعة اليابانية إن إتش كي أن الانتخابات على منصب حاكم محافظة ميازاكي التي فُرزت أصواتها في اليوم السابع والعشرين شهدت فوز الحاكم السابق هيديو هيغاشيكوكوبارو على الحاكم الحالي شونجي كونو الذي كان يسعى لولاية خامسة وعلى مرشحين آخرين، وأنه ضمن فوزه للمرة الثانية وسيعود إلى المنصب بعد نحو 16 عاماً",
+          "location": "اليابان · ميازاكي",
+          "summary": "ذكرت إن إتش كي أنه في انتخابات حاكم محافظة ميازاكي التي أُجريت بعد انتهاء الولاية، هزم الحاكم السابق والشخصية التلفزيونية هيديو هيغاشيكوكوبارو الحاكم الحالي الذي كان يسعى لولاية خامسة ومرشحين آخرين، وضمن فوزه للمرة الثانية، وسيعود إلى المنصب بعد نحو 16 عاماً. وقالت صحيفة أساهي شيمبون إن عودة مسؤول سابق بهذه الطريقة هي الأولى منذ 74 عاماً. وذكرت نيكي أن هيغاشيكوكوبارو، البالغ 69 عاماً والمستقل، هزم الحاكم الحالي شونجي كونو، البالغ 62 عاماً، وهو مستقل أيضاً ومدعوم من حزبي كوميتو والحزب الديمقراطي الدستوري، ومرشحاً آخر. شغل هيغاشيكوكوبارو منصب حاكم ميازاكي من 2007 إلى 2011، وتعهد في الحملة بإحياء دوره «كبائع خارق لميازاكي»، ومضاعفة الناتج الإجمالي للمحافظة خلال 10 سنوات، ورفع الأجور والدخول. وشدد كونو على سجله خلال أربع ولايات و16 عاماً وعلى علاقاته بالحكومة المركزية، لكنه واجه انتقادات بسبب طول بقائه في المنصب ولم ينجح.",
+          "why": "عودة حاكم سابق بعد نحو 16 عاماً بهزيمة حاكم حالي كان يسعى لولاية خامسة أمر نادر في السياسة المحلية اليابانية، ويعكس موقف الناخبين من البقاء الطويل في المنصب.",
+          "tags": [
+            "اليابان",
+            "ميازاكي",
+            "انتخابات",
+            "هيديو هيغاشيكوكوبارو"
+          ]
+        },
+        "ja": {
+          "title": "NHKは、27日に投開票された宮崎県知事選で、元知事の東国原英夫氏が5期目を目指す現職の河野俊嗣氏らを抑え、2回目の当選を確実にし、およそ16年ぶりに知事に復帰すると報じた",
+          "location": "日本 · 宮崎",
+          "summary": "NHKは、任期満了に伴う宮崎県知事選挙で、元知事でタレントの東国原英夫氏が、5期目を目指す現職らを抑え、2回目の当選を確実にしたと報じた。東国原氏は、およそ16年ぶりに知事に復帰することになる。朝日新聞は、元職の返り咲きは74年ぶりだと伝えた。日本経済新聞は、69歳で無所属の東国原氏が、同じく無所属で公明党と立憲民主党の推薦を受けた現職の河野俊嗣氏（62）ら2人を破ったと報じた。東国原氏は2007年から2011年まで宮崎県知事を務め、選挙では「宮崎のスーパーセールスマンの復活」や、10年で県内総生産を2倍にすること、賃金・所得の向上を掲げた。河野氏は4期16年の実績や国との太いパイプを訴えたが、多選批判もあって及ばなかった。",
+          "why": "元知事がおよそ16年ぶりに、5期目を目指す現職を破ったことは、日本の地方政治では珍しい返り咲きであり、長期政権に対する有権者の姿勢を映している。",
+          "tags": [
+            "日本",
+            "宮崎",
+            "選挙",
+            "東国原英夫"
+          ]
+        },
+        "ko": {
+          "title": "NHK는 27일 치러진 미야자키현 지사 선거에서 전 지사 히가시코쿠바루 히데오가 5선에 도전한 현직 고노 슌지 등을 누르고 두 번째 당선을 확정했으며, 약 16년 만에 지사직에 복귀한다고 보도했다",
+          "location": "일본 · 미야자키",
+          "summary": "NHK는 임기 만료에 따른 미야자키현 지사 선거에서 전 지사이자 방송인 히가시코쿠바루 히데오가 5선에 도전한 현직 등을 누르고 두 번째 당선을 확정했다고 보도했다. 히가시코쿠바루는 약 16년 만에 지사직에 복귀하게 된다. 아사히신문은 전직의 재등판이 74년 만이라고 전했다. 닛케이는 69세 무소속 히가시코쿠바루가 마찬가지로 무소속이며 공명당과 입헌민주당의 추천을 받은 현직 고노 슌지(62) 등 2명을 꺾었다고 보도했다. 히가시코쿠바루는 2007년부터 2011년까지 미야자키현 지사를 지냈고, 선거에서 ‘미야자키 슈퍼 세일즈맨의 부활’, 10년 안에 현내 총생산 2배, 임금과 소득 향상을 내걸었다. 고노는 4선 16년의 실적과 중앙정부와의 두터운 관계를 강조했지만, 다선 비판 속에 미치지 못했다.",
+          "why": "전 지사가 약 16년 만에 5선에 도전한 현직을 꺾은 것은 일본 지방정치에서 드문 복귀이며, 장기 집권에 대한 유권자의 태도를 보여 준다.",
+          "tags": [
+            "일본",
+            "미야자키",
+            "선거",
+            "히가시코쿠바루 히데오"
+          ]
+        },
+        "id": {
+          "title": "NHK melaporkan bahwa dalam pemilihan gubernur Miyazaki yang dihitung pada tanggal 27, mantan gubernur Hideo Higashikokubaru mengalahkan petahana Shunji Kono yang mencalonkan diri untuk masa jabatan kelima serta kandidat lain, dan dipastikan menang untuk kedua kalinya, sehingga kembali menjabat sekitar 16 tahun kemudian",
+          "location": "Jepang · Miyazaki",
+          "summary": "NHK melaporkan bahwa dalam pemilihan gubernur Miyazaki yang digelar setelah masa jabatan berakhir, mantan gubernur sekaligus figur televisi Hideo Higashikokubaru mengalahkan petahana yang mencalonkan diri untuk masa jabatan kelima serta kandidat lain, dan dipastikan menang untuk kedua kalinya. Ia akan kembali menjabat gubernur sekitar 16 tahun kemudian. Asahi Shimbun mengatakan kembalinya mantan pejabat seperti itu adalah yang pertama dalam 74 tahun. Nikkei melaporkan Higashikokubaru, 69 tahun, independen, mengalahkan petahana Shunji Kono, 62 tahun, yang juga independen dan didukung Komeito serta Partai Demokrat Konstitusional, serta satu kandidat lain. Higashikokubaru menjabat gubernur Miyazaki dari 2007 hingga 2011, dan dalam kampanye berjanji menghidupkan kembali perannya sebagai “super sales Miyazaki”, menggandakan produk bruto prefektur dalam 10 tahun, serta menaikkan upah dan pendapatan. Kono menekankan rekam jejak empat masa jabatan selama 16 tahun dan hubungannya dengan pemerintah pusat, tetapi menghadapi kritik atas masa jabatan yang panjang dan gagal menang.",
+          "why": "Kembalinya mantan gubernur sekitar 16 tahun kemudian dengan mengalahkan petahana yang mencalonkan diri untuk masa jabatan kelima jarang terjadi dalam politik lokal Jepang, dan mencerminkan sikap pemilih terhadap masa jabatan yang panjang.",
+          "tags": [
+            "Jepang",
+            "Miyazaki",
+            "pemilihan",
+            "Hideo Higashikokubaru"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "马来西亚",
+        "国民阵线",
+        "扎希德",
+        "内阁"
+      ],
+      "why": "国阵此前撤回对安瓦尔团结政府的支持，部长是否复职直接关系到联合政府能否维持，扎希德关于大选时间的说法也引发宪制争议。",
+      "id": "2137159056712433904",
+      "title": "【马来西亚·新山】国民阵线主席艾哈迈德·扎希德·哈米迪周日在柔佛峇鲁觐见最高元首苏丹依布拉欣后表示，元首谕令他本人及国阵部长、副部长恢复在联邦政府中原来的职务",
+      "location": "马来西亚·新山",
+      "summary": "马来西亚媒体《当今大马》报道，国民阵线主席艾哈迈德·扎希德·哈米迪周日在柔佛峇鲁巴西柏兰宜王宫觐见最高元首后发表声明，称元首谕令他与其他国阵代表恢复在联邦政府的职务。扎希德在脸书表示，感谢元首谕令他与国阵成员恢复担任副首相、部长和副部长，并回到原来的职务。他还称，元首在觐见时谕令第16届全国大选不迟于2027年6月举行，巫统将遵守这一时间表。《当今大马》指出，扎希德的说法与元首上周要求政府维持到任期结束、以确保政治稳定的谕令有所不同，马来西亚联邦宪法也没有明确赋予最高元首设定大选截止日期的权力。巫统原定2027年1月9日举行的特别大会仍将按计划讨论该党在第16届大选前的准备。",
+      "publishedAt": "2026-12-27T20:05:00+08:00",
+      "url": "https://x.com/staronline/status/2137159056712433904",
+      "lat": 1.4927,
+      "lng": 103.7414,
+      "i18n": {
+        "en": {
+          "title": "Barisan Nasional chairman Ahmad Zahid Hamidi said on Sunday, after an audience with the Yang di-Pertuan Agong, Sultan Ibrahim, in Johor Bahru, that the king had decreed that he and BN ministers and deputy ministers resume their previous posts in the federal government",
+          "location": "Malaysia · Johor Bahru",
+          "summary": "Malaysiakini reported that Barisan Nasional chairman Ahmad Zahid Hamidi issued a statement after an audience with the Yang di-Pertuan Agong on Sunday at Istana Pasir Pelangi in Johor Bahru, saying the king had decreed that he and other BN representatives resume their duties in the federal administration. Zahid said on Facebook that he was grateful to the king for decreeing that he and BN members resume their roles as deputy prime minister, ministers and deputy ministers in their previous portfolios. He also claimed the Agong had decreed during the audience that the 16th general election be held no later than June 2027, a timeline Umno would uphold. Malaysiakini noted that Zahid’s account differed from the king’s decree the previous week, which called for the administration to remain intact until the end of its term to ensure political stability, and that the Federal Constitution does not give the Yang di-Pertuan Agong an express power to set a binding deadline for a general election. Umno’s special general assembly scheduled for January 9, 2027, will still proceed as planned to discuss the party’s preparations ahead of GE16.",
+          "why": "BN had earlier withdrawn support from Anwar Ibrahim’s unity government, so whether its ministers return bears directly on whether the coalition can hold, and Zahid’s account of an election timeline has also raised constitutional questions.",
+          "tags": [
+            "Malaysia",
+            "Barisan Nasional",
+            "Zahid",
+            "cabinet"
+          ]
+        },
+        "hi": {
+          "title": "बारिसान नेशनल के अध्यक्ष अहमद ज़ाहिद हामिदी ने रविवार को जोहोर बाहरू में मलेशिया के सर्वोच्च शासक सुल्तान इब्राहिम से मुलाकात के बाद कहा कि शासक ने उन्हें और बीएन के मंत्रियों तथा उपमंत्रियों को संघीय सरकार में उनके पहले के पदों पर लौटने का निर्देश दिया है",
+          "location": "मलेशिया · जोहोर बाहरू",
+          "summary": "मलेशियाकिनी ने बताया कि बारिसान नेशनल के अध्यक्ष अहमद ज़ाहिद हामिदी ने रविवार को जोहोर बाहरू के इस्ताना पासिर पेलांगी में सर्वोच्च शासक से मुलाकात के बाद बयान जारी कर कहा कि शासक ने उन्हें और अन्य बीएन प्रतिनिधियों को संघीय प्रशासन में अपने कर्तव्य फिर संभालने का निर्देश दिया है। ज़ाहिद ने फेसबुक पर कहा कि वे शासक के आभारी हैं जिन्होंने उन्हें और बीएन सदस्यों को उप प्रधानमंत्री, मंत्री और उपमंत्री के रूप में पहले वाले पदों पर लौटने का निर्देश दिया। उन्होंने यह भी कहा कि मुलाकात में शासक ने 16वें आम चुनाव को जून 2027 से पहले कराने का निर्देश दिया, और उम्नो इस समयसीमा का पालन करेगा। मलेशियाकिनी ने कहा कि ज़ाहिद का विवरण पिछले सप्ताह के शासकीय निर्देश से अलग है, जिसमें राजनीतिक स्थिरता के लिए प्रशासन को कार्यकाल के अंत तक बनाए रखने को कहा गया था, और संघीय संविधान सर्वोच्च शासक को आम चुनाव की बाध्यकारी समयसीमा तय करने की स्पष्ट शक्ति नहीं देता। उम्नो की 9 जनवरी 2027 की विशेष महासभा तय कार्यक्रम के अनुसार 16वें आम चुनाव से पहले पार्टी की तैयारी पर चर्चा करेगी।",
+          "why": "बीएन ने पहले अनवर इब्राहिम की एकता सरकार से समर्थन वापस लिया था, इसलिए उसके मंत्रियों की वापसी इस पर असर डालती है कि गठबंधन टिक पाएगा या नहीं, और चुनाव समयसीमा पर ज़ाहिद के बयान ने संवैधानिक सवाल भी उठाए हैं।",
+          "tags": [
+            "मलेशिया",
+            "बारिसान नेशनल",
+            "ज़ाहिद",
+            "मंत्रिमंडल"
+          ]
+        },
+        "es": {
+          "title": "El presidente del Barisan Nasional, Ahmad Zahid Hamidi, dijo el domingo, tras una audiencia con el Yang di-Pertuan Agong, el sultán Ibrahim, en Johor Bahru, que el rey había decretado que él y los ministros y viceministros del BN retomaran sus cargos anteriores en el gobierno federal",
+          "location": "Malasia · Johor Bahru",
+          "summary": "Malaysiakini informó que el presidente del Barisan Nasional, Ahmad Zahid Hamidi, emitió una declaración tras una audiencia con el Yang di-Pertuan Agong el domingo en el Istana Pasir Pelangi de Johor Bahru, en la que dijo que el rey había decretado que él y otros representantes del BN retomaran sus funciones en la administración federal. Zahid dijo en Facebook que agradecía al rey haber decretado que él y los miembros del BN retomaran sus cargos de viceprimer ministro, ministros y viceministros en las carteras que ocupaban antes. También afirmó que el Agong había decretado durante la audiencia que la 16.ª elección general se celebrara a más tardar en junio de 2027, un calendario que Umno respetaría. Malaysiakini señaló que el relato de Zahid difería del decreto real de la semana anterior, que pedía mantener intacta la administración hasta el final de su mandato para garantizar la estabilidad política, y que la Constitución federal no otorga al Yang di-Pertuan Agong una facultad expresa para fijar un plazo vinculante para unas elecciones generales. La asamblea general extraordinaria de Umno prevista para el 9 de enero de 2027 seguirá adelante según lo programado para discutir los preparativos del partido ante la 16.ª elección general.",
+          "why": "El BN había retirado antes su apoyo al gobierno de unidad de Anwar Ibrahim, por lo que el regreso de sus ministros incide directamente en si la coalición puede mantenerse, y la versión de Zahid sobre un calendario electoral también ha planteado dudas constitucionales.",
+          "tags": [
+            "Malasia",
+            "Barisan Nasional",
+            "Zahid",
+            "gabinete"
+          ]
+        },
+        "fr": {
+          "title": "Le président du Barisan Nasional, Ahmad Zahid Hamidi, a déclaré dimanche, après une audience avec le Yang di-Pertuan Agong, le sultan Ibrahim, à Johor Bahru, que le roi avait ordonné que lui-même ainsi que les ministres et vice-ministres du BN reprennent leurs fonctions précédentes au sein du gouvernement fédéral",
+          "location": "Malaisie · Johor Bahru",
+          "summary": "Malaysiakini a rapporté que le président du Barisan Nasional, Ahmad Zahid Hamidi, avait publié une déclaration après une audience avec le Yang di-Pertuan Agong dimanche à l’Istana Pasir Pelangi de Johor Bahru, affirmant que le roi avait ordonné que lui-même et d’autres représentants du BN reprennent leurs fonctions dans l’administration fédérale. Zahid a déclaré sur Facebook sa gratitude envers le roi pour avoir ordonné que lui-même et les membres du BN reprennent leurs fonctions de vice-Premier ministre, de ministres et de vice-ministres dans leurs portefeuilles précédents. Il a aussi affirmé que l’Agong avait ordonné lors de l’audience que la 16e élection générale se tienne au plus tard en juin 2027, un calendrier que l’Umno respecterait. Malaysiakini a relevé que le récit de Zahid différait du décret royal de la semaine précédente, qui demandait que l’administration reste intacte jusqu’à la fin de son mandat afin d’assurer la stabilité politique, et que la Constitution fédérale ne donne pas au Yang di-Pertuan Agong le pouvoir exprès de fixer une échéance contraignante pour une élection générale. L’assemblée générale extraordinaire de l’Umno prévue le 9 janvier 2027 se tiendra comme prévu pour discuter des préparatifs du parti avant la 16e élection générale.",
+          "why": "Le BN avait auparavant retiré son soutien au gouvernement d’unité d’Anwar Ibrahim ; le retour de ses ministres pèse donc directement sur la capacité de la coalition à tenir, et le récit de Zahid sur un calendrier électoral a aussi soulevé des questions constitutionnelles.",
+          "tags": [
+            "Malaisie",
+            "Barisan Nasional",
+            "Zahid",
+            "cabinet"
+          ]
+        },
+        "ar": {
+          "title": "قال رئيس الجبهة الوطنية أحمد زاهد حميدي يوم الأحد، بعد مقابلة مع اليانغ دي برتوان أغونغ السلطان إبراهيم في جوهور بهرو، إن الملك أمره هو ووزراء الجبهة ونوابهم بالعودة إلى مناصبهم السابقة في الحكومة الاتحادية",
+          "location": "ماليزيا · جوهور بهرو",
+          "summary": "ذكرت مليزياكيني أن رئيس الجبهة الوطنية أحمد زاهد حميدي أصدر بياناً بعد مقابلة مع اليانغ دي برتوان أغونغ يوم الأحد في قصر باسير بيلانغي في جوهور بهرو، قال فيه إن الملك أمره هو وممثلي الجبهة الآخرين باستئناف مهامهم في الإدارة الاتحادية. وقال زاهد على فيسبوك إنه يشكر الملك لأنه أمره هو وأعضاء الجبهة بالعودة إلى مناصب نائب رئيس الوزراء والوزراء ونواب الوزراء في حقائبهم السابقة. وزعم أيضاً أن الأغونغ أمر خلال المقابلة بإجراء الانتخابات العامة السادسة عشرة في موعد لا يتجاوز يونيو 2027، وأن حزب أمنو سيلتزم بهذا الجدول. وأشارت مليزياكيني إلى أن رواية زاهد تختلف عن مرسوم الملك في الأسبوع السابق، الذي دعا إلى إبقاء الإدارة كما هي حتى نهاية ولايتها لضمان الاستقرار السياسي، وأن الدستور الاتحادي لا يمنح اليانغ دي برتوان أغونغ سلطة صريحة لتحديد موعد ملزم للانتخابات العامة. وستُعقد الجمعية العامة الخاصة لأمنو المقررة في 9 يناير 2027 كما هو مخطط لمناقشة استعدادات الحزب قبل الانتخابات العامة السادسة عشرة.",
+          "why": "كانت الجبهة الوطنية قد سحبت دعمها لحكومة الوحدة برئاسة أنور إبراهيم، لذا فإن عودة وزرائها تؤثر مباشرة في قدرة الائتلاف على الاستمرار، كما أثارت رواية زاهد عن موعد الانتخابات أسئلة دستورية.",
+          "tags": [
+            "ماليزيا",
+            "الجبهة الوطنية",
+            "زاهد",
+            "مجلس الوزراء"
+          ]
+        },
+        "ja": {
+          "title": "国民戦線のアフマド・ザヒド・ハミディ議長は日曜日、ジョホールバルでマレーシア国王スルタン・イブラヒムに謁見した後、国王が自身と国民戦線の大臣・副大臣に連邦政府での従来の職務への復帰を命じた、と述べた",
+          "location": "マレーシア · ジョホールバル",
+          "summary": "マレーシアのメディア「マレーシアキニ」は、国民戦線のアフマド・ザヒド・ハミディ議長が日曜日、ジョホールバルのイスタナ・パシール・プランギで国王に謁見した後に声明を出し、国王が自身と他の国民戦線の代表に連邦行政での職務再開を命じた、と述べた。ザヒド氏はフェイスブックで、自身と国民戦線のメンバーが副首相、大臣、副大臣として従来の担当に戻るよう国王が命じたことに感謝すると述べた。また、謁見の際に国王が第16回総選挙を2027年6月までに実施するよう命じたとし、統一マレー国民組織（UMNO）はその日程を守ると述べた。マレーシアキニは、ザヒド氏の説明は、政治的安定のため政権を任期満了まで維持するよう求めた前週の国王の意向とは異なり、連邦憲法は国王に総選挙の拘束力ある期限を定める明示的な権限を与えていない、と指摘した。UMNOが2027年1月9日に予定する特別党大会は、第16回総選挙に向けた党の準備を議論するため予定どおり開かれる。",
+          "why": "国民戦線は以前、アンワル・イブラヒム首相の挙国一致政権への支持を撤回しており、同連合の大臣が復帰するかどうかは連立が維持できるかに直結する。ザヒド氏の総選挙日程についての説明も憲法上の疑問を呼んでいる。",
+          "tags": [
+            "マレーシア",
+            "国民戦線",
+            "ザヒド",
+            "内閣"
+          ]
+        },
+        "ko": {
+          "title": "국민전선 의장 아흐마드 자히드 하미디는 일요일 조호르바루에서 말레이시아 국왕 술탄 이브라힘을 알현한 뒤, 국왕이 자신과 국민전선 장관·차관들에게 연방정부에서 이전 직책을 다시 맡으라고 명했다고 밝혔다",
+          "location": "말레이시아 · 조호르바루",
+          "summary": "말레이시아 매체 말레이시아키니는 국민전선 의장 아흐마드 자히드 하미디가 일요일 조호르바루 이스타나 파시르 플랑기에서 국왕을 알현한 뒤 성명을 내고, 국왕이 자신과 다른 국민전선 대표들에게 연방 행정에서 직무를 다시 수행하라고 명했다고 말했다고 보도했다. 자히드는 페이스북에서 자신과 국민전선 구성원들이 부총리, 장관, 차관으로서 이전 담당 직으로 돌아가도록 국왕이 명한 데 감사한다고 밝혔다. 그는 또한 알현 때 국왕이 제16대 총선을 2027년 6월까지 치르라고 명했으며 통일말레이국민조직(UMNO)이 그 일정을 지키겠다고 주장했다. 말레이시아키니는 자히드의 설명이 정치적 안정을 위해 행정부를 임기 말까지 유지하라고 한 지난주 국왕의 뜻과 다르며, 연방 헌법은 국왕에게 총선의 구속력 있는 시한을 정할 명시적 권한을 주지 않는다고 지적했다. UMNO가 2027년 1월 9일로 예정한 특별 전당대회는 제16대 총선을 앞둔 당의 준비를 논의하기 위해 예정대로 열린다.",
+          "why": "국민전선은 앞서 안와르 이브라힘의 통합정부 지지를 철회했기 때문에, 그 장관들의 복귀 여부는 연립정부가 유지될 수 있는지와 직결되며, 총선 일정에 대한 자히드의 설명도 헌법적 논란을 낳았다.",
+          "tags": [
+            "말레이시아",
+            "국민전선",
+            "자히드",
+            "내각"
+          ]
+        },
+        "id": {
+          "title": "Ketua Barisan Nasional Ahmad Zahid Hamidi mengatakan pada Minggu, setelah menghadap Yang di-Pertuan Agong Sultan Ibrahim di Johor Bahru, bahwa raja menitahkan dirinya serta menteri dan wakil menteri BN kembali ke jabatan sebelumnya di pemerintahan federal",
+          "location": "Malaysia · Johor Bahru",
+          "summary": "Malaysiakini melaporkan Ketua Barisan Nasional Ahmad Zahid Hamidi mengeluarkan pernyataan setelah menghadap Yang di-Pertuan Agong pada Minggu di Istana Pasir Pelangi, Johor Bahru, dan mengatakan raja menitahkan dirinya serta perwakilan BN lainnya kembali menjalankan tugas di pemerintahan federal. Zahid mengatakan di Facebook bahwa ia berterima kasih kepada raja karena menitahkan dirinya dan anggota BN kembali menjabat wakil perdana menteri, menteri, dan wakil menteri pada portofolio sebelumnya. Ia juga mengklaim Agong menitahkan dalam pertemuan itu agar pemilihan umum ke-16 digelar paling lambat Juni 2027, dan UMNO akan mematuhi jadwal itu. Malaysiakini mencatat keterangan Zahid berbeda dari titah raja pekan sebelumnya, yang meminta pemerintahan tetap utuh hingga akhir masa jabatannya demi stabilitas politik, dan Konstitusi Federal tidak memberi Yang di-Pertuan Agong kewenangan tegas untuk menetapkan batas waktu yang mengikat bagi pemilihan umum. Sidang umum khusus UMNO yang dijadwalkan pada 9 Januari 2027 tetap akan berlangsung sesuai rencana untuk membahas persiapan partai menjelang pemilu ke-16.",
+          "why": "BN sebelumnya menarik dukungan dari pemerintahan persatuan Anwar Ibrahim, sehingga kembalinya para menterinya berkaitan langsung dengan apakah koalisi dapat bertahan, dan keterangan Zahid tentang jadwal pemilu juga menimbulkan pertanyaan konstitusional.",
+          "tags": [
+            "Malaysia",
+            "Barisan Nasional",
+            "Zahid",
+            "kabinet"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "塞尔维亚",
+        "总统选举",
+        "学生运动",
+        "投票"
+      ],
+      "why": "这是武契奇卸任后的总统选举，学生运动若获胜将进一步改变塞尔维亚政治格局；本轮截稿时投票仍在进行，结果尚未产生。",
+      "id": "2137126359906357726",
+      "title": "【塞尔维亚·贝尔格莱德】塞尔维亚周日举行总统选举，法新社称选举受到一座军火工厂致命爆炸的影响，学生运动支持的候选人寻求巩固10月议会选举对长期执政民族主义政党的胜利",
+      "location": "塞尔维亚·贝尔格莱德",
+      "summary": "法新社报道，塞尔维亚人周日在一场总统选举中投票，选举受到一座军火工厂致命爆炸的阴影笼罩，学生领导的运动寻求巩固其10月对长期执政的民族主义政党的历史性选举胜利。半岛电视台称，学生运动支持的化学教授拉多米尔·萨伊契奇被看好接替亚历山大·武契奇。塞尔维亚共和国选举委员会此前确定本次选举登记选民为6,448,150人。投票站在当地时间7时至20时开放；有选举观察账号援引选举委员会数据称，当地时间上午10时投票率约为5.01%，低于此前总统选举同期水平。武契奇所属的塞尔维亚进步党没有推出候选人。",
+      "publishedAt": "2026-12-27T20:05:00+08:00",
+      "url": "https://x.com/AFP/status/2137126359906357726",
+      "lat": 44.7866,
+      "lng": 20.4489,
+      "i18n": {
+        "en": {
+          "title": "Serbia held a presidential election on Sunday; AFP said the vote was overshadowed by a deadly arms factory blast, as a student-led movement sought to cement its historic October parliamentary victory over the long-ruling nationalist party",
+          "location": "Serbia · Belgrade",
+          "summary": "AFP reported that Serbians were voting on Sunday in a presidential election overshadowed by a deadly arms factory blast, with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. Al Jazeera said student-backed chemistry professor Radomir Saicic was the favourite to succeed Aleksandar Vucic. Serbia’s Republic Electoral Commission had set the final number of voters for the election at 6,448,150. Polling stations were open from 07:00 to 20:00 local time; an election-monitoring account, citing the electoral commission, said turnout at 10:00 local time was about 5.01%, lower than at the same point in earlier presidential elections. The Serbian Progressive Party, Vucic’s party, did not put forward a candidate.",
+          "why": "This is the presidential election after Vucic left office, and a student-movement win would further change Serbia’s political landscape; voting was still under way at this briefing’s cutoff, and no result had been declared.",
+          "tags": [
+            "Serbia",
+            "presidential election",
+            "student movement",
+            "voting"
+          ]
+        },
+        "hi": {
+          "title": "सर्बिया में रविवार को राष्ट्रपति चुनाव हुआ; एएफपी ने कहा कि चुनाव एक हथियार कारखाने के घातक विस्फोट की छाया में हुआ, और छात्र आंदोलन लंबे समय से सत्ता में रही राष्ट्रवादी पार्टी पर अक्टूबर की ऐतिहासिक संसदीय जीत को मजबूत करना चाहता था",
+          "location": "सर्बिया · बेलग्रेड",
+          "summary": "एएफपी ने बताया कि सर्बियाई मतदाता रविवार को राष्ट्रपति चुनाव में मतदान कर रहे थे, जो एक हथियार कारखाने के घातक विस्फोट की छाया में हुआ, और छात्र नेतृत्व वाला आंदोलन लंबे समय से सत्ता में रही राष्ट्रवादी पार्टी पर अक्टूबर की ऐतिहासिक चुनावी जीत को मजबूत करना चाहता था। अल जज़ीरा ने कहा कि छात्रों के समर्थित रसायन विज्ञान के प्रोफेसर रादोमिर साइचिच अलेक्सांदार वुचिच के उत्तराधिकारी के रूप में पसंदीदा हैं। सर्बिया के गणराज्य चुनाव आयोग ने इस चुनाव के लिए मतदाताओं की अंतिम संख्या 6,448,150 तय की थी। मतदान केंद्र स्थानीय समय 07:00 से 20:00 तक खुले थे; एक चुनाव निगरानी खाते ने चुनाव आयोग के हवाले से कहा कि स्थानीय समय सुबह 10 बजे मतदान लगभग 5.01% था, जो पहले के राष्ट्रपति चुनावों में इसी समय से कम है। वुचिच की सर्बियाई प्रगतिशील पार्टी ने उम्मीदवार नहीं उतारा।",
+          "why": "यह वुचिच के पद छोड़ने के बाद का राष्ट्रपति चुनाव है, और छात्र आंदोलन की जीत सर्बिया के राजनीतिक परिदृश्य को और बदल सकती है; इस बुलेटिन की समयसीमा तक मतदान जारी था और कोई परिणाम घोषित नहीं हुआ था।",
+          "tags": [
+            "सर्बिया",
+            "राष्ट्रपति चुनाव",
+            "छात्र आंदोलन",
+            "मतदान"
+          ]
+        },
+        "es": {
+          "title": "Serbia celebró el domingo elecciones presidenciales; AFP dijo que la votación estuvo marcada por una explosión mortal en una fábrica de armas, mientras un movimiento estudiantil buscaba consolidar su histórica victoria parlamentaria de octubre sobre el partido nacionalista que gobernó durante mucho tiempo",
+          "location": "Serbia · Belgrado",
+          "summary": "AFP informó que los serbios votaban el domingo en unas elecciones presidenciales marcadas por una explosión mortal en una fábrica de armas, y que un movimiento dirigido por estudiantes buscaba consolidar su histórica victoria electoral de octubre sobre el partido nacionalista que gobernó durante mucho tiempo. Al Jazeera dijo que el profesor de química respaldado por los estudiantes, Radomir Saicic, era el favorito para suceder a Aleksandar Vucic. La Comisión Electoral de la República de Serbia había fijado en 6.448.150 el número final de electores. Los colegios electorales estuvieron abiertos de 07:00 a 20:00 hora local; una cuenta de observación electoral, citando a la comisión, dijo que la participación a las 10:00 hora local era de alrededor del 5,01%, inferior a la registrada a esa hora en elecciones presidenciales anteriores. El Partido Progresista Serbio, el partido de Vucic, no presentó candidato.",
+          "why": "Es la elección presidencial posterior a la salida de Vucic, y una victoria del movimiento estudiantil cambiaría aún más el panorama político de Serbia; al cierre de este boletín la votación seguía en curso y no se había proclamado un resultado.",
+          "tags": [
+            "Serbia",
+            "elección presidencial",
+            "movimiento estudiantil",
+            "votación"
+          ]
+        },
+        "fr": {
+          "title": "La Serbie a tenu dimanche une élection présidentielle ; l’AFP a indiqué que le scrutin était assombri par une explosion meurtrière dans une usine d’armement, tandis qu’un mouvement étudiant cherchait à consolider sa victoire parlementaire historique d’octobre face au parti nationaliste longtemps au pouvoir",
+          "location": "Serbie · Belgrade",
+          "summary": "L’AFP a rapporté que les Serbes votaient dimanche lors d’une élection présidentielle assombrie par une explosion meurtrière dans une usine d’armement, un mouvement mené par des étudiants cherchant à consolider sa victoire électorale historique d’octobre face au parti nationaliste longtemps au pouvoir. Al Jazeera a indiqué que le professeur de chimie soutenu par les étudiants, Radomir Saicic, était le favori pour succéder à Aleksandar Vucic. La Commission électorale de la République de Serbie avait fixé à 6 448 150 le nombre définitif d’électeurs. Les bureaux de vote étaient ouverts de 07 h 00 à 20 h 00 heure locale ; un compte de suivi électoral, citant la commission, a indiqué que la participation à 10 h 00 heure locale était d’environ 5,01 %, inférieure à celle enregistrée au même moment lors de précédentes élections présidentielles. Le Parti progressiste serbe, celui de Vucic, n’a pas présenté de candidat.",
+          "why": "Il s’agit de l’élection présidentielle après le départ de Vucic, et une victoire du mouvement étudiant modifierait encore le paysage politique serbe ; à l’heure de bouclage de ce bulletin, le vote était toujours en cours et aucun résultat n’avait été proclamé.",
+          "tags": [
+            "Serbie",
+            "élection présidentielle",
+            "mouvement étudiant",
+            "vote"
+          ]
+        },
+        "ar": {
+          "title": "أجرت صربيا يوم الأحد انتخابات رئاسية؛ وقالت وكالة فرانس برس إن التصويت جرى في ظل انفجار مميت في مصنع للأسلحة، بينما سعت حركة طلابية إلى ترسيخ فوزها البرلماني التاريخي في أكتوبر على الحزب القومي الذي حكم طويلاً",
+          "location": "صربيا · بلغراد",
+          "summary": "أفادت فرانس برس بأن الصرب كانوا يصوتون يوم الأحد في انتخابات رئاسية طغى عليها انفجار مميت في مصنع للأسلحة، وأن حركة يقودها الطلاب تسعى إلى ترسيخ فوزها الانتخابي التاريخي في أكتوبر على الحزب القومي الذي حكم طويلاً. وقالت الجزيرة إن أستاذ الكيمياء المدعوم من الطلاب رادومير سايتشيتش هو المرشح الأوفر حظاً لخلافة ألكسندر فوتشيتش. وكانت لجنة الانتخابات في جمهورية صربيا قد حددت العدد النهائي للناخبين في هذه الانتخابات بـ 6,448,150. وفتحت مراكز الاقتراع من الساعة 07:00 حتى 20:00 بالتوقيت المحلي؛ وقال حساب لمراقبة الانتخابات، نقلاً عن لجنة الانتخابات، إن نسبة المشاركة عند الساعة 10:00 بالتوقيت المحلي بلغت نحو 5.01%، وهي أقل مما سُجل في الوقت نفسه في انتخابات رئاسية سابقة. ولم يرشح الحزب التقدمي الصربي، حزب فوتشيتش، أي مرشح.",
+          "why": "هذه انتخابات رئاسية بعد مغادرة فوتشيتش منصبه، وفوز الحركة الطلابية سيغير المشهد السياسي في صربيا أكثر؛ وكان التصويت لا يزال جارياً عند إعداد هذه النشرة ولم تُعلن نتيجة.",
+          "tags": [
+            "صربيا",
+            "انتخابات رئاسية",
+            "الحركة الطلابية",
+            "التصويت"
+          ]
+        },
+        "ja": {
+          "title": "セルビアは日曜日に大統領選挙を行った。AFPは、選挙が兵器工場の致命的な爆発の影響を受け、学生運動が長期政権の民族主義政党に対する10月の歴史的な議会選勝利を固めようとしていると伝えた",
+          "location": "セルビア · ベオグラード",
+          "summary": "AFPは、セルビアの有権者が日曜日、兵器工場の致命的な爆発の影の下で大統領選挙の投票を行い、学生主導の運動が長期政権の民族主義政党に対する10月の歴史的な選挙勝利を固めようとしていると報じた。アルジャジーラは、学生運動が支持する化学の教授ラドミル・シャイミッチがアレクサンダル・ブチッチの後継として有力だと伝えた。セルビア共和国選挙委員会は、今回の選挙の有権者数を最終的に6,448,150人と確定していた。投票所は現地時間7時から20時まで開き、選挙監視のアカウントは選挙委員会のデータを引用し、現地時間午前10時の投票率は約5.01%で、過去の大統領選の同時刻より低いと伝えた。ブチッチ氏のセルビア進歩党は候補者を立てなかった。",
+          "why": "ブチッチ氏の退任後の大統領選であり、学生運動が勝てばセルビアの政治状況はさらに変わる。この時点では投票が続いており、結果は出ていない。",
+          "tags": [
+            "セルビア",
+            "大統領選挙",
+            "学生運動",
+            "投票"
+          ]
+        },
+        "ko": {
+          "title": "세르비아가 일요일 대통령 선거를 치렀다. AFP는 선거가 무기 공장의 치명적 폭발의 영향을 받았고, 학생 운동이 장기 집권 민족주의 정당에 대한 10월의 역사적 총선 승리를 굳히려 한다고 전했다",
+          "location": "세르비아 · 베오그라드",
+          "summary": "AFP는 세르비아 유권자들이 일요일 무기 공장의 치명적 폭발이 드리운 가운데 대통령 선거에서 투표하고 있으며, 학생들이 이끄는 운동이 장기 집권 민족주의 정당에 대한 10월의 역사적 선거 승리를 굳히려 한다고 보도했다. 알자지라는 학생 운동이 지지하는 화학 교수 라도미르 사이치치가 알렉산다르 부치치의 후임으로 유력하다고 전했다. 세르비아 공화국 선거관리위원회는 이번 선거의 유권자 수를 최종 6,448,150명으로 확정했다. 투표소는 현지 시간 오전 7시부터 오후 8시까지 열렸고, 한 선거 감시 계정은 선거관리위원회 자료를 인용해 현지 시간 오전 10시 투표율이 약 5.01%로, 이전 대통령 선거의 같은 시각보다 낮다고 전했다. 부치치의 세르비아 진보당은 후보를 내지 않았다.",
+          "why": "부치치가 물러난 뒤의 대통령 선거이며, 학생 운동이 이기면 세르비아 정치 지형이 더 바뀐다. 이 브리핑 마감 시점에는 투표가 진행 중이었고 결과는 나오지 않았다.",
+          "tags": [
+            "세르비아",
+            "대통령 선거",
+            "학생 운동",
+            "투표"
+          ]
+        },
+        "id": {
+          "title": "Serbia menggelar pemilihan presiden pada Minggu; AFP mengatakan pemungutan suara dibayangi ledakan mematikan di pabrik senjata, sementara gerakan mahasiswa berupaya mengukuhkan kemenangan parlemen bersejarah pada Oktober atas partai nasionalis yang lama berkuasa",
+          "location": "Serbia · Beograd",
+          "summary": "AFP melaporkan warga Serbia memberikan suara pada Minggu dalam pemilihan presiden yang dibayangi ledakan mematikan di pabrik senjata, dan gerakan yang dipimpin mahasiswa berupaya mengukuhkan kemenangan pemilu bersejarah pada Oktober atas partai nasionalis yang lama berkuasa. Al Jazeera mengatakan profesor kimia yang didukung mahasiswa, Radomir Saicic, adalah kandidat unggulan untuk menggantikan Aleksandar Vucic. Komisi Pemilihan Republik Serbia sebelumnya menetapkan jumlah akhir pemilih untuk pemilihan ini sebanyak 6.448.150. Tempat pemungutan suara dibuka pukul 07.00 hingga 20.00 waktu setempat; sebuah akun pemantau pemilu, mengutip komisi pemilihan, mengatakan partisipasi pada pukul 10.00 waktu setempat sekitar 5,01%, lebih rendah daripada pada jam yang sama dalam pemilihan presiden sebelumnya. Partai Progresif Serbia, partai Vucic, tidak mengajukan kandidat.",
+          "why": "Ini pemilihan presiden setelah Vucic meninggalkan jabatannya, dan kemenangan gerakan mahasiswa akan semakin mengubah lanskap politik Serbia; hingga batas waktu buletin ini, pemungutan suara masih berlangsung dan belum ada hasil yang diumumkan.",
+          "tags": [
+            "Serbia",
+            "pemilihan presiden",
+            "gerakan mahasiswa",
+            "pemungutan suara"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "沙特阿拉伯",
+        "油轮",
+        "霍尔木兹海峡",
+        "航运"
+      ],
+      "why": "波斯湾和霍尔木兹海峡商船遇袭持续发生，直接影响能源运输安全和航运风险。",
+      "id": "2137094728541704571",
+      "title": "【沙特阿拉伯·朱拜勒】英国海上贸易行动办公室称，一艘油轮在12月26日22时45分世界协调时于沙特朱拜勒东北约69海里处被不明抛射物击中机舱，上层甲板起火，船员安全",
+      "location": "沙特阿拉伯·朱拜勒",
+      "summary": "伊朗国际英语频道援引英国海上贸易行动办公室周日的说法报道，一艘油轮在波斯湾、沙特阿拉伯朱拜勒东北约69海里处被不明抛射物击中。船长报告抛射物击中机舱，并在上层甲板引发火灾，船员安全。有航运监测账号转述该办公室编号UKMTO 271-26的报告称，这艘船是韩国旗超大型油轮，事发时间为12月26日22时45分世界协调时，即北京时间12月27日6时45分，火势被控制在上层甲板。同一账号转述的另一份报告称，一艘利比里亚旗阿芙拉型油轮在12月25日19时18分世界协调时驶入霍尔木兹海峡途中被抛射物击中，船员安全并继续航行。伊朗方面则称有油轮在霍尔木兹海峡附近禁航区触雷起火，与英国机构关于抛射物的说法不同。",
+      "publishedAt": "2026-12-27T20:05:00+08:00",
+      "url": "https://x.com/IranIntl_En/status/2137094728541704571",
+      "lat": 27.0174,
+      "lng": 49.6225,
+      "i18n": {
+        "en": {
+          "title": "The United Kingdom Maritime Trade Operations office said a tanker was struck by an unknown projectile in the engine room about 69 nautical miles northeast of Jubail, Saudi Arabia, at 22:45 UTC on December 26, starting a fire on the upper deck; the crew were safe",
+          "location": "Saudi Arabia · Jubail",
+          "summary": "Iran International’s English service, citing the UK Maritime Trade Operations office on Sunday, reported that an unidentified projectile struck a tanker in the Persian Gulf about 69 nautical miles northeast of Jubail, Saudi Arabia. The vessel’s captain reported that the projectile struck the engine room and caused a fire on the upper deck, and the crew were safe. A shipping-monitoring account relaying the office’s report UKMTO 271-26 said the vessel was a South Korea-flagged very large crude carrier, that the incident occurred at 22:45 UTC on December 26, or 06:45 Beijing time on December 27, and that the fire was contained to the upper deck. Another report relayed by the same account said a Liberia-flagged Aframax tanker was struck by a projectile at 19:18 UTC on December 25 while inbound through the Strait of Hormuz, and that the crew were safe and the ship continued its voyage. Iranian authorities have said tankers caught fire after hitting naval mines in a prohibited zone near the Strait of Hormuz, a different account from the British agency’s report of a projectile.",
+          "why": "Attacks on merchant ships in the Persian Gulf and the Strait of Hormuz are continuing, directly affecting energy shipping safety and maritime risk.",
+          "tags": [
+            "Saudi Arabia",
+            "tanker",
+            "Strait of Hormuz",
+            "shipping"
+          ]
+        },
+        "hi": {
+          "title": "ब्रिटेन के समुद्री व्यापार संचालन कार्यालय ने कहा कि 26 दिसंबर को 22:45 यूटीसी पर सऊदी अरब के जुबैल से लगभग 69 समुद्री मील उत्तर-पूर्व में एक टैंकर के इंजन कक्ष पर अज्ञात प्रक्षेप्य लगा, ऊपरी डेक पर आग लगी और चालक दल सुरक्षित रहा",
+          "location": "सऊदी अरब · जुबैल",
+          "summary": "ईरान इंटरनेशनल की अंग्रेजी सेवा ने रविवार को ब्रिटेन के समुद्री व्यापार संचालन कार्यालय के हवाले से बताया कि फारस की खाड़ी में सऊदी अरब के जुबैल से लगभग 69 समुद्री मील उत्तर-पूर्व में एक टैंकर पर अज्ञात प्रक्षेप्य लगा। जहाज के कप्तान ने बताया कि प्रक्षेप्य इंजन कक्ष पर लगा और ऊपरी डेक पर आग लग गई, और चालक दल सुरक्षित था। एक शिपिंग निगरानी खाते ने कार्यालय की रिपोर्ट UKMTO 271-26 का हवाला देते हुए कहा कि यह दक्षिण कोरिया के झंडे वाला बहुत बड़ा कच्चा तेल टैंकर था, घटना 26 दिसंबर को 22:45 यूटीसी, यानी 27 दिसंबर को बीजिंग समय 06:45 पर हुई, और आग ऊपरी डेक तक सीमित रही। उसी खाते द्वारा बताई गई एक अन्य रिपोर्ट में कहा गया कि लाइबेरिया के झंडे वाला एक एफ्रामाक्स टैंकर 25 दिसंबर को 19:18 यूटीसी पर होर्मुज जलडमरूमध्य में प्रवेश करते समय प्रक्षेप्य से मारा गया, चालक दल सुरक्षित रहा और जहाज ने यात्रा जारी रखी। ईरानी अधिकारियों ने कहा है कि होर्मुज जलडमरूमध्य के पास प्रतिबंधित क्षेत्र में समुद्री माइनों से टकराने के बाद टैंकरों में आग लगी, जो प्रक्षेप्य संबंधी ब्रिटिश एजेंसी के बयान से अलग है।",
+          "why": "फारस की खाड़ी और होर्मुज जलडमरूमध्य में व्यापारी जहाजों पर हमले जारी हैं, जो ऊर्जा परिवहन की सुरक्षा और नौवहन जोखिम को सीधे प्रभावित करते हैं।",
+          "tags": [
+            "सऊदी अरब",
+            "टैंकर",
+            "होर्मुज जलडमरूमध्य",
+            "नौवहन"
+          ]
+        },
+        "es": {
+          "title": "La oficina británica de Operaciones de Comercio Marítimo dijo que un petrolero fue alcanzado por un proyectil desconocido en la sala de máquinas a unas 69 millas náuticas al noreste de Jubail, Arabia Saudita, a las 22:45 UTC del 26 de diciembre, lo que provocó un incendio en la cubierta superior; la tripulación estaba a salvo",
+          "location": "Arabia Saudita · Jubail",
+          "summary": "El servicio en inglés de Iran International, citando el domingo a la oficina británica de Operaciones de Comercio Marítimo, informó que un proyectil no identificado alcanzó un petrolero en el golfo Pérsico, a unas 69 millas náuticas al noreste de Jubail, Arabia Saudita. El capitán informó que el proyectil alcanzó la sala de máquinas y provocó un incendio en la cubierta superior, y la tripulación estaba a salvo. Una cuenta de seguimiento marítimo que reprodujo el informe UKMTO 271-26 de esa oficina dijo que el buque era un superpetrolero de bandera de Corea del Sur, que el incidente ocurrió a las 22:45 UTC del 26 de diciembre, es decir, a las 06:45 hora de Pekín del 27 de diciembre, y que el fuego quedó contenido en la cubierta superior. Otro informe reproducido por la misma cuenta dijo que un petrolero Aframax de bandera de Liberia fue alcanzado por un proyectil a las 19:18 UTC del 25 de diciembre mientras entraba por el estrecho de Ormuz, que la tripulación estaba a salvo y que el buque continuó su viaje. Las autoridades iraníes han dicho que unos petroleros se incendiaron tras chocar con minas navales en una zona prohibida cerca del estrecho de Ormuz, una versión distinta del informe británico sobre un proyectil.",
+          "why": "Los ataques contra buques mercantes en el golfo Pérsico y el estrecho de Ormuz continúan, lo que afecta directamente la seguridad del transporte energético y el riesgo marítimo.",
+          "tags": [
+            "Arabia Saudita",
+            "petrolero",
+            "estrecho de Ormuz",
+            "navegación"
+          ]
+        },
+        "fr": {
+          "title": "Le centre britannique des opérations de commerce maritime a indiqué qu’un pétrolier avait été touché par un projectile inconnu dans la salle des machines, à environ 69 milles nautiques au nord-est de Jubail, en Arabie saoudite, à 22 h 45 UTC le 26 décembre, provoquant un incendie sur le pont supérieur ; l’équipage était sain et sauf",
+          "location": "Arabie saoudite · Jubail",
+          "summary": "Le service en anglais d’Iran International, citant dimanche le centre britannique des opérations de commerce maritime, a rapporté qu’un projectile non identifié avait touché un pétrolier dans le golfe Persique, à environ 69 milles nautiques au nord-est de Jubail, en Arabie saoudite. Le capitaine a signalé que le projectile avait touché la salle des machines et provoqué un incendie sur le pont supérieur, et que l’équipage était sain et sauf. Un compte de suivi maritime relayant le rapport UKMTO 271-26 de ce centre a indiqué que le navire était un très grand pétrolier battant pavillon sud-coréen, que l’incident s’était produit à 22 h 45 UTC le 26 décembre, soit 6 h 45 heure de Pékin le 27 décembre, et que l’incendie avait été contenu sur le pont supérieur. Un autre rapport relayé par le même compte indiquait qu’un pétrolier Aframax battant pavillon libérien avait été touché par un projectile à 19 h 18 UTC le 25 décembre alors qu’il entrait dans le détroit d’Ormuz, que l’équipage était sain et sauf et que le navire avait poursuivi sa route. Les autorités iraniennes ont affirmé que des pétroliers avaient pris feu après avoir heurté des mines navales dans une zone interdite près du détroit d’Ormuz, une version différente du rapport britannique faisant état d’un projectile.",
+          "why": "Les attaques contre des navires marchands dans le golfe Persique et le détroit d’Ormuz se poursuivent, ce qui affecte directement la sécurité du transport énergétique et le risque maritime.",
+          "tags": [
+            "Arabie saoudite",
+            "pétrolier",
+            "détroit d’Ormuz",
+            "navigation"
+          ]
+        },
+        "ar": {
+          "title": "قالت هيئة عمليات التجارة البحرية البريطانية إن ناقلة نفط تعرضت لإصابة بمقذوف مجهول في غرفة المحركات على بعد نحو 69 ميلاً بحرياً شمال شرق الجبيل في السعودية عند الساعة 22:45 بالتوقيت العالمي يوم 26 ديسمبر، ما أدى إلى حريق على السطح العلوي، وإن الطاقم بخير",
+          "location": "السعودية · الجبيل",
+          "summary": "أفادت خدمة إيران إنترناشيونال الإنجليزية، نقلاً عن هيئة عمليات التجارة البحرية البريطانية يوم الأحد، بأن مقذوفاً مجهولاً أصاب ناقلة نفط في الخليج على بعد نحو 69 ميلاً بحرياً شمال شرق الجبيل في السعودية. وأفاد قبطان السفينة بأن المقذوف أصاب غرفة المحركات وأشعل حريقاً على السطح العلوي، وأن أفراد الطاقم بخير. وقال حساب لرصد الملاحة نقل تقرير الهيئة UKMTO 271-26 إن السفينة ناقلة نفط عملاقة ترفع علم كوريا الجنوبية، وإن الحادث وقع عند الساعة 22:45 بالتوقيت العالمي يوم 26 ديسمبر، أي 06:45 بتوقيت بكين يوم 27 ديسمبر، وإن الحريق احتُوي على السطح العلوي. وذكر تقرير آخر نقله الحساب نفسه أن ناقلة أفراماكس ترفع علم ليبيريا أصيبت بمقذوف عند الساعة 19:18 بالتوقيت العالمي يوم 25 ديسمبر أثناء دخولها مضيق هرمز، وأن الطاقم بخير وأن السفينة واصلت رحلتها. وقالت السلطات الإيرانية إن ناقلات اشتعلت بعد اصطدامها بألغام بحرية في منطقة محظورة قرب مضيق هرمز، وهي رواية تختلف عن تقرير الجهة البريطانية بشأن مقذوف.",
+          "why": "تتواصل الهجمات على السفن التجارية في الخليج ومضيق هرمز، وهو ما يؤثر مباشرة في سلامة نقل الطاقة ومخاطر الملاحة.",
+          "tags": [
+            "السعودية",
+            "ناقلة نفط",
+            "مضيق هرمز",
+            "الملاحة"
+          ]
+        },
+        "ja": {
+          "title": "英国の海上貿易業務機関は、12月26日22時45分（協定世界時）にサウジアラビアのジュバイル北東約69海里で、タンカーの機関室が正体不明の飛翔体に被弾し、上甲板で火災が起きたが、乗組員は無事だったと述べた",
+          "location": "サウジアラビア · ジュバイル",
+          "summary": "イラン・インターナショナル英語版は日曜日、英国海上貿易業務機関の発表を引用し、ペルシャ湾でサウジアラビアのジュバイル北東約69海里において、タンカーが正体不明の飛翔体に被弾したと報じた。船長は飛翔体が機関室に当たり上甲板で火災が起きたと報告し、乗組員は無事だった。同機関の報告UKMTO 271-26を伝えた海運監視アカウントは、この船が韓国籍の超大型原油タンカーで、発生時刻は12月26日22時45分（協定世界時）、つまり北京時間12月27日6時45分であり、火災は上甲板にとどまったと伝えた。同じアカウントが伝えた別の報告では、リベリア籍のアフラマックス型タンカーが12月25日19時18分（協定世界時）にホルムズ海峡へ入る途中で飛翔体に被弾し、乗組員は無事で航行を続けたという。イラン側は、ホルムズ海峡近くの禁止区域でタンカーが機雷に接触して炎上したと述べており、飛翔体だとする英国機関の説明とは異なる。",
+          "why": "ペルシャ湾とホルムズ海峡で商船への攻撃が続いており、エネルギー輸送の安全と海運リスクに直接関わる。",
+          "tags": [
+            "サウジアラビア",
+            "タンカー",
+            "ホルムズ海峡",
+            "海運"
+          ]
+        },
+        "ko": {
+          "title": "영국 해사무역작전본부는 12월 26일 22시 45분(협정세계시) 사우디아라비아 주바일 북동쪽 약 69해리에서 유조선 기관실이 정체불명의 발사체에 맞아 상부 갑판에 불이 났지만 승무원은 안전했다고 밝혔다",
+          "location": "사우디아라비아 · 주바일",
+          "summary": "이란 인터내셔널 영어판은 일요일 영국 해사무역작전본부를 인용해, 페르시아만에서 사우디아라비아 주바일 북동쪽 약 69해리 지점의 유조선이 정체불명의 발사체에 맞았다고 보도했다. 선장은 발사체가 기관실에 맞아 상부 갑판에 불이 났다고 보고했으며 승무원은 안전했다. 이 본부의 보고 UKMTO 271-26을 전한 해운 감시 계정은 이 배가 한국 국적의 초대형 원유운반선이고, 발생 시각은 12월 26일 22시 45분(협정세계시), 즉 베이징 시간 12월 27일 6시 45분이며, 불은 상부 갑판에 국한됐다고 전했다. 같은 계정이 전한 다른 보고에 따르면 라이베리아 국적의 아프라막스급 유조선이 12월 25일 19시 18분(협정세계시) 호르무즈 해협으로 들어가는 중 발사체에 맞았고, 승무원은 안전했으며 배는 항해를 계속했다. 이란 측은 호르무즈 해협 인근 금지 구역에서 유조선이 기뢰에 부딪혀 불이 났다고 밝혀, 발사체라는 영국 기관의 설명과 다르다.",
+          "why": "페르시아만과 호르무즈 해협에서 상선 공격이 이어지고 있어 에너지 수송 안전과 해운 위험에 직접 영향을 준다.",
+          "tags": [
+            "사우디아라비아",
+            "유조선",
+            "호르무즈 해협",
+            "해운"
+          ]
+        },
+        "id": {
+          "title": "Kantor Operasi Perdagangan Maritim Inggris mengatakan sebuah kapal tanker terkena proyektil tak dikenal di ruang mesin sekitar 69 mil laut di timur laut Jubail, Arab Saudi, pada pukul 22.45 UTC 26 Desember, sehingga terjadi kebakaran di dek atas; awak kapal selamat",
+          "location": "Arab Saudi · Jubail",
+          "summary": "Layanan bahasa Inggris Iran International, mengutip Kantor Operasi Perdagangan Maritim Inggris pada Minggu, melaporkan sebuah proyektil tak dikenal menghantam kapal tanker di Teluk Persia sekitar 69 mil laut di timur laut Jubail, Arab Saudi. Kapten kapal melaporkan proyektil itu mengenai ruang mesin dan menimbulkan kebakaran di dek atas, dan awak kapal selamat. Sebuah akun pemantau pelayaran yang meneruskan laporan kantor itu, UKMTO 271-26, mengatakan kapal tersebut adalah kapal tanker minyak mentah sangat besar berbendera Korea Selatan, kejadian terjadi pukul 22.45 UTC pada 26 Desember, atau pukul 06.45 waktu Beijing pada 27 Desember, dan api terbatas di dek atas. Laporan lain yang diteruskan akun yang sama mengatakan kapal tanker Aframax berbendera Liberia terkena proyektil pukul 19.18 UTC pada 25 Desember saat masuk Selat Hormuz, awaknya selamat, dan kapal melanjutkan pelayaran. Otoritas Iran mengatakan kapal tanker terbakar setelah menabrak ranjau laut di zona terlarang dekat Selat Hormuz, keterangan yang berbeda dari laporan lembaga Inggris tentang proyektil.",
+          "why": "Serangan terhadap kapal dagang di Teluk Persia dan Selat Hormuz terus terjadi, yang langsung memengaruhi keamanan pengangkutan energi dan risiko pelayaran.",
+          "tags": [
+            "Arab Saudi",
+            "kapal tanker",
+            "Selat Hormuz",
+            "pelayaran"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "喀麦隆",
+        "雅温得",
+        "人群挤压",
+        "演唱会"
+      ],
+      "why": "演唱会入场时的人群挤压造成多名年轻女性死亡，再次暴露大型活动入口管理和人群安全问题。",
+      "id": "2137039611784225175",
+      "title": "【喀麦隆·雅温得】喀麦隆国家电视台报道，周六晚人群进入首都雅温得恩戈阿-埃凯莱军事体育场、准备观看法国说唱歌手蒂亚科拉的演唱会时发生挤压，至少9名女性死亡",
+      "location": "喀麦隆·雅温得",
+      "summary": "法国24台援引喀麦隆国家电视台报道，周六晚人群进入喀麦隆首都雅温得的恩戈阿-埃凯莱军事体育场时发生挤压，至少9名女性死亡；当时27岁的法国说唱歌手蒂亚科拉原定在此演出。雅温得中央医院法医莫格医生对国家电视台说：“我们已经接收了9具遗体，全部是年轻女性。”领土管理部长保罗·阿坦加·恩吉在夜间紧急新闻发布会上说，体育场入口发生挤压并导致“悲剧事件”，但没有确认伤亡人数。目击者称蒂亚科拉在致命踩踏后没有演出。一名18岁的观众告诉法新社，大约晚上7时开始入场时发生挤压，人们互相推挤。",
+      "publishedAt": "2026-12-27T20:05:00+08:00",
+      "url": "https://x.com/BBCWorld/status/2137039611784225175",
+      "lat": 3.848,
+      "lng": 11.5021,
+      "i18n": {
+        "en": {
+          "title": "Cameroon’s state broadcaster reported that at least nine women were crushed to death on Saturday evening as crowds entered the Ngoa-Ekelle military stadium in the capital, Yaoundé, where French rapper Tiakola was due to perform",
+          "location": "Cameroon · Yaoundé",
+          "summary": "France 24, citing Cameroon’s state broadcaster, reported that at least nine women were crushed to death on Saturday as crowds entered the Ngoa-Ekelle military stadium in Cameroon’s capital, Yaoundé, where 27-year-old French rapper Tiakola was set to perform. Dr Mogue, a forensic pathologist at Yaoundé Central Hospital, told the state broadcaster: “We have already received nine bodies – all young women.” Cameroon’s Minister of Territorial Administration, Paul Atanga Nji, said at an emergency overnight news conference that there had been a “crush at the entrance” of the stadium, leading to “tragic events,” though he had not confirmed casualties. Witnesses said Tiakola did not perform after the deadly crush. An 18-year-old concertgoer told AFP that a crush began as people started entering the stadium around 7 p.m., with people shoving and pushing each other.",
+          "why": "A crowd crush at the entrance to a concert killed several young women, again exposing problems of entrance management and crowd safety at large events.",
+          "tags": [
+            "Cameroon",
+            "Yaoundé",
+            "crowd crush",
+            "concert"
+          ]
+        },
+        "hi": {
+          "title": "कैमरून के सरकारी प्रसारक ने बताया कि शनिवार शाम राजधानी याउंडे के न्गोआ-एकेले सैन्य स्टेडियम में प्रवेश करते समय भीड़ में कुचलकर कम से कम नौ महिलाएं मारी गईं, जहां फ्रांसीसी रैपर टियाकोला का प्रदर्शन होना था",
+          "location": "कैमरून · याउंडे",
+          "summary": "फ्रांस 24 ने कैमरून के सरकारी प्रसारक के हवाले से बताया कि शनिवार को कैमरून की राजधानी याउंडे के न्गोआ-एकेले सैन्य स्टेडियम में प्रवेश करते समय भीड़ में कुचलकर कम से कम नौ महिलाएं मारी गईं, जहां 27 वर्षीय फ्रांसीसी रैपर टियाकोला का प्रदर्शन होना था। याउंडे केंद्रीय अस्पताल के फोरेंसिक पैथोलॉजिस्ट डॉ. मोगे ने सरकारी प्रसारक से कहा, “हमें पहले ही नौ शव मिल चुके हैं – सभी युवा महिलाएं।” कैमरून के क्षेत्रीय प्रशासन मंत्री पॉल अतांगा न्जी ने रात की आपात प्रेस वार्ता में कहा कि स्टेडियम के प्रवेश द्वार पर भीड़ का दबाव हुआ और “दुखद घटनाएं” हुईं, लेकिन उन्होंने हताहतों की पुष्टि नहीं की। गवाहों ने कहा कि घातक भगदड़ के बाद टियाकोला ने प्रदर्शन नहीं किया। 18 वर्षीय एक दर्शक ने एएफपी को बताया कि लगभग शाम 7 बजे स्टेडियम में प्रवेश शुरू होने पर धक्का-मुक्की शुरू हुई।",
+          "why": "कॉन्सर्ट के प्रवेश द्वार पर भीड़ में कुचलने से कई युवा महिलाओं की मौत हुई, जिससे बड़े आयोजनों में प्रवेश प्रबंधन और भीड़ सुरक्षा की समस्याएं फिर सामने आईं।",
+          "tags": [
+            "कैमरून",
+            "याउंडे",
+            "भीड़ में कुचलना",
+            "कॉन्सर्ट"
+          ]
+        },
+        "es": {
+          "title": "La televisión estatal de Camerún informó que al menos nueve mujeres murieron aplastadas el sábado por la noche cuando la multitud entraba en el estadio militar de Ngoa-Ekelle, en la capital, Yaundé, donde iba a actuar el rapero francés Tiakola",
+          "location": "Camerún · Yaundé",
+          "summary": "France 24, citando a la televisión estatal de Camerún, informó que al menos nueve mujeres murieron aplastadas el sábado cuando la multitud entraba en el estadio militar de Ngoa-Ekelle, en la capital camerunesa, Yaundé, donde iba a actuar el rapero francés Tiakola, de 27 años. El doctor Mogue, patólogo forense del Hospital Central de Yaundé, dijo a la televisión estatal: “Ya hemos recibido nueve cadáveres, todos de mujeres jóvenes”. El ministro de Administración Territorial de Camerún, Paul Atanga Nji, dijo en una conferencia de prensa de emergencia durante la noche que hubo una “aglomeración en la entrada” del estadio que provocó “hechos trágicos”, aunque no confirmó víctimas. Testigos dijeron que Tiakola no actuó después de la estampida mortal. Una asistente de 18 años dijo a AFP que la aglomeración comenzó cuando la gente empezó a entrar en el estadio hacia las 7 de la tarde, empujándose unos a otros.",
+          "why": "Una aglomeración en la entrada de un concierto mató a varias mujeres jóvenes, lo que vuelve a poner de relieve problemas de gestión de accesos y seguridad de multitudes en grandes eventos.",
+          "tags": [
+            "Camerún",
+            "Yaundé",
+            "aglomeración",
+            "concierto"
+          ]
+        },
+        "fr": {
+          "title": "La télévision d’État camerounaise a rapporté qu’au moins neuf femmes avaient été écrasées samedi soir alors que la foule entrait dans le stade militaire de Ngoa-Ekelle, dans la capitale Yaoundé, où le rappeur français Tiakola devait se produire",
+          "location": "Cameroun · Yaoundé",
+          "summary": "France 24, citant la télévision d’État camerounaise, a rapporté qu’au moins neuf femmes avaient été écrasées samedi alors que la foule entrait dans le stade militaire de Ngoa-Ekelle, dans la capitale du Cameroun, Yaoundé, où le rappeur français Tiakola, âgé de 27 ans, devait se produire. Le docteur Mogue, médecin légiste à l’hôpital central de Yaoundé, a déclaré à la télévision d’État : « Nous avons déjà reçu neuf corps – toutes de jeunes femmes. » Le ministre camerounais de l’Administration territoriale, Paul Atanga Nji, a dit lors d’une conférence de presse d’urgence dans la nuit qu’il y avait eu une « bousculade à l’entrée » du stade, entraînant des « événements tragiques », sans confirmer de victimes. Des témoins ont dit que Tiakola ne s’était pas produit après la bousculade mortelle. Une spectatrice de 18 ans a dit à l’AFP qu’une bousculade avait commencé lorsque les gens ont commencé à entrer dans le stade vers 19 heures, les personnes se poussant les unes les autres.",
+          "why": "Une bousculade à l’entrée d’un concert a tué plusieurs jeunes femmes, mettant de nouveau en lumière des problèmes de gestion des accès et de sécurité des foules lors de grands événements.",
+          "tags": [
+            "Cameroun",
+            "Yaoundé",
+            "bousculade",
+            "concert"
+          ]
+        },
+        "ar": {
+          "title": "أفاد التلفزيون الرسمي في الكاميرون بأن ما لا يقل عن تسع نساء لقين حتفهن دهساً مساء السبت أثناء دخول الحشود إلى الملعب العسكري في نغوا-إكيلي بالعاصمة ياوندي، حيث كان من المقرر أن يحيي مغني الراب الفرنسي تياكولا حفلاً",
+          "location": "الكاميرون · ياوندي",
+          "summary": "أفادت فرانس 24، نقلاً عن التلفزيون الرسمي في الكاميرون، بأن ما لا يقل عن تسع نساء لقين حتفهن دهساً يوم السبت أثناء دخول الحشود إلى الملعب العسكري في نغوا-إكيلي بعاصمة الكاميرون ياوندي، حيث كان من المقرر أن يحيي مغني الراب الفرنسي تياكولا، البالغ 27 عاماً، حفلاً. وقال الدكتور موغ، طبيب الطب الشرعي في مستشفى ياوندي المركزي، للتلفزيون الرسمي: «لقد استقبلنا بالفعل تسع جثث، وجميعهن شابات». وقال وزير الإدارة الترابية في الكاميرون بول أتانغا نجي في مؤتمر صحفي طارئ ليلاً إن «تدافعاً عند المدخل» وقع في الملعب وأدى إلى «أحداث مأساوية»، لكنه لم يؤكد وقوع ضحايا. وقال شهود إن تياكولا لم يقدم عرضه بعد التدافع المميت. وقالت مشاهدة تبلغ 18 عاماً لوكالة فرانس برس إن التدافع بدأ عندما بدأ الناس دخول الملعب نحو الساعة السابعة مساءً، وكان الناس يتدافعون.",
+          "why": "أدى تدافع عند مدخل حفل إلى مقتل عدة شابات، ما يعيد كشف مشكلات إدارة المداخل وسلامة الحشود في الفعاليات الكبرى.",
+          "tags": [
+            "الكاميرون",
+            "ياوندي",
+            "تدافع",
+            "حفل"
+          ]
+        },
+        "ja": {
+          "title": "カメルーンの国営放送は、土曜日の夜、首都ヤウンデのンゴア・エケレ軍事スタジアムに観客が入場する際に将棋倒しが起き、少なくとも女性9人が死亡したと報じた。フランスのラッパー、ティアコラの公演が予定されていた",
+          "location": "カメルーン · ヤウンデ",
+          "summary": "フランス24はカメルーンの国営放送を引用し、土曜日、カメルーンの首都ヤウンデのンゴア・エケレ軍事スタジアムに観客が入場する際に将棋倒しが起き、少なくとも女性9人が死亡したと報じた。27歳のフランス人ラッパー、ティアコラの公演が予定されていた。ヤウンデ中央病院の法医モーグ医師は国営放送に「すでに9体の遺体を受け入れた。全員若い女性だ」と述べた。カメルーンの領土行政相ポール・アタンガ・ンジは夜間の緊急記者会見で、スタジアム入口で将棋倒しが起き「悲劇的な出来事」につながったと述べたが、死傷者は確認しなかった。目撃者によると、致命的な将棋倒しの後、ティアコラは公演しなかった。18歳の観客はAFPに、午後7時ごろ入場が始まったときに将棋倒しが起き、人々が押し合ったと語った。",
+          "why": "コンサート入場時の将棋倒しで複数の若い女性が死亡し、大規模イベントの入口管理と群衆の安全の問題が改めて浮き彫りになった。",
+          "tags": [
+            "カメルーン",
+            "ヤウンデ",
+            "将棋倒し",
+            "コンサート"
+          ]
+        },
+        "ko": {
+          "title": "카메룬 국영 방송은 토요일 저녁 수도 야운데의 응고아-에켈레 군사 경기장에 관객이 들어가던 중 압사가 발생해 최소 여성 9명이 숨졌다고 보도했다. 프랑스 래퍼 티아콜라의 공연이 예정돼 있었다",
+          "location": "카메룬 · 야운데",
+          "summary": "프랑스24는 카메룬 국영 방송을 인용해, 토요일 카메룬 수도 야운데의 응고아-에켈레 군사 경기장에 관객이 들어가던 중 압사가 발생해 최소 여성 9명이 숨졌다고 보도했다. 27세 프랑스 래퍼 티아콜라의 공연이 예정돼 있었다. 야운데 중앙병원 법의학자 모그 박사는 국영 방송에 “이미 시신 9구를 받았으며 모두 젊은 여성”이라고 말했다. 카메룬 영토행정장관 폴 아탕가 은지는 밤사이 긴급 기자회견에서 경기장 입구에서 압사가 발생해 “비극적인 사건”으로 이어졌다고 말했지만 사상자는 확인하지 않았다. 목격자들은 치명적인 압사 이후 티아콜라가 공연하지 않았다고 말했다. 18세 관객은 AFP에 오후 7시쯤 입장이 시작될 때 압사가 발생했고 사람들이 서로 밀쳤다고 말했다.",
+          "why": "콘서트 입장 과정의 압사로 젊은 여성 여러 명이 숨져, 대형 행사의 입구 관리와 군중 안전 문제가 다시 드러났다.",
+          "tags": [
+            "카메룬",
+            "야운데",
+            "압사",
+            "콘서트"
+          ]
+        },
+        "id": {
+          "title": "Penyiar negara Kamerun melaporkan sedikitnya sembilan perempuan tewas terinjak pada Sabtu malam saat kerumunan memasuki stadion militer Ngoa-Ekelle di ibu kota Yaoundé, tempat rapper Prancis Tiakola dijadwalkan tampil",
+          "location": "Kamerun · Yaoundé",
+          "summary": "France 24, mengutip penyiar negara Kamerun, melaporkan sedikitnya sembilan perempuan tewas terinjak pada Sabtu saat kerumunan memasuki stadion militer Ngoa-Ekelle di ibu kota Kamerun, Yaoundé, tempat rapper Prancis Tiakola yang berusia 27 tahun dijadwalkan tampil. Dr Mogue, ahli patologi forensik di Rumah Sakit Pusat Yaoundé, mengatakan kepada penyiar negara: “Kami sudah menerima sembilan jenazah – semuanya perempuan muda.” Menteri Administrasi Teritorial Kamerun Paul Atanga Nji mengatakan dalam konferensi pers darurat pada malam hari bahwa terjadi “desakan di pintu masuk” stadion yang menyebabkan “peristiwa tragis”, tetapi ia tidak mengonfirmasi korban. Saksi mengatakan Tiakola tidak tampil setelah desakan maut itu. Seorang penonton berusia 18 tahun mengatakan kepada AFP bahwa desakan dimulai ketika orang mulai masuk stadion sekitar pukul 7 malam, dan orang-orang saling mendorong.",
+          "why": "Desakan kerumunan di pintu masuk konser menewaskan beberapa perempuan muda, dan kembali memperlihatkan masalah pengelolaan pintu masuk serta keselamatan kerumunan pada acara besar.",
+          "tags": [
+            "Kamerun",
+            "Yaoundé",
+            "desakan kerumunan",
+            "konser"
+          ]
+        }
+      }
+    },
     {
       "region": "中东",
       "source": "X 热点",
