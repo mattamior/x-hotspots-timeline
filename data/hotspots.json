@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-27T20:05:00+08:00",
+  "updatedAt": "2026-12-28T08:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "塞尔维亚",
+        "总统选举",
+        "萨伊契奇",
+        "学生运动"
+      ],
+      "why": "学生运动在10月赢得议会之后又拿下总统职位，塞尔维亚延续十余年的民族主义执政格局进一步改变。",
+      "id": "2137279994116108367",
+      "title": "【塞尔维亚·贝尔格莱德】英国广播公司报道，学生运动支持的贝尔格莱德大学化学教授拉多米尔·萨伊契奇在周日总统选举中获胜，独立民调机构CRTA估计其得票率约83.7%",
+      "location": "塞尔维亚·贝尔格莱德",
+      "summary": "英国广播公司报道，塞尔维亚学生运动支持的候选人、贝尔格莱德大学化学教授拉多米尔·萨伊契奇在周日举行的总统选举中获胜。独立民调机构CRTA估计他获得约83.7%的选票，学生名单方面则称其得票率为86.6%；前内政部长、社会党领袖伊维察·达契奇获得约9.2%，商人博戈柳布·卡里奇获得约4.1%。CRTA统计投票率为33.2%，明显低于10月议会选举；武契奇领导的塞尔维亚进步党以遭受政治迫害为由没有推出候选人。这次选举是为了接替已经辞去总统职务、并在10月议会选举中失利的亚历山大·武契奇。塞尔维亚总统任期五年，职务偏礼仪性，但负责提名总理并统帅武装力量。",
+      "publishedAt": "2026-12-28T08:05:00+08:00",
+      "url": "https://x.com/studentblokade/status/2137279994116108367",
+      "lat": 44.7866,
+      "lng": 20.4489,
+      "i18n": {
+        "en": {
+          "title": "The BBC reported that Radomir Saičić, a University of Belgrade chemistry professor backed by the student movement, won Sunday’s presidential election, with independent pollster CRTA estimating his share at about 83.7%",
+          "location": "Serbia · Belgrade",
+          "summary": "The BBC reported that Radomir Saičić, a University of Belgrade chemistry professor and the candidate backed by Serbia’s student movement, won Sunday’s presidential election. Independent pollster CRTA estimated that he took about 83.7% of the vote, while the Student List said his share was 86.6%; former interior minister and Socialist Party leader Ivica Dačić received about 9.2%, and businessman Bogoljub Karić about 4.1%. CRTA put turnout at 33.2%, well below October’s parliamentary election, and the Serbian Progressive Party led by Vučić did not field a candidate, citing political persecution. The vote was held to replace Aleksandar Vučić, who had resigned as president and whose party lost the October parliamentary election. Serbia’s president serves a five-year term in a largely ceremonial role, but nominates the prime minister and commands the armed forces.",
+          "why": "After winning parliament in October, the student movement has now also taken the presidency, further changing a nationalist governing order that had lasted more than a decade in Serbia.",
+          "tags": [
+            "Serbia",
+            "presidential election",
+            "Saičić",
+            "student movement"
+          ]
+        },
+        "hi": {
+          "title": "बीबीसी ने बताया कि छात्र आंदोलन समर्थित बेलग्रेड विश्वविद्यालय के रसायन विज्ञान प्रोफेसर राडोमिर साइचिच ने रविवार के राष्ट्रपति चुनाव में जीत हासिल की; स्वतंत्र सर्वेक्षण संस्था CRTA ने उनका मत हिस्सा लगभग 83.7% आंका",
+          "location": "सर्बिया · बेलग्रेड",
+          "summary": "बीबीसी ने बताया कि सर्बिया के छात्र आंदोलन समर्थित उम्मीदवार और बेलग्रेड विश्वविद्यालय के रसायन विज्ञान प्रोफेसर राडोमिर साइचिच ने रविवार को हुए राष्ट्रपति चुनाव में जीत हासिल की। स्वतंत्र सर्वेक्षण संस्था CRTA ने अनुमान लगाया कि उन्हें लगभग 83.7% वोट मिले, जबकि स्टूडेंट लिस्ट ने उनका हिस्सा 86.6% बताया; पूर्व गृह मंत्री और सोशलिस्ट पार्टी के नेता इविका डाचिच को लगभग 9.2% और व्यवसायी बोगोल्यूब कारिच को लगभग 4.1% वोट मिले। CRTA के अनुसार मतदान 33.2% रहा, जो अक्टूबर के संसदीय चुनाव से काफी कम है, और वुचिच के नेतृत्व वाली सर्बियन प्रोग्रेसिव पार्टी ने राजनीतिक उत्पीड़न का हवाला देकर उम्मीदवार नहीं उतारा। यह चुनाव अलेक्सांदर वुचिच की जगह लेने के लिए हुआ, जिन्होंने राष्ट्रपति पद छोड़ दिया था और जिनकी पार्टी अक्टूबर के संसदीय चुनाव में हार गई थी। सर्बिया के राष्ट्रपति का कार्यकाल पांच वर्ष का है और पद मुख्यतः औपचारिक है, लेकिन वे प्रधानमंत्री नामांकित करते हैं और सशस्त्र बलों के सर्वोच्च कमांडर होते हैं।",
+          "why": "अक्टूबर में संसद जीतने के बाद छात्र आंदोलन ने अब राष्ट्रपति पद भी हासिल कर लिया है, जिससे सर्बिया में एक दशक से अधिक समय से चला आ रहा राष्ट्रवादी सत्ता ढांचा और बदल रहा है।",
+          "tags": [
+            "सर्बिया",
+            "राष्ट्रपति चुनाव",
+            "साइचिच",
+            "छात्र आंदोलन"
+          ]
+        },
+        "es": {
+          "title": "La BBC informó de que Radomir Saičić, profesor de química de la Universidad de Belgrado respaldado por el movimiento estudiantil, ganó las elecciones presidenciales del domingo; la encuestadora independiente CRTA estimó su porcentaje en torno al 83,7%",
+          "location": "Serbia · Belgrado",
+          "summary": "La BBC informó de que Radomir Saičić, profesor de química de la Universidad de Belgrado y candidato respaldado por el movimiento estudiantil de Serbia, ganó las elecciones presidenciales celebradas el domingo. La encuestadora independiente CRTA estimó que obtuvo alrededor del 83,7% de los votos, mientras que la Lista Estudiantil dijo que su porcentaje fue del 86,6%; el exministro del Interior y líder del Partido Socialista, Ivica Dačić, obtuvo alrededor del 9,2%, y el empresario Bogoljub Karić alrededor del 4,1%. CRTA situó la participación en el 33,2%, muy por debajo de las elecciones parlamentarias de octubre, y el Partido Progresista Serbio liderado por Vučić no presentó candidato, alegando persecución política. La votación se celebró para sustituir a Aleksandar Vučić, que había dimitido como presidente y cuyo partido perdió las elecciones parlamentarias de octubre. El presidente de Serbia cumple un mandato de cinco años en un cargo en gran medida ceremonial, pero propone al primer ministro y es comandante de las fuerzas armadas.",
+          "why": "Tras ganar el Parlamento en octubre, el movimiento estudiantil también se ha hecho con la presidencia, lo que cambia aún más un orden de gobierno nacionalista que duraba más de una década en Serbia.",
+          "tags": [
+            "Serbia",
+            "elecciones presidenciales",
+            "Saičić",
+            "movimiento estudiantil"
+          ]
+        },
+        "fr": {
+          "title": "La BBC a rapporté que Radomir Saičić, professeur de chimie à l’Université de Belgrade soutenu par le mouvement étudiant, a remporté l’élection présidentielle de dimanche ; l’institut indépendant CRTA a estimé son score à environ 83,7 %",
+          "location": "Serbie · Belgrade",
+          "summary": "La BBC a rapporté que Radomir Saičić, professeur de chimie à l’Université de Belgrade et candidat soutenu par le mouvement étudiant serbe, a remporté l’élection présidentielle organisée dimanche. L’institut indépendant CRTA a estimé qu’il avait obtenu environ 83,7 % des voix, tandis que la Liste étudiante a avancé un score de 86,6 % ; l’ancien ministre de l’Intérieur et dirigeant du Parti socialiste, Ivica Dačić, a obtenu environ 9,2 %, et l’homme d’affaires Bogoljub Karić environ 4,1 %. Selon CRTA, la participation a été de 33,2 %, nettement inférieure à celle des législatives d’octobre, et le Parti progressiste serbe dirigé par Vučić n’a pas présenté de candidat, invoquant des persécutions politiques. Le scrutin visait à remplacer Aleksandar Vučić, qui avait démissionné de la présidence et dont le parti avait perdu les législatives d’octobre. Le président de la Serbie exerce un mandat de cinq ans largement protocolaire, mais il propose le premier ministre et commande les forces armées.",
+          "why": "Après avoir remporté le Parlement en octobre, le mouvement étudiant a aussi pris la présidence, ce qui modifie encore un ordre politique nationaliste en place depuis plus de dix ans en Serbie.",
+          "tags": [
+            "Serbie",
+            "élection présidentielle",
+            "Saičić",
+            "mouvement étudiant"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت بي بي سي أن رادومير سايتشيتش، أستاذ الكيمياء في جامعة بلغراد الذي يدعمه الحركة الطلابية، فاز في الانتخابات الرئاسية يوم الأحد، وقدّرت مؤسسة الاستطلاع المستقلة CRTA حصته بنحو 83.7%",
+          "location": "صربيا · بلغراد",
+          "summary": "ذكرت بي بي سي أن رادومير سايتشيتش، أستاذ الكيمياء في جامعة بلغراد والمرشح الذي تدعمه الحركة الطلابية في صربيا، فاز في الانتخابات الرئاسية التي جرت يوم الأحد. وقدّرت مؤسسة الاستطلاع المستقلة CRTA أنه حصل على نحو 83.7% من الأصوات، بينما قالت قائمة الطلاب إن حصته بلغت 86.6%؛ وحصل وزير الداخلية السابق وزعيم الحزب الاشتراكي إيفيتسا داتشيتش على نحو 9.2%، ورجل الأعمال بوغوليوب كاريتش على نحو 4.1%. وبحسب CRTA بلغت نسبة المشاركة 33.2%، وهي أقل بكثير من الانتخابات البرلمانية في أكتوبر، ولم يرشح الحزب التقدمي الصربي بزعامة فوتشيتش مرشحاً، متذرعاً بالاضطهاد السياسي. وأجريت الانتخابات لاختيار خلف لألكسندر فوتشيتش، الذي استقال من الرئاسة وخسر حزبه الانتخابات البرلمانية في أكتوبر. ومدة ولاية رئيس صربيا خمس سنوات، والمنصب شرفي إلى حد كبير، لكنه يرشح رئيس الوزراء ويتولى قيادة القوات المسلحة.",
+          "why": "بعد فوزها بالبرلمان في أكتوبر، حصلت الحركة الطلابية الآن أيضاً على الرئاسة، ما يغيّر أكثر نظام الحكم القومي الذي استمر أكثر من عقد في صربيا.",
+          "tags": [
+            "صربيا",
+            "انتخابات رئاسية",
+            "سايتشيتش",
+            "الحركة الطلابية"
+          ]
+        },
+        "ja": {
+          "title": "BBCは、学生運動が支持するベオグラード大学の化学教授ラドミル・サイチッチが日曜の大統領選挙で勝利し、独立系調査機関CRTAは得票率を約83.7%と推計したと報じた",
+          "location": "セルビア · ベオグラード",
+          "summary": "BBCは、セルビアの学生運動が支持する候補でベオグラード大学の化学教授ラドミル・サイチッチが、日曜に行われた大統領選挙で勝利したと報じた。独立系調査機関CRTAは得票率を約83.7%と推計し、学生リスト側は86.6%だとした。前内相で社会党党首のイビツァ・ダチッチは約9.2%、実業家のボゴリュブ・カリッチは約4.1%だった。CRTAによると投票率は33.2%で、10月の議会選挙を大きく下回り、ブチッチ率いるセルビア進歩党は政治的迫害を理由に候補を立てなかった。この選挙は、大統領を辞任し、10月の議会選挙で党が敗れたアレクサンダル・ブチッチの後任を選ぶために行われた。セルビア大統領の任期は5年で、職務は儀礼的な性格が強いが、首相を指名し、軍の指揮権を持つ。",
+          "why": "10月に議会を制した学生運動が大統領職も握ったことで、セルビアで10年以上続いた民族主義的な統治の構図がさらに変わっている。",
+          "tags": [
+            "セルビア",
+            "大統領選挙",
+            "サイチッチ",
+            "学生運動"
+          ]
+        },
+        "ko": {
+          "title": "BBC는 학생 운동이 지지한 베오그라드 대학 화학 교수 라도미르 사이치치가 일요일 대통령 선거에서 승리했으며, 독립 여론조사기관 CRTA는 그의 득표율을 약 83.7%로 추정했다고 보도했다",
+          "location": "세르비아 · 베오그라드",
+          "summary": "BBC는 세르비아 학생 운동이 지지한 후보인 베오그라드 대학 화학 교수 라도미르 사이치치가 일요일에 치러진 대통령 선거에서 승리했다고 보도했다. 독립 여론조사기관 CRTA는 그가 약 83.7%를 득표한 것으로 추정했고, 학생 명단 측은 득표율이 86.6%라고 밝혔다. 전 내무장관이자 사회당 대표인 이비차 다치치는 약 9.2%, 사업가 보골류브 카리치는 약 4.1%를 얻었다. CRTA에 따르면 투표율은 33.2%로 10월 총선보다 크게 낮았고, 부치치가 이끄는 세르비아 진보당은 정치적 박해를 이유로 후보를 내지 않았다. 이번 선거는 대통령직에서 물러났고 10월 총선에서 당이 패배한 알렉산다르 부치치의 후임을 뽑기 위해 치러졌다. 세르비아 대통령의 임기는 5년이며 대체로 의례적 직책이지만, 총리를 지명하고 군대를 통수한다.",
+          "why": "10월에 의회를 장악한 학생 운동이 대통령직까지 차지하면서, 세르비아에서 10년 넘게 이어진 민족주의 집권 구도가 한층 더 바뀌고 있다.",
+          "tags": [
+            "세르비아",
+            "대통령 선거",
+            "사이치치",
+            "학생 운동"
+          ]
+        },
+        "id": {
+          "title": "BBC melaporkan Radomir Saičić, profesor kimia Universitas Beograd yang didukung gerakan mahasiswa, memenangi pemilihan presiden hari Minggu; lembaga jajak pendapat independen CRTA memperkirakan perolehan suaranya sekitar 83,7%",
+          "location": "Serbia · Beograd",
+          "summary": "BBC melaporkan bahwa Radomir Saičić, profesor kimia Universitas Beograd dan kandidat yang didukung gerakan mahasiswa Serbia, memenangi pemilihan presiden yang digelar pada hari Minggu. Lembaga jajak pendapat independen CRTA memperkirakan ia meraih sekitar 83,7% suara, sementara Daftar Mahasiswa menyebut perolehannya 86,6%; mantan menteri dalam negeri dan pemimpin Partai Sosialis Ivica Dačić meraih sekitar 9,2%, dan pengusaha Bogoljub Karić sekitar 4,1%. CRTA mencatat partisipasi 33,2%, jauh di bawah pemilihan parlemen Oktober, dan Partai Progresif Serbia pimpinan Vučić tidak mengajukan kandidat dengan alasan penganiayaan politik. Pemilihan ini digelar untuk menggantikan Aleksandar Vučić, yang telah mundur dari jabatan presiden dan partainya kalah dalam pemilihan parlemen Oktober. Presiden Serbia menjabat selama lima tahun dalam peran yang sebagian besar seremonial, tetapi menominasikan perdana menteri dan memimpin angkatan bersenjata.",
+          "why": "Setelah memenangi parlemen pada Oktober, gerakan mahasiswa kini juga merebut kursi kepresidenan, sehingga tatanan pemerintahan nasionalis yang bertahan lebih dari satu dekade di Serbia semakin berubah.",
+          "tags": [
+            "Serbia",
+            "pemilihan presiden",
+            "Saičić",
+            "gerakan mahasiswa"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "乌克兰",
+        "俄罗斯",
+        "导弹",
+        "泽连斯基"
+      ],
+      "why": "如果乌方说法成立，乌克兰对俄罗斯纵深目标的打击将不再完全依赖西方远程武器，这会影响战争消耗和后续谈判筹码。",
+      "id": "2137324991741882432",
+      "title": "【俄罗斯·卡拉切夫】乌克兰总统泽连斯基称，乌克兰首次完全使用本国研制的巡航导弹和弹道导弹打击俄罗斯境内目标，目标是布良斯克州卡拉切夫生产导弹电子元件的Elektrodetal工厂",
+      "location": "俄罗斯·卡拉切夫",
+      "summary": "乌克兰总统泽连斯基周日表示，乌克兰首次完全使用本国研制的巡航导弹和弹道导弹，打击俄罗斯境内目标。他说目标是布良斯克州卡拉切夫的Elektrodetal工厂，该厂为俄罗斯“伊斯坎德尔”和“匕首”导弹系统生产电子元件，距乌克兰边境约120公里。泽连斯基称行动结合使用了FP-5“火烈鸟”、海王星、萨普桑和FP-7导弹，并称乌克兰已实现2026年底前让国产弹道导弹投入实战的目标。英国广播公司援引他的话说，这是一次“重要”行动。有关工厂受损程度的独立核实仍然有限。",
+      "publishedAt": "2026-12-28T08:05:00+08:00",
+      "url": "https://x.com/BBCWorld/status/2137324991741882432",
+      "lat": 53.1236,
+      "lng": 34.9889,
+      "i18n": {
+        "en": {
+          "title": "Ukrainian President Zelensky said Ukraine for the first time struck a target inside Russia using only domestically built cruise and ballistic missiles, targeting the Elektrodetal plant in Karachev, Bryansk region, which makes electronic components for missiles",
+          "location": "Russia · Karachev",
+          "summary": "Ukrainian President Volodymyr Zelensky said on Sunday that Ukraine had for the first time struck a target inside Russia using only domestically built cruise and ballistic missiles. He said the target was the Elektrodetal plant in Karachev, Bryansk region, which produces electronic components for Russia’s Iskander and Kinzhal missile systems and lies about 120 kilometres from Ukraine’s border. Zelensky said the operation combined FP-5 Flamingo, Neptune, Sapsan and FP-7 missiles, and that Ukraine had met its goal of putting domestically built ballistic missiles into operational use before the end of 2026. The BBC quoted him as calling it an “important” operation. Independent verification of the damage to the plant remains limited.",
+          "why": "If Ukraine’s account holds, strikes on targets deep inside Russia would no longer depend entirely on Western long-range weapons, affecting the war’s attrition and later bargaining leverage.",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "missiles",
+            "Zelensky"
+          ]
+        },
+        "hi": {
+          "title": "यूक्रेन के राष्ट्रपति ज़ेलेंस्की ने कहा कि यूक्रेन ने पहली बार केवल स्वदेश निर्मित क्रूज़ और बैलिस्टिक मिसाइलों से रूस के भीतर एक लक्ष्य पर हमला किया, निशाना ब्रांस्क क्षेत्र के काराचेव स्थित Elektrodetal संयंत्र था, जो मिसाइलों के इलेक्ट्रॉनिक पुर्जे बनाता है",
+          "location": "रूस · काराचेव",
+          "summary": "यूक्रेन के राष्ट्रपति वोलोदिमिर ज़ेलेंस्की ने रविवार को कहा कि यूक्रेन ने पहली बार केवल स्वदेश निर्मित क्रूज़ और बैलिस्टिक मिसाइलों का उपयोग करके रूस के भीतर एक लक्ष्य पर हमला किया। उन्होंने कहा कि निशाना ब्रांस्क क्षेत्र के काराचेव स्थित Elektrodetal संयंत्र था, जो रूस की इस्कैंडर और किंजल मिसाइल प्रणालियों के लिए इलेक्ट्रॉनिक पुर्जे बनाता है और यूक्रेन की सीमा से लगभग 120 किलोमीटर दूर है। ज़ेलेंस्की ने कहा कि अभियान में FP-5 फ्लेमिंगो, नेपच्यून, साप्सन और FP-7 मिसाइलों का संयुक्त उपयोग हुआ, और यूक्रेन ने 2026 के अंत से पहले स्वदेशी बैलिस्टिक मिसाइलों को परिचालन में लाने का लक्ष्य पूरा कर लिया है। बीबीसी ने उनके हवाले से इसे “महत्वपूर्ण” अभियान बताया। संयंत्र को हुए नुकसान की स्वतंत्र पुष्टि अभी सीमित है।",
+          "why": "यदि यूक्रेन का दावा सही है, तो रूस के भीतर गहरे लक्ष्यों पर हमले पूरी तरह पश्चिमी लंबी दूरी के हथियारों पर निर्भर नहीं रहेंगे, जिसका असर युद्ध की खपत और आगे की सौदेबाजी पर पड़ेगा।",
+          "tags": [
+            "यूक्रेन",
+            "रूस",
+            "मिसाइल",
+            "ज़ेलेंस्की"
+          ]
+        },
+        "es": {
+          "title": "El presidente ucraniano Zelenski dijo que Ucrania atacó por primera vez un objetivo dentro de Rusia usando solo misiles de crucero y balísticos de fabricación propia, contra la planta Elektrodetal en Karachev, región de Briansk, que produce componentes electrónicos para misiles",
+          "location": "Rusia · Karachev",
+          "summary": "El presidente ucraniano Volodímir Zelenski dijo el domingo que Ucrania había atacado por primera vez un objetivo dentro de Rusia usando solo misiles de crucero y balísticos de fabricación propia. Afirmó que el objetivo era la planta Elektrodetal en Karachev, región de Briansk, que produce componentes electrónicos para los sistemas de misiles rusos Iskander y Kinzhal y está a unos 120 kilómetros de la frontera con Ucrania. Zelenski dijo que la operación combinó misiles FP-5 Flamingo, Neptune, Sapsan y FP-7, y que Ucrania había cumplido su objetivo de poner en uso operativo misiles balísticos propios antes de finales de 2026. La BBC citó sus palabras al calificarla de operación “importante”. La verificación independiente de los daños en la planta sigue siendo limitada.",
+          "why": "Si el relato ucraniano se confirma, los ataques contra objetivos en profundidad dentro de Rusia dejarían de depender por completo de armas occidentales de largo alcance, lo que afecta el desgaste de la guerra y el margen de negociación posterior.",
+          "tags": [
+            "Ucrania",
+            "Rusia",
+            "misiles",
+            "Zelenski"
+          ]
+        },
+        "fr": {
+          "title": "Le président ukrainien Zelensky a déclaré que l’Ukraine avait pour la première fois frappé une cible en Russie en utilisant uniquement des missiles de croisière et balistiques de fabrication nationale, visant l’usine Elektrodetal à Karachev, dans la région de Briansk, qui produit des composants électroniques pour missiles",
+          "location": "Russie · Karachev",
+          "summary": "Le président ukrainien Volodymyr Zelensky a déclaré dimanche que l’Ukraine avait pour la première fois frappé une cible en Russie en utilisant uniquement des missiles de croisière et balistiques de fabrication nationale. Il a indiqué que la cible était l’usine Elektrodetal à Karachev, dans la région de Briansk, qui produit des composants électroniques pour les systèmes de missiles russes Iskander et Kinjal et se trouve à environ 120 kilomètres de la frontière ukrainienne. Zelensky a dit que l’opération avait combiné les missiles FP-5 Flamingo, Neptune, Sapsan et FP-7, et que l’Ukraine avait atteint son objectif de mettre en service des missiles balistiques nationaux avant la fin de 2026. La BBC l’a cité qualifiant l’opération d’« importante ». La vérification indépendante des dégâts causés à l’usine reste limitée.",
+          "why": "Si le récit ukrainien se confirme, les frappes contre des cibles en profondeur en Russie ne dépendraient plus entièrement d’armes occidentales à longue portée, ce qui pèse sur l’usure de la guerre et sur les leviers de négociation ultérieurs.",
+          "tags": [
+            "Ukraine",
+            "Russie",
+            "missiles",
+            "Zelensky"
+          ]
+        },
+        "ar": {
+          "title": "قال الرئيس الأوكراني زيلينسكي إن أوكرانيا ضربت لأول مرة هدفاً داخل روسيا باستخدام صواريخ كروز وصواريخ باليستية محلية الصنع فقط، وكان الهدف مصنع Elektrodetal في كاراشيف بمنطقة بريانسك الذي ينتج مكونات إلكترونية للصواريخ",
+          "location": "روسيا · كاراشيف",
+          "summary": "قال الرئيس الأوكراني فولوديمير زيلينسكي يوم الأحد إن أوكرانيا ضربت لأول مرة هدفاً داخل روسيا باستخدام صواريخ كروز وصواريخ باليستية محلية الصنع فقط. وقال إن الهدف كان مصنع Elektrodetal في كاراشيف بمنطقة بريانسك، الذي ينتج مكونات إلكترونية لمنظومتي الصواريخ الروسيتين إسكندر وكينجال، ويبعد نحو 120 كيلومتراً عن حدود أوكرانيا. وأضاف زيلينسكي أن العملية جمعت صواريخ FP-5 فلامنغو ونبتون وساسان وFP-7، وأن أوكرانيا حققت هدفها بإدخال الصواريخ الباليستية المحلية إلى الاستخدام العملياتي قبل نهاية 2026. ونقلت بي بي سي عنه وصفه العملية بأنها “مهمة”. ولا يزال التحقق المستقل من حجم الأضرار التي لحقت بالمصنع محدوداً.",
+          "why": "إذا صحت رواية أوكرانيا، فلن تعود الضربات على أهداف عميقة داخل روسيا معتمدة كلياً على أسلحة غربية بعيدة المدى، وهو ما يؤثر في استنزاف الحرب وفي أوراق التفاوض لاحقاً.",
+          "tags": [
+            "أوكرانيا",
+            "روسيا",
+            "صواريخ",
+            "زيلينسكي"
+          ]
+        },
+        "ja": {
+          "title": "ウクライナのゼレンスキー大統領は、ウクライナが初めて国産の巡航ミサイルと弾道ミサイルだけを使ってロシア領内の目標を攻撃したと述べ、標的はミサイル用電子部品を生産するブリャンスク州カラチェフのElektrodetal工場だったとした",
+          "location": "ロシア · カラチェフ",
+          "summary": "ウクライナのウォロディミル・ゼレンスキー大統領は日曜、ウクライナが初めて国産の巡航ミサイルと弾道ミサイルだけを使ってロシア領内の目標を攻撃したと述べた。標的はブリャンスク州カラチェフのElektrodetal工場で、ロシアのイスカンデルおよびキンジャール・ミサイルシステム向けの電子部品を生産し、ウクライナ国境から約120キロにあるという。ゼレンスキー氏は、作戦ではFP-5フラミンゴ、ネプチューン、サプサン、FP-7ミサイルを組み合わせて使い、2026年末までに国産弾道ミサイルを実戦投入するという目標を達成したと述べた。BBCは、氏がこれを「重要」な作戦と呼んだと伝えた。工場の被害について、独立した検証はなお限られている。",
+          "why": "ウクライナ側の説明が正しければ、ロシア奥深くの目標への攻撃は西側の長距離兵器だけに頼らなくなり、戦争の消耗と今後の交渉力に影響する。",
+          "tags": [
+            "ウクライナ",
+            "ロシア",
+            "ミサイル",
+            "ゼレンスキー"
+          ]
+        },
+        "ko": {
+          "title": "우크라이나 젤렌스키 대통령은 우크라이나가 처음으로 자국산 순항미사일과 탄도미사일만으로 러시아 영내 목표를 타격했다고 밝혔으며, 목표는 미사일용 전자부품을 생산하는 브랸스크주 카라체프의 Elektrodetal 공장이라고 했다",
+          "location": "러시아 · 카라체프",
+          "summary": "우크라이나 볼로디미르 젤렌스키 대통령은 일요일 우크라이나가 처음으로 자국산 순항미사일과 탄도미사일만 사용해 러시아 영내 목표를 타격했다고 밝혔다. 그는 목표가 브랸스크주 카라체프의 Elektrodetal 공장이라고 했으며, 이 공장은 러시아의 이스칸데르와 킨잘 미사일 체계용 전자부품을 생산하고 우크라이나 국경에서 약 120km 떨어져 있다. 젤렌스키는 작전에 FP-5 플라밍고, 넵튠, 삽산, FP-7 미사일이 함께 쓰였고, 2026년 말 전에 자국산 탄도미사일을 실전 운용에 넣겠다는 목표를 달성했다고 말했다. BBC는 그가 이를 “중요한” 작전이라고 불렀다고 전했다. 공장 피해 규모에 대한 독립적인 검증은 여전히 제한적이다.",
+          "why": "우크라이나 측 설명이 맞다면 러시아 깊숙한 목표에 대한 타격이 서방 장거리 무기에만 의존하지 않게 되며, 이는 전쟁의 소모와 이후 협상력에 영향을 준다.",
+          "tags": [
+            "우크라이나",
+            "러시아",
+            "미사일",
+            "젤렌스키"
+          ]
+        },
+        "id": {
+          "title": "Presiden Ukraina Zelensky mengatakan Ukraina untuk pertama kalinya menyerang sasaran di dalam Rusia hanya dengan rudal jelajah dan rudal balistik buatan dalam negeri, dengan sasaran pabrik Elektrodetal di Karachev, wilayah Bryansk, yang memproduksi komponen elektronik untuk rudal",
+          "location": "Rusia · Karachev",
+          "summary": "Presiden Ukraina Volodymyr Zelensky mengatakan pada hari Minggu bahwa Ukraina untuk pertama kalinya menyerang sasaran di dalam Rusia hanya dengan rudal jelajah dan rudal balistik buatan dalam negeri. Ia mengatakan sasarannya adalah pabrik Elektrodetal di Karachev, wilayah Bryansk, yang memproduksi komponen elektronik untuk sistem rudal Rusia Iskander dan Kinzhal serta berjarak sekitar 120 kilometer dari perbatasan Ukraina. Zelensky mengatakan operasi itu menggabungkan rudal FP-5 Flamingo, Neptune, Sapsan, dan FP-7, dan Ukraina telah mencapai tujuannya untuk mengoperasikan rudal balistik buatan dalam negeri sebelum akhir 2026. BBC mengutipnya menyebut operasi itu “penting”. Verifikasi independen atas kerusakan pabrik masih terbatas.",
+          "why": "Jika keterangan Ukraina benar, serangan terhadap sasaran jauh di dalam Rusia tidak lagi sepenuhnya bergantung pada senjata jarak jauh Barat, yang memengaruhi keausan perang dan daya tawar berikutnya.",
+          "tags": [
+            "Ukraina",
+            "Rusia",
+            "rudal",
+            "Zelensky"
+          ]
+        }
+      }
+    },
+    {
+      "region": "非洲",
+      "source": "X 热点",
+      "tags": [
+        "苏丹",
+        "埃塞俄比亚",
+        "快速支援部队",
+        "边境"
+      ],
+      "why": "苏丹内战正在外溢为与埃塞俄比亚的国家间对立，安理会当天将讨论边境局势，地区升级风险上升。",
+      "id": "2137216060256669808",
+      "title": "【苏丹·喀土穆】苏丹安全和国防委员会周日宣布埃塞俄比亚为“侵略国”，指快速支援部队从埃塞俄比亚领土袭击苏丹东部；苏丹外长随后表示召回驻埃塞俄比亚大使",
+      "location": "苏丹·喀土穆",
+      "summary": "苏丹国家通讯社报道，由军方领导人阿卜杜勒·法塔赫·布尔汉主持的苏丹安全和国防委员会周日宣布埃塞俄比亚为“侵略国”，指快速支援部队从埃塞俄比亚领土对苏丹东部加达里夫州发动袭击。国防部长哈桑·达乌德·卡布伦说苏丹掌握相关证据，并将采取一切措施维护主权。苏丹外长穆希丁·萨利姆随后表示，苏丹召回驻埃塞俄比亚大使进行磋商。埃塞俄比亚否认卷入，称不会允许苏丹交战任何一方利用其领土发动袭击；总理顾问格塔丘·雷达也对半岛电视台否认快速支援部队从埃塞俄比亚发动此次袭击。联合国安理会预计周一就苏丹与埃塞俄比亚边境局势举行吹风会；国际移民组织称，仅周五就有约4975人逃离边境城镇加拉巴特。",
+      "publishedAt": "2026-12-28T08:05:00+08:00",
+      "url": "https://x.com/TSC_SUDAN/status/2137216060256669808",
+      "lat": 15.5007,
+      "lng": 32.5599,
+      "i18n": {
+        "en": {
+          "title": "Sudan’s Security and Defence Council declared Ethiopia an “aggressor state” on Sunday, saying the Rapid Support Forces attacked eastern Sudan from Ethiopian territory; Sudan’s foreign minister later said the ambassador to Ethiopia had been recalled",
+          "location": "Sudan · Khartoum",
+          "summary": "Sudan’s state news agency SUNA reported that the Security and Defence Council, chaired by military leader Abdel Fattah al-Burhan, declared Ethiopia an “aggressor state” on Sunday, saying the Rapid Support Forces had launched attacks on Sudan’s eastern Gedaref state from Ethiopian territory. Defence Minister Hassan Daoud Kabroun said Sudan had evidence and would take all measures to protect its sovereignty. Foreign Minister Mohieldin Salem later said Sudan was recalling its ambassador to Ethiopia for consultations. Ethiopia denied involvement and said it would not allow either side in Sudan’s war to use its territory to launch attacks; Getachew Reda, an adviser to the prime minister, also told Al Jazeera that the RSF had not launched this attack from Ethiopian territory. The UN Security Council is expected to hold a briefing on Monday on the Sudan-Ethiopia border; the International Organization for Migration said about 4,975 people fled the border town of Gallabat on Friday alone.",
+          "why": "Sudan’s civil war is spilling into a state-to-state confrontation with Ethiopia, and the Security Council is due to discuss the border situation today, raising the risk of regional escalation.",
+          "tags": [
+            "Sudan",
+            "Ethiopia",
+            "Rapid Support Forces",
+            "border"
+          ]
+        },
+        "hi": {
+          "title": "सूडान की सुरक्षा और रक्षा परिषद ने रविवार को इथियोपिया को “आक्रामक राज्य” घोषित किया और कहा कि रैपिड सपोर्ट फोर्सेस ने इथियोपियाई क्षेत्र से पूर्वी सूडान पर हमला किया; सूडान के विदेश मंत्री ने बाद में कहा कि इथियोपिया में राजदूत को वापस बुलाया गया है",
+          "location": "सूडान · खार्तूम",
+          "summary": "सूडान की सरकारी समाचार एजेंसी सूना ने बताया कि सैन्य नेता अब्देल फत्ताह अल-बुरहान की अध्यक्षता वाली सुरक्षा और रक्षा परिषद ने रविवार को इथियोपिया को “आक्रामक राज्य” घोषित किया और कहा कि रैपिड सपोर्ट फोर्सेस ने इथियोपियाई क्षेत्र से सूडान के पूर्वी गेदारेफ राज्य पर हमले किए। रक्षा मंत्री हसन दाउद कबरून ने कहा कि सूडान के पास सबूत हैं और वह संप्रभुता की रक्षा के लिए सभी उपाय करेगा। विदेश मंत्री मोहिउद्दीन सालेम ने बाद में कहा कि सूडान परामर्श के लिए इथियोपिया में अपने राजदूत को वापस बुला रहा है। इथियोपिया ने संलिप्तता से इनकार किया और कहा कि वह सूडान युद्ध के किसी भी पक्ष को अपने क्षेत्र से हमला करने नहीं देगा; प्रधानमंत्री के सलाहकार गेताच्यू रेडा ने भी अल जजीरा से कहा कि आरएसएफ ने यह हमला इथियोपियाई क्षेत्र से नहीं किया। संयुक्त राष्ट्र सुरक्षा परिषद सोमवार को सूडान-इथियोपिया सीमा पर ब्रीफिंग करने वाली है; अंतरराष्ट्रीय प्रवासन संगठन ने कहा कि अकेले शुक्रवार को सीमावर्ती शहर गल्लाबात से लगभग 4,975 लोग भागे।",
+          "why": "सूडान का गृहयुद्ध इथियोपिया के साथ राज्यों के बीच टकराव में बदल रहा है, और सुरक्षा परिषद आज सीमा स्थिति पर चर्चा करेगी, जिससे क्षेत्रीय तनाव बढ़ने का जोखिम है।",
+          "tags": [
+            "सूडान",
+            "इथियोपिया",
+            "रैपिड सपोर्ट फोर्सेस",
+            "सीमा"
+          ]
+        },
+        "es": {
+          "title": "El Consejo de Seguridad y Defensa de Sudán declaró el domingo a Etiopía “Estado agresor”, al afirmar que las Fuerzas de Apoyo Rápido atacaron el este de Sudán desde territorio etíope; el ministro de Exteriores sudanés dijo después que se había llamado a consultas al embajador en Etiopía",
+          "location": "Sudán · Jartum",
+          "summary": "La agencia estatal sudanesa SUNA informó de que el Consejo de Seguridad y Defensa, presidido por el líder militar Abdel Fattah al-Burhan, declaró el domingo a Etiopía “Estado agresor”, al afirmar que las Fuerzas de Apoyo Rápido habían lanzado ataques contra el estado oriental sudanés de Gedaref desde territorio etíope. El ministro de Defensa, Hassan Daoud Kabroun, dijo que Sudán tenía pruebas y tomaría todas las medidas para proteger su soberanía. El ministro de Exteriores, Mohieldin Salem, dijo después que Sudán llamaba a consultas a su embajador en Etiopía. Etiopía negó estar implicada y dijo que no permitiría que ninguna de las partes de la guerra sudanesa usara su territorio para lanzar ataques; Getachew Reda, asesor del primer ministro, también dijo a Al Jazeera que las FAR no habían lanzado este ataque desde territorio etíope. Se espera que el Consejo de Seguridad de la ONU celebre el lunes una sesión informativa sobre la frontera entre Sudán y Etiopía; la Organización Internacional para las Migraciones dijo que solo el viernes unas 4.975 personas huyeron de la ciudad fronteriza de Gallabat.",
+          "why": "La guerra civil sudanesa se está desbordando hacia un enfrentamiento entre Estados con Etiopía, y el Consejo de Seguridad debe tratar hoy la situación fronteriza, lo que eleva el riesgo de una escalada regional.",
+          "tags": [
+            "Sudán",
+            "Etiopía",
+            "Fuerzas de Apoyo Rápido",
+            "frontera"
+          ]
+        },
+        "fr": {
+          "title": "Le Conseil de sécurité et de défense du Soudan a déclaré dimanche l’Éthiopie « État agresseur », affirmant que les Forces de soutien rapide avaient attaqué l’est du Soudan depuis le territoire éthiopien ; le ministre soudanais des Affaires étrangères a ensuite indiqué que l’ambassadeur en Éthiopie avait été rappelé",
+          "location": "Soudan · Khartoum",
+          "summary": "L’agence de presse officielle soudanaise SUNA a rapporté que le Conseil de sécurité et de défense, présidé par le chef militaire Abdel Fattah al-Burhan, avait déclaré dimanche l’Éthiopie « État agresseur », affirmant que les Forces de soutien rapide avaient lancé des attaques contre l’État oriental soudanais de Gedaref depuis le territoire éthiopien. Le ministre de la Défense, Hassan Daoud Kabroun, a dit que le Soudan disposait de preuves et prendrait toutes les mesures pour protéger sa souveraineté. Le ministre des Affaires étrangères, Mohieldin Salem, a ensuite indiqué que le Soudan rappelait son ambassadeur en Éthiopie pour consultations. L’Éthiopie a nié toute implication et a dit qu’elle ne laisserait aucune des parties à la guerre soudanaise utiliser son territoire pour lancer des attaques ; Getachew Reda, conseiller du premier ministre, a aussi dit à Al Jazeera que les FSR n’avaient pas lancé cette attaque depuis le territoire éthiopien. Le Conseil de sécurité de l’ONU doit tenir lundi une réunion d’information sur la frontière entre le Soudan et l’Éthiopie ; l’Organisation internationale pour les migrations a indiqué qu’environ 4 975 personnes avaient fui la ville frontalière de Gallabat rien que vendredi.",
+          "why": "La guerre civile soudanaise déborde vers un affrontement entre États avec l’Éthiopie, et le Conseil de sécurité doit examiner aujourd’hui la situation frontalière, ce qui accroît le risque d’escalade régionale.",
+          "tags": [
+            "Soudan",
+            "Éthiopie",
+            "Forces de soutien rapide",
+            "frontière"
+          ]
+        },
+        "ar": {
+          "title": "أعلن مجلس الأمن والدفاع السوداني يوم الأحد إثيوبيا “دولة معتدية”، قائلاً إن قوات الدعم السريع هاجمت شرق السودان من الأراضي الإثيوبية؛ وقال وزير الخارجية السوداني لاحقاً إن السفير لدى إثيوبيا استُدعي",
+          "location": "السودان · الخرطوم",
+          "summary": "ذكرت وكالة السودان للأنباء (سونا) أن مجلس الأمن والدفاع، برئاسة القائد العسكري عبد الفتاح البرهان، أعلن يوم الأحد إثيوبيا “دولة معتدية”، قائلاً إن قوات الدعم السريع شنت هجمات على ولاية القضارف شرق السودان من الأراضي الإثيوبية. وقال وزير الدفاع حسن داؤود كبرون إن السودان يملك أدلة وسيتخذ كل التدابير لحماية سيادته. وقال وزير الخارجية محيي الدين سالم لاحقاً إن السودان يستدعي سفيره لدى إثيوبيا للتشاور. ونفت إثيوبيا تورطها وقالت إنها لن تسمح لأي طرف في حرب السودان باستخدام أراضيها لشن هجمات؛ كما قال غيتاتشو ريدا، مستشار رئيس الوزراء، للجزيرة إن قوات الدعم السريع لم تشن هذا الهجوم من الأراضي الإثيوبية. ومن المتوقع أن يعقد مجلس الأمن الدولي يوم الاثنين إحاطة حول الحدود بين السودان وإثيوبيا؛ وقالت المنظمة الدولية للهجرة إن نحو 4975 شخصاً فروا من بلدة القلابات الحدودية يوم الجمعة وحده.",
+          "why": "تمتد الحرب الأهلية في السودان إلى مواجهة بين دولتين مع إثيوبيا، ومن المقرر أن يناقش مجلس الأمن اليوم الوضع الحدودي، ما يرفع خطر التصعيد الإقليمي.",
+          "tags": [
+            "السودان",
+            "إثيوبيا",
+            "قوات الدعم السريع",
+            "الحدود"
+          ]
+        },
+        "ja": {
+          "title": "スーダンの安全保障・国防会議は日曜、エチオピアを「侵略国家」と認定し、即応支援部隊がエチオピア領からスーダン東部を攻撃したとした。スーダン外相はその後、駐エチオピア大使を召還したと述べた",
+          "location": "スーダン · ハルツーム",
+          "summary": "スーダン国営通信SUNAは、軍指導者アブデルファタハ・ブルハンが主宰する安全保障・国防会議が日曜、エチオピアを「侵略国家」と認定し、即応支援部隊がエチオピア領からスーダン東部のゲダレフ州を攻撃したと述べたと報じた。国防相ハサン・ダウード・カブルーンは、スーダンには証拠があり、主権を守るためあらゆる措置を取ると述べた。外相モヒエルディン・サレムはその後、協議のため駐エチオピア大使を召還すると述べた。エチオピアは関与を否定し、スーダン内戦のいずれの側にも自国領を攻撃の発進地として使わせないとした。首相顧問のゲタチュウ・レダもアルジャジーラに対し、即応支援部隊がエチオピア領から今回の攻撃を行ったことを否定した。国連安全保障理事会は月曜、スーダンとエチオピアの国境情勢について説明を受ける見通しだ。国際移住機関は、金曜だけで国境の町ガラバットから約4975人が避難したと述べた。",
+          "why": "スーダンの内戦がエチオピアとの国家間対立に広がりつつあり、安保理が今日国境情勢を扱うため、地域的なエスカレーションの危険が高まっている。",
+          "tags": [
+            "スーダン",
+            "エチオピア",
+            "即応支援部隊",
+            "国境"
+          ]
+        },
+        "ko": {
+          "title": "수단 안보국방위원회는 일요일 에티오피아를 “침략국”으로 규정하며 신속지원군이 에티오피아 영토에서 수단 동부를 공격했다고 밝혔고, 수단 외무장관은 이후 주 에티오피아 대사를 소환했다고 말했다",
+          "location": "수단 · 하르툼",
+          "summary": "수단 국영 통신 SUNA는 군 지도자 압델 파타 알부르한이 주재한 안보국방위원회가 일요일 에티오피아를 “침략국”으로 규정하고, 신속지원군이 에티오피아 영토에서 수단 동부 게다레프주를 공격했다고 밝혔다고 보도했다. 국방장관 하산 다우드 카브룬은 수단이 증거를 갖고 있으며 주권을 지키기 위해 모든 조치를 취하겠다고 말했다. 외무장관 모히엘딘 살렘은 이후 협의를 위해 주 에티오피아 대사를 소환한다고 밝혔다. 에티오피아는 연루를 부인하며 수단 전쟁의 어느 쪽도 자국 영토를 공격 발진지로 쓰도록 허용하지 않겠다고 했다. 총리 고문 게타추 레다도 알자지라에 신속지원군이 에티오피아 영토에서 이번 공격을 감행하지 않았다고 말했다. 유엔 안전보장이사회는 월요일 수단-에티오피아 국경 상황에 대한 브리핑을 열 예정이며, 국제이주기구는 금요일 하루에만 국경 도시 갈라바트에서 약 4,975명이 떠났다고 밝혔다.",
+          "why": "수단 내전이 에티오피아와의 국가 간 대립으로 번지고 있고, 안보리가 오늘 국경 상황을 논의할 예정이어서 지역 확전 위험이 커지고 있다.",
+          "tags": [
+            "수단",
+            "에티오피아",
+            "신속지원군",
+            "국경"
+          ]
+        },
+        "id": {
+          "title": "Dewan Keamanan dan Pertahanan Sudan pada hari Minggu menyatakan Ethiopia sebagai “negara agresor”, dengan mengatakan Pasukan Dukungan Cepat menyerang Sudan timur dari wilayah Ethiopia; menteri luar negeri Sudan kemudian mengatakan duta besar untuk Ethiopia telah ditarik",
+          "location": "Sudan · Khartoum",
+          "summary": "Kantor berita negara Sudan SUNA melaporkan bahwa Dewan Keamanan dan Pertahanan, yang dipimpin pemimpin militer Abdel Fattah al-Burhan, pada hari Minggu menyatakan Ethiopia sebagai “negara agresor”, dengan mengatakan Pasukan Dukungan Cepat melancarkan serangan ke negara bagian Gedaref di Sudan timur dari wilayah Ethiopia. Menteri Pertahanan Hassan Daoud Kabroun mengatakan Sudan memiliki bukti dan akan mengambil semua langkah untuk melindungi kedaulatannya. Menteri Luar Negeri Mohieldin Salem kemudian mengatakan Sudan menarik duta besarnya untuk Ethiopia guna konsultasi. Ethiopia membantah keterlibatan dan mengatakan tidak akan membiarkan pihak mana pun dalam perang Sudan memakai wilayahnya untuk melancarkan serangan; penasihat perdana menteri Getachew Reda juga mengatakan kepada Al Jazeera bahwa RSF tidak melancarkan serangan ini dari wilayah Ethiopia. Dewan Keamanan PBB diperkirakan menggelar taklimat pada hari Senin tentang perbatasan Sudan-Ethiopia; Organisasi Internasional untuk Migrasi mengatakan sekitar 4.975 orang meninggalkan kota perbatasan Gallabat hanya pada hari Jumat.",
+          "why": "Perang saudara Sudan meluas menjadi konfrontasi antarnegara dengan Ethiopia, dan Dewan Keamanan akan membahas situasi perbatasan hari ini, sehingga risiko eskalasi regional meningkat.",
+          "tags": [
+            "Sudan",
+            "Ethiopia",
+            "Pasukan Dukungan Cepat",
+            "perbatasan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "美国",
+        "中国",
+        "芯片",
+        "出口管制"
+      ],
+      "why": "国会一致通过的对华芯片出口管制仍将生效，但总统公开拒绝签字，显示行政当局与国会在对华技术政策上的分歧。",
+      "id": "2137300721527824512",
+      "title": "【美国·华盛顿】美联社报道，美国总统特朗普表示不会签署《2026年出口管制现代化法》，但也不会否决，该法将于1月1日在没有他签名的情况下生效",
+      "location": "美国·华盛顿",
+      "summary": "美联社报道，美国总统特朗普周日表示不会签署《2026年出口管制现代化法》，但也不会否决，该法将于1月1日在没有他签名的情况下生效。这项旨在收紧先进芯片出口、防止外国对手获得美国尖端技术的法案，此前在国会获得一致通过。特朗普称法案“没有必要”，并会严重损害美中关系；他还指责一些参议员的做法导致中国终止购买美国大豆、小麦等农产品的承诺。上周他曾表示计划签署加强对中国获取先进人工智能芯片限制的法案，此次表态是明显转变。中国驻华盛顿大使馆当时未立即回应置评请求。",
+      "publishedAt": "2026-12-28T08:05:00+08:00",
+      "url": "https://x.com/nicksortor/status/2137300721527824512",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "i18n": {
+        "en": {
+          "title": "The Associated Press reported that President Trump said he would not sign the Export Controls Modernization Act of 2026, but would not veto it either, so the law will take effect on January 1 without his signature",
+          "location": "United States · Washington",
+          "summary": "The Associated Press reported that President Donald Trump said on Sunday that he would not sign the Export Controls Modernization Act of 2026, but would not veto it either, and that the law would take effect on January 1 without his signature. The bill, meant to tighten exports of advanced chips and prevent foreign adversaries from obtaining cutting-edge U.S. technology, had passed Congress unanimously. Trump called the bill unnecessary and said it would seriously damage relations with China; he also blamed the actions of some senators for China ending a pledge to buy U.S. farm products such as soybeans and wheat. Last week he had said he planned to sign legislation tightening limits on China’s access to advanced artificial-intelligence chips, so this statement is a clear shift. The Chinese Embassy in Washington did not immediately respond to a request for comment.",
+          "why": "Chip export controls on China passed unanimously by Congress will still take effect, but the president’s public refusal to sign shows a split between the administration and Congress over technology policy toward China.",
+          "tags": [
+            "United States",
+            "China",
+            "chips",
+            "export controls"
+          ]
+        },
+        "hi": {
+          "title": "एसोसिएटेड प्रेस ने बताया कि राष्ट्रपति ट्रंप ने कहा कि वे 2026 के निर्यात नियंत्रण आधुनिकीकरण अधिनियम पर हस्ताक्षर नहीं करेंगे, लेकिन वीटो भी नहीं करेंगे, इसलिए कानून 1 जनवरी को उनके हस्ताक्षर के बिना लागू होगा",
+          "location": "संयुक्त राज्य अमेरिका · वॉशिंगटन",
+          "summary": "एसोसिएटेड प्रेस ने बताया कि अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने रविवार को कहा कि वे 2026 के निर्यात नियंत्रण आधुनिकीकरण अधिनियम पर हस्ताक्षर नहीं करेंगे, लेकिन वीटो भी नहीं करेंगे, और कानून 1 जनवरी को उनके हस्ताक्षर के बिना लागू होगा। उन्नत चिप्स के निर्यात को सख्त करने और विदेशी विरोधियों को अमेरिकी अत्याधुनिक तकनीक मिलने से रोकने वाला यह विधेयक पहले कांग्रेस में सर्वसम्मति से पारित हुआ था। ट्रंप ने विधेयक को अनावश्यक बताया और कहा कि यह चीन के साथ संबंधों को गंभीर नुकसान पहुंचाएगा; उन्होंने कुछ सीनेटरों के कदमों को चीन द्वारा अमेरिकी सोयाबीन और गेहूं जैसे कृषि उत्पादों की खरीद के वादे को समाप्त करने का कारण भी बताया। पिछले सप्ताह उन्होंने कहा था कि वे चीन की उन्नत कृत्रिम बुद्धिमत्ता चिप्स तक पहुंच सीमित करने वाले विधेयक पर हस्ताक्षर करने की योजना बना रहे हैं, इसलिए यह बयान स्पष्ट बदलाव है। वाशिंगटन स्थित चीनी दूतावास ने टिप्पणी के अनुरोध का तुरंत जवाब नहीं दिया।",
+          "why": "कांग्रेस द्वारा सर्वसम्मति से पारित चीन संबंधी चिप निर्यात नियंत्रण फिर भी लागू होंगे, लेकिन राष्ट्रपति का सार्वजनिक रूप से हस्ताक्षर से इनकार प्रशासन और कांग्रेस के बीच चीन के प्रति प्रौद्योगिकी नीति पर मतभेद दिखाता है।",
+          "tags": [
+            "संयुक्त राज्य अमेरिका",
+            "चीन",
+            "चिप्स",
+            "निर्यात नियंत्रण"
+          ]
+        },
+        "es": {
+          "title": "Associated Press informó de que el presidente Trump dijo que no firmaría la Ley de Modernización de Controles de Exportación de 2026, pero tampoco la vetaría, por lo que la ley entrará en vigor el 1 de enero sin su firma",
+          "location": "Estados Unidos · Washington",
+          "summary": "Associated Press informó de que el presidente Donald Trump dijo el domingo que no firmaría la Ley de Modernización de Controles de Exportación de 2026, pero tampoco la vetaría, y que la ley entraría en vigor el 1 de enero sin su firma. El proyecto, destinado a endurecer las exportaciones de chips avanzados e impedir que adversarios extranjeros obtengan tecnología estadounidense de punta, había sido aprobado por unanimidad en el Congreso. Trump calificó el proyecto de innecesario y dijo que dañaría gravemente las relaciones con China; también culpó a la actuación de algunos senadores de que China pusiera fin a un compromiso de comprar productos agrícolas estadounidenses como soja y trigo. La semana pasada había dicho que planeaba firmar una ley que endurecía los límites al acceso de China a chips avanzados de inteligencia artificial, por lo que esta declaración es un cambio claro. La embajada china en Washington no respondió de inmediato a una solicitud de comentarios.",
+          "why": "Los controles a la exportación de chips hacia China aprobados por unanimidad en el Congreso seguirán entrando en vigor, pero la negativa pública del presidente a firmar muestra una división entre el Ejecutivo y el Congreso sobre la política tecnológica hacia China.",
+          "tags": [
+            "Estados Unidos",
+            "China",
+            "chips",
+            "controles de exportación"
+          ]
+        },
+        "fr": {
+          "title": "L’Associated Press a rapporté que le président Trump a déclaré qu’il ne signerait pas la loi de 2026 sur la modernisation des contrôles à l’exportation, mais qu’il n’y opposerait pas non plus son veto, de sorte que la loi entrera en vigueur le 1er janvier sans sa signature",
+          "location": "États-Unis · Washington",
+          "summary": "L’Associated Press a rapporté que le président Donald Trump a déclaré dimanche qu’il ne signerait pas la loi de 2026 sur la modernisation des contrôles à l’exportation, mais qu’il n’y opposerait pas non plus son veto, et que la loi entrerait en vigueur le 1er janvier sans sa signature. Le texte, destiné à durcir les exportations de puces avancées et à empêcher des adversaires étrangers d’obtenir des technologies américaines de pointe, avait été adopté à l’unanimité par le Congrès. Trump a jugé le texte inutile et a dit qu’il nuirait gravement aux relations avec la Chine ; il a aussi imputé à l’action de certains sénateurs le fait que la Chine ait mis fin à un engagement d’acheter des produits agricoles américains tels que le soja et le blé. La semaine précédente, il avait dit prévoir de signer un texte renforçant les limites à l’accès de la Chine aux puces avancées d’intelligence artificielle, si bien que cette déclaration marque un changement net. L’ambassade de Chine à Washington n’a pas répondu immédiatement à une demande de commentaire.",
+          "why": "Les contrôles à l’exportation de puces vers la Chine, adoptés à l’unanimité par le Congrès, entreront quand même en vigueur, mais le refus public du président de signer montre une divergence entre l’exécutif et le Congrès sur la politique technologique envers la Chine.",
+          "tags": [
+            "États-Unis",
+            "Chine",
+            "puces",
+            "contrôles à l’exportation"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت أسوشيتد برس أن الرئيس ترمب قال إنه لن يوقع قانون تحديث ضوابط التصدير لعام 2026، لكنه لن يستخدم حق النقض أيضاً، وبذلك يدخل القانون حيز التنفيذ في 1 يناير من دون توقيعه",
+          "location": "الولايات المتحدة · واشنطن",
+          "summary": "ذكرت أسوشيتد برس أن الرئيس الأمريكي دونالد ترمب قال يوم الأحد إنه لن يوقع قانون تحديث ضوابط التصدير لعام 2026، لكنه لن يستخدم حق النقض أيضاً، وإن القانون سيدخل حيز التنفيذ في 1 يناير من دون توقيعه. وكان مشروع القانون، الذي يهدف إلى تشديد تصدير الرقائق المتقدمة ومنع الخصوم الأجانب من الحصول على تكنولوجيا أمريكية متطورة، قد أقره الكونغرس بالإجماع. ووصف ترمب المشروع بأنه غير ضروري وقال إنه سيلحق ضرراً جسيماً بالعلاقات مع الصين؛ كما حمّل تصرفات بعض أعضاء مجلس الشيوخ مسؤولية إنهاء الصين تعهداً بشراء منتجات زراعية أمريكية مثل فول الصويا والقمح. وكان قد قال الأسبوع الماضي إنه يعتزم توقيع تشريع يشدد القيود على حصول الصين على رقائق الذكاء الاصطناعي المتقدمة، لذا فإن هذا التصريح تحول واضح. ولم ترد السفارة الصينية في واشنطن فوراً على طلب للتعليق.",
+          "why": "ستدخل ضوابط تصدير الرقائق إلى الصين التي أقرها الكونغرس بالإجماع حيز التنفيذ رغم ذلك، لكن رفض الرئيس العلني التوقيع يظهر خلافاً بين الإدارة والكونغرس حول سياسة التكنولوجيا تجاه الصين.",
+          "tags": [
+            "الولايات المتحدة",
+            "الصين",
+            "رقائق",
+            "ضوابط التصدير"
+          ]
+        },
+        "ja": {
+          "title": "AP通信は、トランプ大統領が2026年輸出管理現代化法に署名しないが拒否権も行使しないと述べ、同法は1月1日に署名なしで発効すると報じた",
+          "location": "アメリカ · ワシントン",
+          "summary": "AP通信は、ドナルド・トランプ大統領が日曜、2026年輸出管理現代化法に署名しないが拒否権も行使しないと述べ、同法は1月1日に署名なしで発効すると報じた。先端半導体の輸出を厳格化し、外国の敵対勢力が米国の最先端技術を得るのを防ぐこの法案は、議会で全会一致で可決されていた。トランプ氏は法案を「必要ない」とし、中国との関係に深刻な打撃を与えると述べた。また、一部上院議員の動きによって、中国が大豆や小麦など米国産農産物を購入する約束を打ち切ったと非難した。先週、氏は中国による先端AI半導体へのアクセス制限を強める法案に署名する意向を示しており、今回の発言は明らかな転換だ。ワシントンの中国大使館はコメント要請にすぐには応じなかった。",
+          "why": "議会が全会一致で可決した対中半導体輸出規制はそれでも発効するが、大統領が公に署名を拒んだことは、対中技術政策をめぐる行政府と議会のずれを示している。",
+          "tags": [
+            "アメリカ",
+            "中国",
+            "半導体",
+            "輸出管理"
+          ]
+        },
+        "ko": {
+          "title": "AP통신은 트럼프 대통령이 2026년 수출통제 현대화법에 서명하지 않겠지만 거부권도 행사하지 않겠다고 밝혀, 이 법이 1월 1일 그의 서명 없이 발효된다고 보도했다",
+          "location": "미국 · 워싱턴",
+          "summary": "AP통신은 도널드 트럼프 대통령이 일요일 2026년 수출통제 현대화법에 서명하지 않겠지만 거부권도 행사하지 않겠다고 밝혔으며, 이 법은 1월 1일 그의 서명 없이 발효된다고 보도했다. 첨단 반도체 수출을 강화하고 외국 적대 세력이 미국의 첨단 기술을 얻지 못하게 하려는 이 법안은 앞서 의회에서 만장일치로 통과됐다. 트럼프는 법안이 “필요하지 않다”고 하고 중국과의 관계에 심각한 손상을 줄 것이라고 했다. 그는 또 일부 상원의원의 행동 때문에 중국이 대두와 밀 등 미국 농산물 구매 약속을 끝냈다고 비난했다. 지난주 그는 중국의 첨단 인공지능 반도체 접근을 제한하는 법안에 서명할 계획이라고 밝혔으므로, 이번 발언은 분명한 변화다. 워싱턴 주재 중국 대사관은 논평 요청에 즉시 응답하지 않았다.",
+          "why": "의회가 만장일치로 통과시킨 대중국 반도체 수출 통제는 그래도 발효되지만, 대통령이 공개적으로 서명을 거부한 것은 대중국 기술 정책을 둘러싼 행정부와 의회의 이견을 보여 준다.",
+          "tags": [
+            "미국",
+            "중국",
+            "반도체",
+            "수출 통제"
+          ]
+        },
+        "id": {
+          "title": "Associated Press melaporkan Presiden Trump mengatakan ia tidak akan menandatangani Undang-Undang Modernisasi Pengendalian Ekspor 2026, tetapi juga tidak akan memvetonya, sehingga undang-undang itu akan berlaku pada 1 Januari tanpa tanda tangannya",
+          "location": "Amerika Serikat · Washington",
+          "summary": "Associated Press melaporkan Presiden Donald Trump mengatakan pada hari Minggu bahwa ia tidak akan menandatangani Undang-Undang Modernisasi Pengendalian Ekspor 2026, tetapi juga tidak akan memvetonya, dan undang-undang itu akan berlaku pada 1 Januari tanpa tanda tangannya. Rancangan yang dimaksudkan untuk memperketat ekspor cip canggih dan mencegah lawan asing memperoleh teknologi mutakhir Amerika Serikat itu sebelumnya disahkan Kongres secara bulat. Trump menyebut rancangan itu tidak perlu dan mengatakan akan sangat merusak hubungan dengan China; ia juga menyalahkan tindakan sejumlah senator atas berakhirnya janji China untuk membeli produk pertanian Amerika seperti kedelai dan gandum. Pekan lalu ia mengatakan berencana menandatangani undang-undang yang memperketat batas akses China terhadap cip kecerdasan buatan canggih, sehingga pernyataan ini merupakan perubahan yang jelas. Kedutaan China di Washington tidak segera menanggapi permintaan komentar.",
+          "why": "Pengendalian ekspor cip ke China yang disahkan Kongres secara bulat tetap akan berlaku, tetapi penolakan terbuka presiden untuk menandatangani menunjukkan perbedaan antara pemerintah dan Kongres soal kebijakan teknologi terhadap China.",
+          "tags": [
+            "Amerika Serikat",
+            "China",
+            "cip",
+            "pengendalian ekspor"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "叙利亚",
+        "黎巴嫩",
+        "真主党",
+        "沙拉"
+      ],
+      "why": "如果这一提议推进，可能把叙利亚重新卷入黎巴嫩安全格局，并牵动以色列、黎巴嫩政府和美国的立场。",
+      "id": "2137247049749815662",
+      "title": "【叙利亚·大马士革】《耶路撒冷邮报》援引两名知情人士报道，叙利亚再次提出向黎巴嫩派遣军队打击真主党",
+      "location": "叙利亚·大马士革",
+      "summary": "《耶路撒冷邮报》援引两名知情人士报道，叙利亚再次提出向黎巴嫩派遣军队打击真主党。报道称，这一提议此前已经提出过，背景是叙利亚总统艾哈迈德·沙拉领导的政府与曾支持阿萨德的真主党长期敌对，以及真主党与黎巴嫩政府之间的紧张加剧。黎巴嫩此前拒绝过类似提议，担心叙利亚军队入境可能重新引发教派冲突。以色列则担心与沙拉有关的力量进入黎巴嫩南部，会用另一种安全威胁取代真主党。报道还提到，美国总统特朗普今年6月曾表示，叙利亚可以在对付真主党方面发挥更积极作用。",
+      "publishedAt": "2026-12-28T08:05:00+08:00",
+      "url": "https://x.com/Jerusalem_Post/status/2137247049749815662",
+      "lat": 33.5138,
+      "lng": 36.2765,
+      "i18n": {
+        "en": {
+          "title": "The Jerusalem Post, citing two sources familiar with the matter, reported that Syria has again proposed sending troops into Lebanon to fight Hezbollah",
+          "location": "Syria · Damascus",
+          "summary": "The Jerusalem Post, citing two sources familiar with the matter, reported that Syria has renewed a proposal to deploy military forces to Lebanon to fight Hezbollah. The paper said the proposal had been raised before, against a backdrop of longstanding hostility between the government of Syrian President Ahmed al-Sharaa and Hezbollah, which had supported Assad, and of rising tension between Hezbollah and the Lebanese government. Lebanon had previously rejected a similar proposal, partly over fears that a Syrian military deployment could reignite sectarian conflict. Israel, meanwhile, is concerned that forces linked to al-Sharaa entering southern Lebanon could replace Hezbollah with another security threat. The report also noted that U.S. President Donald Trump said in June that Syria could play a more active role in confronting Hezbollah.",
+          "why": "If the proposal moves forward, it could draw Syria back into Lebanon’s security landscape and affect the positions of Israel, the Lebanese government and the United States.",
+          "tags": [
+            "Syria",
+            "Lebanon",
+            "Hezbollah",
+            "al-Sharaa"
+          ]
+        },
+        "hi": {
+          "title": "जेरूसलम पोस्ट ने मामले से परिचित दो सूत्रों के हवाले से बताया कि सीरिया ने हिज़्बुल्लाह से लड़ने के लिए लेबनान में सेना भेजने का प्रस्ताव फिर रखा है",
+          "location": "सीरिया · दमिश्क",
+          "summary": "जेरूसलम पोस्ट ने मामले से परिचित दो सूत्रों के हवाले से बताया कि सीरिया ने हिज़्बुल्लाह से लड़ने के लिए लेबनान में सैन्य बल तैनात करने का प्रस्ताव फिर से रखा है। अखबार ने कहा कि यह प्रस्ताव पहले भी उठाया जा चुका है, और इसकी पृष्ठभूमि में सीरियाई राष्ट्रपति अहमद अल-शरा की सरकार तथा असद का समर्थन करने वाले हिज़्बुल्लाह के बीच लंबे समय से चला आ रहा विरोध, और हिज़्बुल्लाह तथा लेबनानी सरकार के बीच बढ़ता तनाव है। लेबनान ने पहले ऐसे प्रस्ताव को अस्वीकार किया था, आंशिक रूप से इस डर से कि सीरियाई सैन्य तैनाती सांप्रदायिक संघर्ष को फिर भड़का सकती है। इज़राइल को चिंता है कि अल-शरा से जुड़े बल दक्षिणी लेबनान में प्रवेश कर हिज़्बुल्लाह की जगह एक और सुरक्षा खतरा बन सकते हैं। रिपोर्ट में यह भी कहा गया कि अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने जून में कहा था कि सीरिया हिज़्बुल्लाह का सामना करने में अधिक सक्रिय भूमिका निभा सकता है।",
+          "why": "यदि यह प्रस्ताव आगे बढ़ता है, तो सीरिया फिर लेबनान के सुरक्षा परिदृश्य में खिंच सकता है और इज़राइल, लेबनानी सरकार तथा अमेरिका के रुख पर असर पड़ सकता है।",
+          "tags": [
+            "सीरिया",
+            "लेबनान",
+            "हिज़्बुल्लाह",
+            "अल-शरा"
+          ]
+        },
+        "es": {
+          "title": "The Jerusalem Post, citando a dos fuentes familiarizadas con el asunto, informó de que Siria ha vuelto a proponer el envío de tropas al Líbano para combatir a Hezbolá",
+          "location": "Siria · Damasco",
+          "summary": "The Jerusalem Post, citando a dos fuentes familiarizadas con el asunto, informó de que Siria ha renovado una propuesta para desplegar fuerzas militares en el Líbano con el fin de combatir a Hezbolá. El diario dijo que la propuesta ya se había planteado antes, en un contexto de hostilidad de larga data entre el gobierno del presidente sirio Ahmed al-Sharaa y Hezbolá, que había apoyado a Assad, y de creciente tensión entre Hezbolá y el gobierno libanés. El Líbano había rechazado antes una propuesta similar, en parte por temor a que un despliegue militar sirio reavivara un conflicto sectario. Israel, por su parte, teme que fuerzas vinculadas a al-Sharaa entren en el sur del Líbano y sustituyan a Hezbolá por otra amenaza de seguridad. El informe también señaló que el presidente estadounidense Donald Trump dijo en junio que Siria podría desempeñar un papel más activo para enfrentar a Hezbolá.",
+          "why": "Si la propuesta avanza, podría volver a implicar a Siria en el panorama de seguridad del Líbano y afectar las posiciones de Israel, el gobierno libanés y Estados Unidos.",
+          "tags": [
+            "Siria",
+            "Líbano",
+            "Hezbolá",
+            "al-Sharaa"
+          ]
+        },
+        "fr": {
+          "title": "Le Jerusalem Post, citant deux sources au fait du dossier, a rapporté que la Syrie a de nouveau proposé d’envoyer des troupes au Liban pour combattre le Hezbollah",
+          "location": "Syrie · Damas",
+          "summary": "Le Jerusalem Post, citant deux sources au fait du dossier, a rapporté que la Syrie a renouvelé une proposition de déployer des forces militaires au Liban pour combattre le Hezbollah. Le journal a indiqué que la proposition avait déjà été avancée, dans un contexte d’hostilité ancienne entre le gouvernement du président syrien Ahmed al-Charaa et le Hezbollah, qui avait soutenu Assad, et de tensions croissantes entre le Hezbollah et le gouvernement libanais. Le Liban avait auparavant rejeté une proposition similaire, notamment par crainte qu’un déploiement militaire syrien ne ravive un conflit confessionnel. Israël craint de son côté que des forces liées à al-Charaa n’entrent dans le sud du Liban et ne remplacent le Hezbollah par une autre menace sécuritaire. Le reportage a aussi rappelé que le président américain Donald Trump avait dit en juin que la Syrie pourrait jouer un rôle plus actif face au Hezbollah.",
+          "why": "Si la proposition avance, elle pourrait ramener la Syrie dans le paysage sécuritaire libanais et peser sur les positions d’Israël, du gouvernement libanais et des États-Unis.",
+          "tags": [
+            "Syrie",
+            "Liban",
+            "Hezbollah",
+            "al-Charaa"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت صحيفة جيروزاليم بوست نقلاً عن مصدرين مطلعين أن سوريا اقترحت مجدداً إرسال قوات إلى لبنان لمقاتلة حزب الله",
+          "location": "سوريا · دمشق",
+          "summary": "ذكرت صحيفة جيروزاليم بوست نقلاً عن مصدرين مطلعين أن سوريا جددت اقتراحاً بنشر قوات عسكرية في لبنان لمقاتلة حزب الله. وقالت الصحيفة إن الاقتراح طُرح من قبل، في ظل عداء طويل بين حكومة الرئيس السوري أحمد الشرع وحزب الله الذي دعم الأسد، وفي ظل تصاعد التوتر بين حزب الله والحكومة اللبنانية. وكان لبنان قد رفض اقتراحاً مشابهاً سابقاً، جزئياً خشية أن يؤدي نشر قوات سورية إلى إعادة إشعال صراع طائفي. أما إسرائيل فتخشى أن يؤدي دخول قوات مرتبطة بالشرع إلى جنوب لبنان إلى استبدال حزب الله بتهديد أمني آخر. وأشار التقرير أيضاً إلى أن الرئيس الأمريكي دونالد ترمب قال في يونيو إن سوريا يمكن أن تؤدي دوراً أكثر نشاطاً في مواجهة حزب الله.",
+          "why": "إذا تقدم هذا الاقتراح، فقد يعيد سوريا إلى المشهد الأمني في لبنان ويؤثر في مواقف إسرائيل والحكومة اللبنانية والولايات المتحدة.",
+          "tags": [
+            "سوريا",
+            "لبنان",
+            "حزب الله",
+            "الشرع"
+          ]
+        },
+        "ja": {
+          "title": "エルサレム・ポストは事情に詳しい2人の情報筋の話として、シリアがヒズボラと戦うためレバノンへ部隊を派遣する提案を再び行ったと報じた",
+          "location": "シリア · ダマスカス",
+          "summary": "エルサレム・ポストは事情に詳しい2人の情報筋の話として、シリアがヒズボラと戦うためにレバノンへ軍を展開する提案を再び行ったと報じた。同紙は、この提案は以前にも出されており、シリアのアハメド・アルシャラア大統領の政府と、アサドを支援していたヒズボラとの長年の敵対、およびヒズボラとレバノン政府の緊張の高まりが背景にあるとした。レバノンは以前、シリア軍の展開が宗派対立を再燃させかねないとの懸念などから、同様の提案を拒否していた。イスラエルは、アルシャラアに関係する勢力がレバノン南部に入り、ヒズボラに代わる別の安全保障上の脅威になることを懸念している。報道はまた、トランプ米大統領が6月、シリアがヒズボラへの対処でより積極的な役割を果たし得ると述べていたことにも触れた。",
+          "why": "この提案が進めば、シリアが再びレバノンの安全保障の構図に引き込まれ、イスラエル、レバノン政府、米国の立場に影響し得る。",
+          "tags": [
+            "シリア",
+            "レバノン",
+            "ヒズボラ",
+            "アルシャラア"
+          ]
+        },
+        "ko": {
+          "title": "예루살렘 포스트는 사안에 정통한 소식통 두 명을 인용해 시리아가 헤즈볼라와 싸우기 위해 레바논에 군대를 보내자는 제안을 다시 내놓았다고 보도했다",
+          "location": "시리아 · 다마스쿠스",
+          "summary": "예루살렘 포스트는 사안에 정통한 소식통 두 명을 인용해 시리아가 헤즈볼라와 싸우기 위해 레바논에 군대를 배치하자는 제안을 다시 내놓았다고 보도했다. 신문은 이 제안이 이전에도 제기됐으며, 시리아 대통령 아흐메드 알샤라 정부와 아사드를 지원했던 헤즈볼라 사이의 오랜 적대, 그리고 헤즈볼라와 레바논 정부 사이의 긴장 고조가 배경이라고 전했다. 레바논은 시리아군 배치가 종파 갈등을 다시 불러올 수 있다는 우려 등으로 비슷한 제안을 이전에 거부했다. 이스라엘은 알샤라와 연계된 세력이 레바논 남부에 들어와 헤즈볼라를 다른 안보 위협으로 대체할 수 있다고 우려한다. 보도는 도널드 트럼프 미국 대통령이 6월에 시리아가 헤즈볼라 대응에서 더 적극적인 역할을 할 수 있다고 말했다는 점도 언급했다.",
+          "why": "이 제안이 추진되면 시리아가 다시 레바논 안보 구도에 끌려 들어갈 수 있고, 이스라엘과 레바논 정부, 미국의 입장에 영향을 줄 수 있다.",
+          "tags": [
+            "시리아",
+            "레바논",
+            "헤즈볼라",
+            "알샤라"
+          ]
+        },
+        "id": {
+          "title": "The Jerusalem Post, mengutip dua sumber yang mengetahui masalah tersebut, melaporkan bahwa Suriah kembali mengusulkan pengiriman pasukan ke Lebanon untuk melawan Hizbullah",
+          "location": "Suriah · Damaskus",
+          "summary": "The Jerusalem Post, mengutip dua sumber yang mengetahui masalah tersebut, melaporkan bahwa Suriah memperbarui usulan untuk mengerahkan pasukan militer ke Lebanon guna melawan Hizbullah. Surat kabar itu mengatakan usulan tersebut pernah diajukan sebelumnya, dengan latar permusuhan lama antara pemerintah Presiden Suriah Ahmed al-Sharaa dan Hizbullah yang pernah mendukung Assad, serta meningkatnya ketegangan antara Hizbullah dan pemerintah Lebanon. Lebanon sebelumnya menolak usulan serupa, antara lain karena khawatir pengerahan militer Suriah dapat memicu kembali konflik sektarian. Israel khawatir pasukan yang terkait dengan al-Sharaa masuk ke Lebanon selatan dan menggantikan Hizbullah dengan ancaman keamanan lain. Laporan itu juga mencatat bahwa Presiden Amerika Serikat Donald Trump pada Juni mengatakan Suriah dapat memainkan peran lebih aktif dalam menghadapi Hizbullah.",
+          "why": "Jika usulan ini berlanjut, Suriah dapat kembali terseret ke dalam lanskap keamanan Lebanon dan memengaruhi sikap Israel, pemerintah Lebanon, serta Amerika Serikat.",
+          "tags": [
+            "Suriah",
+            "Lebanon",
+            "Hizbullah",
+            "al-Sharaa"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "孟加拉国",
+        "杰索尔",
+        "人民联盟",
+        "哈西娜"
+      ],
+      "why": "哈西娜计划今天经杰索尔附近边境回国，前一天当地已有警察死亡，回国行程可能进一步激化对峙。",
+      "id": "2137173476389585040",
+      "title": "【孟加拉国·杰索尔】《曙光报》援引警方报道，杰索尔侦探局警察少尉巴布拉·达斯周日傍晚在与被禁止活动的人民联盟相关人员的冲突中中枪身亡",
+      "location": "孟加拉国·杰索尔",
+      "summary": "孟加拉国《曙光报》援引库尔纳专区警察副总监穆罕默德·雷扎乌尔·卡里姆报道，杰索尔市侦探局警察少尉巴布拉·达斯周日傍晚在比曼办公室路口一带的冲突中胸部中枪身亡。当地警方称，约17时50分，被禁止活动的人民联盟及其附属组织青年联盟、学生联盟约40至50人在附近集会游行，警察赶到后现场发生炸弹爆炸和枪击。警方消息称，事件由当地被禁人民联盟成员实施。此事发生在人民联盟宣布谢赫·哈西娜将于12月28日上午经贝纳波尔陆路口岸从印度返回孟加拉国之际；哈西娜在孟加拉国面临死刑判决。",
+      "publishedAt": "2026-12-28T08:05:00+08:00",
+      "url": "https://x.com/ZulkarnainSaer/status/2137173476389585040",
+      "lat": 23.1667,
+      "lng": 89.2167,
+      "i18n": {
+        "en": {
+          "title": "Prothom Alo, citing police, reported that Babla Das, a Detective Branch sub-inspector in Jashore, was shot dead on Sunday evening during a clash involving people linked to the activities-banned Awami League",
+          "location": "Bangladesh · Jashore",
+          "summary": "Bangladesh’s Prothom Alo, citing Khulna Range Deputy Inspector General of Police Md Rezaul Karim, reported that Babla Das, a Detective Branch sub-inspector of Jashore district police, was shot in the chest and killed on Sunday evening during a clash near the Biman Office intersection. Local police said that at about 5:50 p.m., 40 to 50 members associated with the activities-banned Awami League and its affiliates, the Jubo League and Chhatra League, gathered and held a procession nearby, and that crude bombs exploded and shots were fired after police arrived. Police sources said local members of the banned Awami League carried out the incident. It came as the Awami League said Sheikh Hasina would return to Bangladesh from India on the morning of December 28 through the Benapole land port; Hasina faces a death sentence in Bangladesh.",
+          "why": "Hasina is due to return today through the border near Jashore, and a police officer was killed there the day before, so the return could further inflame the confrontation.",
+          "tags": [
+            "Bangladesh",
+            "Jashore",
+            "Awami League",
+            "Hasina"
+          ]
+        },
+        "hi": {
+          "title": "प्रोथोम आलो ने पुलिस के हवाले से बताया कि जशोर के डिटेक्टिव ब्रांच के सब-इंस्पेक्टर बाबला दास रविवार शाम गतिविधियों पर प्रतिबंधित अवामी लीग से जुड़े लोगों के साथ झड़प में गोली लगने से मारे गए",
+          "location": "बांग्लादेश · जशोर",
+          "summary": "बांग्लादेश के प्रोथोम आलो ने खुलना रेंज के पुलिस उप महानिरीक्षक मो. रेजाउल करीम के हवाले से बताया कि जशोर जिला पुलिस की डिटेक्टिव ब्रांच के सब-इंस्पेक्टर बाबला दास रविवार शाम बिमान ऑफिस चौराहे के पास झड़प में सीने में गोली लगने से मारे गए। स्थानीय पुलिस ने कहा कि लगभग शाम 5:50 बजे गतिविधियों पर प्रतिबंधित अवामी लीग और उसके सहयोगी संगठनों जुबो लीग और छात्र लीग से जुड़े 40 से 50 सदस्य पास में इकट्ठा होकर जुलूस निकाल रहे थे, और पुलिस के पहुंचने के बाद देसी बम फटे और गोलियां चलीं। पुलिस सूत्रों ने कहा कि यह घटना स्थानीय प्रतिबंधित अवामी लीग सदस्यों ने अंजाम दी। यह उस समय हुआ जब अवामी लीग ने कहा कि शेख हसीना 28 दिसंबर की सुबह बेनापोल भूमि बंदरगाह के रास्ते भारत से बांग्लादेश लौटेंगी; हसीना को बांग्लादेश में मृत्युदंड का सामना है।",
+          "why": "हसीना आज जशोर के पास सीमा से लौटने वाली हैं, और एक दिन पहले वहां एक पुलिस अधिकारी मारा गया, इसलिए वापसी टकराव को और भड़का सकती है।",
+          "tags": [
+            "बांग्लादेश",
+            "जशोर",
+            "अवामी लीग",
+            "हसीना"
+          ]
+        },
+        "es": {
+          "title": "Prothom Alo, citando a la policía, informó de que Babla Das, subinspector de la rama de detectives en Jashore, murió tiroteado el domingo por la tarde durante un enfrentamiento con personas vinculadas a la Liga Awami, cuyas actividades están prohibidas",
+          "location": "Bangladés · Jashore",
+          "summary": "El diario bangladesí Prothom Alo, citando al subinspector general de policía de la región de Khulna, Md Rezaul Karim, informó de que Babla Das, subinspector de la rama de detectives de la policía del distrito de Jashore, recibió un disparo en el pecho y murió el domingo por la tarde durante un enfrentamiento cerca del cruce de la oficina de Biman. La policía local dijo que hacia las 17:50, entre 40 y 50 miembros vinculados a la Liga Awami, cuyas actividades están prohibidas, y a sus organizaciones afiliadas, la Liga Jubo y la Liga Chhatra, se reunieron y realizaron una procesión cerca, y que tras la llegada de la policía hubo explosiones de bombas caseras y disparos. Fuentes policiales dijeron que miembros locales de la prohibida Liga Awami llevaron a cabo el incidente. Ocurrió cuando la Liga Awami dijo que Sheikh Hasina regresaría a Bangladés desde India la mañana del 28 de diciembre por el puerto terrestre de Benapole; Hasina enfrenta una condena a muerte en Bangladés.",
+          "why": "Hasina debe regresar hoy por la frontera cercana a Jashore, y un policía murió allí el día anterior, por lo que el regreso podría agravar aún más el enfrentamiento.",
+          "tags": [
+            "Bangladés",
+            "Jashore",
+            "Liga Awami",
+            "Hasina"
+          ]
+        },
+        "fr": {
+          "title": "Prothom Alo, citant la police, a rapporté que Babla Das, sous-inspecteur de la branche des détectives à Jashore, a été tué par balle dimanche soir lors d’un affrontement impliquant des personnes liées à la Ligue Awami, dont les activités sont interdites",
+          "location": "Bangladesh · Jashore",
+          "summary": "Le quotidien bangladais Prothom Alo, citant l’inspecteur général adjoint de police de la région de Khulna, Md Rezaul Karim, a rapporté que Babla Das, sous-inspecteur de la branche des détectives de la police du district de Jashore, a été touché à la poitrine et tué dimanche soir lors d’un affrontement près du carrefour du bureau de Biman. La police locale a dit que vers 17 h 50, 40 à 50 membres liés à la Ligue Awami, dont les activités sont interdites, et à ses organisations affiliées, la Ligue Jubo et la Ligue Chhatra, s’étaient rassemblés et avaient défilé à proximité, et que des bombes artisanales avaient explosé et des coups de feu avaient été tirés après l’arrivée de la police. Des sources policières ont dit que des membres locaux de la Ligue Awami interdite avaient commis l’incident. Cela s’est produit alors que la Ligue Awami affirmait que Sheikh Hasina rentrerait au Bangladesh depuis l’Inde le matin du 28 décembre par le port terrestre de Benapole ; Hasina est condamnée à mort au Bangladesh.",
+          "why": "Hasina doit rentrer aujourd’hui par la frontière proche de Jashore, et un policier y a été tué la veille, de sorte que ce retour pourrait encore envenimer l’affrontement.",
+          "tags": [
+            "Bangladesh",
+            "Jashore",
+            "Ligue Awami",
+            "Hasina"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت صحيفة بروثوم آلو نقلاً عن الشرطة أن بابلا داس، مساعد مفتش في فرع المباحث في جاشور، قُتل بالرصاص مساء الأحد خلال اشتباك شمل أشخاصاً مرتبطين برابطة عوامي المحظورة أنشطتها",
+          "location": "بنغلاديش · جاشور",
+          "summary": "ذكرت صحيفة بروثوم آلو البنغلاديشية نقلاً عن نائب المفتش العام للشرطة في نطاق خولنا محمد رضا الكريم أن بابلا داس، مساعد مفتش في فرع المباحث بشرطة منطقة جاشور، أصيب بطلق في الصدر وقُتل مساء الأحد خلال اشتباك قرب تقاطع مكتب بيمان. وقالت الشرطة المحلية إن نحو 40 إلى 50 شخصاً مرتبطين برابطة عوامي المحظورة أنشطتها ومنظمتيها التابعتين، رابطة جوبو ورابطة تشاترا، تجمعوا ونظموا مسيرة في الجوار حوالي الساعة 5:50 مساءً، وإن قنابل بدائية انفجرت وأطلقت أعيرة نارية بعد وصول الشرطة. وقالت مصادر شرطية إن أفراداً محليين من رابطة عوامي المحظورة نفذوا الحادث. وجاء ذلك بينما قالت رابطة عوامي إن الشيخة حسينة ستعود إلى بنغلاديش من الهند صباح 28 ديسمبر عبر ميناء بينابول البري؛ وتواجه حسينة حكماً بالإعدام في بنغلاديش.",
+          "why": "من المقرر أن تعود حسينة اليوم عبر الحدود قرب جاشور، وقد قُتل شرطي هناك في اليوم السابق، لذا قد تزيد العودة من حدة المواجهة.",
+          "tags": [
+            "بنغلاديش",
+            "جاشور",
+            "رابطة عوامي",
+            "حسينة"
+          ]
+        },
+        "ja": {
+          "title": "プロトム・アロは警察の話として、ジョショールの刑事部巡査部長バブラ・ダスが日曜夕方、活動を禁止されたアワミ連盟関係者らとの衝突で銃撃され死亡したと報じた",
+          "location": "バングラデシュ · ジョショール",
+          "summary": "バングラデシュのプロトム・アロは、クルナ管区の警察副総監ムハンマド・レザウル・カリムの話として、ジョショール地区警察の刑事部巡査部長バブラ・ダスが日曜夕方、ビマン事務所交差点付近の衝突で胸を撃たれ死亡したと報じた。地元警察は、午後5時50分ごろ、活動を禁止されたアワミ連盟とその関連組織ジュボ連盟、チャットラ連盟に関係する40人から50人が近くで集会と行進を行い、警察が到着した後に手製爆弾が爆発し銃撃があったと述べた。警察筋は、地元の禁止されたアワミ連盟メンバーが事件を起こしたとした。これは、アワミ連盟がシェイク・ハシナ氏が12月28日朝にベナポル陸路港を通ってインドからバングラデシュに戻ると発表している中で起きた。ハシナ氏はバングラデシュで死刑判決を受けている。",
+          "why": "ハシナ氏は今日ジョショール近くの国境から帰国する予定で、前日に現地で警察官が死亡しており、帰国が対立をさらに激化させる可能性がある。",
+          "tags": [
+            "バングラデシュ",
+            "ジョショール",
+            "アワミ連盟",
+            "ハシナ"
+          ]
+        },
+        "ko": {
+          "title": "프로톰 알로는 경찰을 인용해 조쇼르 형사국 부경감 바블라 다스가 일요일 저녁 활동이 금지된 아와미 연맹 관련 인물들과의 충돌에서 총에 맞아 숨졌다고 보도했다",
+          "location": "방글라데시 · 조쇼르",
+          "summary": "방글라데시 프로톰 알로는 쿨나 관구 경찰 부총감 모하마드 레자울 카림을 인용해, 조쇼르 지구 경찰 형사국 부경감 바블라 다스가 일요일 저녁 비만 오피스 교차로 인근 충돌에서 가슴에 총을 맞고 숨졌다고 보도했다. 현지 경찰은 오후 5시 50분쯤 활동이 금지된 아와미 연맹과 그 산하 조직인 주보 연맹, 차트라 연맹 관련자 40~50명이 인근에서 모여 행진했고, 경찰이 도착한 뒤 사제 폭탄이 터지고 총격이 있었다고 말했다. 경찰 소식통은 현지 금지된 아와미 연맹 구성원들이 이 사건을 저질렀다고 전했다. 이는 아와미 연맹이 셰이크 하시나가 12월 28일 아침 베나폴 육로 항구를 통해 인도에서 방글라데시로 돌아올 것이라고 밝힌 가운데 일어났다. 하시나는 방글라데시에서 사형 판결을 받은 상태다.",
+          "why": "하시나는 오늘 조쇼르 인근 국경을 통해 귀국할 예정이고, 전날 현지에서 경찰관이 숨져 귀국이 대치를 더 격화시킬 수 있다.",
+          "tags": [
+            "방글라데시",
+            "조쇼르",
+            "아와미 연맹",
+            "하시나"
+          ]
+        },
+        "id": {
+          "title": "Prothom Alo, mengutip polisi, melaporkan Babla Das, subinspektur Divisi Detektif di Jashore, tewas ditembak pada Minggu sore dalam bentrokan yang melibatkan orang-orang terkait Liga Awami yang kegiatannya dilarang",
+          "location": "Bangladesh · Jashore",
+          "summary": "Prothom Alo Bangladesh, mengutip Deputi Inspektur Jenderal Polisi wilayah Khulna Md Rezaul Karim, melaporkan bahwa Babla Das, subinspektur Divisi Detektif polisi distrik Jashore, tertembak di dada dan tewas pada Minggu sore dalam bentrokan di dekat persimpangan kantor Biman. Polisi setempat mengatakan sekitar pukul 17.50, 40 hingga 50 anggota yang terkait dengan Liga Awami yang kegiatannya dilarang serta organisasi afiliasinya, Liga Jubo dan Liga Chhatra, berkumpul dan berpawai di dekat lokasi, lalu bom rakitan meledak dan tembakan dilepaskan setelah polisi tiba. Sumber polisi mengatakan anggota lokal Liga Awami yang dilarang melakukan insiden itu. Peristiwa ini terjadi ketika Liga Awami mengatakan Sheikh Hasina akan kembali ke Bangladesh dari India pada pagi 28 Desember melalui pelabuhan darat Benapole; Hasina menghadapi hukuman mati di Bangladesh.",
+          "why": "Hasina dijadwalkan kembali hari ini melalui perbatasan dekat Jashore, dan seorang polisi tewas di sana sehari sebelumnya, sehingga kepulangan itu dapat semakin memperuncing konfrontasi.",
+          "tags": [
+            "Bangladesh",
+            "Jashore",
+            "Liga Awami",
+            "Hasina"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "也门",
+        "塔伊兹",
+        "胡塞武装",
+        "沙特"
+      ],
+      "why": "塔伊兹围困仍在持续，市场平民伤亡若得到证实，会进一步加重当地人道危机，并使沙特与胡塞武装的相互指责升级。",
+      "id": "2137254358454866287",
+      "title": "【也门·塔伊兹】胡塞武装控制的马西拉电视台称，塔伊兹省沙拉卜岔路口市场遭打击，造成11人死亡、21人受伤，胡塞方面将责任归于沙特；相关数字尚未得到独立核实",
+      "location": "也门·塔伊兹",
+      "summary": "胡塞武装控制的马西拉电视台周日称，也门塔伊兹省沙拉卜岔路口市场遭打击，造成11人死亡、21人受伤，胡塞方面将责任归于沙特。沙特没有立即回应路透社的置评请求，伤亡数字也尚未得到独立核实。新华社援引马西拉电视台称，最严重的空袭发生在塔伊兹省泰济耶区的这一市场；胡迪尔区瓦拉赞一带另一处市场也遇袭。当地记者法里斯·胡迈里称，死者包括一名叫哈立德·苏菲的男子及其两名子女，以及一名女性。塔伊兹此前已被报道约有100万人受困，冲突双方对市场遇袭责任的说法不一。",
+      "publishedAt": "2026-12-28T08:05:00+08:00",
+      "url": "https://x.com/FaresALhemyari/status/2137254358454866287",
+      "lat": 13.5789,
+      "lng": 44.0219,
+      "i18n": {
+        "en": {
+          "title": "Houthi-run Al Masirah TV said a strike on the Mafraq Sharab market in Yemen’s Taiz governorate killed 11 people and wounded 21, and the Houthis blamed Saudi Arabia; the figures have not been independently verified",
+          "location": "Yemen · Taiz",
+          "summary": "Houthi-run Al Masirah TV said on Sunday that a strike on the Mafraq Sharab market in Yemen’s Taiz governorate killed 11 people and wounded 21, and the Houthis blamed Saudi Arabia. Saudi Arabia did not immediately respond to a Reuters request for comment, and the casualty figures have not been independently verified. Xinhua, citing Al Masirah, said the deadliest airstrikes hit this market in Taiz’s At Taiziyah district, and that another market in the Warazan area of Khadir district was also struck. Local journalist Fares Al-Hemyari said the dead included a man named Khaled Al-Soufi and two of his children, as well as a woman. Taiz had previously been reported to have about one million people trapped, and the warring sides have given differing accounts of who was responsible for the market strike.",
+          "why": "The siege of Taiz is continuing, and civilian deaths at a market, if confirmed, would deepen the local humanitarian crisis and escalate mutual accusations between Saudi Arabia and the Houthis.",
+          "tags": [
+            "Yemen",
+            "Taiz",
+            "Houthis",
+            "Saudi Arabia"
+          ]
+        },
+        "hi": {
+          "title": "हूती नियंत्रित अल-मसीरा टीवी ने कहा कि यमन के ताइज़ प्रांत के मफरक शराब बाज़ार पर हमले में 11 लोग मारे गए और 21 घायल हुए, और हूतियों ने सऊदी अरब को जिम्मेदार ठहराया; आंकड़ों की स्वतंत्र पुष्टि नहीं हुई है",
+          "location": "यमन · ताइज़",
+          "summary": "हूती नियंत्रित अल-मसीरा टीवी ने रविवार को कहा कि यमन के ताइज़ प्रांत के मफरक शराब बाज़ार पर हमले में 11 लोग मारे गए और 21 घायल हुए, और हूतियों ने सऊदी अरब को जिम्मेदार ठहराया। सऊदी अरब ने रॉयटर्स की टिप्पणी के अनुरोध का तुरंत जवाब नहीं दिया, और हताहतों के आंकड़ों की स्वतंत्र पुष्टि नहीं हुई है। शिन्हुआ ने अल-मसीरा के हवाले से कहा कि सबसे घातक हवाई हमले ताइज़ के अत-ताइज़िया जिले के इस बाज़ार पर हुए, और खदिर जिले के वराज़ान इलाके के एक अन्य बाज़ार पर भी हमला हुआ। स्थानीय पत्रकार फारिस अल-हिम्यारी ने कहा कि मृतकों में खालिद अल-सूफी नामक एक व्यक्ति और उसके दो बच्चे, तथा एक महिला शामिल थे। पहले बताया गया था कि ताइज़ में लगभग दस लाख लोग फंसे हुए हैं, और बाजार पर हमले की जिम्मेदारी को लेकर युद्धरत पक्षों के बयान अलग-अलग हैं।",
+          "why": "ताइज़ की घेराबंदी जारी है, और यदि बाज़ार में नागरिकों की मौत की पुष्टि होती है, तो स्थानीय मानवीय संकट और गहरा होगा तथा सऊदी अरब और हूतियों के बीच आरोप-प्रत्यारोप बढ़ेंगे।",
+          "tags": [
+            "यमन",
+            "ताइज़",
+            "हूती",
+            "सऊदी अरब"
+          ]
+        },
+        "es": {
+          "title": "La televisión Al Masirah, controlada por los hutíes, dijo que un ataque contra el mercado de Mafraq Sharab, en la gobernación yemení de Taiz, mató a 11 personas e hirió a 21, y los hutíes culparon a Arabia Saudí; las cifras no han sido verificadas de forma independiente",
+          "location": "Yemen · Taiz",
+          "summary": "La televisión Al Masirah, controlada por los hutíes, dijo el domingo que un ataque contra el mercado de Mafraq Sharab, en la gobernación yemení de Taiz, mató a 11 personas e hirió a 21, y los hutíes culparon a Arabia Saudí. Arabia Saudí no respondió de inmediato a una solicitud de comentarios de Reuters, y las cifras de víctimas no han sido verificadas de forma independiente. Xinhua, citando a Al Masirah, dijo que los ataques aéreos más mortíferos alcanzaron este mercado en el distrito de At Taiziyah de Taiz, y que otro mercado en la zona de Warazan del distrito de Khadir también fue atacado. El periodista local Fares Al-Hemyari dijo que entre los muertos había un hombre llamado Khaled Al-Soufi y dos de sus hijos, así como una mujer. Anteriormente se había informado de que alrededor de un millón de personas estaban atrapadas en Taiz, y las partes en conflicto han dado versiones distintas sobre quién fue responsable del ataque al mercado.",
+          "why": "El asedio de Taiz continúa, y las muertes de civiles en un mercado, si se confirman, agravarían la crisis humanitaria local y escalarían las acusaciones mutuas entre Arabia Saudí y los hutíes.",
+          "tags": [
+            "Yemen",
+            "Taiz",
+            "hutíes",
+            "Arabia Saudí"
+          ]
+        },
+        "fr": {
+          "title": "La chaîne Al Masirah, contrôlée par les houthistes, a dit qu’une frappe sur le marché de Mafraq Sharab, dans le gouvernorat yéménite de Taëz, avait tué 11 personnes et en avait blessé 21, et les houthistes ont accusé l’Arabie saoudite ; les chiffres n’ont pas été vérifiés de manière indépendante",
+          "location": "Yémen · Taëz",
+          "summary": "La chaîne Al Masirah, contrôlée par les houthistes, a dit dimanche qu’une frappe sur le marché de Mafraq Sharab, dans le gouvernorat yéménite de Taëz, avait tué 11 personnes et en avait blessé 21, et les houthistes ont accusé l’Arabie saoudite. L’Arabie saoudite n’a pas répondu immédiatement à une demande de commentaire de Reuters, et le bilan n’a pas été vérifié de manière indépendante. Xinhua, citant Al Masirah, a indiqué que les frappes aériennes les plus meurtrières avaient touché ce marché dans le district d’At Taiziyah à Taëz, et qu’un autre marché dans la zone de Warazan du district de Khadir avait aussi été frappé. Le journaliste local Fares Al-Hemyari a dit que parmi les morts figuraient un homme nommé Khaled Al-Soufi et deux de ses enfants, ainsi qu’une femme. Il avait été rapporté auparavant qu’environ un million de personnes étaient piégées à Taëz, et les parties au conflit ont donné des versions divergentes sur la responsabilité de la frappe contre le marché.",
+          "why": "Le siège de Taëz se poursuit, et des morts civils sur un marché, s’ils sont confirmés, aggraveraient la crise humanitaire locale et feraient monter les accusations mutuelles entre l’Arabie saoudite et les houthistes.",
+          "tags": [
+            "Yémen",
+            "Taëz",
+            "houthistes",
+            "Arabie saoudite"
+          ]
+        },
+        "ar": {
+          "title": "قالت قناة المسيرة التابعة للحوثيين إن ضربة استهدفت سوق مفرق شرعب في محافظة تعز اليمنية قتلت 11 شخصاً وأصابت 21، وحمّل الحوثيون السعودية المسؤولية؛ ولم يتم التحقق من الأرقام بشكل مستقل",
+          "location": "اليمن · تعز",
+          "summary": "قالت قناة المسيرة التابعة للحوثيين يوم الأحد إن ضربة استهدفت سوق مفرق شرعب في محافظة تعز اليمنية قتلت 11 شخصاً وأصابت 21، وحمّل الحوثيون السعودية المسؤولية. ولم ترد السعودية فوراً على طلب رويترز للتعليق، ولم يتم التحقق من أرقام الضحايا بشكل مستقل. وذكرت شينخوا نقلاً عن المسيرة أن أعنف الغارات أصابت هذا السوق في مديرية التعزية بمحافظة تعز، وأن سوقاً آخر في منطقة ورزان بمديرية خدير تعرض أيضاً للقصف. وقال الصحفي المحلي فارس الحميري إن بين القتلى رجلاً يدعى خالد الصوفي واثنين من أطفاله، إضافة إلى امرأة. وكان قد ذُكر سابقاً أن نحو مليون شخص محاصرون في تعز، وتباينت روايات الأطراف المتحاربة بشأن المسؤولية عن استهداف السوق.",
+          "why": "لا يزال حصار تعز مستمراً، وإذا تأكد سقوط مدنيين في سوق فإن ذلك سيعمّق الأزمة الإنسانية المحلية ويصعّد الاتهامات المتبادلة بين السعودية والحوثيين.",
+          "tags": [
+            "اليمن",
+            "تعز",
+            "الحوثيون",
+            "السعودية"
+          ]
+        },
+        "ja": {
+          "title": "フーシ派系のマスィーラテレビは、イエメンのタイズ県にあるマフラク・シャラブ市場への攻撃で11人が死亡し21人が負傷したとし、フーシ派はサウジアラビアの責任だとした。数字は独立して検証されていない",
+          "location": "イエメン · タイズ",
+          "summary": "フーシ派が運営するマスィーラテレビは日曜、イエメンのタイズ県にあるマフラク・シャラブ市場への攻撃で11人が死亡し21人が負傷したとし、フーシ派はサウジアラビアの責任だとした。サウジアラビアはロイターのコメント要請にすぐには応じず、死傷者数も独立して検証されていない。新華社はマスィーラを引用し、最も死者の多い空爆はタイズのタイジーヤ地区にあるこの市場を襲い、ハディル地区ワラザン一帯の別の市場も攻撃されたと伝えた。地元記者ファーリス・フマイリは、死者にはハーリド・スーフィーという男性とその子ども2人、および女性が含まれると述べた。タイズでは以前、約100万人が閉じ込められていると報じられており、市場攻撃の責任について交戦当事者の説明は食い違っている。",
+          "why": "タイズの包囲は続いており、市場での民間人の死が確認されれば、現地の人道危機がさらに深まり、サウジアラビアとフーシ派の相互非難が激しくなる。",
+          "tags": [
+            "イエメン",
+            "タイズ",
+            "フーシ派",
+            "サウジアラビア"
+          ]
+        },
+        "ko": {
+          "title": "후티가 운영하는 알마시라 TV는 예멘 타이즈주 마프라크 샤라브 시장에 대한 공격으로 11명이 숨지고 21명이 다쳤다고 밝혔고, 후티는 사우디아라비아에 책임을 돌렸다. 수치는 독립적으로 확인되지 않았다",
+          "location": "예멘 · 타이즈",
+          "summary": "후티가 운영하는 알마시라 TV는 일요일 예멘 타이즈주 마프라크 샤라브 시장에 대한 공격으로 11명이 숨지고 21명이 다쳤다고 밝혔고, 후티는 사우디아라비아에 책임을 돌렸다. 사우디아라비아는 로이터의 논평 요청에 즉시 응답하지 않았고, 사상자 수치도 독립적으로 확인되지 않았다. 신화통신은 알마시라를 인용해 가장 많은 사망자를 낸 공습이 타이즈 타이즈야 지구의 이 시장을 덮쳤고, 카디르 지구 와라잔 일대의 다른 시장도 공격받았다고 전했다. 현지 기자 파레스 알후마이리는 사망자 중에 칼레드 알수피라는 남성과 그의 자녀 두 명, 그리고 여성이 포함됐다고 말했다. 타이즈에서는 앞서 약 100만 명이 갇혀 있다고 보도됐으며, 시장 공격의 책임에 대해 교전 당사자들의 설명은 엇갈린다.",
+          "why": "타이즈 포위가 이어지고 있으며, 시장에서 민간인 사망이 확인되면 현지 인도적 위기가 더 깊어지고 사우디아라비아와 후티 사이의 상호 비난이 격화될 수 있다.",
+          "tags": [
+            "예멘",
+            "타이즈",
+            "후티",
+            "사우디아라비아"
+          ]
+        },
+        "id": {
+          "title": "Televisi Al Masirah yang dikendalikan Houthi mengatakan serangan terhadap pasar Mafraq Sharab di kegubernuran Taiz, Yaman, menewaskan 11 orang dan melukai 21 orang, dan Houthi menyalahkan Arab Saudi; angka itu belum diverifikasi secara independen",
+          "location": "Yaman · Taiz",
+          "summary": "Televisi Al Masirah yang dikendalikan Houthi mengatakan pada hari Minggu bahwa serangan terhadap pasar Mafraq Sharab di kegubernuran Taiz, Yaman, menewaskan 11 orang dan melukai 21 orang, dan Houthi menyalahkan Arab Saudi. Arab Saudi tidak segera menanggapi permintaan komentar Reuters, dan angka korban belum diverifikasi secara independen. Xinhua, mengutip Al Masirah, mengatakan serangan udara paling mematikan mengenai pasar ini di distrik At Taiziyah, Taiz, dan pasar lain di kawasan Warazan, distrik Khadir, juga diserang. Jurnalis lokal Fares Al-Hemyari mengatakan korban tewas termasuk seorang pria bernama Khaled Al-Soufi dan dua anaknya, serta seorang perempuan. Sebelumnya dilaporkan sekitar satu juta orang terjebak di Taiz, dan pihak-pihak yang bertikai memberikan keterangan berbeda tentang siapa yang bertanggung jawab atas serangan pasar itu.",
+          "why": "Pengepungan Taiz masih berlanjut, dan kematian warga sipil di pasar, jika terkonfirmasi, akan memperdalam krisis kemanusiaan setempat serta meningkatkan saling tuduh antara Arab Saudi dan Houthi.",
+          "tags": [
+            "Yaman",
+            "Taiz",
+            "Houthi",
+            "Arab Saudi"
+          ]
+        }
+      }
+    },
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "加拿大",
+        "古巴",
+        "外交",
+        "阿南德"
+      ],
+      "why": "在美国对古巴的军事压力上升之际，加拿大公开主张外交解决并强调主权，反映出盟友之间对古巴政策的不同侧重。",
+      "id": "2137292554525946035",
+      "title": "【加拿大·渥太华】加拿大外交部长阿尼塔·阿南德12月27日发表声明，呼吁各方推动尊重国际法、优先考虑古巴人民福祉的外交解决",
+      "location": "加拿大·渥太华",
+      "summary": "加拿大外交部长阿尼塔·阿南德12月27日发表声明，表示加拿大正密切关注古巴局势，呼吁各方推动尊重国际法、优先考虑古巴人民福祉，并加强本地区和本半球安全与稳定的外交解决。声明说，自2026年2月以来，加拿大已承诺向古巴人提供1350万美元发展和人道援助，同时批评古巴政府严重限制政治和经济权利、关押数百名政治犯。加拿大呼吁古巴政府实施改革，建设更开放、多元和民主的社会，并主张和平、由古巴人主导、尊重国家主权的过渡。声明还建议加拿大人避免一切非必要的赴古巴旅行。",
+      "publishedAt": "2026-12-28T08:05:00+08:00",
+      "url": "https://x.com/AnitaAnandMP/status/2137292554525946035",
+      "lat": 45.4215,
+      "lng": -75.6972,
+      "i18n": {
+        "en": {
+          "title": "Canadian Foreign Minister Anita Anand issued a statement on December 27 calling on all parties to advance a diplomatic resolution that respects international law and prioritizes the well-being of the Cuban people",
+          "location": "Canada · Ottawa",
+          "summary": "Canadian Foreign Minister Anita Anand issued a statement on December 27 saying Canada is closely following developments in Cuba and calling on all parties to advance a diplomatic resolution that respects international law, prioritizes the well-being of the Cuban people, and reinforces security and stability in the region and the hemisphere. The statement said Canada has committed $13.5 million in development and humanitarian assistance for Cubans since February 2026, while criticizing the Cuban government for severely restricting political and economic rights and detaining hundreds of political prisoners. Canada called on the Cuban government to implement reforms to build a more open, pluralistic and democratic society, and advocated a peaceful, Cuban-led transition that respects state sovereignty. The statement also urged Canadians to avoid all non-essential travel to Cuba.",
+          "why": "As U.S. military pressure on Cuba rises, Canada’s public call for a diplomatic solution and its emphasis on sovereignty show differing emphases among allies on Cuba policy.",
+          "tags": [
+            "Canada",
+            "Cuba",
+            "diplomacy",
+            "Anand"
+          ]
+        },
+        "hi": {
+          "title": "कनाडा की विदेश मंत्री अनिता आनंद ने 27 दिसंबर को बयान जारी कर सभी पक्षों से अंतरराष्ट्रीय कानून का सम्मान करने और क्यूबा के लोगों की भलाई को प्राथमिकता देने वाले कूटनीतिक समाधान को आगे बढ़ाने का आह्वान किया",
+          "location": "कनाडा · ओटावा",
+          "summary": "कनाडा की विदेश मंत्री अनिता आनंद ने 27 दिसंबर को बयान जारी कर कहा कि कनाडा क्यूबा की स्थिति पर करीब से नजर रख रहा है, और सभी पक्षों से ऐसे कूटनीतिक समाधान को आगे बढ़ाने का आह्वान किया जो अंतरराष्ट्रीय कानून का सम्मान करे, क्यूबा के लोगों की भलाई को प्राथमिकता दे, और क्षेत्र तथा गोलार्ध में सुरक्षा और स्थिरता को मजबूत करे। बयान में कहा गया कि फरवरी 2026 से कनाडा ने क्यूबावासियों के लिए 1.35 करोड़ डॉलर की विकास और मानवीय सहायता का वचन दिया है, साथ ही क्यूबा सरकार पर राजनीतिक और आर्थिक अधिकारों को गंभीर रूप से सीमित करने और सैकड़ों राजनीतिक कैदियों को हिरासत में रखने का आरोप लगाया। कनाडा ने क्यूबा सरकार से अधिक खुले, बहुलवादी और लोकतांत्रिक समाज के लिए सुधार लागू करने को कहा, और शांतिपूर्ण, क्यूबा के नेतृत्व वाले तथा राज्य संप्रभुता का सम्मान करने वाले संक्रमण की वकालत की। बयान में कनाडावासियों से क्यूबा की सभी गैर-जरूरी यात्राओं से बचने को भी कहा गया।",
+          "why": "जब अमेरिका का क्यूबा पर सैन्य दबाव बढ़ रहा है, कनाडा का कूटनीतिक समाधान का सार्वजनिक आह्वान और संप्रभुता पर जोर सहयोगियों के बीच क्यूबा नीति पर अलग प्राथमिकताएं दिखाता है।",
+          "tags": [
+            "कनाडा",
+            "क्यूबा",
+            "कूटनीति",
+            "आनंद"
+          ]
+        },
+        "es": {
+          "title": "La ministra de Asuntos Exteriores de Canadá, Anita Anand, emitió el 27 de diciembre una declaración en la que pidió a todas las partes impulsar una solución diplomática que respete el derecho internacional y priorice el bienestar del pueblo cubano",
+          "location": "Canadá · Ottawa",
+          "summary": "La ministra de Asuntos Exteriores de Canadá, Anita Anand, emitió el 27 de diciembre una declaración en la que dijo que Canadá sigue de cerca la situación en Cuba y pidió a todas las partes impulsar una solución diplomática que respete el derecho internacional, priorice el bienestar del pueblo cubano y refuerce la seguridad y la estabilidad de la región y del hemisferio. La declaración dijo que, desde febrero de 2026, Canadá ha comprometido 13,5 millones de dólares en asistencia para el desarrollo y humanitaria destinada a los cubanos, al tiempo que criticó al gobierno cubano por restringir gravemente los derechos políticos y económicos y detener a cientos de presos políticos. Canadá pidió al gobierno cubano que aplique reformas para construir una sociedad más abierta, pluralista y democrática, y abogó por una transición pacífica, liderada por los cubanos y que respete la soberanía del Estado. La declaración también instó a los canadienses a evitar todos los viajes no esenciales a Cuba.",
+          "why": "Mientras aumenta la presión militar de Estados Unidos sobre Cuba, el llamado público de Canadá a una solución diplomática y su énfasis en la soberanía muestran distintos énfasis entre aliados sobre la política hacia Cuba.",
+          "tags": [
+            "Canadá",
+            "Cuba",
+            "diplomacia",
+            "Anand"
+          ]
+        },
+        "fr": {
+          "title": "La ministre canadienne des Affaires étrangères, Anita Anand, a publié le 27 décembre une déclaration appelant toutes les parties à favoriser une solution diplomatique qui respecte le droit international et donne la priorité au bien-être du peuple cubain",
+          "location": "Canada · Ottawa",
+          "summary": "La ministre canadienne des Affaires étrangères, Anita Anand, a publié le 27 décembre une déclaration indiquant que le Canada suit de près la situation à Cuba et appelant toutes les parties à favoriser une solution diplomatique qui respecte le droit international, donne la priorité au bien-être du peuple cubain et renforce la sécurité et la stabilité de la région et de l’hémisphère. La déclaration indique que, depuis février 2026, le Canada a engagé 13,5 millions de dollars d’aide au développement et d’aide humanitaire pour les Cubains, tout en critiquant le gouvernement cubain pour avoir gravement restreint les droits politiques et économiques et détenu des centaines de prisonniers politiques. Le Canada a appelé le gouvernement cubain à mettre en œuvre des réformes pour bâtir une société plus ouverte, pluraliste et démocratique, et a plaidé pour une transition pacifique, menée par les Cubains et respectueuse de la souveraineté de l’État. La déclaration a aussi conseillé aux Canadiens d’éviter tout voyage non essentiel à Cuba.",
+          "why": "Alors que la pression militaire américaine sur Cuba augmente, l’appel public du Canada à une solution diplomatique et son insistance sur la souveraineté montrent des priorités différentes entre alliés sur la politique envers Cuba.",
+          "tags": [
+            "Canada",
+            "Cuba",
+            "diplomatie",
+            "Anand"
+          ]
+        },
+        "ar": {
+          "title": "أصدرت وزيرة الخارجية الكندية أنيتا أناند في 27 ديسمبر بياناً دعت فيه جميع الأطراف إلى الدفع نحو حل دبلوماسي يحترم القانون الدولي ويعطي الأولوية لرفاه الشعب الكوبي",
+          "location": "كندا · أوتاوا",
+          "summary": "أصدرت وزيرة الخارجية الكندية أنيتا أناند في 27 ديسمبر بياناً قالت فيه إن كندا تتابع عن كثب التطورات في كوبا، ودعت جميع الأطراف إلى الدفع نحو حل دبلوماسي يحترم القانون الدولي، ويعطي الأولوية لرفاه الشعب الكوبي، ويعزز الأمن والاستقرار في المنطقة ونصف الكرة الغربي. وقال البيان إن كندا التزمت منذ فبراير 2026 بتقديم 13.5 مليون دولار من المساعدات الإنمائية والإنسانية للكوبيين، وانتقد في الوقت نفسه الحكومة الكوبية لتقييدها الشديد للحقوق السياسية والاقتصادية واحتجازها مئات السجناء السياسيين. ودعت كندا الحكومة الكوبية إلى تنفيذ إصلاحات لبناء مجتمع أكثر انفتاحاً وتعددية وديمقراطية، وأيدت انتقالاً سلمياً يقوده الكوبيون ويحترم سيادة الدولة. كما حث البيان الكنديين على تجنب جميع السفر غير الضروري إلى كوبا.",
+          "why": "مع تصاعد الضغط العسكري الأمريكي على كوبا، يظهر دعوة كندا العلنية إلى حل دبلوماسي وتأكيدها على السيادة اختلاف الأولويات بين الحلفاء بشأن السياسة تجاه كوبا.",
+          "tags": [
+            "كندا",
+            "كوبا",
+            "دبلوماسية",
+            "أناند"
+          ]
+        },
+        "ja": {
+          "title": "カナダのアニタ・アナンド外相は12月27日に声明を出し、国際法を尊重しキューバ国民の福祉を優先する外交的解決を進めるようすべての当事者に呼びかけた",
+          "location": "カナダ · オタワ",
+          "summary": "カナダのアニタ・アナンド外相は12月27日に声明を出し、カナダはキューバ情勢を注視していると述べ、国際法を尊重し、キューバ国民の福祉を優先し、地域と半球の安全と安定を強める外交的解決を進めるようすべての当事者に呼びかけた。声明は、2026年2月以降、カナダがキューバの人々向けに1350万ドルの開発・人道支援を約束したとする一方、キューバ政府が政治的・経済的権利を厳しく制限し、数百人の政治犯を拘束していると批判した。カナダはキューバ政府に、より開かれた多元的で民主的な社会を築く改革を実施するよう求め、平和的でキューバ主導の、国家主権を尊重する移行を主張した。声明はまた、カナダ人にキューバへの不要不急の渡航をすべて避けるよう求めた。",
+          "why": "米国のキューバへの軍事的圧力が高まる中、カナダが外交的解決を公に求め主権を強調したことは、キューバ政策をめぐる同盟国間の重点の違いを示している。",
+          "tags": [
+            "カナダ",
+            "キューバ",
+            "外交",
+            "アナンド"
+          ]
+        },
+        "ko": {
+          "title": "캐나다 아니타 아난드 외교장관은 12월 27일 성명을 내고 국제법을 존중하고 쿠바 국민의 안녕을 우선하는 외교적 해결을 추진하라고 모든 당사자에 촉구했다",
+          "location": "캐나다 · 오타와",
+          "summary": "캐나다 아니타 아난드 외교장관은 12월 27일 성명을 내고 캐나다가 쿠바 상황을 면밀히 주시하고 있다며, 국제법을 존중하고 쿠바 국민의 안녕을 우선하며 지역과 반구의 안보와 안정을 강화하는 외교적 해결을 추진하라고 모든 당사자에 촉구했다. 성명은 2026년 2월 이후 캐나다가 쿠바인들을 위해 1350만 달러의 개발 및 인도적 지원을 약속했다고 밝히는 한편, 쿠바 정부가 정치적·경제적 권리를 심각하게 제한하고 수백 명의 정치범을 구금하고 있다고 비판했다. 캐나다는 쿠바 정부에 더 개방적이고 다원적이며 민주적인 사회를 위한 개혁을 시행하라고 촉구했고, 평화롭고 쿠바인이 주도하며 국가 주권을 존중하는 전환을 주장했다. 성명은 또한 캐나다인들에게 쿠바로의 모든 불필요한 여행을 피하라고 권고했다.",
+          "why": "미국의 쿠바에 대한 군사적 압박이 커지는 가운데 캐나다가 외교적 해결을 공개적으로 촉구하고 주권을 강조한 것은 쿠바 정책을 둘러싼 동맹국 간 우선순위의 차이를 보여 준다.",
+          "tags": [
+            "캐나다",
+            "쿠바",
+            "외교",
+            "아난드"
+          ]
+        },
+        "id": {
+          "title": "Menteri Luar Negeri Kanada Anita Anand mengeluarkan pernyataan pada 27 Desember yang menyerukan semua pihak memajukan penyelesaian diplomatik yang menghormati hukum internasional dan mengutamakan kesejahteraan rakyat Kuba",
+          "location": "Kanada · Ottawa",
+          "summary": "Menteri Luar Negeri Kanada Anita Anand mengeluarkan pernyataan pada 27 Desember yang mengatakan Kanada mengikuti dengan saksama perkembangan di Kuba, dan menyerukan semua pihak memajukan penyelesaian diplomatik yang menghormati hukum internasional, mengutamakan kesejahteraan rakyat Kuba, serta memperkuat keamanan dan stabilitas di kawasan dan belahan bumi ini. Pernyataan itu mengatakan sejak Februari 2026 Kanada telah berkomitmen memberikan 13,5 juta dolar bantuan pembangunan dan kemanusiaan bagi warga Kuba, sekaligus mengkritik pemerintah Kuba karena sangat membatasi hak politik dan ekonomi serta menahan ratusan tahanan politik. Kanada menyerukan pemerintah Kuba melaksanakan reformasi untuk membangun masyarakat yang lebih terbuka, pluralistik, dan demokratis, serta mendukung transisi damai yang dipimpin warga Kuba dan menghormati kedaulatan negara. Pernyataan itu juga mendesak warga Kanada menghindari semua perjalanan yang tidak penting ke Kuba.",
+          "why": "Ketika tekanan militer Amerika Serikat terhadap Kuba meningkat, seruan terbuka Kanada untuk penyelesaian diplomatik dan penekanannya pada kedaulatan menunjukkan perbedaan penekanan di antara sekutu soal kebijakan terhadap Kuba.",
+          "tags": [
+            "Kanada",
+            "Kuba",
+            "diplomasi",
+            "Anand"
+          ]
+        }
+      }
+    },
     {
       "region": "中东",
       "source": "X 热点",
