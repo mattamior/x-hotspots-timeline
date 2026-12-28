@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2026-12-28T12:05:00+08:00",
+  "updatedAt": "2026-12-28T20:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "拉美",
+      "source": "X 热点",
+      "tags": [
+        "古巴",
+        "美国",
+        "军事打击",
+        "哈瓦那"
+      ],
+      "why": "这是1961年猪湾事件以来美国对古巴最直接的军事打击，可能进一步改变加勒比地区安全局势和美古关系。",
+      "id": "2137449972337709169",
+      "title": "【古巴·哈瓦那】美国总统特朗普周一表示，美军对古巴发动“精准打击”，称已摧毁哈瓦那港的一处军事设施和海军造船厂，并称古巴的进攻性武器已被清除",
+      "location": "古巴·哈瓦那",
+      "summary": "路透社报道，美国战机周一凌晨轰炸古巴首都哈瓦那的军事设施，特朗普称目标是摧毁无人机和其他武器。他在真实社交平台发帖说：“我们对古巴的打击完全成功，所有进攻性武器，而且数量很多，都已被消除和摧毁”，并称打击目标是哈瓦那港的一处军事设施和海军造船厂。国防部长皮特·赫格塞斯称，打击由F-35战斗机执行，南方司令部负责指挥。古巴总统米格尔·迪亚斯-卡内尔称，遭打击的是革命武装力量企业系统所属设施，这是一次有限打击，造成1人受伤。古巴外交部谴责这是无理侵略、违反国际法，俄罗斯和伊朗也予以谴责；英国外交事务委员会主席埃米莉·索恩伯里等议员要求首相安迪·伯纳姆谴责这次打击。",
+      "publishedAt": "2026-12-28T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2137449972337709169",
+      "lat": 23.1136,
+      "lng": -82.3666,
+      "i18n": {
+        "en": {
+          "title": "US President Donald Trump said Monday that the US military launched a “precision strike” against Cuba, saying it destroyed a military facility and a naval shipyard in the Port of Havana and that Cuba’s offensive weapons had been eliminated",
+          "location": "Cuba · Havana",
+          "summary": "Reuters reported that US warplanes bombed military facilities in the Cuban capital Havana in the early hours of Monday, and Trump said the aim was to destroy drones and other weapons. He posted on Truth Social: “Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed,” and said a military facility and a naval shipyard in the Port of Havana were hit. Defense Secretary Pete Hegseth said F-35 fighter jets carried out the strikes, which Southern Command led. Cuban President Miguel Díaz-Canel said the target was a facility belonging to the Revolutionary Armed Forces’ business system, that it was a limited strike and that one person was injured. Cuba’s foreign ministry condemned the strikes as unjustified aggression in breach of international law, Russia and Iran also condemned them, and British MPs including Emily Thornberry, chair of the Foreign Affairs Committee, urged Prime Minister Andy Burnham to condemn the strike.",
+          "why": "This is the most direct US military attack on Cuba since the Bay of Pigs in 1961, and it could further change security in the Caribbean and US-Cuba relations.",
+          "tags": [
+            "Cuba",
+            "United States",
+            "military strike",
+            "Havana"
+          ]
+        },
+        "hi": {
+          "title": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने सोमवार को कहा कि अमेरिकी सेना ने क्यूबा पर “सटीक हमला” किया, और कहा कि हवाना बंदरगाह की एक सैन्य सुविधा और नौसैनिक शिपयार्ड नष्ट कर दिए गए तथा क्यूबा के आक्रामक हथियार समाप्त कर दिए गए",
+          "location": "क्यूबा · हवाना",
+          "summary": "रॉयटर्स ने बताया कि अमेरिकी युद्धक विमानों ने सोमवार तड़के क्यूबा की राजधानी हवाना की सैन्य सुविधाओं पर बमबारी की, और ट्रंप ने कहा कि उद्देश्य ड्रोन और अन्य हथियार नष्ट करना था। उन्होंने ट्रुथ सोशल पर लिखा: “क्यूबा पर हमारा हमला पूरी तरह सफल रहा, और सभी आक्रामक हथियार, जिनकी संख्या बहुत थी, समाप्त और नष्ट कर दिए गए हैं,” और कहा कि हवाना बंदरगाह की एक सैन्य सुविधा और नौसैनिक शिपयार्ड पर हमला हुआ। रक्षा मंत्री पीट हेगसेथ ने कहा कि हमला F-35 लड़ाकू विमानों ने किया और दक्षिणी कमान ने इसका नेतृत्व किया। क्यूबा के राष्ट्रपति मिगेल दियास-कानेल ने कहा कि निशाना क्रांतिकारी सशस्त्र बलों की व्यावसायिक प्रणाली से जुड़ी सुविधा थी, यह सीमित हमला था और एक व्यक्ति घायल हुआ। क्यूबा के विदेश मंत्रालय ने इसे अंतरराष्ट्रीय कानून का उल्लंघन करने वाली अनुचित आक्रामकता बताया, रूस और ईरान ने भी इसकी निंदा की, और ब्रिटेन की विदेश मामलों की समिति की अध्यक्ष एमिली थॉर्नबेरी समेत सांसदों ने प्रधानमंत्री एंडी बर्नहैम से इस हमले की निंदा करने को कहा।",
+          "why": "1961 की बे ऑफ पिग्स घटना के बाद यह क्यूबा पर अमेरिका का सबसे सीधा सैन्य हमला है, और यह कैरेबियाई सुरक्षा तथा अमेरिका-क्यूबा संबंधों को और बदल सकता है।",
+          "tags": [
+            "क्यूबा",
+            "अमेरिका",
+            "सैन्य हमला",
+            "हवाना"
+          ]
+        },
+        "es": {
+          "title": "El presidente de Estados Unidos, Donald Trump, dijo el lunes que el ejército estadounidense lanzó un “ataque de precisión” contra Cuba, afirmando que destruyó una instalación militar y un astillero naval en el puerto de La Habana y que las armas ofensivas de Cuba habían sido eliminadas",
+          "location": "Cuba · La Habana",
+          "summary": "Reuters informó que aviones de guerra estadounidenses bombardearon instalaciones militares en La Habana, capital de Cuba, en la madrugada del lunes, y Trump dijo que el objetivo era destruir drones y otras armas. Publicó en Truth Social: “Nuestro ataque a Cuba fue completamente exitoso, y todas las armas ofensivas, de las cuales había muchas, han sido eliminadas y destruidas”, y dijo que fueron alcanzadas una instalación militar y un astillero naval en el puerto de La Habana. El secretario de Defensa, Pete Hegseth, dijo que cazas F-35 llevaron a cabo los ataques, dirigidos por el Comando Sur. El presidente cubano, Miguel Díaz-Canel, dijo que el objetivo fue una instalación del sistema empresarial de las Fuerzas Armadas Revolucionarias, que fue un ataque limitado y que una persona resultó herida. El Ministerio de Relaciones Exteriores de Cuba condenó los ataques como una agresión injustificada que viola el derecho internacional; Rusia e Irán también los condenaron, y parlamentarios británicos, entre ellos Emily Thornberry, presidenta de la Comisión de Asuntos Exteriores, pidieron al primer ministro Andy Burnham que condenara el ataque.",
+          "why": "Es el ataque militar estadounidense más directo contra Cuba desde la invasión de Bahía de Cochinos en 1961, y podría cambiar aún más la seguridad del Caribe y las relaciones entre Estados Unidos y Cuba.",
+          "tags": [
+            "Cuba",
+            "Estados Unidos",
+            "ataque militar",
+            "La Habana"
+          ]
+        },
+        "fr": {
+          "title": "Le président américain Donald Trump a déclaré lundi que l’armée américaine avait lancé une « frappe de précision » contre Cuba, affirmant avoir détruit une installation militaire et un chantier naval dans le port de La Havane et que les armes offensives de Cuba avaient été éliminées",
+          "location": "Cuba · La Havane",
+          "summary": "Reuters a rapporté que des avions de guerre américains ont bombardé des installations militaires dans la capitale cubaine, La Havane, aux premières heures de lundi, et Trump a dit que l’objectif était de détruire des drones et d’autres armes. Il a écrit sur Truth Social : « Notre frappe sur Cuba a été un succès complet, et toutes les armes offensives, dont il y avait beaucoup, ont été éliminées et détruites », et a dit qu’une installation militaire et un chantier naval dans le port de La Havane avaient été touchés. Le secrétaire à la Défense Pete Hegseth a dit que des chasseurs F-35 avaient mené les frappes, sous la conduite du Commandement Sud. Le président cubain Miguel Díaz-Canel a dit que la cible était une installation appartenant au système d’entreprises des Forces armées révolutionnaires, qu’il s’agissait d’une frappe limitée et qu’une personne avait été blessée. Le ministère cubain des Affaires étrangères a condamné les frappes comme une agression injustifiée contraire au droit international ; la Russie et l’Iran les ont aussi condamnées, et des parlementaires britanniques, dont Emily Thornberry, présidente de la commission des affaires étrangères, ont demandé au Premier ministre Andy Burnham de condamner la frappe.",
+          "why": "C’est l’attaque militaire américaine la plus directe contre Cuba depuis la baie des Cochons en 1961, et elle pourrait encore modifier la sécurité des Caraïbes et les relations entre les États-Unis et Cuba.",
+          "tags": [
+            "Cuba",
+            "États-Unis",
+            "frappe militaire",
+            "La Havane"
+          ]
+        },
+        "ar": {
+          "title": "قال الرئيس الأمريكي دونالد ترامب يوم الاثنين إن الجيش الأمريكي شن «ضربة دقيقة» على كوبا، وإنه دمر منشأة عسكرية وحوضا لبناء السفن البحرية في ميناء هافانا، وإن الأسلحة الهجومية الكوبية قد أزيلت",
+          "location": "كوبا · هافانا",
+          "summary": "ذكرت رويترز أن طائرات حربية أمريكية قصفت منشآت عسكرية في العاصمة الكوبية هافانا في الساعات الأولى من يوم الاثنين، وقال ترامب إن الهدف كان تدمير طائرات مسيرة وأسلحة أخرى. وكتب على تروث سوشال: «كانت ضربتنا على كوبا ناجحة تماما، وقد أزيلت ودمرت جميع الأسلحة الهجومية، وكان عددها كبيرا»، وقال إن منشأة عسكرية وحوضا لبناء السفن البحرية في ميناء هافانا تعرضا للضرب. وقال وزير الدفاع بيت هيغسيث إن مقاتلات إف-35 نفذت الضربات، وإن القيادة الجنوبية قادتها. وقال الرئيس الكوبي ميغيل دياز-كانيل إن الهدف كان منشأة تابعة للمنظومة التجارية للقوات المسلحة الثورية، وإنها كانت ضربة محدودة وأصيب شخص واحد. وأدانت وزارة الخارجية الكوبية الضربات ووصفتها بأنها عدوان غير مبرر ينتهك القانون الدولي، كما أدانتها روسيا وإيران، وطالب نواب بريطانيون بينهم إميلي ثورنبيري، رئيسة لجنة الشؤون الخارجية، رئيس الوزراء آندي بيرنهام بإدانة الضربة.",
+          "why": "هذا هو الهجوم العسكري الأمريكي الأكثر مباشرة على كوبا منذ خليج الخنازير عام 1961، وقد يغير أكثر أمن منطقة الكاريبي والعلاقات الأمريكية الكوبية.",
+          "tags": [
+            "كوبا",
+            "الولايات المتحدة",
+            "ضربة عسكرية",
+            "هافانا"
+          ]
+        },
+        "ja": {
+          "title": "トランプ米大統領は月曜日、米軍がキューバに「精密攻撃」を行ったと述べ、ハバナ港の軍事施設と海軍造船所を破壊し、キューバの攻撃兵器を排除したと主張した",
+          "location": "キューバ · ハバナ",
+          "summary": "ロイター通信によると、米軍機は月曜日未明、キューバの首都ハバナの軍事施設を爆撃し、トランプ氏は無人機などの兵器を破壊することが目的だったと述べた。同氏はトゥルース・ソーシャルに「キューバへの攻撃は完全に成功し、多数あった攻撃兵器はすべて排除され、破壊された」と投稿し、ハバナ港の軍事施設と海軍造船所が攻撃されたと述べた。ピート・ヘグセス国防長官は、攻撃はF-35戦闘機が実施し、南方軍が指揮したと述べた。キューバのミゲル・ディアスカネル大統領は、攻撃されたのは革命軍の事業システムに属する施設で、限定的な攻撃であり、1人が負傷したと述べた。キューバ外務省は国際法に違反する不当な侵略だと非難し、ロシアとイランも非難した。英国では、外務委員会のエミリー・ソーンベリー委員長らがアンディ・バーナム首相に攻撃を非難するよう求めた。",
+          "why": "1961年のピッグス湾事件以来、米国によるキューバへの最も直接的な軍事攻撃であり、カリブ海の安全保障と米キューバ関係をさらに変えうる。",
+          "tags": [
+            "キューバ",
+            "米国",
+            "軍事攻撃",
+            "ハバナ"
+          ]
+        },
+        "ko": {
+          "title": "도널드 트럼프 미국 대통령은 월요일 미군이 쿠바에 ‘정밀 타격’을 가했다고 밝히며, 아바나항의 군사 시설과 해군 조선소를 파괴했고 쿠바의 공격 무기가 제거됐다고 주장했다",
+          "location": "쿠바 · 아바나",
+          "summary": "로이터통신은 미군 전투기가 월요일 새벽에 쿠바 수도 아바나의 군사 시설을 폭격했다고 보도했으며, 트럼프는 드론과 다른 무기를 파괴하는 것이 목적이었다고 말했다. 그는 트루스소셜에 “쿠바에 대한 우리의 타격은 완전히 성공했으며, 수가 많았던 모든 공격 무기가 제거되고 파괴됐다”고 썼고, 아바나항의 군사 시설과 해군 조선소가 타격됐다고 밝혔다. 피트 헤그세스 국방장관은 F-35 전투기가 타격을 수행했고 남부사령부가 지휘했다고 말했다. 미겔 디아스카넬 쿠바 대통령은 타격 대상이 혁명무력 사업 체계에 속한 시설이었고, 제한적인 타격이었으며 1명이 다쳤다고 말했다. 쿠바 외무부는 이를 국제법을 위반한 부당한 침략이라고 규탄했고, 러시아와 이란도 규탄했다. 영국에서는 외무위원회 위원장인 에밀리 손베리 등을 포함한 의원들이 앤디 버넘 총리에게 이번 타격을 규탄하라고 요구했다.",
+          "why": "1961년 피그스만 사건 이후 쿠바에 대한 미국의 가장 직접적인 군사 공격이며, 카리브해 안보와 미국-쿠바 관계를 더 바꿀 수 있다.",
+          "tags": [
+            "쿠바",
+            "미국",
+            "군사 타격",
+            "아바나"
+          ]
+        },
+        "id": {
+          "title": "Presiden Amerika Serikat Donald Trump mengatakan pada hari Senin bahwa militer AS melancarkan “serangan presisi” terhadap Kuba, dan menyatakan telah menghancurkan sebuah fasilitas militer serta galangan kapal angkatan laut di Pelabuhan Havana serta menyingkirkan senjata ofensif Kuba",
+          "location": "Kuba · Havana",
+          "summary": "Reuters melaporkan bahwa pesawat tempur AS membom fasilitas militer di ibu kota Kuba, Havana, pada dini hari Senin, dan Trump mengatakan tujuannya adalah menghancurkan drone dan senjata lain. Ia menulis di Truth Social: “Serangan kami terhadap Kuba sepenuhnya berhasil, dan semua senjata ofensif, yang jumlahnya banyak, telah disingkirkan dan dihancurkan,” serta mengatakan sebuah fasilitas militer dan galangan kapal angkatan laut di Pelabuhan Havana terkena serangan. Menteri Pertahanan Pete Hegseth mengatakan jet tempur F-35 melaksanakan serangan itu, yang dipimpin Komando Selatan. Presiden Kuba Miguel Díaz-Canel mengatakan sasaran itu adalah fasilitas milik sistem usaha Angkatan Bersenjata Revolusioner, bahwa serangan itu terbatas, dan satu orang terluka. Kementerian Luar Negeri Kuba mengecam serangan itu sebagai agresi yang tidak beralasan dan melanggar hukum internasional; Rusia dan Iran juga mengecamnya, dan anggota parlemen Inggris termasuk Emily Thornberry, ketua Komite Urusan Luar Negeri, mendesak Perdana Menteri Andy Burnham untuk mengecam serangan tersebut.",
+          "why": "Ini adalah serangan militer AS paling langsung terhadap Kuba sejak Teluk Babi pada 1961, dan dapat lebih mengubah keamanan Karibia serta hubungan AS-Kuba.",
+          "tags": [
+            "Kuba",
+            "Amerika Serikat",
+            "serangan militer",
+            "Havana"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "孟加拉国",
+        "谢赫·哈西娜",
+        "边境",
+        "印度"
+      ],
+      "why": "这次未能回国可能进一步加剧孟加拉国国内动荡，并加深印度与孟加拉国之间的紧张关系。",
+      "id": "2137508861888381236",
+      "title": "【孟加拉国·贝纳波尔】路透社报道，被罢黜的孟加拉国前总理谢赫·哈西娜周一表示，她从印度试图经戒备森严的边境回国时被阻止入境，尽管她在国内面临死刑判决",
+      "location": "孟加拉国·贝纳波尔",
+      "summary": "路透社报道，被罢黜的孟加拉国前总理谢赫·哈西娜周一表示，她从印度流亡地试图越过戒备森严的边境回国时被阻止入境，尽管她在孟加拉国面临死刑判决。哈西娜在边境举行流亡以来首次公开露面，随后说：“孟加拉国是我的国家，那里的非法当局不让我进去。他们锁上了大门，我不知道为什么。”孟加拉国边境警卫指挥官戈拉姆·穆罕默德·赛义夫·阿拉姆·汗中校对路透社说，哈西娜乘高尔夫球车到达零点线后下车走向孟加拉国一侧，但在孟方人群靠近时被印度安全人员护送返回。警方和医院官员称，周一涉及哈西娜支持者的冲突至少造成7人死亡、60多人受伤。半岛电视台报道，哈西娜说她将在下个月再次尝试回国。",
+      "publishedAt": "2026-12-28T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2137508861888381236",
+      "lat": 23.0436,
+      "lng": 88.8956,
+      "i18n": {
+        "en": {
+          "title": "Reuters reported that ousted Bangladeshi Prime Minister Sheikh Hasina said Monday she was barred from returning home from India as she tried to cross a heavily fortified border, despite facing a death sentence in her country",
+          "location": "Bangladesh · Benapole",
+          "summary": "Reuters reported that ousted Bangladeshi Prime Minister Sheikh Hasina said Monday she was barred from returning home from exile in India as she tried to cross a heavily fortified border, despite facing a death sentence in Bangladesh. Hasina made her first public appearance since going into exile at the border, and later said: “Bangladesh is my country and the illegal authority there did not allow me to go. They locked the gate and I don’t know why.” Bangladeshi border guard commander Lieutenant Colonel Golam Mohammad Saiful Alam Khan told Reuters that Hasina reached the zero line in a golf cart, stepped out and walked towards Bangladesh, but Indian security forces escorted her back as crowds approached from the Bangladeshi side. Police and hospital officials said at least 7 people were killed and more than 60 injured in clashes involving Hasina’s supporters on Monday. Al Jazeera reported that Hasina said she would try to return again next month.",
+          "why": "The failed return could further aggravate unrest inside Bangladesh and deepen tensions between India and Bangladesh.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "border",
+            "India"
+          ]
+        },
+        "hi": {
+          "title": "रॉयटर्स ने बताया कि बांग्लादेश की अपदस्थ प्रधानमंत्री शेख हसीना ने सोमवार को कहा कि भारत से कड़ी सुरक्षा वाले सीमा पार कर घर लौटने की कोशिश में उन्हें प्रवेश से रोक दिया गया, जबकि उनके देश में उन्हें मृत्युदंड का सामना है",
+          "location": "बांग्लादेश · बेनापोल",
+          "summary": "रॉयटर्स ने बताया कि बांग्लादेश की अपदस्थ प्रधानमंत्री शेख हसीना ने सोमवार को कहा कि भारत में निर्वासन से कड़ी सुरक्षा वाली सीमा पार कर घर लौटने की कोशिश में उन्हें प्रवेश से रोक दिया गया, जबकि बांग्लादेश में उन्हें मृत्युदंड का सामना है। हसीना ने सीमा पर निर्वासन के बाद पहली सार्वजनिक उपस्थिति दर्ज की और बाद में कहा: “बांग्लादेश मेरा देश है और वहां के अवैध प्राधिकरण ने मुझे जाने नहीं दिया। उन्होंने गेट बंद कर दिया और मुझे नहीं पता क्यों।” बांग्लादेश के सीमा रक्षक कमांडर लेफ्टिनेंट कर्नल गुलाम मोहम्मद सैफुल आलम खान ने रॉयटर्स को बताया कि हसीना गोल्फ कार्ट में शून्य रेखा तक पहुंचीं, उतरीं और बांग्लादेश की ओर चलीं, लेकिन बांग्लादेश की ओर से भीड़ आने पर भारतीय सुरक्षा बलों ने उन्हें वापस ले लिया। पुलिस और अस्पताल अधिकारियों ने कहा कि सोमवार को हसीना समर्थकों से जुड़ी झड़पों में कम से कम 7 लोग मारे गए और 60 से अधिक घायल हुए। अल जजीरा ने बताया कि हसीना ने कहा कि वे अगले महीने फिर लौटने की कोशिश करेंगी।",
+          "why": "यह असफल वापसी बांग्लादेश के भीतर अशांति को और बढ़ा सकती है और भारत तथा बांग्लादेश के बीच तनाव गहरा कर सकती है।",
+          "tags": [
+            "बांग्लादेश",
+            "शेख हसीना",
+            "सीमा",
+            "भारत"
+          ]
+        },
+        "es": {
+          "title": "Reuters informó que la destituida primera ministra de Bangladesh, Sheikh Hasina, dijo el lunes que se le impidió regresar a su país desde India cuando intentaba cruzar una frontera fuertemente fortificada, pese a enfrentar una condena a muerte",
+          "location": "Bangladesh · Benapole",
+          "summary": "Reuters informó que la destituida primera ministra de Bangladesh, Sheikh Hasina, dijo el lunes que se le impidió regresar a su país desde el exilio en India cuando intentaba cruzar una frontera fuertemente fortificada, pese a enfrentar una condena a muerte en Bangladesh. Hasina hizo su primera aparición pública desde el exilio en la frontera y después dijo: “Bangladesh es mi país y la autoridad ilegal de allí no me permitió entrar. Cerraron la puerta y no sé por qué”. El comandante de la guardia fronteriza de Bangladesh, el teniente coronel Golam Mohammad Saiful Alam Khan, dijo a Reuters que Hasina llegó a la línea cero en un carrito de golf, bajó y caminó hacia Bangladesh, pero las fuerzas de seguridad indias la escoltaron de regreso cuando se acercaban multitudes desde el lado bangladesí. La policía y funcionarios hospitalarios dijeron que al menos 7 personas murieron y más de 60 resultaron heridas el lunes en enfrentamientos en los que participaron partidarios de Hasina. Al Jazeera informó que Hasina dijo que intentaría regresar de nuevo el mes próximo.",
+          "why": "Este regreso fallido podría agravar aún más los disturbios dentro de Bangladesh y profundizar las tensiones entre India y Bangladesh.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "frontera",
+            "India"
+          ]
+        },
+        "fr": {
+          "title": "Reuters a rapporté que l’ancienne Première ministre du Bangladesh, Sheikh Hasina, a dit lundi qu’on l’avait empêchée de rentrer d’Inde alors qu’elle tentait de franchir une frontière fortement fortifiée, bien qu’elle soit condamnée à mort dans son pays",
+          "location": "Bangladesh · Benapole",
+          "summary": "Reuters a rapporté que l’ancienne Première ministre du Bangladesh, Sheikh Hasina, a dit lundi qu’on l’avait empêchée de rentrer de son exil en Inde alors qu’elle tentait de franchir une frontière fortement fortifiée, bien qu’elle soit condamnée à mort au Bangladesh. Hasina a fait sa première apparition publique depuis son exil à la frontière, puis a dit : « Le Bangladesh est mon pays et l’autorité illégale qui s’y trouve ne m’a pas laissée entrer. Ils ont fermé la porte et je ne sais pas pourquoi. » Le commandant des gardes-frontières bangladais, le lieutenant-colonel Golam Mohammad Saiful Alam Khan, a dit à Reuters que Hasina avait atteint la ligne zéro en voiturette de golf, était descendue et avait marché vers le Bangladesh, mais que les forces de sécurité indiennes l’avaient raccompagnée lorsque des foules approchaient du côté bangladais. La police et des responsables hospitaliers ont dit qu’au moins 7 personnes avaient été tuées et plus de 60 blessées lundi dans des affrontements impliquant des partisans de Hasina. Al Jazeera a rapporté que Hasina avait dit qu’elle tenterait de nouveau de rentrer le mois prochain.",
+          "why": "Ce retour manqué pourrait encore aggraver les troubles au Bangladesh et approfondir les tensions entre l’Inde et le Bangladesh.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "frontière",
+            "Inde"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت رويترز أن رئيسة وزراء بنغلاديش المقالة الشيخة حسينة قالت يوم الاثنين إنها مُنعت من العودة إلى وطنها من الهند عندما حاولت عبور حدود محصنة بشدة، رغم مواجهتها حكما بالإعدام في بلادها",
+          "location": "بنغلاديش · بينابول",
+          "summary": "ذكرت رويترز أن رئيسة وزراء بنغلاديش المقالة الشيخة حسينة قالت يوم الاثنين إنها مُنعت من العودة إلى وطنها من منفاها في الهند عندما حاولت عبور حدود محصنة بشدة، رغم مواجهتها حكما بالإعدام في بنغلاديش. وظهرت حسينة علنا للمرة الأولى منذ المنفى عند الحدود، ثم قالت: «بنغلاديش بلدي، والسلطة غير الشرعية هناك لم تسمح لي بالدخول. لقد أغلقوا البوابة ولا أعرف لماذا». وقال قائد حرس الحدود البنغلاديشي المقدم غلام محمد سيف العلم خان لرويترز إن حسينة وصلت إلى خط الصفر في عربة غولف، ثم نزلت وسارت نحو بنغلاديش، لكن قوات الأمن الهندية رافقتها عائدة عندما اقتربت حشود من الجانب البنغلاديشي. وقال مسؤولون في الشرطة والمستشفيات إن 7 أشخاص على الأقل قتلوا وأصيب أكثر من 60 في اشتباكات يوم الاثنين شارك فيها أنصار حسينة. وذكرت الجزيرة أن حسينة قالت إنها ستحاول العودة مرة أخرى الشهر المقبل.",
+          "why": "قد تزيد هذه العودة الفاشلة الاضطرابات داخل بنغلاديش وتعمق التوتر بين الهند وبنغلاديش.",
+          "tags": [
+            "بنغلاديش",
+            "الشيخة حسينة",
+            "الحدود",
+            "الهند"
+          ]
+        },
+        "ja": {
+          "title": "ロイター通信によると、失脚したバングラデシュのシェイク・ハシナ前首相は月曜日、国内で死刑判決を受けているにもかかわらず、インドから厳重に警備された国境を越えて帰国しようとした際、入国を阻まれたと述べた",
+          "location": "バングラデシュ · ベナポール",
+          "summary": "ロイター通信によると、失脚したバングラデシュのシェイク・ハシナ前首相は月曜日、インドでの亡命先から厳重に警備された国境を越えて帰国しようとした際、入国を阻まれたと述べた。ハシナ氏は国境で亡命後初めて公の場に姿を見せ、その後「バングラデシュは私の国だ。そこにある違法な当局は私を行かせなかった。彼らは門を閉ざした。なぜなのか分からない」と述べた。バングラデシュ国境警備隊のゴラム・モハマド・サイフル・アラム・カーン中佐はロイターに、ハシナ氏はゴルフカートでゼロラインに着き、降りてバングラデシュ側へ歩いたが、バングラデシュ側から群衆が近づいたためインドの治安部隊が連れ戻したと語った。警察と病院関係者は、月曜日にハシナ氏支持者が関わる衝突で少なくとも7人が死亡し、60人以上が負傷したと述べた。アルジャジーラは、ハシナ氏が来月再び帰国を試みると述べたと報じた。",
+          "why": "今回の帰国失敗はバングラデシュ国内の混乱をさらに悪化させ、インドとバングラデシュの緊張を深める可能性がある。",
+          "tags": [
+            "バングラデシュ",
+            "シェイク・ハシナ",
+            "国境",
+            "インド"
+          ]
+        },
+        "ko": {
+          "title": "로이터통신은 축출된 방글라데시 셰이크 하시나 전 총리가 월요일, 국내에서 사형 선고를 받은 상태인데도 인도에서 삼엄하게 경비된 국경을 넘어 귀국하려다 입국이 막혔다고 말했다고 보도했다",
+          "location": "방글라데시 · 베나폴",
+          "summary": "로이터통신은 축출된 방글라데시 셰이크 하시나 전 총리가 월요일, 인도 망명지에서 삼엄하게 경비된 국경을 넘어 귀국하려다 입국이 막혔다고 말했다고 보도했다. 하시나는 국경에서 망명 이후 처음으로 공개 석상에 나타났고, 이후 “방글라데시는 나의 나라이며, 그곳의 불법 당국이 나를 들여보내지 않았다. 그들은 문을 잠갔고 나는 이유를 모른다”고 말했다. 방글라데시 국경수비대 사령관 골람 모하마드 사이풀 알람 칸 중령은 로이터에, 하시나가 골프 카트를 타고 제로 라인에 도착한 뒤 내려 방글라데시 쪽으로 걸어갔지만, 방글라데시 쪽에서 군중이 다가오자 인도 보안군이 그녀를 다시 호송해 돌아갔다고 말했다. 경찰과 병원 관계자는 월요일 하시나 지지자들이 관련된 충돌로 최소 7명이 숨지고 60명 이상이 다쳤다고 밝혔다. 알자지라는 하시나가 다음 달 다시 귀국을 시도하겠다고 말했다고 보도했다.",
+          "why": "이번 귀국 실패는 방글라데시 내부 불안을 더 키우고 인도와 방글라데시 사이의 긴장을 깊게 할 수 있다.",
+          "tags": [
+            "방글라데시",
+            "셰이크 하시나",
+            "국경",
+            "인도"
+          ]
+        },
+        "id": {
+          "title": "Reuters melaporkan bahwa mantan Perdana Menteri Bangladesh Sheikh Hasina yang digulingkan mengatakan pada hari Senin bahwa ia dicegah pulang dari India ketika mencoba menyeberangi perbatasan yang dijaga ketat, meskipun menghadapi hukuman mati di negaranya",
+          "location": "Bangladesh · Benapole",
+          "summary": "Reuters melaporkan bahwa mantan Perdana Menteri Bangladesh Sheikh Hasina yang digulingkan mengatakan pada hari Senin bahwa ia dicegah pulang dari pengasingan di India ketika mencoba menyeberangi perbatasan yang dijaga ketat, meskipun menghadapi hukuman mati di Bangladesh. Hasina tampil di depan publik untuk pertama kali sejak pengasingan di perbatasan, lalu mengatakan: “Bangladesh adalah negara saya dan otoritas ilegal di sana tidak mengizinkan saya masuk. Mereka mengunci gerbang dan saya tidak tahu mengapa.” Komandan penjaga perbatasan Bangladesh, Letnan Kolonel Golam Mohammad Saiful Alam Khan, mengatakan kepada Reuters bahwa Hasina mencapai garis nol dengan kereta golf, turun dan berjalan menuju Bangladesh, tetapi pasukan keamanan India mengawalnya kembali ketika kerumunan mendekat dari sisi Bangladesh. Polisi dan pejabat rumah sakit mengatakan sedikitnya 7 orang tewas dan lebih dari 60 orang terluka dalam bentrokan yang melibatkan pendukung Hasina pada hari Senin. Al Jazeera melaporkan bahwa Hasina mengatakan ia akan mencoba pulang lagi bulan depan.",
+          "why": "Kepulangan yang gagal ini dapat semakin memperburuk kerusuhan di dalam Bangladesh dan memperdalam ketegangan antara India dan Bangladesh.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "perbatasan",
+            "India"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "台湾",
+        "特朗普",
+        "芯片",
+        "外交部"
+      ],
+      "why": "这一表述触及美台关系和台海现状，并与芯片出口管制争议交织在一起。",
+      "id": "2137516428454490388",
+      "title": "【中国台湾·台北】路透社报道，美国总统特朗普周日在社交媒体帖文中把台湾称为中国的一部分，台湾外交部随后反驳这一说法",
+      "location": "中国台湾·台北",
+      "summary": "路透社报道，美国总统特朗普周日在社交媒体帖文中把台湾称为中国的一部分，这一表述与美国长期政策看似不一致。台北时报援引中央社报道，特朗普在批评限制对华芯片出口法案的帖文中写道：“记住，几乎所有芯片都是在中国（台湾！）制造的。”此前Axios报道，他在圣诞假期发给共和党议员的短信中写道：“记住，台湾几乎制造了全世界所有芯片，台湾就是中国”，并称台湾“被所有人视为中国的一部分，不管你喜不喜欢”。台湾外交部周一表示：“台湾就是台湾，‘台湾制造’就是台湾制造”，并称这类错误说法不利于美台共同维护全球人工智能供应链领先地位的努力。美国官方立场是对台湾主权不持立场。",
+      "publishedAt": "2026-12-28T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2137516428454490388",
+      "lat": 25.033,
+      "lng": 121.5654,
+      "i18n": {
+        "en": {
+          "title": "Reuters reported that US President Donald Trump referred to Taiwan as part of China in a social media post on Sunday, and Taiwan’s foreign ministry later rejected that description",
+          "location": "Taiwan, China · Taipei",
+          "summary": "Reuters reported that US President Donald Trump referred to Taiwan as part of China in a social media post on Sunday, a statement seemingly at odds with longstanding American policy. The Taipei Times, citing the Central News Agency, reported that in a post criticizing a bill restricting chip exports to China, Trump wrote: “Remember, almost all Chips are made in China (Taiwan!).” Axios had earlier reported that in a text message sent to Republican members of Congress over the Christmas holidays, he wrote: “Remember, Taiwan, which makes virtually all Chips, Worldwide, is China,” and said Taiwan “is considered by everyone to be a part of China, whether you like it or not.” Taiwan’s Ministry of Foreign Affairs said Monday: “Taiwan is Taiwan. ‘Made in Taiwan’ means precisely that,” and said such erroneous remarks would not help joint US-Taiwan efforts to secure leadership in the global artificial intelligence supply chain. Officially, the US government takes no position on Taiwan’s sovereignty.",
+          "why": "The wording touches US-Taiwan relations and the status quo across the Taiwan Strait, and it is tied to the dispute over chip export controls.",
+          "tags": [
+            "Taiwan",
+            "Trump",
+            "chips",
+            "foreign ministry"
+          ]
+        },
+        "hi": {
+          "title": "रॉयटर्स ने बताया कि अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने रविवार को सोशल मीडिया पोस्ट में ताइवान को चीन का हिस्सा बताया, और ताइवान के विदेश मंत्रालय ने बाद में इस वर्णन को खारिज किया",
+          "location": "ताइवान, चीन · ताइपे",
+          "summary": "रॉयटर्स ने बताया कि अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने रविवार को सोशल मीडिया पोस्ट में ताइवान को चीन का हिस्सा बताया, जो अमेरिका की लंबे समय से चली आ रही नीति से असंगत प्रतीत होता है। ताइपे टाइम्स ने सेंट्रल न्यूज एजेंसी के हवाले से बताया कि चीन को चिप निर्यात सीमित करने वाले विधेयक की आलोचना वाली पोस्ट में ट्रंप ने लिखा: “याद रखें, लगभग सभी चिप्स चीन (ताइवान!) में बनती हैं।” इससे पहले एक्सियोस ने बताया कि क्रिसमस की छुट्टियों में कांग्रेस के रिपब्लिकन सदस्यों को भेजे संदेश में उन्होंने लिखा: “याद रखें, ताइवान, जो दुनिया भर की लगभग सभी चिप्स बनाता है, चीन है,” और कहा कि ताइवान “सभी के द्वारा चीन का हिस्सा माना जाता है, चाहे आपको पसंद हो या नहीं।” ताइवान के विदेश मंत्रालय ने सोमवार को कहा: “ताइवान ताइवान है। ‘मेड इन ताइवान’ का अर्थ ठीक यही है,” और कहा कि ऐसी गलत टिप्पणियां वैश्विक कृत्रिम बुद्धिमत्ता आपूर्ति श्रृंखला में नेतृत्व सुरक्षित करने के अमेरिका-ताइवान संयुक्त प्रयासों में मदद नहीं करेंगी। आधिकारिक रूप से अमेरिकी सरकार ताइवान की संप्रभुता पर कोई स्थिति नहीं लेती।",
+          "why": "यह अभिव्यक्ति अमेरिका-ताइवान संबंधों और ताइवान जलडमरूमध्य की यथास्थिति को छूती है, और चिप निर्यात नियंत्रण विवाद से जुड़ी है।",
+          "tags": [
+            "ताइवान",
+            "ट्रंप",
+            "चिप्स",
+            "विदेश मंत्रालय"
+          ]
+        },
+        "es": {
+          "title": "Reuters informó que el presidente de Estados Unidos, Donald Trump, se refirió a Taiwán como parte de China en una publicación en redes sociales el domingo, y el Ministerio de Asuntos Exteriores de Taiwán rechazó después esa descripción",
+          "location": "Taiwán, China · Taipéi",
+          "summary": "Reuters informó que el presidente de Estados Unidos, Donald Trump, se refirió a Taiwán como parte de China en una publicación en redes sociales el domingo, una declaración que parece contradecir la política estadounidense de larga data. Taipei Times, citando a la Agencia Central de Noticias, informó que en una publicación que criticaba un proyecto de ley para restringir las exportaciones de chips a China, Trump escribió: “Recuerden, casi todos los chips se fabrican en China (¡Taiwán!)”. Axios había informado antes que, en un mensaje enviado a miembros republicanos del Congreso durante las vacaciones de Navidad, escribió: “Recuerden, Taiwán, que fabrica prácticamente todos los chips del mundo, es China”, y dijo que Taiwán “es considerado por todos como parte de China, les guste o no”. El Ministerio de Asuntos Exteriores de Taiwán dijo el lunes: “Taiwán es Taiwán. ‘Hecho en Taiwán’ significa precisamente eso”, y afirmó que esas declaraciones erróneas no ayudarían a los esfuerzos conjuntos de Estados Unidos y Taiwán para asegurar el liderazgo en la cadena de suministro mundial de inteligencia artificial. Oficialmente, el gobierno de Estados Unidos no toma posición sobre la soberanía de Taiwán.",
+          "why": "Esa formulación afecta las relaciones entre Estados Unidos y Taiwán y el statu quo en el estrecho de Taiwán, y está ligada a la disputa sobre los controles a la exportación de chips.",
+          "tags": [
+            "Taiwán",
+            "Trump",
+            "chips",
+            "ministerio de exteriores"
+          ]
+        },
+        "fr": {
+          "title": "Reuters a rapporté que le président américain Donald Trump a qualifié Taïwan de partie de la Chine dans un message sur les réseaux sociaux dimanche, et le ministère taïwanais des Affaires étrangères a ensuite rejeté cette description",
+          "location": "Taïwan, Chine · Taipei",
+          "summary": "Reuters a rapporté que le président américain Donald Trump a qualifié Taïwan de partie de la Chine dans un message sur les réseaux sociaux dimanche, une déclaration qui semble en décalage avec la politique américaine de longue date. Le Taipei Times, citant l’Agence centrale de presse, a rapporté que dans un message critiquant un projet de loi limitant les exportations de puces vers la Chine, Trump a écrit : « Souvenez-vous, presque toutes les puces sont fabriquées en Chine (Taïwan !) ». Axios avait auparavant rapporté que, dans un texto envoyé aux membres républicains du Congrès pendant les fêtes de Noël, il avait écrit : « Souvenez-vous, Taïwan, qui fabrique pratiquement toutes les puces dans le monde, c’est la Chine », et avait dit que Taïwan « est considéré par tout le monde comme une partie de la Chine, que cela vous plaise ou non ». Le ministère taïwanais des Affaires étrangères a déclaré lundi : « Taïwan est Taïwan. “Made in Taiwan” signifie précisément cela », et a dit que de telles remarques erronées n’aideraient pas les efforts conjoints des États-Unis et de Taïwan pour assurer le leadership dans la chaîne d’approvisionnement mondiale de l’intelligence artificielle. Officiellement, le gouvernement américain ne prend pas position sur la souveraineté de Taïwan.",
+          "why": "Cette formulation touche les relations entre les États-Unis et Taïwan et le statu quo dans le détroit de Taïwan, et elle est liée au différend sur les contrôles des exportations de puces.",
+          "tags": [
+            "Taïwan",
+            "Trump",
+            "puces",
+            "ministère des Affaires étrangères"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت رويترز أن الرئيس الأمريكي دونالد ترامب وصف تايوان بأنها جزء من الصين في منشور على وسائل التواصل يوم الأحد، ثم رفضت وزارة الخارجية التايوانية هذا الوصف",
+          "location": "تايوان، الصين · تايبيه",
+          "summary": "ذكرت رويترز أن الرئيس الأمريكي دونالد ترامب وصف تايوان بأنها جزء من الصين في منشور على وسائل التواصل يوم الأحد، وهو تصريح يبدو متعارضا مع السياسة الأمريكية طويلة الأمد. ونقلت صحيفة تايبيه تايمز عن وكالة الأنباء المركزية أن ترامب كتب في منشور ينتقد مشروع قانون يقيد صادرات الرقائق إلى الصين: «تذكروا، تقريبا كل الرقائق تُصنع في الصين (تايوان!)». وكانت أكسيوس قد ذكرت سابقا أنه كتب في رسالة نصية أرسلها إلى أعضاء جمهوريين في الكونغرس خلال عطلة عيد الميلاد: «تذكروا، تايوان، التي تصنع تقريبا كل الرقائق في العالم، هي الصين»، وقال إن تايوان «يعتبرها الجميع جزءا من الصين، سواء أعجبكم ذلك أم لا». وقالت وزارة الخارجية التايوانية يوم الاثنين: «تايوان هي تايوان. و“صنع في تايوان” يعني ذلك تحديدا»، وأضافت أن مثل هذه التصريحات الخاطئة لن تساعد الجهود المشتركة بين الولايات المتحدة وتايوان لتأمين الريادة في سلسلة توريد الذكاء الاصطناعي العالمية. وموقف الحكومة الأمريكية الرسمي هو عدم اتخاذ موقف من سيادة تايوان.",
+          "why": "تمس هذه الصياغة العلاقات الأمريكية التايوانية والوضع القائم في مضيق تايوان، وهي مرتبطة بالخلاف حول ضوابط تصدير الرقائق.",
+          "tags": [
+            "تايوان",
+            "ترامب",
+            "الرقائق",
+            "وزارة الخارجية"
+          ]
+        },
+        "ja": {
+          "title": "ロイター通信によると、トランプ米大統領は日曜日のSNS投稿で台湾を中国の一部と表現し、台湾外交部はその後この表現に反論した",
+          "location": "中国台湾 · 台北",
+          "summary": "ロイター通信によると、トランプ米大統領は日曜日のSNS投稿で台湾を中国の一部と表現し、この発言は米国の長年の政策と食い違うように見える。台北時報は中央社を引用し、対中半導体輸出を制限する法案を批判する投稿で、トランプ氏が「覚えておけ、ほぼすべての半導体は中国（台湾！）で作られている」と書いたと報じた。これに先立ちアクシオスは、クリスマス休暇中に共和党議員へ送ったメッセージで、同氏が「覚えておけ、世界のほぼすべての半導体を作る台湾は中国だ」と書き、台湾は「好むと好まざるとにかかわらず、誰もが中国の一部だと考えている」と述べたと報じた。台湾外交部は月曜日、「台湾は台湾であり、『台湾製』はまさにその意味だ」と述べ、こうした誤った発言は世界の人工知能サプライチェーンで主導権を確保する米台の共同の取り組みに役立たないとした。米国政府の公式立場は、台湾の主権について立場を取らないというものだ。",
+          "why": "この表現は米台関係と台湾海峡の現状に関わり、半導体輸出規制をめぐる対立とも結びついている。",
+          "tags": [
+            "台湾",
+            "トランプ",
+            "半導体",
+            "外交部"
+          ]
+        },
+        "ko": {
+          "title": "로이터통신은 도널드 트럼프 미국 대통령이 일요일 소셜미디어 게시물에서 대만을 중국의 일부라고 표현했으며, 대만 외교부는 이후 이 표현을 반박했다고 보도했다",
+          "location": "중국 대만 · 타이베이",
+          "summary": "로이터통신은 도널드 트럼프 미국 대통령이 일요일 소셜미디어 게시물에서 대만을 중국의 일부라고 표현했으며, 이 발언은 미국의 오랜 정책과 어긋나 보인다고 보도했다. 타이베이타임스는 중앙통신을 인용해, 대중국 반도체 수출을 제한하는 법안을 비판한 게시물에서 트럼프가 “기억하라, 거의 모든 반도체는 중국(대만!)에서 만들어진다”고 썼다고 전했다. 앞서 악시오스는 크리스마스 연휴에 의회 공화당 의원들에게 보낸 문자에서 그가 “기억하라, 전 세계 거의 모든 반도체를 만드는 대만은 중국이다”라고 썼고, 대만은 “좋든 싫든 모두가 중국의 일부로 여긴다”고 말했다고 보도했다. 대만 외교부는 월요일 “대만은 대만이며, ‘메이드 인 타이완’은 바로 그 뜻”이라고 밝히고, 이런 잘못된 발언은 세계 인공지능 공급망에서 주도권을 확보하려는 미국과 대만의 공동 노력에 도움이 되지 않는다고 말했다. 미국 정부의 공식 입장은 대만의 주권에 대해 입장을 취하지 않는다는 것이다.",
+          "why": "이 표현은 미국-대만 관계와 대만해협의 현상 유지에 닿아 있으며, 반도체 수출 통제 논란과도 얽혀 있다.",
+          "tags": [
+            "대만",
+            "트럼프",
+            "반도체",
+            "외교부"
+          ]
+        },
+        "id": {
+          "title": "Reuters melaporkan bahwa Presiden AS Donald Trump menyebut Taiwan sebagai bagian dari China dalam unggahan media sosial pada hari Minggu, dan kementerian luar negeri Taiwan kemudian membantah penyebutan itu",
+          "location": "Taiwan, China · Taipei",
+          "summary": "Reuters melaporkan bahwa Presiden AS Donald Trump menyebut Taiwan sebagai bagian dari China dalam unggahan media sosial pada hari Minggu, pernyataan yang tampak bertentangan dengan kebijakan Amerika yang sudah lama berlaku. Taipei Times, mengutip Kantor Berita Pusat, melaporkan bahwa dalam unggahan yang mengkritik RUU pembatasan ekspor cip ke China, Trump menulis: “Ingat, hampir semua cip dibuat di China (Taiwan!).” Axios sebelumnya melaporkan bahwa dalam pesan teks yang dikirim kepada anggota Kongres dari Partai Republik selama libur Natal, ia menulis: “Ingat, Taiwan, yang membuat hampir semua cip di dunia, adalah China,” dan mengatakan Taiwan “dianggap oleh semua orang sebagai bagian dari China, suka atau tidak.” Kementerian Luar Negeri Taiwan mengatakan pada hari Senin: “Taiwan adalah Taiwan. ‘Made in Taiwan’ berarti tepat seperti itu,” dan mengatakan pernyataan keliru semacam itu tidak akan membantu upaya bersama AS dan Taiwan untuk mengamankan kepemimpinan dalam rantai pasok kecerdasan buatan global. Secara resmi, pemerintah AS tidak mengambil posisi mengenai kedaulatan Taiwan.",
+          "why": "Ungkapan ini menyentuh hubungan AS-Taiwan dan status quo di Selat Taiwan, serta terkait dengan sengketa pengendalian ekspor cip.",
+          "tags": [
+            "Taiwan",
+            "Trump",
+            "cip",
+            "kementerian luar negeri"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "中国",
+        "人工智能",
+        "立法",
+        "全国人大常委会"
+      ],
+      "why": "这是中国首次就人工智能制定综合性法律草案，将影响国内产业治理，也可能影响全球人工智能规则讨论。",
+      "id": "2137488766084292805",
+      "title": "【中国·北京】新华社报道，中国人工智能法草案周一提交全国人大常委会首次审议",
+      "location": "中国·北京",
+      "summary": "新华社报道，中国人工智能法草案周一提交国家最高立法机关首次审议。草案在十四届全国人大常委会第二十六次会议上提交，这次会议从周一开始、至周四结束。草案共6章81条，被定位为基础性、综合性立法，对人工智能发展、治理和国际合作作出规定，同时为各行业应用和发展留出空间。草案提出统筹发展和安全，建立国家层面的统筹协调机制，构建覆盖人工智能全生命周期的安全风险防范体系，并建立分级分类治理机制。新华社称，草案旨在确保人工智能发展以人为本、服务公共利益、增进人类共同福祉。",
+      "publishedAt": "2026-12-28T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2137488766084292805",
+      "lat": 39.9042,
+      "lng": 116.4074,
+      "i18n": {
+        "en": {
+          "title": "Xinhua reported that China’s draft artificial intelligence law was submitted to the Standing Committee of the National People’s Congress for a first reading on Monday",
+          "location": "China · Beijing",
+          "summary": "Xinhua reported that China’s draft artificial intelligence law was submitted to the country’s top legislature for its first reading on Monday. The draft was submitted at the 26th session of the 14th National People’s Congress Standing Committee, which runs from Monday to Thursday. Consisting of six chapters and 81 articles, the draft is designed as foundational and comprehensive legislation, setting out provisions on AI development, governance and international cooperation while leaving room for application and development across industries. It calls for balancing development and security, establishing a national coordination mechanism, building a system to prevent and address safety risks throughout the AI life cycle, and setting up tiered and categorized governance. Xinhua said the draft aims to ensure that AI development remains people-centered, serves the public interest and benefits humanity.",
+          "why": "This is China’s first comprehensive draft law on artificial intelligence, and it will affect domestic industry governance and may also shape global discussions on AI rules.",
+          "tags": [
+            "China",
+            "artificial intelligence",
+            "legislation",
+            "NPC Standing Committee"
+          ]
+        },
+        "hi": {
+          "title": "शिन्हुआ ने बताया कि चीन के कृत्रिम बुद्धिमत्ता कानून का मसौदा सोमवार को पहली बार समीक्षा के लिए नेशनल पीपुल्स कांग्रेस की स्थायी समिति को सौंपा गया",
+          "location": "चीन · बीजिंग",
+          "summary": "शिन्हुआ ने बताया कि चीन के कृत्रिम बुद्धिमत्ता कानून का मसौदा सोमवार को पहली बार समीक्षा के लिए देश के सर्वोच्च विधायी निकाय को सौंपा गया। मसौदा 14वीं नेशनल पीपुल्स कांग्रेस स्थायी समिति के 26वें सत्र में पेश किया गया, जो सोमवार से गुरुवार तक चलेगा। छह अध्याय और 81 अनुच्छेदों वाले इस मसौदे को आधारभूत और व्यापक कानून के रूप में तैयार किया गया है। इसमें कृत्रिम बुद्धिमत्ता के विकास, शासन और अंतरराष्ट्रीय सहयोग के प्रावधान हैं, और विभिन्न उद्योगों में इसके उपयोग और विकास के लिए गुंजाइश छोड़ी गई है। मसौदा विकास और सुरक्षा में संतुलन, राष्ट्रीय स्तर पर समन्वय तंत्र, कृत्रिम बुद्धिमत्ता के पूरे जीवनचक्र में सुरक्षा जोखिमों की रोकथाम और निपटान की व्यवस्था, तथा स्तरीय और वर्गीकृत शासन स्थापित करने की बात करता है। शिन्हुआ ने कहा कि मसौदे का उद्देश्य यह सुनिश्चित करना है कि कृत्रिम बुद्धिमत्ता का विकास जन-केंद्रित रहे, सार्वजनिक हित की सेवा करे और मानवता को लाभ पहुंचाए।",
+          "why": "यह कृत्रिम बुद्धिमत्ता पर चीन का पहला व्यापक कानून मसौदा है, जो घरेलू उद्योग शासन को प्रभावित करेगा और वैश्विक नियम चर्चा को भी प्रभावित कर सकता है।",
+          "tags": [
+            "चीन",
+            "कृत्रिम बुद्धिमत्ता",
+            "विधान",
+            "एनपीसी स्थायी समिति"
+          ]
+        },
+        "es": {
+          "title": "Xinhua informó que el proyecto de ley de inteligencia artificial de China fue presentado el lunes ante el Comité Permanente de la Asamblea Popular Nacional para su primera lectura",
+          "location": "China · Pekín",
+          "summary": "Xinhua informó que el proyecto de ley de inteligencia artificial de China fue presentado el lunes ante el máximo órgano legislativo del país para su primera lectura. El proyecto se presentó en la 26ª sesión del Comité Permanente de la 14ª Asamblea Popular Nacional, que se celebra de lunes a jueves. Con seis capítulos y 81 artículos, el proyecto está concebido como una legislación básica e integral, y establece disposiciones sobre el desarrollo, la gobernanza y la cooperación internacional en inteligencia artificial, al tiempo que deja margen para su aplicación y desarrollo en distintos sectores. Propone equilibrar el desarrollo y la seguridad, crear un mecanismo nacional de coordinación, construir un sistema para prevenir y afrontar riesgos de seguridad durante todo el ciclo de vida de la inteligencia artificial, y establecer una gobernanza por niveles y categorías. Xinhua dijo que el proyecto busca asegurar que el desarrollo de la inteligencia artificial siga centrado en las personas, sirva al interés público y beneficie a la humanidad.",
+          "why": "Es el primer proyecto de ley integral de China sobre inteligencia artificial, y afectará la gobernanza de la industria nacional y podría influir también en el debate mundial sobre las normas de IA.",
+          "tags": [
+            "China",
+            "inteligencia artificial",
+            "legislación",
+            "Comité Permanente de la APN"
+          ]
+        },
+        "fr": {
+          "title": "L’agence Xinhua a rapporté que le projet de loi chinois sur l’intelligence artificielle a été soumis lundi au Comité permanent de l’Assemblée populaire nationale pour une première lecture",
+          "location": "Chine · Pékin",
+          "summary": "L’agence Xinhua a rapporté que le projet de loi chinois sur l’intelligence artificielle a été soumis lundi à l’organe législatif suprême du pays pour une première lecture. Le projet a été présenté lors de la 26e session du Comité permanent de la 14e Assemblée populaire nationale, qui se tient de lundi à jeudi. Composé de six chapitres et de 81 articles, le projet est conçu comme une législation fondamentale et globale. Il fixe des dispositions sur le développement, la gouvernance et la coopération internationale en matière d’intelligence artificielle, tout en laissant de la place à son application et à son développement dans divers secteurs. Il appelle à équilibrer développement et sécurité, à créer un mécanisme national de coordination, à bâtir un système de prévention et de traitement des risques de sécurité tout au long du cycle de vie de l’intelligence artificielle, et à établir une gouvernance par niveaux et par catégories. Xinhua a dit que le projet vise à garantir que le développement de l’intelligence artificielle reste centré sur l’humain, serve l’intérêt public et profite à l’humanité.",
+          "why": "C’est le premier projet de loi globale de la Chine sur l’intelligence artificielle ; il influera sur la gouvernance de l’industrie nationale et pourrait aussi peser sur les discussions mondiales sur les règles de l’IA.",
+          "tags": [
+            "Chine",
+            "intelligence artificielle",
+            "législation",
+            "Comité permanent de l’APN"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت وكالة شينخوا أن مشروع قانون الذكاء الاصطناعي في الصين قُدم يوم الاثنين إلى اللجنة الدائمة للمجلس الوطني لنواب الشعب لقراءته الأولى",
+          "location": "الصين · بكين",
+          "summary": "ذكرت وكالة شينخوا أن مشروع قانون الذكاء الاصطناعي في الصين قُدم يوم الاثنين إلى أعلى هيئة تشريعية في البلاد لقراءته الأولى. وقُدم المشروع في الدورة السادسة والعشرين للجنة الدائمة للمجلس الوطني الرابع عشر لنواب الشعب، والتي تستمر من الاثنين إلى الخميس. ويتألف المشروع من ستة فصول و81 مادة، وصُمم ليكون تشريعا أساسيا وشاملا، ويضع أحكاما بشأن تطوير الذكاء الاصطناعي وحوكتمه والتعاون الدولي، مع ترك مجال لتطبيقه وتطويره في مختلف القطاعات. ويدعو إلى الموازنة بين التنمية والأمن، وإنشاء آلية تنسيق وطنية، وبناء منظومة للوقاية من مخاطر السلامة ومعالجتها طوال دورة حياة الذكاء الاصطناعي، ووضع حوكمة متدرجة ومصنفة. وقالت شينخوا إن المشروع يهدف إلى ضمان أن يظل تطوير الذكاء الاصطناعي متمحورا حول الإنسان، ويخدم المصلحة العامة، ويعود بالنفع على البشرية.",
+          "why": "هذا أول مشروع قانون شامل للصين بشأن الذكاء الاصطناعي، وسيؤثر في حوكمة الصناعة المحلية وقد يؤثر أيضا في النقاش العالمي حول قواعد الذكاء الاصطناعي.",
+          "tags": [
+            "الصين",
+            "الذكاء الاصطناعي",
+            "التشريع",
+            "اللجنة الدائمة للمجلس الوطني"
+          ]
+        },
+        "ja": {
+          "title": "新華社によると、中国の人工知能法案が月曜日、全国人民代表大会常務委員会に提出され、初めて審議に入った",
+          "location": "中国 · 北京",
+          "summary": "新華社によると、中国の人工知能法案が月曜日、国の最高立法機関に提出され、初めて審議に入った。法案は第14期全国人民代表大会常務委員会の第26回会議に提出され、この会議は月曜日から木曜日まで開かれる。法案は6章81条からなり、基礎的で総合的な立法と位置づけられ、人工知能の発展、ガバナンス、国際協力について規定する一方、さまざまな産業での応用と発展の余地を残している。法案は発展と安全の両立、国家レベルの統括調整メカニズムの構築、人工知能のライフサイクル全体を覆う安全リスクの防止・対応体系の構築、段階別・分類別のガバナンスの確立を求めている。新華社は、法案が人工知能の発展を人間本位とし、公共の利益にかなわせ、人類共通の福祉を増進することを目指していると伝えた。",
+          "why": "人工知能について中国が初めてまとめる総合的な法律案であり、国内の産業ガバナンスに影響し、世界の人工知能ルールをめぐる議論にも影響しうる。",
+          "tags": [
+            "中国",
+            "人工知能",
+            "立法",
+            "全人代常務委員会"
+          ]
+        },
+        "ko": {
+          "title": "신화통신은 중국 인공지능법 초안이 월요일 전국인민대표대회 상무위원회에 제출돼 첫 심의에 들어갔다고 보도했다",
+          "location": "중국 · 베이징",
+          "summary": "신화통신은 중국 인공지능법 초안이 월요일 국가 최고 입법기관에 제출돼 첫 심의에 들어갔다고 보도했다. 초안은 제14기 전국인민대표대회 상무위원회 제26차 회의에 제출됐으며, 이 회의는 월요일부터 목요일까지 열린다. 초안은 6장 81조로 구성되며 기초적이고 종합적인 입법으로 설계됐고, 인공지능 발전, 거버넌스, 국제협력에 관한 규정을 두는 한편 여러 산업에서의 응용과 발전 여지를 남겼다. 초안은 발전과 안전의 균형, 국가 차원의 총괄 조정 체계 구축, 인공지능 전 생애주기를 아우르는 안전 위험 예방·대응 체계 구축, 등급별·분류별 거버넌스 구축을 요구한다. 신화통신은 초안이 인공지능 발전이 사람 중심을 유지하고 공공의 이익에 봉사하며 인류 공동의 복지를 증진하도록 하는 데 목적이 있다고 전했다.",
+          "why": "인공지능에 관한 중국 최초의 종합 법률 초안이며, 국내 산업 거버넌스에 영향을 주고 인공지능 규범에 관한 국제 논의에도 영향을 줄 수 있다.",
+          "tags": [
+            "중국",
+            "인공지능",
+            "입법",
+            "전인대 상무위원회"
+          ]
+        },
+        "id": {
+          "title": "Xinhua melaporkan bahwa rancangan undang-undang kecerdasan buatan China diajukan pada hari Senin kepada Komite Tetap Kongres Rakyat Nasional untuk pembacaan pertama",
+          "location": "China · Beijing",
+          "summary": "Xinhua melaporkan bahwa rancangan undang-undang kecerdasan buatan China diajukan pada hari Senin kepada badan legislatif tertinggi negara itu untuk pembacaan pertama. Rancangan itu diajukan pada sidang ke-26 Komite Tetap Kongres Rakyat Nasional ke-14, yang berlangsung dari Senin hingga Kamis. Terdiri dari enam bab dan 81 pasal, rancangan itu dirancang sebagai legislasi dasar dan menyeluruh, serta memuat ketentuan tentang pengembangan, tata kelola, dan kerja sama internasional kecerdasan buatan, sambil menyisakan ruang bagi penerapan dan pengembangannya di berbagai industri. Rancangan itu menyerukan keseimbangan antara pembangunan dan keamanan, pembentukan mekanisme koordinasi nasional, pembangunan sistem pencegahan dan penanganan risiko keselamatan sepanjang siklus hidup kecerdasan buatan, serta tata kelola bertingkat dan terkategori. Xinhua mengatakan rancangan itu bertujuan memastikan pengembangan kecerdasan buatan tetap berpusat pada manusia, melayani kepentingan publik, dan memberi manfaat bagi umat manusia.",
+          "why": "Ini adalah rancangan undang-undang menyeluruh pertama China tentang kecerdasan buatan, yang akan memengaruhi tata kelola industri dalam negeri dan dapat pula memengaruhi pembahasan global tentang aturan kecerdasan buatan.",
+          "tags": [
+            "China",
+            "kecerdasan buatan",
+            "legislasi",
+            "Komite Tetap KRN"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "日本",
+        "韩国",
+        "首脑会谈",
+        "芦原温泉"
+      ],
+      "why": "会谈日期和地点得到报道确认，显示日韩继续通过领导人互访维持双边沟通。",
+      "id": "2137500821847982486",
+      "title": "【日本·福井】日本放送协会报道，日本首相高市早苗与韩国总统李在明的日韩首脑会谈将于明年1月8日在福井县芦原温泉举行",
+      "location": "日本·福井",
+      "summary": "日本放送协会28日报道，日韩首脑会谈将于明年1月8日在福井县芦原温泉举行。会谈双方是日本首相高市早苗和韩国总统李在明。此前共同社和朝日新闻报道，两国政府曾就1月上旬在芦原温泉举行会谈进行协调，这是两国领导人交替互访的“穿梭外交”的一部分。韩国方面此前曾以1月8日至9日为轴考虑李在明访日日程。选择温泉地作为会谈场所，被报道认为是为了加深两国领导人的亲近感，并在较为轻松的气氛中交换意见。",
+      "publishedAt": "2026-12-28T20:05:00+08:00",
+      "url": "https://x.com/nhk_news/status/2137500821847982486",
+      "lat": 36.2114,
+      "lng": 136.2286,
+      "i18n": {
+        "en": {
+          "title": "NHK reported that a Japan-South Korea summit between Japanese Prime Minister Sanae Takaichi and South Korean President Lee Jae-myung will be held on January 8 next year at Awara Onsen in Fukui Prefecture",
+          "location": "Japan · Fukui",
+          "summary": "NHK reported on the 28th that a Japan-South Korea summit will be held on January 8 next year at Awara Onsen in Fukui Prefecture. The two leaders are Japanese Prime Minister Sanae Takaichi and South Korean President Lee Jae-myung. Kyodo and the Asahi Shimbun had earlier reported that the two governments were coordinating to hold the talks in early January at Awara Onsen, as part of “shuttle diplomacy” in which the leaders visit each other’s countries in turn. South Korea had earlier considered Lee’s visit to Japan around January 8 to 9. Reports said a hot-spring venue was being considered to deepen familiarity between the leaders and allow them to exchange views in a more relaxed atmosphere.",
+          "why": "The reported date and venue show Japan and South Korea continuing to maintain bilateral communication through reciprocal visits by their leaders.",
+          "tags": [
+            "Japan",
+            "South Korea",
+            "summit",
+            "Awara Onsen"
+          ]
+        },
+        "hi": {
+          "title": "एनएचके ने बताया कि जापानी प्रधानमंत्री सनाए ताकाइची और दक्षिण कोरियाई राष्ट्रपति ली जे-म्युंग के बीच जापान-दक्षिण कोरिया शिखर वार्ता अगले वर्ष 8 जनवरी को फुकुई प्रांत के आवारा ऑनसेन में होगी",
+          "location": "जापान · फुकुई",
+          "summary": "एनएचके ने 28 तारीख को बताया कि जापान-दक्षिण कोरिया शिखर वार्ता अगले वर्ष 8 जनवरी को फुकुई प्रांत के आवारा ऑनसेन में होगी। दोनों नेता जापानी प्रधानमंत्री सनाए ताकाइची और दक्षिण कोरियाई राष्ट्रपति ली जे-म्युंग हैं। इससे पहले क्योडो और असाही शिंबुन ने बताया था कि दोनों सरकारें जनवरी की शुरुआत में आवारा ऑनसेन में वार्ता आयोजित करने के लिए समन्वय कर रही थीं, जो “शटल कूटनीति” का हिस्सा है, जिसमें नेता बारी-बारी से एक-दूसरे के देश जाते हैं। दक्षिण कोरिया ने पहले ली की जापान यात्रा के लिए 8 से 9 जनवरी के आसपास का समय विचारा था। रिपोर्टों में कहा गया कि गर्म पानी के स्रोत वाला स्थान इसलिए विचारा जा रहा था ताकि नेताओं के बीच निकटता बढ़े और वे अधिक सहज माहौल में विचार साझा कर सकें।",
+          "why": "रिपोर्ट में बताई गई तारीख और स्थान दिखाते हैं कि जापान और दक्षिण कोरिया नेताओं की पारस्परिक यात्राओं के जरिए द्विपक्षीय संवाद बनाए रख रहे हैं।",
+          "tags": [
+            "जापान",
+            "दक्षिण कोरिया",
+            "शिखर वार्ता",
+            "आवारा ऑनसेन"
+          ]
+        },
+        "es": {
+          "title": "NHK informó que una cumbre entre Japón y Corea del Sur de la primera ministra japonesa Sanae Takaichi y el presidente surcoreano Lee Jae-myung se celebrará el 8 de enero del próximo año en Awara Onsen, en la prefectura de Fukui",
+          "location": "Japón · Fukui",
+          "summary": "NHK informó el día 28 que una cumbre entre Japón y Corea del Sur se celebrará el 8 de enero del próximo año en Awara Onsen, en la prefectura de Fukui. Los dos líderes son la primera ministra japonesa Sanae Takaichi y el presidente surcoreano Lee Jae-myung. Kyodo y Asahi Shimbun habían informado antes que los dos gobiernos coordinaban celebrar las conversaciones a principios de enero en Awara Onsen, como parte de la “diplomacia de enlace”, en la que los líderes visitan por turnos el país del otro. Corea del Sur había considerado antes la visita de Lee a Japón en torno al 8 y 9 de enero. Los informes señalaron que se consideraba un lugar termal para profundizar la cercanía entre los líderes y permitirles intercambiar opiniones en un ambiente más distendido.",
+          "why": "La fecha y el lugar informados muestran que Japón y Corea del Sur siguen manteniendo la comunicación bilateral mediante visitas recíprocas de sus líderes.",
+          "tags": [
+            "Japón",
+            "Corea del Sur",
+            "cumbre",
+            "Awara Onsen"
+          ]
+        },
+        "fr": {
+          "title": "La NHK a rapporté qu’un sommet nippo-sud-coréen entre la Première ministre japonaise Sanae Takaichi et le président sud-coréen Lee Jae-myung se tiendra le 8 janvier prochain à Awara Onsen, dans la préfecture de Fukui",
+          "location": "Japon · Fukui",
+          "summary": "La NHK a rapporté le 28 qu’un sommet nippo-sud-coréen se tiendra le 8 janvier prochain à Awara Onsen, dans la préfecture de Fukui. Les deux dirigeants sont la Première ministre japonaise Sanae Takaichi et le président sud-coréen Lee Jae-myung. Kyodo et l’Asahi Shimbun avaient auparavant rapporté que les deux gouvernements coordonnaient la tenue des entretiens début janvier à Awara Onsen, dans le cadre de la « diplomatie de la navette », où les dirigeants se rendent à tour de rôle dans le pays de l’autre. La Corée du Sud avait auparavant envisagé la visite de Lee au Japon autour des 8 et 9 janvier. Des reportages indiquaient qu’un lieu thermal était envisagé pour approfondir la proximité entre les dirigeants et leur permettre d’échanger dans une atmosphère plus détendue.",
+          "why": "La date et le lieu rapportés montrent que le Japon et la Corée du Sud continuent d’entretenir le dialogue bilatéral par des visites réciproques de leurs dirigeants.",
+          "tags": [
+            "Japon",
+            "Corée du Sud",
+            "sommet",
+            "Awara Onsen"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت هيئة الإذاعة اليابانية إن إتش كيه أن قمة بين اليابان وكوريا الجنوبية تجمع رئيسة الوزراء اليابانية ساناي تاكايتشي والرئيس الكوري الجنوبي لي جاي ميونغ ستعقد في 8 يناير المقبل في أجارا أونسن بمحافظة فوكوي",
+          "location": "اليابان · فوكوي",
+          "summary": "ذكرت إن إتش كيه في اليوم الثامن والعشرين أن قمة بين اليابان وكوريا الجنوبية ستعقد في 8 يناير المقبل في أجارا أونسن بمحافظة فوكوي. والزعيمان هما رئيسة الوزراء اليابانية ساناي تاكايتشي والرئيس الكوري الجنوبي لي جاي ميونغ. وكانت كيودو وصحيفة أساهي شيمبون قد ذكرتا سابقا أن الحكومتين كانتا تنسقان لعقد المحادثات في أوائل يناير في أجارا أونسن، في إطار «دبلوماسية المكوك» التي يتبادل فيها الزعيمان زيارة بلديهما. وكانت كوريا الجنوبية قد نظرت سابقا في زيارة لي إلى اليابان حوالي 8 و9 يناير. وذكرت تقارير أن اختيار مكان فيه ينابيع حارة كان بهدف تعميق الألفة بين الزعيمين وإتاحة تبادل الآراء في أجواء أكثر استرخاء.",
+          "why": "يظهر الموعد والمكان اللذان وردا في التقارير أن اليابان وكوريا الجنوبية تواصلان الحفاظ على التواصل الثنائي عبر الزيارات المتبادلة لزعيميهما.",
+          "tags": [
+            "اليابان",
+            "كوريا الجنوبية",
+            "قمة",
+            "أوارا أونسن"
+          ]
+        },
+        "ja": {
+          "title": "日本放送協会は、高市早苗首相と韓国の李在明大統領による日韓首脳会談が来年1月8日に福井県あわら温泉で開催されると報じた",
+          "location": "日本 · 福井",
+          "summary": "日本放送協会は28日、日韓首脳会談が来年1月8日に福井県あわら温泉で開催されると報じた。会談するのは高市早苗首相と韓国の李在明大統領である。これに先立ち、共同通信と朝日新聞は、両政府が1月上旬にあわら温泉で会談を行う方向で調整していると報じており、両首脳が互いの国を行き来する「シャトル外交」の一環だとされた。韓国側は以前、李大統領の訪日日程を1月8日から9日を軸に検討していた。温泉地を会談場所とするのは、両首脳の親密さを深め、より打ち解けた雰囲気で意見を交わすためだと報じられていた。",
+          "why": "会談の日程と場所が報じられたことは、日韓が首脳の相互訪問を通じて二国間の意思疎通を続けていることを示している。",
+          "tags": [
+            "日本",
+            "韓国",
+            "首脳会談",
+            "あわら温泉"
+          ]
+        },
+        "ko": {
+          "title": "NHK는 다카이치 사나에 일본 총리와 이재명 한국 대통령의 한일 정상회담이 내년 1월 8일 후쿠이현 아와라 온천에서 열린다고 보도했다",
+          "location": "일본 · 후쿠이",
+          "summary": "NHK는 28일 한일 정상회담이 내년 1월 8일 후쿠이현 아와라 온천에서 열린다고 보도했다. 회담 당사자는 다카이치 사나에 일본 총리와 이재명 한국 대통령이다. 앞서 교도통신과 아사히신문은 양국 정부가 1월 상순 아와라 온천에서 회담을 여는 방향으로 조율하고 있다고 보도했으며, 이는 양국 정상이 상대국을 번갈아 방문하는 ‘셔틀 외교’의 일환이라고 했다. 한국 측은 이전에 이 대통령의 방일 일정을 1월 8~9일을 축으로 검토한 바 있다. 온천지를 회담 장소로 택한 것은 두 정상 사이의 친밀감을 높이고 보다 편안한 분위기에서 의견을 나누기 위한 것으로 보도됐다.",
+          "why": "보도된 회담 날짜와 장소는 한일이 정상 상호 방문을 통해 양자 소통을 이어가고 있음을 보여준다.",
+          "tags": [
+            "일본",
+            "한국",
+            "정상회담",
+            "아와라 온천"
+          ]
+        },
+        "id": {
+          "title": "NHK melaporkan bahwa pertemuan puncak Jepang-Korea Selatan antara Perdana Menteri Jepang Sanae Takaichi dan Presiden Korea Selatan Lee Jae-myung akan digelar pada 8 Januari tahun depan di Awara Onsen, Prefektur Fukui",
+          "location": "Jepang · Fukui",
+          "summary": "NHK melaporkan pada tanggal 28 bahwa pertemuan puncak Jepang-Korea Selatan akan digelar pada 8 Januari tahun depan di Awara Onsen, Prefektur Fukui. Kedua pemimpin itu adalah Perdana Menteri Jepang Sanae Takaichi dan Presiden Korea Selatan Lee Jae-myung. Kyodo dan Asahi Shimbun sebelumnya melaporkan bahwa kedua pemerintah sedang berkoordinasi untuk menggelar pembicaraan pada awal Januari di Awara Onsen, sebagai bagian dari “diplomasi ulang-alik” ketika para pemimpin saling mengunjungi negara masing-masing. Korea Selatan sebelumnya mempertimbangkan kunjungan Lee ke Jepang sekitar 8 hingga 9 Januari. Laporan menyebut lokasi pemandian air panas dipertimbangkan untuk memperdalam keakraban kedua pemimpin dan memungkinkan mereka bertukar pandangan dalam suasana yang lebih santai.",
+          "why": "Tanggal dan tempat yang dilaporkan menunjukkan Jepang dan Korea Selatan terus menjaga komunikasi bilateral melalui kunjungan timbal balik para pemimpin mereka.",
+          "tags": [
+            "Jepang",
+            "Korea Selatan",
+            "pertemuan puncak",
+            "Awara Onsen"
+          ]
+        }
+      }
+    },
+    {
+      "region": "拉美",
+      "source": "X 热点",
+      "tags": [
+        "巴拉圭",
+        "洪水",
+        "亚松森",
+        "厄尔尼诺"
+      ],
+      "why": "创纪录的洪水正在扩大疏散规模，并考验巴拉圭的应急安置能力。",
+      "id": "2137444688994992230",
+      "title": "【巴拉圭·亚松森】半岛电视台报道，巴拉圭首都亚松森居民因洪水离开被淹房屋，与厄尔尼诺相关的强降雨使巴拉圭河水位超过1983年的最高纪录，超过4万人在应急避难所避难",
+      "location": "巴拉圭·亚松森",
+      "summary": "半岛电视台报道，巴拉圭首都亚松森的居民正离开被淹没的房屋、前往地势较高处，与厄尔尼诺相关的强降雨使巴拉圭河水位超过1983年的最高纪录，超过4万人在应急避难所避难。巴拉圭《ABC Color》援引政府12月27日的公报称，洪水已影响49895个家庭；军事支援协调中心按每户5人估算，受影响人数约249475人。同一公报称，超过5.1万人已被疏散，260个避难所仍在运作。报道还称，亚松森的巴拉圭河水位达到9.20米，政府并警告仍有新一轮降雨风险。",
+      "publishedAt": "2026-12-28T20:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2137444688994992230",
+      "lat": -25.2637,
+      "lng": -57.5759,
+      "i18n": {
+        "en": {
+          "title": "Al Jazeera reported that residents of Paraguay’s capital Asunción were leaving flooded homes, after El Niño-linked heavy rain pushed the Paraguay River above its 1983 record, and more than 40,000 people were sheltering in emergency shelters",
+          "location": "Paraguay · Asunción",
+          "summary": "Al Jazeera reported that residents of Paraguay’s capital Asunción were leaving submerged homes and seeking higher ground, after El Niño-linked heavy rainfall pushed the Paraguay River above its highest recorded level from 1983, and more than 40,000 people were taking refuge in emergency shelters. Paraguay’s ABC Color, citing a government bulletin dated December 27, said the floods had affected 49,895 families; the Military Support Coordination Center estimated about 249,475 people affected, counting five people per family. The same bulletin said more than 51,000 people had been evacuated and 260 shelters were operating. Reports also said the Paraguay River reached 9.20 meters in Asunción, and the government warned of the risk of further rain.",
+          "why": "Record flooding is expanding evacuations and testing Paraguay’s emergency shelter capacity.",
+          "tags": [
+            "Paraguay",
+            "floods",
+            "Asunción",
+            "El Niño"
+          ]
+        },
+        "hi": {
+          "title": "अल जजीरा ने बताया कि पराग्वे की राजधानी असुनसियोन के निवासी बाढ़ में डूबे घर छोड़ रहे थे, क्योंकि अल नीनो से जुड़ी भारी बारिश ने पराग्वे नदी को 1983 के रिकॉर्ड से ऊपर पहुंचा दिया, और 40,000 से अधिक लोग आपातकालीन आश्रयों में शरण ले रहे थे",
+          "location": "पराग्वे · असुनसियोन",
+          "summary": "अल जजीरा ने बताया कि पराग्वे की राजधानी असुनसियोन के निवासी डूबे हुए घर छोड़कर ऊंचे स्थानों की ओर जा रहे थे, क्योंकि अल नीनो से जुड़ी भारी बारिश ने पराग्वे नदी को 1983 के उच्चतम दर्ज स्तर से ऊपर पहुंचा दिया, और 40,000 से अधिक लोग आपातकालीन आश्रयों में शरण ले रहे थे। पराग्वे के एबीसी कलर ने 27 दिसंबर के सरकारी बुलेटिन के हवाले से कहा कि बाढ़ ने 49,895 परिवारों को प्रभावित किया था; सैन्य सहायता समन्वय केंद्र ने प्रति परिवार पांच लोगों के हिसाब से लगभग 249,475 प्रभावित लोगों का अनुमान लगाया। उसी बुलेटिन में कहा गया कि 51,000 से अधिक लोगों को निकाला गया था और 260 आश्रय चल रहे थे। रिपोर्टों में यह भी कहा गया कि असुनसियोन में पराग्वे नदी 9.20 मीटर तक पहुंच गई, और सरकार ने आगे बारिश के जोखिम की चेतावनी दी।",
+          "why": "रिकॉर्ड बाढ़ निकासी का दायरा बढ़ा रही है और पराग्वे की आपातकालीन आश्रय क्षमता की परीक्षा ले रही है।",
+          "tags": [
+            "पराग्वे",
+            "बाढ़",
+            "असुनसियोन",
+            "अल नीनो"
+          ]
+        },
+        "es": {
+          "title": "Al Jazeera informó que residentes de Asunción, capital de Paraguay, abandonaban viviendas inundadas, después de que fuertes lluvias vinculadas a El Niño llevaran el río Paraguay por encima de su récord de 1983, y más de 40.000 personas se refugiaban en albergues de emergencia",
+          "location": "Paraguay · Asunción",
+          "summary": "Al Jazeera informó que residentes de Asunción, capital de Paraguay, abandonaban viviendas sumergidas y buscaban terrenos más altos, después de que fuertes lluvias vinculadas a El Niño llevaran el río Paraguay por encima de su nivel más alto registrado en 1983, y más de 40.000 personas se refugiaban en albergues de emergencia. ABC Color de Paraguay, citando un comunicado del gobierno fechado el 27 de diciembre, dijo que las inundaciones habían afectado a 49.895 familias; el Centro de Coordinación de Apoyo Militar estimó unas 249.475 personas afectadas, calculando cinco personas por familia. El mismo comunicado dijo que más de 51.000 personas habían sido evacuadas y que había 260 albergues activos. Los informes también dijeron que el río Paraguay alcanzó 9,20 metros en Asunción, y el gobierno advirtió sobre el riesgo de nuevas lluvias.",
+          "why": "Las inundaciones récord están ampliando las evacuaciones y ponen a prueba la capacidad de albergue de emergencia de Paraguay.",
+          "tags": [
+            "Paraguay",
+            "inundaciones",
+            "Asunción",
+            "El Niño"
+          ]
+        },
+        "fr": {
+          "title": "Al Jazeera a rapporté que des habitants d’Asunción, capitale du Paraguay, quittaient des maisons inondées, après que de fortes pluies liées à El Niño eurent fait monter le fleuve Paraguay au-dessus de son record de 1983, et que plus de 40 000 personnes étaient hébergées dans des abris d’urgence",
+          "location": "Paraguay · Asunción",
+          "summary": "Al Jazeera a rapporté que des habitants d’Asunción, capitale du Paraguay, quittaient des maisons submergées et cherchaient des terrains plus élevés, après que de fortes pluies liées à El Niño eurent poussé le fleuve Paraguay au-dessus de son plus haut niveau enregistré en 1983, et que plus de 40 000 personnes se réfugiaient dans des abris d’urgence. ABC Color du Paraguay, citant un communiqué gouvernemental daté du 27 décembre, a dit que les inondations avaient touché 49 895 familles ; le Centre de coordination de l’appui militaire a estimé à environ 249 475 le nombre de personnes touchées, en comptant cinq personnes par famille. Le même communiqué a dit que plus de 51 000 personnes avaient été évacuées et que 260 abris fonctionnaient. Les reportages ont aussi indiqué que le fleuve Paraguay avait atteint 9,20 mètres à Asunción, et le gouvernement a mis en garde contre le risque de nouvelles pluies.",
+          "why": "Des inondations record élargissent les évacuations et mettent à l’épreuve la capacité d’accueil d’urgence du Paraguay.",
+          "tags": [
+            "Paraguay",
+            "inondations",
+            "Asunción",
+            "El Niño"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت الجزيرة أن سكان أسونسيون، عاصمة باراغواي، كانوا يغادرون منازل غمرتها المياه، بعد أن دفعت أمطار غزيرة مرتبطة بظاهرة النينيو نهر باراغواي فوق مستواه القياسي لعام 1983، وكان أكثر من 40 ألف شخص يحتمون في ملاجئ طوارئ",
+          "location": "باراغواي · أسونسيون",
+          "summary": "ذكرت الجزيرة أن سكان أسونسيون، عاصمة باراغواي، كانوا يغادرون منازل غمرتها المياه ويتجهون إلى أماكن أعلى، بعد أن دفعت أمطار غزيرة مرتبطة بظاهرة النينيو نهر باراغواي فوق أعلى مستوى مسجل له عام 1983، وكان أكثر من 40 ألف شخص يحتمون في ملاجئ طوارئ. وقالت صحيفة إيه بي سي كولور الباراغوايانية، نقلا عن بيان حكومي مؤرخ في 27 ديسمبر، إن الفيضانات أثرت في 49,895 أسرة؛ وقدر مركز تنسيق الدعم العسكري عدد المتضررين بنحو 249,475 شخصا، بحساب خمسة أشخاص لكل أسرة. وقال البيان نفسه إن أكثر من 51 ألف شخص تم إجلاؤهم وإن 260 ملجأ كانت تعمل. وذكرت التقارير أيضا أن نهر باراغواي بلغ 9.20 أمتار في أسونسيون، وحذرت الحكومة من خطر أمطار جديدة.",
+          "why": "توسع الفيضانات القياسية عمليات الإجلاء وتختبر قدرة باراغواي على الإيواء في حالات الطوارئ.",
+          "tags": [
+            "باراغواي",
+            "فيضانات",
+            "أسونسيون",
+            "النينيو"
+          ]
+        },
+        "ja": {
+          "title": "アルジャジーラは、パラグアイの首都アスンシオンの住民が浸水した家を離れており、エルニーニョに関連する大雨でパラグアイ川の水位が1983年の最高記録を超え、4万人以上が緊急避難所に身を寄せていると報じた",
+          "location": "パラグアイ · アスンシオン",
+          "summary": "アルジャジーラは、パラグアイの首都アスンシオンの住民が水没した家を離れて高い場所へ向かっており、エルニーニョに関連する大雨でパラグアイ川の水位が1983年の最高記録を超え、4万人以上が緊急避難所に身を寄せていると報じた。パラグアイのABCコロルは12月27日付の政府発表を引用し、洪水が4万9895世帯に影響したと伝えた。軍事支援調整センターは1世帯5人として、影響を受けた人数を約24万9475人と推計した。同じ発表は、5万1000人以上が避難し、260カ所の避難所が稼働しているとした。報道では、アスンシオンのパラグアイ川の水位が9.20メートルに達し、政府がさらなる降雨のリスクを警告したとも伝えられた。",
+          "why": "記録的な洪水で避難の規模が広がっており、パラグアイの緊急受け入れ能力が試されている。",
+          "tags": [
+            "パラグアイ",
+            "洪水",
+            "アスンシオン",
+            "エルニーニョ"
+          ]
+        },
+        "ko": {
+          "title": "알자지라는 파라과이 수도 아순시온 주민들이 물에 잠긴 집을 떠나고 있으며, 엘니뇨와 관련된 폭우로 파라과이강 수위가 1983년 최고 기록을 넘었고 4만 명 이상이 긴급 대피소에 머물고 있다고 보도했다",
+          "location": "파라과이 · 아순시온",
+          "summary": "알자지라는 파라과이 수도 아순시온 주민들이 물에 잠긴 집을 떠나 높은 곳으로 이동하고 있으며, 엘니뇨와 관련된 폭우로 파라과이강 수위가 1983년 최고 기록 수위를 넘었고 4만 명 이상이 긴급 대피소에 피신해 있다고 보도했다. 파라과이 ABC 콜로르는 12월 27일자 정부 발표를 인용해 홍수가 4만9895가구에 영향을 미쳤다고 전했다. 군사지원조정센터는 가구당 5명으로 계산해 피해 인원을 약 24만9475명으로 추산했다. 같은 발표는 5만1000명 이상이 대피했고 260곳의 대피소가 운영 중이라고 밝혔다. 보도에 따르면 아순시온의 파라과이강 수위는 9.20미터에 이르렀고, 정부는 추가 강우 위험을 경고했다.",
+          "why": "기록적인 홍수로 대피 규모가 커지고 있으며, 파라과이의 긴급 수용 능력이 시험받고 있다.",
+          "tags": [
+            "파라과이",
+            "홍수",
+            "아순시온",
+            "엘니뇨"
+          ]
+        },
+        "id": {
+          "title": "Al Jazeera melaporkan bahwa warga ibu kota Paraguay, Asunción, meninggalkan rumah yang terendam, setelah hujan lebat terkait El Niño mendorong Sungai Paraguay melampaui rekor 1983, dan lebih dari 40.000 orang berlindung di tempat penampungan darurat",
+          "location": "Paraguay · Asunción",
+          "summary": "Al Jazeera melaporkan bahwa warga ibu kota Paraguay, Asunción, meninggalkan rumah yang terendam dan mencari tempat yang lebih tinggi, setelah hujan lebat terkait El Niño mendorong Sungai Paraguay melampaui tingkat tertinggi yang tercatat pada 1983, dan lebih dari 40.000 orang berlindung di tempat penampungan darurat. ABC Color Paraguay, mengutip buletin pemerintah tertanggal 27 Desember, mengatakan banjir telah memengaruhi 49.895 keluarga; Pusat Koordinasi Dukungan Militer memperkirakan sekitar 249.475 orang terdampak, dengan hitungan lima orang per keluarga. Buletin yang sama mengatakan lebih dari 51.000 orang telah dievakuasi dan 260 tempat penampungan beroperasi. Laporan juga mengatakan Sungai Paraguay mencapai 9,20 meter di Asunción, dan pemerintah memperingatkan risiko hujan lanjutan.",
+          "why": "Banjir yang memecahkan rekor sedang memperluas evakuasi dan menguji kapasitas penampungan darurat Paraguay.",
+          "tags": [
+            "Paraguay",
+            "banjir",
+            "Asunción",
+            "El Niño"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "克什米尔",
+        "降雪",
+        "雪崩",
+        "印度"
+      ],
+      "why": "极端降雪造成人员伤亡和交通中断，正值克什米尔冬季旅游旺季。",
+      "id": "2137493294783266907",
+      "title": "【印度·斯里那加】海峡时报援引法新社报道，印度管辖的克什米尔当局12月28日表示，一场强冬季风暴又造成2人死亡，总死亡人数升至9人",
+      "location": "印度·斯里那加",
+      "summary": "海峡时报援引法新社报道，印度管辖的克什米尔当局12月28日表示，一场强冬季风暴又造成2人死亡，总死亡人数升至9人，雪崩和停电使当地陷入停滞。报道称，自12月25日以来，克什米尔谷地及周边山区的雨雪量超过370毫米，当地气象部门称这是56年来的纪录。雪崩在克什米尔谷地造成7人死亡，其中包括4名游客，另有2人于12月27日在邻近的拉达克死亡。至少3人仍然失踪，一些房屋被厚重的湿雪压塌。12月28日航班连续第四天停飞，数千名游客在冬季假期滞留；不同媒体公布的死亡人数并不一致。",
+      "publishedAt": "2026-12-28T20:05:00+08:00",
+      "url": "https://x.com/straits_times/status/2137493294783266907",
+      "lat": 34.0837,
+      "lng": 74.7973,
+      "i18n": {
+        "en": {
+          "title": "The Straits Times, citing AFP, reported that authorities in Indian-administered Kashmir said on December 28 that a powerful winter storm had killed two more people, taking the overall death toll to nine",
+          "location": "India · Srinagar",
+          "summary": "The Straits Times, citing AFP, reported that authorities in Indian-administered Kashmir said on December 28 that a powerful winter storm had killed two more people, taking the overall death toll to nine, as avalanches and power outages brought the region to a standstill. The report said the Kashmir valley and surrounding mountains had received more than 370 mm of snow and rain since December 25, a 56-year record according to the local meteorological department. Avalanches killed seven people, including four tourists, in the Kashmir valley, and two others in neighbouring Ladakh on December 27. At least three people remained missing, and several houses collapsed under heavy, slushy snow. Flights remained suspended for a fourth day on December 28, leaving thousands of tourists stranded during the winter holiday period; death tolls published by different outlets did not match.",
+          "why": "Extreme snowfall has caused deaths and transport disruption during Kashmir’s busy winter tourism season.",
+          "tags": [
+            "Kashmir",
+            "snowfall",
+            "avalanche",
+            "India"
+          ]
+        },
+        "hi": {
+          "title": "स्ट्रेट्स टाइम्स ने एएफपी के हवाले से बताया कि भारतीय प्रशासन वाले कश्मीर के अधिकारियों ने 28 दिसंबर को कहा कि एक तेज शीतकालीन तूफान में दो और लोगों की मौत हुई, जिससे कुल मृतक संख्या नौ हो गई",
+          "location": "भारत · श्रीनगर",
+          "summary": "स्ट्रेट्स टाइम्स ने एएफपी के हवाले से बताया कि भारतीय प्रशासन वाले कश्मीर के अधिकारियों ने 28 दिसंबर को कहा कि एक तेज शीतकालीन तूफान में दो और लोगों की मौत हुई, जिससे कुल मृतक संख्या नौ हो गई, और हिमस्खलन तथा बिजली कटौती ने क्षेत्र को ठप कर दिया। रिपोर्ट में कहा गया कि 25 दिसंबर से कश्मीर घाटी और आसपास के पहाड़ों में 370 मिलीमीटर से अधिक बर्फ और बारिश हुई, जिसे स्थानीय मौसम विभाग ने 56 वर्षों का रिकॉर्ड बताया। हिमस्खलन से कश्मीर घाटी में सात लोगों की मौत हुई, जिनमें चार पर्यटक थे, और दो अन्य की मौत 27 दिसंबर को पड़ोसी लद्दाख में हुई। कम से कम तीन लोग अब भी लापता थे, और भारी गीली बर्फ के वजन से कई घर ढह गए। 28 दिसंबर को उड़ानें लगातार चौथे दिन निलंबित रहीं, जिससे सर्दियों की छुट्टियों में हजारों पर्यटक फंस गए; अलग-अलग माध्यमों द्वारा जारी मृतक संख्या एक जैसी नहीं थी।",
+          "why": "अत्यधिक बर्फबारी ने कश्मीर के व्यस्त शीतकालीन पर्यटन मौसम में मौतें और यातायात बाधा पैदा की है।",
+          "tags": [
+            "कश्मीर",
+            "बर्फबारी",
+            "हिमस्खलन",
+            "भारत"
+          ]
+        },
+        "es": {
+          "title": "The Straits Times, citando a AFP, informó que las autoridades de Cachemira administrada por India dijeron el 28 de diciembre que una fuerte tormenta invernal había matado a dos personas más, elevando el número total de muertos a nueve",
+          "location": "India · Srinagar",
+          "summary": "The Straits Times, citando a AFP, informó que las autoridades de Cachemira administrada por India dijeron el 28 de diciembre que una fuerte tormenta invernal había matado a dos personas más, elevando el número total de muertos a nueve, mientras avalanchas y cortes de electricidad paralizaban la región. El informe dijo que el valle de Cachemira y las montañas circundantes habían recibido más de 370 mm de nieve y lluvia desde el 25 de diciembre, un récord de 56 años según el departamento meteorológico local. Las avalanchas mataron a siete personas, incluidos cuatro turistas, en el valle de Cachemira, y a otras dos en el vecino Ladakh el 27 de diciembre. Al menos tres personas seguían desaparecidas, y varias casas se derrumbaron bajo el peso de nieve espesa y fangosa. Los vuelos siguieron suspendidos por cuarto día el 28 de diciembre, dejando a miles de turistas varados durante las vacaciones de invierno; las cifras de muertos publicadas por distintos medios no coincidían.",
+          "why": "Las nevadas extremas han causado muertes e interrupciones del transporte durante la temporada alta de turismo invernal en Cachemira.",
+          "tags": [
+            "Cachemira",
+            "nevadas",
+            "avalancha",
+            "India"
+          ]
+        },
+        "fr": {
+          "title": "Le Straits Times, citant l’AFP, a rapporté que les autorités du Cachemire administré par l’Inde ont dit le 28 décembre qu’une puissante tempête hivernale avait tué deux personnes de plus, portant le bilan total à neuf morts",
+          "location": "Inde · Srinagar",
+          "summary": "Le Straits Times, citant l’AFP, a rapporté que les autorités du Cachemire administré par l’Inde ont dit le 28 décembre qu’une puissante tempête hivernale avait tué deux personnes de plus, portant le bilan total à neuf morts, alors que des avalanches et des coupures d’électricité paralysaient la région. Le reportage a indiqué que la vallée du Cachemire et les montagnes environnantes avaient reçu plus de 370 mm de neige et de pluie depuis le 25 décembre, un record en 56 ans selon le service météorologique local. Des avalanches ont tué sept personnes, dont quatre touristes, dans la vallée du Cachemire, et deux autres dans le Ladakh voisin le 27 décembre. Au moins trois personnes étaient toujours portées disparues, et plusieurs maisons se sont effondrées sous le poids d’une neige lourde et fondante. Les vols sont restés suspendus pour un quatrième jour le 28 décembre, laissant des milliers de touristes bloqués pendant les vacances d’hiver ; les bilans publiés par différents médias ne concordaient pas.",
+          "why": "Des chutes de neige extrêmes ont causé des morts et des perturbations des transports pendant la haute saison touristique hivernale au Cachemire.",
+          "tags": [
+            "Cachemire",
+            "chutes de neige",
+            "avalanche",
+            "Inde"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت صحيفة ستريتس تايمز، نقلا عن وكالة فرانس برس، أن سلطات كشمير الخاضعة للإدارة الهندية قالت في 28 ديسمبر إن عاصفة شتوية قوية قتلت شخصين آخرين، ليرتفع إجمالي القتلى إلى تسعة",
+          "location": "الهند · سريناغار",
+          "summary": "ذكرت صحيفة ستريتس تايمز، نقلا عن وكالة فرانس برس، أن سلطات كشمير الخاضعة للإدارة الهندية قالت في 28 ديسمبر إن عاصفة شتوية قوية قتلت شخصين آخرين، ليرتفع إجمالي القتلى إلى تسعة، فيما أدت الانهيارات الثلجية وانقطاع الكهرباء إلى شلل المنطقة. وقال التقرير إن وادي كشمير والجبال المحيطة تلقت أكثر من 370 ملم من الثلج والمطر منذ 25 ديسمبر، وهو رقم قياسي منذ 56 عاما بحسب دائرة الأرصاد المحلية. وقتلت الانهيارات الثلجية سبعة أشخاص، بينهم أربعة سياح، في وادي كشمير، وشخصين آخرين في لاداخ المجاورة في 27 ديسمبر. ولا يزال ثلاثة أشخاص على الأقل في عداد المفقودين، وانهارت عدة منازل تحت وطأة ثلج ثقيل رطب. وظلت الرحلات الجوية معلقة لليوم الرابع في 28 ديسمبر، ما ترك آلاف السياح عالقين خلال عطلة الشتاء؛ ولم تتطابق أعداد القتلى التي نشرتها وسائل إعلام مختلفة.",
+          "why": "تسببت الثلوج الشديدة في وفيات وتعطيل للنقل خلال موسم السياحة الشتوية المزدحم في كشمير.",
+          "tags": [
+            "كشمير",
+            "تساقط الثلوج",
+            "انهيار ثلجي",
+            "الهند"
+          ]
+        },
+        "ja": {
+          "title": "ストレーツ・タイムズはAFPを引用し、インドが実効支配するカシミールの当局が12月28日、強い冬の嵐でさらに2人が死亡し、死者は計9人になったと発表したと報じた",
+          "location": "インド · スリナガル",
+          "summary": "ストレーツ・タイムズはAFPを引用し、インドが実効支配するカシミールの当局が12月28日、強い冬の嵐でさらに2人が死亡し、死者は計9人になったと発表し、雪崩と停電で地域が停滞していると報じた。報道によると、12月25日以降、カシミール渓谷と周辺の山地では雪と雨が370ミリを超え、地元気象当局は56年ぶりの記録だとした。雪崩によりカシミール渓谷で観光客4人を含む7人が死亡し、隣接するラダックでも12月27日に2人が死亡した。少なくとも3人が依然として行方不明で、重く湿った雪の重みで複数の家屋が倒壊した。12月28日は航空便が4日連続で止まり、冬の休暇中の数千人の観光客が足止めされた。媒体によって公表された死者数は一致していない。",
+          "why": "極端な降雪が死傷者と交通の途絶を招いており、カシミールの冬季観光の繁忙期にあたっている。",
+          "tags": [
+            "カシミール",
+            "降雪",
+            "雪崩",
+            "インド"
+          ]
+        },
+        "ko": {
+          "title": "스트레이츠 타임스는 AFP를 인용해, 인도가 관할하는 카슈미르 당국이 12월 28일 강한 겨울 폭풍으로 2명이 더 숨져 전체 사망자가 9명으로 늘었다고 밝혔다고 보도했다",
+          "location": "인도 · 스리나가르",
+          "summary": "스트레이츠 타임스는 AFP를 인용해, 인도가 관할하는 카슈미르 당국이 12월 28일 강한 겨울 폭풍으로 2명이 더 숨져 전체 사망자가 9명으로 늘었다고 밝혔으며, 눈사태와 정전으로 지역이 마비됐다고 보도했다. 보도에 따르면 12월 25일 이후 카슈미르 계곡과 주변 산악 지대에 눈과 비가 370mm 넘게 내렸고, 현지 기상 당국은 이를 56년 만의 기록이라고 했다. 눈사태로 카슈미르 계곡에서 관광객 4명을 포함해 7명이 숨졌고, 인접한 라다크에서도 12월 27일 2명이 숨졌다. 최소 3명이 여전히 실종 상태이며, 무겁고 질척한 눈의 무게로 여러 집이 무너졌다. 12월 28일 항공편은 나흘째 중단돼 겨울 휴가철 수천 명의 관광객이 발이 묶였다. 매체마다 발표한 사망자 수는 서로 달랐다.",
+          "why": "극심한 폭설이 인명 피해와 교통 두절을 일으켰고, 카슈미르의 겨울 관광 성수기와 겹쳤다.",
+          "tags": [
+            "카슈미르",
+            "폭설",
+            "눈사태",
+            "인도"
+          ]
+        },
+        "id": {
+          "title": "The Straits Times, mengutip AFP, melaporkan bahwa otoritas Kashmir yang dikelola India mengatakan pada 28 Desember bahwa badai musim dingin yang kuat menewaskan dua orang lagi, sehingga total korban tewas menjadi sembilan",
+          "location": "India · Srinagar",
+          "summary": "The Straits Times, mengutip AFP, melaporkan bahwa otoritas Kashmir yang dikelola India mengatakan pada 28 Desember bahwa badai musim dingin yang kuat menewaskan dua orang lagi, sehingga total korban tewas menjadi sembilan, sementara longsoran salju dan pemadaman listrik membuat wilayah itu lumpuh. Laporan itu mengatakan lembah Kashmir dan pegunungan sekitarnya menerima lebih dari 370 mm salju dan hujan sejak 25 Desember, rekor 56 tahun menurut dinas meteorologi setempat. Longsoran salju menewaskan tujuh orang, termasuk empat wisatawan, di lembah Kashmir, dan dua orang lainnya di Ladakh yang bertetangga pada 27 Desember. Sedikitnya tiga orang masih hilang, dan beberapa rumah runtuh karena beban salju yang berat dan basah. Penerbangan tetap ditangguhkan untuk hari keempat pada 28 Desember, membuat ribuan wisatawan terdampar selama liburan musim dingin; jumlah korban yang diterbitkan berbagai media tidak sama.",
+          "why": "Salju ekstrem telah menimbulkan korban jiwa dan gangguan transportasi pada musim ramai wisata musim dingin di Kashmir.",
+          "tags": [
+            "Kashmir",
+            "salju",
+            "longsoran salju",
+            "India"
+          ]
+        }
+      }
+    },
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "美国",
+        "边境墙",
+        "托霍诺奥奥德姆",
+        "法院"
+      ],
+      "why": "这项临时禁令关系到边境墙建设与部落土地权利之间的法律争议。",
+      "id": "2137518960299966796",
+      "title": "【美国·华盛顿】路透社报道，一个存在分歧的联邦上诉法院合议庭周末暂时阻止特朗普政府开始修建遭美洲原住民反对的边境墙",
+      "location": "美国·华盛顿",
+      "summary": "路透社报道，一个存在分歧的联邦上诉法院合议庭在周末暂时阻止特朗普政府开始修建遭美洲原住民反对的边境墙。《亚利桑那每日星报》报道，哥伦比亚特区联邦上诉法院由三名法官组成的合议庭周六发布禁令，禁止联邦政府在“罗斯福保留地”以外穿越或临时、永久占用托霍诺奥奥德姆民族的土地。法院称，这项行政命令是为了让法院有时间听取陈述，并审议该部落提出的上诉期间紧急禁令动议，并不代表对案情作出判断。法官格雷戈里·卡察斯反对这项命令。法院要求国土安全部在周一17时前作出回应，部落主席弗隆·何塞称这一决定是“勇敢的”。",
+      "publishedAt": "2026-12-28T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2137518960299966796",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "i18n": {
+        "en": {
+          "title": "Reuters reported that a divided federal appeals court panel this weekend temporarily blocked the Trump administration from beginning construction of a border wall opposed by Native Americans",
+          "location": "United States · Washington",
+          "summary": "Reuters reported that a divided federal appeals court panel this weekend temporarily blocked the Trump administration from beginning construction of a border wall opposed by Native Americans. The Arizona Daily Star reported that a three-judge panel of the Court of Appeals for the District of Columbia issued an injunction on Saturday barring the federal government from traversing, or temporarily or permanently occupying, Tohono O’odham Nation lands outside the Roosevelt Reservation. The court said the administrative order was meant to give it time to obtain briefing and consider the tribe’s emergency motion for an injunction pending appeal, and that it did not reflect any determination on the merits. Judge Gregory Katsas dissented. The court directed Homeland Security to respond by 5 p.m. Monday, and tribal Chairman Verlon Jose called the move “courageous.”",
+          "why": "The temporary injunction concerns a legal dispute between border wall construction and tribal land rights.",
+          "tags": [
+            "United States",
+            "border wall",
+            "Tohono O’odham",
+            "court"
+          ]
+        },
+        "hi": {
+          "title": "रॉयटर्स ने बताया कि एक विभाजित संघीय अपील अदालत की पीठ ने इस सप्ताहांत ट्रंप प्रशासन को मूल अमेरिकी लोगों द्वारा विरोध की जा रही सीमा दीवार का निर्माण शुरू करने से अस्थायी रूप से रोक दिया",
+          "location": "अमेरिका · वॉशिंगटन",
+          "summary": "रॉयटर्स ने बताया कि एक विभाजित संघीय अपील अदालत की पीठ ने इस सप्ताहांत ट्रंप प्रशासन को मूल अमेरिकी लोगों द्वारा विरोध की जा रही सीमा दीवार का निर्माण शुरू करने से अस्थायी रूप से रोक दिया। एरिजोना डेली स्टार ने बताया कि कोलंबिया जिले की अपील अदालत की तीन न्यायाधीशों वाली पीठ ने शनिवार को निषेधाज्ञा जारी की, जो संघीय सरकार को “रूजवेल्ट रिजर्वेशन” के बाहर तोहोनो ओओधाम नेशन की भूमि से गुजरने या उस पर अस्थायी या स्थायी कब्जा करने से रोकती है। अदालत ने कहा कि यह प्रशासनिक आदेश उसे पक्षों के तर्क प्राप्त करने और अपील लंबित रहने तक आपातकालीन निषेधाज्ञा के जनजाति के अनुरोध पर विचार करने का समय देने के लिए था, और यह मामले के गुण-दोष पर कोई निर्णय नहीं दर्शाता। न्यायाधीश ग्रेगरी कात्सास ने इस आदेश का विरोध किया। अदालत ने होमलैंड सिक्योरिटी को सोमवार शाम 5 बजे तक जवाब देने को कहा, और जनजाति अध्यक्ष वर्लोन जोस ने इस कदम को “साहसिक” बताया।",
+          "why": "यह अस्थायी निषेधाज्ञा सीमा दीवार निर्माण और जनजातीय भूमि अधिकारों के बीच कानूनी विवाद से जुड़ी है।",
+          "tags": [
+            "अमेरिका",
+            "सीमा दीवार",
+            "तोहोनो ओओधाम",
+            "अदालत"
+          ]
+        },
+        "es": {
+          "title": "Reuters informó que un panel dividido de un tribunal federal de apelaciones bloqueó temporalmente este fin de semana al gobierno de Trump el inicio de la construcción de un muro fronterizo al que se oponen los nativos americanos",
+          "location": "Estados Unidos · Washington",
+          "summary": "Reuters informó que un panel dividido de un tribunal federal de apelaciones bloqueó temporalmente este fin de semana al gobierno de Trump el inicio de la construcción de un muro fronterizo al que se oponen los nativos americanos. Arizona Daily Star informó que un panel de tres jueces de la Corte de Apelaciones del Distrito de Columbia emitió el sábado una orden que impide al gobierno federal atravesar, u ocupar temporal o permanentemente, tierras de la Nación Tohono O’odham fuera de la Reserva Roosevelt. El tribunal dijo que esa orden administrativa buscaba darle tiempo para recibir alegatos y considerar la moción de emergencia de la tribu para una orden mientras está pendiente la apelación, y que no reflejaba ninguna determinación sobre el fondo. El juez Gregory Katsas se opuso. El tribunal ordenó a Seguridad Nacional responder antes de las 5 p.m. del lunes, y el presidente tribal Verlon Jose calificó la decisión de “valiente”.",
+          "why": "Esta orden temporal se refiere a una disputa legal entre la construcción del muro fronterizo y los derechos territoriales tribales.",
+          "tags": [
+            "Estados Unidos",
+            "muro fronterizo",
+            "Tohono O’odham",
+            "tribunal"
+          ]
+        },
+        "fr": {
+          "title": "Reuters a rapporté qu’une formation divisée d’une cour d’appel fédérale a temporairement empêché ce week-end l’administration Trump de commencer la construction d’un mur frontalier auquel s’opposent des Amérindiens",
+          "location": "États-Unis · Washington",
+          "summary": "Reuters a rapporté qu’une formation divisée d’une cour d’appel fédérale a temporairement empêché ce week-end l’administration Trump de commencer la construction d’un mur frontalier auquel s’opposent des Amérindiens. L’Arizona Daily Star a rapporté qu’une formation de trois juges de la cour d’appel du district de Columbia a rendu samedi une injonction interdisant au gouvernement fédéral de traverser, ou d’occuper temporairement ou de façon permanente, les terres de la Nation Tohono O’odham en dehors de la réserve Roosevelt. La cour a dit que cette ordonnance administrative visait à lui laisser le temps de recevoir des mémoires et d’examiner la demande d’urgence de la tribu pour une injonction pendant l’appel, et qu’elle ne reflétait aucune décision sur le fond. Le juge Gregory Katsas s’y est opposé. La cour a demandé à la Sécurité intérieure de répondre avant 17 heures lundi, et le président tribal Verlon Jose a qualifié cette décision de « courageuse ».",
+          "why": "Cette injonction temporaire porte sur un différend juridique entre la construction du mur frontalier et les droits fonciers tribaux.",
+          "tags": [
+            "États-Unis",
+            "mur frontalier",
+            "Tohono O’odham",
+            "tribunal"
+          ]
+        },
+        "ar": {
+          "title": "ذكرت رويترز أن هيئة منقسمة في محكمة استئناف اتحادية منعت مؤقتا في عطلة نهاية الأسبوع إدارة ترامب من بدء بناء جدار حدودي يعارضه السكان الأصليون الأمريكيون",
+          "location": "الولايات المتحدة · واشنطن",
+          "summary": "ذكرت رويترز أن هيئة منقسمة في محكمة استئناف اتحادية منعت مؤقتا في عطلة نهاية الأسبوع إدارة ترامب من بدء بناء جدار حدودي يعارضه السكان الأصليون الأمريكيون. وذكرت صحيفة أريزونا ديلي ستار أن هيئة من ثلاثة قضاة في محكمة الاستئناف لدائرة كولومبيا أصدرت يوم السبت أمرا يمنع الحكومة الاتحادية من عبور أراضي أمة توهونو أودهام خارج «محمية روزفلت» أو احتلالها مؤقتا أو بشكل دائم. وقالت المحكمة إن هذا الأمر الإداري يهدف إلى منحها وقتا لتلقي المذكرات والنظر في طلب القبيلة المستعجل لإصدار أمر قضائي ريثما يُبت في الاستئناف، وإنه لا يعكس أي قرار بشأن موضوع الدعوى. وعارض القاضي غريغوري كاتساس هذا الأمر. وطلبت المحكمة من وزارة الأمن الداخلي الرد قبل الساعة 5 مساء يوم الاثنين، ووصف رئيس القبيلة فيرلون خوسيه الخطوة بأنها «شجاعة».",
+          "why": "يتعلق هذا الأمر المؤقت بنزاع قانوني بين بناء الجدار الحدودي وحقوق الأراضي القبلية.",
+          "tags": [
+            "الولايات المتحدة",
+            "الجدار الحدودي",
+            "توهونو أودهام",
+            "محكمة"
+          ]
+        },
+        "ja": {
+          "title": "ロイター通信は、意見が分かれた連邦控訴裁判所の合議体が週末、先住民が反対する国境の壁の建設開始をトランプ政権に対して一時的に差し止めたと報じた",
+          "location": "アメリカ · ワシントン",
+          "summary": "ロイター通信は、意見が分かれた連邦控訴裁判所の合議体が週末、先住民が反対する国境の壁の建設開始をトランプ政権に対して一時的に差し止めたと報じた。アリゾナ・デイリー・スターは、コロンビア特別区連邦控訴裁判所の3人の判事による合議体が土曜日、連邦政府が「ルーズベルト保留地」の外側でトホノ・オオダム・ネーションの土地を通行したり、一時的または恒久的に占有したりすることを禁じる差し止め命令を出したと報じた。裁判所は、この行政命令は主張を受け取り、控訴中の緊急差し止めを求める部族の申し立てを審理する時間を確保するためのものであり、本案についての判断を示すものではないと述べた。グレゴリー・カツァス判事は反対した。裁判所は国土安全保障省に月曜日午後5時までに回答するよう命じ、部族のバーロン・ホセ議長はこの決定を「勇敢だ」と述べた。",
+          "why": "この一時的な差し止めは、国境の壁の建設と部族の土地の権利をめぐる法的争いに関わる。",
+          "tags": [
+            "アメリカ",
+            "国境の壁",
+            "トホノ・オオダム",
+            "裁判所"
+          ]
+        },
+        "ko": {
+          "title": "로이터통신은 의견이 갈린 연방 항소법원 재판부가 주말에 아메리카 원주민이 반대하는 국경 장벽 건설 착수를 트럼프 행정부에 대해 일시적으로 막았다고 보도했다",
+          "location": "미국 · 워싱턴",
+          "summary": "로이터통신은 의견이 갈린 연방 항소법원 재판부가 주말에 아메리카 원주민이 반대하는 국경 장벽 건설 착수를 트럼프 행정부에 대해 일시적으로 막았다고 보도했다. 애리조나 데일리 스타는 컬럼비아 특별구 연방 항소법원의 판사 3명으로 구성된 재판부가 토요일, 연방 정부가 ‘루스벨트 보호구역’ 밖에서 토호노 오오담 네이션의 토지를 통과하거나 일시적 또는 영구적으로 점유하는 것을 금지하는 명령을 내렸다고 보도했다. 법원은 이 행정 명령이 변론을 받고 항소 중 긴급 금지명령을 요구한 부족의 신청을 심리할 시간을 확보하기 위한 것이며, 본안에 대한 판단을 의미하지 않는다고 밝혔다. 그레고리 카차스 판사는 반대했다. 법원은 국토안보부에 월요일 오후 5시까지 답변하라고 명령했고, 부족 의장 벌론 호세는 이번 결정을 “용감하다”고 말했다.",
+          "why": "이 일시적 금지 명령은 국경 장벽 건설과 부족 토지 권리 사이의 법적 분쟁과 관련된다.",
+          "tags": [
+            "미국",
+            "국경 장벽",
+            "토호노 오오담",
+            "법원"
+          ]
+        },
+        "id": {
+          "title": "Reuters melaporkan bahwa panel pengadilan banding federal yang terbelah akhir pekan ini untuk sementara menghalangi pemerintahan Trump memulai pembangunan tembok perbatasan yang ditentang penduduk asli Amerika",
+          "location": "Amerika Serikat · Washington",
+          "summary": "Reuters melaporkan bahwa panel pengadilan banding federal yang terbelah akhir pekan ini untuk sementara menghalangi pemerintahan Trump memulai pembangunan tembok perbatasan yang ditentang penduduk asli Amerika. Arizona Daily Star melaporkan bahwa panel tiga hakim Pengadilan Banding Distrik Columbia mengeluarkan perintah pada hari Sabtu yang melarang pemerintah federal melintasi, atau menempati secara sementara atau permanen, tanah Bangsa Tohono O’odham di luar Roosevelt Reservation. Pengadilan mengatakan perintah administratif itu dimaksudkan untuk memberi waktu memperoleh pembelaan dan mempertimbangkan permohonan darurat suku untuk perintah pengadilan sementara banding berlangsung, dan tidak mencerminkan keputusan tentang pokok perkara. Hakim Gregory Katsas tidak setuju. Pengadilan memerintahkan Departemen Keamanan Dalam Negeri menjawab paling lambat pukul 17.00 hari Senin, dan ketua suku Verlon Jose menyebut langkah itu “berani”.",
+          "why": "Perintah sementara ini menyangkut sengketa hukum antara pembangunan tembok perbatasan dan hak tanah suku.",
+          "tags": [
+            "Amerika Serikat",
+            "tembok perbatasan",
+            "Tohono O’odham",
+            "pengadilan"
+          ]
+        }
+      }
+    },
     {
       "region": "亚太",
       "source": "X 热点",
