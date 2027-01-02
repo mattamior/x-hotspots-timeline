@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2027-01-02T08:05:00+08:00",
+  "updatedAt": "2027-01-02T12:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊朗",
+        "穆杰塔巴·哈梅内伊",
+        "美国",
+        "以色列"
+      ],
+      "why": "最高领袖的生死将决定伊朗战时指挥和继承安排，也会影响美以是否继续扩大打击以及伊朗报复的规模。",
+      "id": "2139201272792392052",
+      "title": "【伊朗·马什哈德】新华社援引美国媒体报道，以色列认为伊朗最高领袖穆杰塔巴·哈梅内伊已在打击中身亡，但尚未得到证实",
+      "location": "伊朗·马什哈德",
+      "summary": "新华社援引美国媒体报道，以色列已告知美国，以方认为伊朗最高领袖穆杰塔巴·哈梅内伊在周六的美以联合打击中身亡，但其死亡尚未得到证实。阿克西奥斯援引一名美国官员称：“如果他当时在那栋建筑里，他就已经死了。那栋建筑已被夷平。”半岛电视台报道，美国总统特朗普说，穆杰塔巴·哈梅内伊和伊斯兰革命卫队司令艾哈迈德·瓦希迪在美国攻击中身亡的可能性是“五五开，也许七三开”。此前报道只说穆杰塔巴成为打击目标，结果当时并不清楚；目前各方说法仍是评估，伊朗方面尚未正式确认其生死。",
+      "publishedAt": "2027-01-02T12:05:00+08:00",
+      "url": "https://x.com/XHNews/status/2139201272792392052",
+      "lat": 36.2605,
+      "lng": 59.6168,
+      "i18n": {
+        "en": {
+          "title": "Xinhua, citing U.S. media, says Israel believes Iran's Supreme Leader Mojtaba Khamenei was killed in the strikes, but this has not been confirmed",
+          "location": "Iran · Mashhad",
+          "summary": "Xinhua, citing U.S. media, reported that Israel has informed the United States that it believes Iran's Supreme Leader Mojtaba Khamenei was killed in the latest U.S.-Israeli strikes on Saturday, though his death has yet to be confirmed. Axios, citing a U.S. official, reported: \"If he was in that building, he's dead. The building was flattened.\" Al Jazeera reported that U.S. President Donald Trump said there is a \"50-50, maybe 70-30\" chance that Mojtaba Khamenei and IRGC chief Ahmad Vahidi were killed in a U.S. attack. Earlier reports said only that Mojtaba had been targeted, and the outcome was unclear at the time; the accounts now circulating remain assessments, and Iran has not formally confirmed whether he is alive or dead.",
+          "why": "Whether the supreme leader is alive or dead will shape Iran's wartime command and succession, and will affect whether the United States and Israel keep expanding the strikes and how large Iran's retaliation becomes.",
+          "tags": [
+            "Iran",
+            "Mojtaba Khamenei",
+            "United States",
+            "Israel"
+          ]
+        },
+        "hi": {
+          "title": "शिन्हुआ ने अमेरिकी मीडिया के हवाले से कहा कि इज़राइल मानता है कि ईरान के सर्वोच्च नेता मोजतबा खामेनेई हमलों में मारे गए, लेकिन इसकी पुष्टि नहीं हुई है",
+          "location": "ईरान · मशहद",
+          "summary": "शिन्हुआ ने अमेरिकी मीडिया के हवाले से बताया कि इज़राइल ने अमेरिका को सूचित किया है कि उसके अनुसार ईरान के सर्वोच्च नेता मोजतबा खामेनेई शनिवार के अमेरिकी-इज़राइली संयुक्त हमलों में मारे गए, हालांकि उनकी मृत्यु की अभी पुष्टि नहीं हुई है। एक्सियोस ने एक अमेरिकी अधिकारी के हवाले से कहा: \"अगर वे उस इमारत में थे, तो वे मर चुके हैं। इमारत को समतल कर दिया गया।\" अल जज़ीरा ने बताया कि अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने कहा कि मोजतबा खामेनेई और इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स के प्रमुख अहमद वहीदी के अमेरिकी हमले में मारे जाने की संभावना \"50-50, शायद 70-30\" है। पहले की रिपोर्टों में केवल यह कहा गया था कि मोजतबा निशाना बने थे, और परिणाम तब स्पष्ट नहीं था; अभी सामने आ रहे बयान आकलन ही हैं, और ईरान ने औपचारिक रूप से यह पुष्टि नहीं की है कि वे जीवित हैं या नहीं।",
+          "why": "सर्वोच्च नेता के जीवित होने या न होने से ईरान की युद्धकालीन कमान और उत्तराधिकार तय होगा, और यह भी प्रभावित होगा कि अमेरिका और इज़राइल हमले बढ़ाते रहेंगे या नहीं तथा ईरान का जवाब कितना बड़ा होगा।",
+          "tags": [
+            "ईरान",
+            "मोजतबा खामेनेई",
+            "अमेरिका",
+            "इज़राइल"
+          ]
+        },
+        "es": {
+          "title": "Xinhua, citando medios estadounidenses, dice que Israel cree que el líder supremo de Irán, Mojtaba Jamenei, murió en los ataques, pero no está confirmado",
+          "location": "Irán · Mashhad",
+          "summary": "Xinhua, citando medios estadounidenses, informó de que Israel ha comunicado a Estados Unidos que cree que el líder supremo de Irán, Mojtaba Jamenei, murió en los últimos ataques conjuntos de Estados Unidos e Israel del sábado, aunque su muerte aún no se ha confirmado. Axios, citando a un funcionario estadounidense, informó: \"Si estaba en ese edificio, está muerto. El edificio quedó arrasado\". Al Jazeera informó de que el presidente de Estados Unidos, Donald Trump, dijo que hay una posibilidad de \"50-50, quizá 70-30\" de que Mojtaba Jamenei y el jefe de la Guardia Revolucionaria, Ahmad Vahidi, murieran en un ataque estadounidense. Informes anteriores solo decían que Mojtaba había sido un objetivo, y el resultado entonces no estaba claro; las versiones actuales siguen siendo evaluaciones, e Irán no ha confirmado formalmente si está vivo o muerto.",
+          "why": "Que el líder supremo esté vivo o muerto determinará el mando de Irán en tiempos de guerra y la sucesión, y afectará a si Estados Unidos e Israel siguen ampliando los ataques y a la escala de la represalia iraní.",
+          "tags": [
+            "Irán",
+            "Mojtaba Jamenei",
+            "Estados Unidos",
+            "Israel"
+          ]
+        },
+        "fr": {
+          "title": "Selon Xinhua, citant des médias américains, Israël estime que le guide suprême iranien Mojtaba Khamenei a été tué dans les frappes, sans confirmation",
+          "location": "Iran · Machhad",
+          "summary": "Xinhua, citant des médias américains, a rapporté qu'Israël a informé les États-Unis qu'il estime que le guide suprême iranien Mojtaba Khamenei a été tué lors des dernières frappes américano-israéliennes de samedi, bien que sa mort n'ait pas encore été confirmée. Axios, citant un responsable américain, a rapporté : « S'il était dans ce bâtiment, il est mort. Le bâtiment a été rasé. » Al Jazeera a rapporté que le président américain Donald Trump a dit qu'il y a une chance de « 50-50, peut-être 70-30 » que Mojtaba Khamenei et le chef des Gardiens de la révolution, Ahmad Vahidi, aient été tués dans une attaque américaine. Les informations précédentes disaient seulement que Mojtaba avait été visé, et le résultat n'était alors pas clair ; les versions actuelles restent des évaluations, et l'Iran n'a pas confirmé officiellement s'il est vivant ou mort.",
+          "why": "Le fait que le guide suprême soit vivant ou mort déterminera le commandement de l'Iran en temps de guerre et la succession, et influera sur la poursuite ou non de l'élargissement des frappes par les États-Unis et Israël ainsi que sur l'ampleur des représailles iraniennes.",
+          "tags": [
+            "Iran",
+            "Mojtaba Khamenei",
+            "États-Unis",
+            "Israël"
+          ]
+        },
+        "ar": {
+          "title": "شينخوا نقلاً عن وسائل إعلام أمريكية: إسرائيل تعتقد أن المرشد الأعلى الإيراني مجتبى خامنئي قُتل في الضربات، لكن ذلك لم يتأكد",
+          "location": "إيران · مشهد",
+          "summary": "ذكرت وكالة شينخوا نقلاً عن وسائل إعلام أمريكية أن إسرائيل أبلغت الولايات المتحدة بأنها تعتقد أن المرشد الأعلى الإيراني مجتبى خامنئي قُتل في الضربات الأمريكية الإسرائيلية الأخيرة يوم السبت، وإن لم يتأكد موته بعد. ونقلت أكسيوس عن مسؤول أمريكي قوله: \"إذا كان في ذلك المبنى، فهو ميت. المبنى سُوّي بالأرض.\" وذكرت الجزيرة أن الرئيس الأمريكي دونالد ترامب قال إن احتمال مقتل مجتبى خامنئي وقائد الحرس الثوري أحمد وحيدي في هجوم أمريكي هو \"50-50، وربما 70-30\". وكانت تقارير سابقة قد قالت فقط إن مجتبى كان هدفاً، ولم تكن النتيجة واضحة حينها؛ وما يُتداول الآن يبقى تقديرات، ولم تؤكد إيران رسمياً إن كان حياً أو ميتاً.",
+          "why": "حياة المرشد الأعلى أو موته ستحدد قيادة إيران في زمن الحرب وترتيب الخلافة، وستؤثر في ما إذا كانت الولايات المتحدة وإسرائيل ستواصلان توسيع الضربات وفي حجم الرد الإيراني.",
+          "tags": [
+            "إيران",
+            "مجتبى خامنئي",
+            "الولايات المتحدة",
+            "إسرائيل"
+          ]
+        },
+        "ja": {
+          "title": "新華社が米メディアを引用、イスラエルはイラン最高指導者モジタバ・ハメネイ師が攻撃で死亡したとみているが未確認",
+          "location": "イラン · マシュハド",
+          "summary": "新華社は米メディアを引用し、イスラエルが米国に対し、イランの最高指導者モジタバ・ハメネイ師が土曜日の米イスラエル共同攻撃で死亡したとみていると伝えたが、死亡はまだ確認されていないと報じた。アクシオスは米国当局者の話として、「もし彼がその建物にいたなら、死んでいる。建物は平らにされた」と報じた。アルジャジーラは、ドナルド・トランプ米大統領が、モジタバ・ハメネイ師とイスラム革命防衛隊のアフマド・ヴァヒディ司令官が米国の攻撃で死亡した可能性は「五分五分、おそらく七対三」だと述べた、と報じた。これまでの報道はモジタバ師が標的になったと伝えるにとどまり、結果は当時不明だった。現在出ている見方はなお評価の段階で、イラン側は生死を正式に確認していない。",
+          "why": "最高指導者の生死はイランの戦時指揮と後継体制を左右し、米国とイスラエルが攻撃をさらに拡大するかどうか、またイランの報復の規模にも影響する。",
+          "tags": [
+            "イラン",
+            "モジタバ・ハメネイ",
+            "米国",
+            "イスラエル"
+          ]
+        },
+        "ko": {
+          "title": "신화통신, 미국 언론 인용해 이스라엘이 이란 최고지도자 모즈타바 하메네이가 공격으로 숨졌다고 본다고 보도…확인은 안 돼",
+          "location": "이란 · 마슈하드",
+          "summary": "신화통신은 미국 언론을 인용해, 이스라엘이 미국에 이란 최고지도자 모즈타바 하메네이가 토요일의 미국·이스라엘 합동 공격에서 숨졌다고 보고 있다고 알렸지만, 사망은 아직 확인되지 않았다고 전했다. 악시오스는 미국 관리의 말을 인용해 \"그가 그 건물에 있었다면 죽었다. 건물은 완전히 무너졌다\"고 보도했다. 알자지라는 도널드 트럼프 미국 대통령이 모즈타바 하메네이와 이슬람혁명수비대 사령관 아흐마드 바히디가 미국 공격으로 숨졌을 가능성이 \"반반, 어쩌면 7대 3\"이라고 말했다고 전했다. 이전 보도는 모즈타바가 공격 대상이 됐다고만 전했고, 결과는 당시 분명하지 않았다. 지금 나오는 내용은 여전히 평가 수준이며, 이란 측은 생사를 공식 확인하지 않았다.",
+          "why": "최고지도자의 생사는 이란의 전시 지휘와 승계를 좌우하고, 미국과 이스라엘이 공격을 더 확대할지와 이란의 보복 규모에도 영향을 준다.",
+          "tags": [
+            "이란",
+            "모즈타바 하메네이",
+            "미국",
+            "이스라엘"
+          ]
+        },
+        "id": {
+          "title": "Xinhua, mengutip media AS, mengatakan Israel meyakini Pemimpin Tertinggi Iran Mojtaba Khamenei tewas dalam serangan, tetapi belum dikonfirmasi",
+          "location": "Iran · Mashhad",
+          "summary": "Xinhua, mengutip media AS, melaporkan bahwa Israel telah memberi tahu Amerika Serikat bahwa pihaknya meyakini Pemimpin Tertinggi Iran Mojtaba Khamenei tewas dalam serangan gabungan AS-Israel pada Sabtu, meskipun kematiannya belum dikonfirmasi. Axios, mengutip seorang pejabat AS, melaporkan: \"Jika dia berada di gedung itu, dia sudah mati. Gedung itu diratakan.\" Al Jazeera melaporkan bahwa Presiden AS Donald Trump mengatakan ada peluang \"50-50, mungkin 70-30\" bahwa Mojtaba Khamenei dan kepala IRGC Ahmad Vahidi tewas dalam serangan AS. Laporan sebelumnya hanya menyebut Mojtaba menjadi sasaran, dan hasilnya saat itu belum jelas; keterangan yang beredar sekarang masih berupa penilaian, dan Iran belum secara resmi mengonfirmasi apakah dia hidup atau mati.",
+          "why": "Hidup atau matinya pemimpin tertinggi akan menentukan komando Iran di masa perang dan suksesi, serta memengaruhi apakah AS dan Israel terus memperluas serangan dan seberapa besar pembalasan Iran.",
+          "tags": [
+            "Iran",
+            "Mojtaba Khamenei",
+            "Amerika Serikat",
+            "Israel"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊朗",
+        "赛义德·贾利利",
+        "美国",
+        "以色列"
+      ],
+      "why": "若得到确认，这将是本轮打击中伊朗最高领导层核心顾问的重大损失，显示打击已触及最高领袖身边的决策圈。",
+      "id": "2139212695261831264",
+      "title": "【伊朗·德黑兰】英国广播公司报道，伊朗国家电视台称最高领袖高级顾问、前首席核谈判代表赛义德·贾利利在美以袭击中身亡",
+      "location": "伊朗·德黑兰",
+      "summary": "英国广播公司报道，伊朗国家电视台称，伊朗最高领袖的高级顾问、前首席核谈判代表赛义德·贾利利在美以袭击中身亡。半岛电视台援引伊朗国家媒体称，贾利利与家人一同在美以袭击中遇难。贾利利曾长期代表伊朗参与核谈判，此后担任最高领袖的高级顾问，是伊朗保守阵营的重要人物。相关死亡消息目前来自伊朗官方媒体，尚待其他方面独立核实。",
+      "publishedAt": "2027-01-02T12:05:00+08:00",
+      "url": "https://x.com/BBCWorld/status/2139212695261831264",
+      "lat": 35.6892,
+      "lng": 51.389,
+      "i18n": {
+        "en": {
+          "title": "BBC reports Iranian state TV says senior supreme leader adviser and former chief nuclear negotiator Saeed Jalili was killed in a U.S.-Israeli attack",
+          "location": "Iran · Tehran",
+          "summary": "The BBC reported that Iranian state television said Saeed Jalili, a senior adviser to Iran's supreme leader and a former chief nuclear negotiator, was killed in a U.S.-Israeli attack. Al Jazeera, citing Iranian state media, said Jalili was killed alongside his family in a U.S.-Israeli attack. Jalili long represented Iran in nuclear negotiations and later served as a senior adviser to the supreme leader, making him an important figure in Iran's conservative camp. The reports of his death currently come from Iranian official media and have not been independently verified by other parties.",
+          "why": "If confirmed, this would be a major loss of a core adviser in Iran's top leadership in this round of strikes, showing that the attacks have reached the decision-making circle around the supreme leader.",
+          "tags": [
+            "Iran",
+            "Saeed Jalili",
+            "United States",
+            "Israel"
+          ]
+        },
+        "hi": {
+          "title": "बीबीसी के अनुसार ईरानी सरकारी टेलीविजन ने कहा कि सर्वोच्च नेता के वरिष्ठ सलाहकार और पूर्व मुख्य परमाणु वार्ताकार सईद जलीली अमेरिकी-इज़राइली हमले में मारे गए",
+          "location": "ईरान · तेहरान",
+          "summary": "बीबीसी ने बताया कि ईरानी सरकारी टेलीविजन के अनुसार ईरान के सर्वोच्च नेता के वरिष्ठ सलाहकार और पूर्व मुख्य परमाणु वार्ताकार सईद जलीली अमेरिकी-इज़राइली हमले में मारे गए। अल जज़ीरा ने ईरानी सरकारी मीडिया के हवाले से कहा कि जलीली अपने परिवार के साथ अमेरिकी-इज़राइली हमले में मारे गए। जलीली लंबे समय तक परमाणु वार्ताओं में ईरान का प्रतिनिधित्व करते रहे और बाद में सर्वोच्च नेता के वरिष्ठ सलाहकार बने; वे ईरान के रूढ़िवादी खेमे के महत्वपूर्ण व्यक्ति हैं। उनकी मृत्यु की खबरें फिलहाल ईरानी सरकारी मीडिया से आई हैं और अन्य पक्षों द्वारा स्वतंत्र रूप से सत्यापित नहीं हुई हैं।",
+          "why": "यदि इसकी पुष्टि होती है, तो यह इस दौर के हमलों में ईरान के शीर्ष नेतृत्व के एक प्रमुख सलाहकार की बड़ी क्षति होगी, और दिखाएगी कि हमले सर्वोच्च नेता के आसपास के निर्णय-मंडल तक पहुंच गए हैं।",
+          "tags": [
+            "ईरान",
+            "सईद जलीली",
+            "अमेरिका",
+            "इज़राइल"
+          ]
+        },
+        "es": {
+          "title": "La BBC informa de que la televisión estatal iraní dice que el alto asesor del líder supremo y exnegociador nuclear jefe Saeed Jalili murió en un ataque de Estados Unidos e Israel",
+          "location": "Irán · Teherán",
+          "summary": "La BBC informó de que la televisión estatal iraní dijo que Saeed Jalili, alto asesor del líder supremo de Irán y exnegociador nuclear jefe, murió en un ataque de Estados Unidos e Israel. Al Jazeera, citando medios estatales iraníes, dijo que Jalili murió junto con su familia en un ataque de Estados Unidos e Israel. Jalili representó durante mucho tiempo a Irán en las negociaciones nucleares y después fue alto asesor del líder supremo, una figura importante del campo conservador iraní. Las informaciones sobre su muerte proceden por ahora de medios oficiales iraníes y no han sido verificadas de forma independiente por otras partes.",
+          "why": "Si se confirma, sería una pérdida importante de un asesor central de la cúpula iraní en esta ronda de ataques, y mostraría que los ataques han alcanzado el círculo de decisión en torno al líder supremo.",
+          "tags": [
+            "Irán",
+            "Saeed Jalili",
+            "Estados Unidos",
+            "Israel"
+          ]
+        },
+        "fr": {
+          "title": "La BBC rapporte que la télévision d'État iranienne affirme que le conseiller principal du guide suprême et ancien négociateur nucléaire en chef Saeed Jalili a été tué dans une attaque américano-israélienne",
+          "location": "Iran · Téhéran",
+          "summary": "La BBC a rapporté que la télévision d'État iranienne a affirmé que Saeed Jalili, conseiller principal du guide suprême iranien et ancien négociateur nucléaire en chef, a été tué dans une attaque américano-israélienne. Al Jazeera, citant des médias d'État iraniens, a dit que Jalili a été tué avec sa famille dans une attaque américano-israélienne. Jalili a longtemps représenté l'Iran dans les négociations nucléaires, puis est devenu conseiller principal du guide suprême ; il est une figure importante du camp conservateur iranien. Les informations sur sa mort proviennent pour l'instant des médias officiels iraniens et n'ont pas été vérifiées de manière indépendante par d'autres parties.",
+          "why": "Si cela est confirmé, ce serait une perte majeure d'un conseiller central de la haute direction iranienne dans cette série de frappes, montrant que les attaques ont atteint le cercle de décision autour du guide suprême.",
+          "tags": [
+            "Iran",
+            "Saeed Jalili",
+            "États-Unis",
+            "Israël"
+          ]
+        },
+        "ar": {
+          "title": "بي بي سي: التلفزيون الرسمي الإيراني يقول إن سعيد جليلي، كبير مستشاري المرشد الأعلى وكبير المفاوضين النوويين السابق، قُتل في هجوم أمريكي إسرائيلي",
+          "location": "إيران · طهران",
+          "summary": "ذكرت بي بي سي أن التلفزيون الرسمي الإيراني قال إن سعيد جليلي، كبير مستشاري المرشد الأعلى الإيراني وكبير المفاوضين النوويين السابق، قُتل في هجوم أمريكي إسرائيلي. وذكرت الجزيرة نقلاً عن وسائل إعلام رسمية إيرانية أن جليلي قُتل مع أسرته في هجوم أمريكي إسرائيلي. وقد مثّل جليلي إيران طويلاً في المفاوضات النووية، ثم أصبح كبيراً لمستشاري المرشد الأعلى، وهو شخصية مهمة في المعسكر المحافظ الإيراني. وتأتي أنباء مقتله حالياً من وسائل الإعلام الرسمية الإيرانية، ولم تتحقق منها أطراف أخرى بشكل مستقل.",
+          "why": "إذا تأكد ذلك، فستكون خسارة كبيرة لمستشار محوري في القيادة العليا الإيرانية في هذه الجولة من الضربات، وستظهر أن الضربات طالت دائرة القرار المحيطة بالمرشد الأعلى.",
+          "tags": [
+            "إيران",
+            "سعيد جليلي",
+            "الولايات المتحدة",
+            "إسرائيل"
+          ]
+        },
+        "ja": {
+          "title": "BBC、イラン国営テレビが最高指導者の上級顧問で元首席核交渉官のサイード・ジャリーリー氏が米イスラエルの攻撃で死亡したと報じたと伝える",
+          "location": "イラン · テヘラン",
+          "summary": "BBCは、イラン国営テレビが、イラン最高指導者の上級顧問で元首席核交渉官のサイード・ジャリーリー氏が米イスラエルの攻撃で死亡したと伝えた、と報じた。アルジャジーラはイラン国営メディアを引用し、ジャリーリー氏が家族とともに米イスラエルの攻撃で亡くなったと伝えた。ジャリーリー氏は長く核交渉でイランを代表し、その後最高指導者の上級顧問を務め、イラン保守陣営の重要人物である。死亡に関する情報は現時点ではイランの公式メディアによるもので、他の方面による独自の確認はされていない。",
+          "why": "確認されれば、今回の攻撃でイラン最高指導部の中核顧問が失われた重大な損失となり、攻撃が最高指導者周辺の意思決定層に及んだことを示す。",
+          "tags": [
+            "イラン",
+            "サイード・ジャリーリー",
+            "米国",
+            "イスラエル"
+          ]
+        },
+        "ko": {
+          "title": "BBC, 이란 국영TV가 최고지도자 고위 고문이자 전 수석 핵협상가인 사이드 잘릴리가 미국·이스라엘 공격으로 숨졌다고 보도했다고 전해",
+          "location": "이란 · 테헤란",
+          "summary": "BBC는 이란 국영TV가 이란 최고지도자의 고위 고문이자 전 수석 핵협상가인 사이드 잘릴리가 미국·이스라엘 공격으로 숨졌다고 전했다고 보도했다. 알자지라는 이란 국영 매체를 인용해 잘릴리가 가족과 함께 미국·이스라엘 공격으로 숨졌다고 전했다. 잘릴리는 오랫동안 핵협상에서 이란을 대표했고, 이후 최고지도자의 고위 고문을 지낸 이란 보수 진영의 주요 인물이다. 사망 소식은 현재 이란 공식 매체에서 나온 것이며, 다른 측의 독립적인 확인은 이뤄지지 않았다.",
+          "why": "확인된다면 이번 공격에서 이란 최고 지도부의 핵심 고문을 잃는 중대한 손실이 되며, 공격이 최고지도자 주변의 의사결정권까지 미쳤음을 보여 준다.",
+          "tags": [
+            "이란",
+            "사이드 잘릴리",
+            "미국",
+            "이스라엘"
+          ]
+        },
+        "id": {
+          "title": "BBC melaporkan televisi pemerintah Iran mengatakan penasihat senior pemimpin tertinggi dan mantan kepala perunding nuklir Saeed Jalili tewas dalam serangan AS-Israel",
+          "location": "Iran · Teheran",
+          "summary": "BBC melaporkan bahwa televisi pemerintah Iran mengatakan Saeed Jalili, penasihat senior pemimpin tertinggi Iran dan mantan kepala perunding nuklir, tewas dalam serangan AS-Israel. Al Jazeera, mengutip media pemerintah Iran, mengatakan Jalili tewas bersama keluarganya dalam serangan AS-Israel. Jalili lama mewakili Iran dalam perundingan nuklir dan kemudian menjadi penasihat senior pemimpin tertinggi, serta merupakan tokoh penting kubu konservatif Iran. Kabar kematiannya saat ini berasal dari media resmi Iran dan belum diverifikasi secara independen oleh pihak lain.",
+          "why": "Jika dikonfirmasi, ini akan menjadi kehilangan besar seorang penasihat inti di pucuk kepemimpinan Iran dalam putaran serangan ini, dan menunjukkan bahwa serangan telah menjangkau lingkaran pengambilan keputusan di sekitar pemimpin tertinggi.",
+          "tags": [
+            "Iran",
+            "Saeed Jalili",
+            "Amerika Serikat",
+            "Israel"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊朗",
+        "美国",
+        "炸弹之母",
+        "霍尔木兹海峡"
+      ],
+      "why": "本轮冲突中首次报道使用美军最大的非核炸弹，显示打击烈度上升，且目标位于关键能源通道霍尔木兹海峡附近。",
+      "id": "2139195458060788120",
+      "title": "【伊朗·霍尔木兹海峡】美联社报道，美国军方称已向霍尔木兹海峡一座伊朗岛屿投下被称为“炸弹之母”的巨型炸弹",
+      "location": "伊朗·霍尔木兹海峡",
+      "summary": "美联社报道，美国军方表示已向霍尔木兹海峡的一座伊朗岛屿投下被称为“炸弹之母”的巨型炸弹。新华社援引美国官员并据美国有线电视新闻网报道，美军周六在对伊朗的打击中使用了GBU-43/B大型空爆炸弹，这是本轮冲突中首次报道使用该型弹药。该弹重约9800公斤，是美国武库中最大的非核武器，由C-130运输机投放，在空中引爆以形成大范围冲击波；它不同于用于钻地的GBU-57。此前唯一一次实战使用是在2017年4月打击阿富汗的伊斯兰国隧道。新华社称，周六打击的具体目标尚未公开确认。",
+      "publishedAt": "2027-01-02T12:05:00+08:00",
+      "url": "https://x.com/AP/status/2139195458060788120",
+      "lat": 26.5667,
+      "lng": 56.25,
+      "i18n": {
+        "en": {
+          "title": "AP reports the U.S. military says it dropped the bomb dubbed the \"mother of all bombs\" on an Iranian island in the Strait of Hormuz",
+          "location": "Iran · Strait of Hormuz",
+          "summary": "The Associated Press reported that the U.S. military said it had dropped what is dubbed the \"mother of all bombs\" on an Iranian island in the Strait of Hormuz. Xinhua, citing U.S. officials and CNN, reported that the U.S. military used the GBU-43/B Massive Ordnance Air Blast bomb in strikes on Iran on Saturday, the first reported use of the weapon in the current conflict. The bomb weighs about 9,800 kilograms and is the largest non-nuclear weapon in the U.S. arsenal; it is dropped from a C-130 transport aircraft and detonates in the air to create a wide blast wave, unlike the GBU-57, which is designed to penetrate underground targets. Its only previous combat use was against an Islamic State tunnel complex in Afghanistan in April 2017. Xinhua said the specific target of Saturday's strike had not yet been publicly confirmed.",
+          "why": "The first reported use in this conflict of the largest non-nuclear bomb in the U.S. arsenal shows the strikes are intensifying, and the target is near the Strait of Hormuz, a key energy route.",
+          "tags": [
+            "Iran",
+            "United States",
+            "Mother of All Bombs",
+            "Strait of Hormuz"
+          ]
+        },
+        "hi": {
+          "title": "एपी के अनुसार अमेरिकी सेना ने कहा कि उसने होर्मुज जलडमरूमध्य के एक ईरानी द्वीप पर \"सभी बमों की माँ\" कहा जाने वाला विशाल बम गिराया",
+          "location": "ईरान · होर्मुज जलडमरूमध्य",
+          "summary": "एसोसिएटेड प्रेस ने बताया कि अमेरिकी सेना ने कहा कि उसने होर्मुज जलडमरूमध्य के एक ईरानी द्वीप पर \"सभी बमों की माँ\" कहा जाने वाला बम गिराया है। शिन्हुआ ने अमेरिकी अधिकारियों और सीएनएन के हवाले से बताया कि अमेरिकी सेना ने शनिवार को ईरान पर हमलों में GBU-43/B विशाल वायु-विस्फोट बम का इस्तेमाल किया, और मौजूदा संघर्ष में इस हथियार के इस्तेमाल की यह पहली रिपोर्ट है। इस बम का वजन लगभग 9,800 किलोग्राम है और यह अमेरिकी शस्त्रागार का सबसे बड़ा गैर-परमाणु हथियार है; इसे C-130 परिवहन विमान से गिराया जाता है और यह हवा में फटकर व्यापक विस्फोट लहर पैदा करता है, जबकि GBU-57 भूमिगत लक्ष्यों को भेदने के लिए बना है। इसका पिछला एकमात्र युद्धक उपयोग अप्रैल 2017 में अफगानिस्तान में इस्लामिक स्टेट की सुरंगों के खिलाफ हुआ था। शिन्हुआ ने कहा कि शनिवार के हमले का विशिष्ट लक्ष्य अभी सार्वजनिक रूप से पुष्ट नहीं हुआ है।",
+          "why": "इस संघर्ष में अमेरिकी शस्त्रागार के सबसे बड़े गैर-परमाणु बम के इस्तेमाल की पहली रिपोर्ट दिखाती है कि हमले तेज हो रहे हैं, और लक्ष्य प्रमुख ऊर्जा मार्ग होर्मुज जलडमरूमध्य के पास है।",
+          "tags": [
+            "ईरान",
+            "अमेरिका",
+            "सभी बमों की माँ",
+            "होर्मुज जलडमरूमध्य"
+          ]
+        },
+        "es": {
+          "title": "AP informa de que el ejército de Estados Unidos dice que lanzó la bomba apodada \"madre de todas las bombas\" sobre una isla iraní en el estrecho de Ormuz",
+          "location": "Irán · Estrecho de Ormuz",
+          "summary": "Associated Press informó de que el ejército de Estados Unidos dijo que había lanzado la bomba apodada \"madre de todas las bombas\" sobre una isla iraní en el estrecho de Ormuz. Xinhua, citando a funcionarios estadounidenses y a CNN, informó de que el ejército estadounidense usó la bomba de explosión aérea masiva GBU-43/B en los ataques contra Irán del sábado, el primer uso informado de esa arma en el conflicto actual. La bomba pesa unos 9.800 kilogramos y es el arma no nuclear más grande del arsenal estadounidense; se lanza desde un avión de transporte C-130 y detona en el aire para generar una onda expansiva amplia, a diferencia de la GBU-57, diseñada para penetrar objetivos subterráneos. Su único uso previo en combate fue contra un complejo de túneles del Estado Islámico en Afganistán en abril de 2017. Xinhua dijo que el objetivo concreto del ataque del sábado aún no se había confirmado públicamente.",
+          "why": "El primer uso informado en este conflicto de la mayor bomba no nuclear del arsenal estadounidense muestra que los ataques se están intensificando, y el objetivo está cerca del estrecho de Ormuz, una ruta energética clave.",
+          "tags": [
+            "Irán",
+            "Estados Unidos",
+            "Madre de todas las bombas",
+            "Estrecho de Ormuz"
+          ]
+        },
+        "fr": {
+          "title": "L'AP rapporte que l'armée américaine dit avoir largué la bombe surnommée « mère de toutes les bombes » sur une île iranienne dans le détroit d'Ormuz",
+          "location": "Iran · Détroit d'Ormuz",
+          "summary": "L'Associated Press a rapporté que l'armée américaine a dit avoir largué la bombe surnommée « mère de toutes les bombes » sur une île iranienne dans le détroit d'Ormuz. Xinhua, citant des responsables américains et CNN, a rapporté que l'armée américaine a utilisé la bombe à souffle GBU-43/B lors des frappes contre l'Iran samedi, première utilisation signalée de cette arme dans le conflit actuel. La bombe pèse environ 9 800 kilogrammes et est la plus grande arme non nucléaire de l'arsenal américain ; elle est larguée depuis un avion de transport C-130 et explose en l'air pour produire une onde de choc étendue, contrairement à la GBU-57, conçue pour pénétrer des cibles souterraines. Sa seule utilisation antérieure au combat visait un complexe de tunnels de l'État islamique en Afghanistan en avril 2017. Xinhua a indiqué que la cible précise de la frappe de samedi n'avait pas encore été confirmée publiquement.",
+          "why": "La première utilisation signalée dans ce conflit de la plus grande bombe non nucléaire de l'arsenal américain montre que les frappes s'intensifient, et la cible se trouve près du détroit d'Ormuz, une route énergétique clé.",
+          "tags": [
+            "Iran",
+            "États-Unis",
+            "Mère de toutes les bombes",
+            "Détroit d'Ormuz"
+          ]
+        },
+        "ar": {
+          "title": "أسوشيتد برس: الجيش الأمريكي يقول إنه ألقى القنبلة الملقبة بـ\"أم القنابل\" على جزيرة إيرانية في مضيق هرمز",
+          "location": "إيران · مضيق هرمز",
+          "summary": "ذكرت أسوشيتد برس أن الجيش الأمريكي قال إنه ألقى ما يُلقب بـ\"أم القنابل\" على جزيرة إيرانية في مضيق هرمز. وذكرت شينخوا نقلاً عن مسؤولين أمريكيين وعن سي إن إن أن الجيش الأمريكي استخدم قنبلة GBU-43/B الضخمة ذات الانفجار الجوي في الضربات على إيران يوم السبت، وهي أول مرة يُعلن فيها استخدام هذا السلاح في الصراع الحالي. وتزن القنبلة نحو 9800 كيلوغرام، وهي أكبر سلاح غير نووي في الترسانة الأمريكية؛ وتُلقى من طائرة النقل C-130 وتنفجر في الجو لتوليد موجة صدمية واسعة، بخلاف GBU-57 المصممة لاختراق الأهداف تحت الأرض. وكان استخدامها القتالي السابق الوحيد ضد مجمع أنفاق لتنظيم الدولة الإسلامية في أفغانستان في أبريل 2017. وقالت شينخوا إن الهدف المحدد لضربة السبت لم يتأكد علناً بعد.",
+          "why": "أول استخدام معلن في هذا الصراع لأكبر قنبلة غير نووية في الترسانة الأمريكية يظهر أن الضربات تتصاعد، والهدف يقع قرب مضيق هرمز، وهو ممر طاقة رئيسي.",
+          "tags": [
+            "إيران",
+            "الولايات المتحدة",
+            "أم القنابل",
+            "مضيق هرمز"
+          ]
+        },
+        "ja": {
+          "title": "AP通信、米軍がホルムズ海峡のイランの島に「すべての爆弾の母」と呼ばれる大型爆弾を投下したと発表したと報道",
+          "location": "イラン · ホルムズ海峡",
+          "summary": "AP通信は、米軍がホルムズ海峡にあるイランの島に「すべての爆弾の母」と呼ばれる爆弾を投下したと発表した、と報じた。新華社は米国当局者とCNNを引用し、米軍が土曜日のイラン攻撃でGBU-43/B大型燃料気化爆弾を使用し、今回の紛争でこの兵器の使用が報じられたのは初めてだとした。この爆弾の重量は約9800キログラムで、米軍が保有する最大の非核兵器である。C-130輸送機から投下され、空中で爆発して広範囲に爆風を生じさせる。地下目標を貫くために設計されたGBU-57とは異なる。これまでの唯一の実戦使用は、2017年4月にアフガニスタンのイスラム国のトンネル網を攻撃した時だった。新華社は、土曜日の攻撃の具体的な目標はまだ公に確認されていないと伝えた。",
+          "why": "今回の紛争で米軍最大の非核爆弾の使用が初めて報じられたことは攻撃の激しさが増していることを示し、目標は重要なエネルギー航路であるホルムズ海峡の近くにある。",
+          "tags": [
+            "イラン",
+            "米国",
+            "すべての爆弾の母",
+            "ホルムズ海峡"
+          ]
+        },
+        "ko": {
+          "title": "AP, 미군이 호르무즈 해협의 이란 섬에 '모든 폭탄의 어머니'로 불리는 대형 폭탄을 투하했다고 밝혀",
+          "location": "이란 · 호르무즈 해협",
+          "summary": "AP통신은 미군이 호르무즈 해협의 이란 섬에 '모든 폭탄의 어머니'로 불리는 폭탄을 투하했다고 밝혔다고 보도했다. 신화통신은 미국 관리들과 CNN을 인용해, 미군이 토요일 이란 공격에서 GBU-43/B 대형 공중폭발탄을 사용했으며, 이번 분쟁에서 이 무기의 사용이 보도된 것은 처음이라고 전했다. 이 폭탄은 무게가 약 9800킬로그램으로 미국이 보유한 가장 큰 비핵 무기이며, C-130 수송기에서 투하돼 공중에서 폭발해 넓은 폭풍파를 만든다. 지하 목표를 관통하도록 설계된 GBU-57과는 다르다. 이전의 유일한 실전 사용은 2017년 4월 아프가니스탄의 이슬람국가 터널 단지를 공격했을 때였다. 신화통신은 토요일 공격의 구체적 목표는 아직 공개적으로 확인되지 않았다고 전했다.",
+          "why": "이번 분쟁에서 미국 최대 비핵 폭탄의 사용이 처음 보도된 것은 공격 강도가 높아지고 있음을 보여 주며, 목표는 핵심 에너지 통로인 호르무즈 해협 인근이다.",
+          "tags": [
+            "이란",
+            "미국",
+            "모든 폭탄의 어머니",
+            "호르무즈 해협"
+          ]
+        },
+        "id": {
+          "title": "AP melaporkan militer AS mengatakan telah menjatuhkan bom yang dijuluki \"ibu segala bom\" di sebuah pulau Iran di Selat Hormuz",
+          "location": "Iran · Selat Hormuz",
+          "summary": "Associated Press melaporkan bahwa militer AS mengatakan telah menjatuhkan bom yang dijuluki \"ibu segala bom\" di sebuah pulau Iran di Selat Hormuz. Xinhua, mengutip pejabat AS dan CNN, melaporkan bahwa militer AS menggunakan bom ledakan udara besar GBU-43/B dalam serangan terhadap Iran pada Sabtu, penggunaan pertama yang dilaporkan atas senjata itu dalam konflik saat ini. Bom itu berbobot sekitar 9.800 kilogram dan merupakan senjata non-nuklir terbesar dalam persenjataan AS; bom itu dijatuhkan dari pesawat angkut C-130 dan meledak di udara untuk menghasilkan gelombang kejut yang luas, berbeda dari GBU-57 yang dirancang menembus sasaran bawah tanah. Satu-satunya penggunaan tempur sebelumnya adalah terhadap kompleks terowongan Negara Islam di Afghanistan pada April 2017. Xinhua mengatakan sasaran spesifik serangan Sabtu belum dikonfirmasi secara publik.",
+          "why": "Penggunaan pertama yang dilaporkan dalam konflik ini atas bom non-nuklir terbesar milik AS menunjukkan serangan semakin intensif, dan sasarannya berada dekat Selat Hormuz, jalur energi utama.",
+          "tags": [
+            "Iran",
+            "Amerika Serikat",
+            "Ibu segala bom",
+            "Selat Hormuz"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊朗",
+        "福尔多",
+        "核设施",
+        "美国"
+      ],
+      "why": "福尔多若遭打击，意味着本轮行动直接指向伊朗核计划的关键设施，可能影响核问题前景和地区升级风险。",
+      "id": "2139208315775160720",
+      "title": "【伊朗·福尔多】美联社报道，伊朗原子能组织称福尔多核设施在美以袭击中遭到打击",
+      "location": "伊朗·福尔多",
+      "summary": "美联社报道，伊朗原子能组织称，福尔多核设施在美以袭击中遭到打击。半岛电视台援引伊朗国家媒体报道，伊朗原子能组织说美国和以色列攻击了福尔多核设施。福尔多是伊朗建在山体中的铀浓缩设施，长期是外界关注伊朗核计划时的核心目标之一。目前公开报道主要是伊朗方面对遇袭的说法，设施受损程度尚未得到独立确认。",
+      "publishedAt": "2027-01-02T12:05:00+08:00",
+      "url": "https://x.com/AP/status/2139208315775160720",
+      "lat": 34.8846,
+      "lng": 50.9958,
+      "i18n": {
+        "en": {
+          "title": "AP reports Iran's Atomic Energy Organization says the Fordow nuclear facility was struck in a U.S.-Israeli attack",
+          "location": "Iran · Fordow",
+          "summary": "The Associated Press reported that Iran's Atomic Energy Organization said the nuclear facility at Fordow was struck in a U.S.-Israeli attack. Al Jazeera, citing Iranian state media, reported that Iran's Atomic Energy Organization said the United States and Israel had attacked the Fordow nuclear facility. Fordow is an Iranian uranium enrichment facility built into a mountain and has long been one of the core sites watched in connection with Iran's nuclear program. Public reports so far are mainly Iran's account that the site was hit, and the extent of any damage has not been independently confirmed.",
+          "why": "If Fordow was struck, this round of operations is aimed directly at a key facility in Iran's nuclear program, which could affect the outlook for the nuclear issue and the risk of regional escalation.",
+          "tags": [
+            "Iran",
+            "Fordow",
+            "Nuclear facility",
+            "United States"
+          ]
+        },
+        "hi": {
+          "title": "एपी के अनुसार ईरान के परमाणु ऊर्जा संगठन ने कहा कि फोर्डो परमाणु सुविधा अमेरिकी-इज़राइली हमले में निशाना बनी",
+          "location": "ईरान · फोर्डो",
+          "summary": "एसोसिएटेड प्रेस ने बताया कि ईरान के परमाणु ऊर्जा संगठन ने कहा कि फोर्डो स्थित परमाणु सुविधा अमेरिकी-इज़राइली हमले में निशाना बनी। अल जज़ीरा ने ईरानी सरकारी मीडिया के हवाले से बताया कि ईरान के परमाणु ऊर्जा संगठन ने कहा कि अमेरिका और इज़राइल ने फोर्डो परमाणु सुविधा पर हमला किया। फोर्डो पहाड़ के भीतर बना ईरान का यूरेनियम संवर्धन स्थल है और लंबे समय से ईरान के परमाणु कार्यक्रम से जुड़े प्रमुख ठिकानों में रहा है। अब तक की सार्वजनिक रिपोर्टें मुख्य रूप से ईरान का यह कहना है कि स्थल पर हमला हुआ, और किसी नुकसान की सीमा स्वतंत्र रूप से पुष्ट नहीं हुई है।",
+          "why": "यदि फोर्डो पर हमला हुआ है, तो इस दौर की कार्रवाई सीधे ईरान के परमाणु कार्यक्रम की एक प्रमुख सुविधा की ओर है, जिससे परमाणु मुद्दे की दिशा और क्षेत्रीय तनाव बढ़ने का जोखिम प्रभावित हो सकता है।",
+          "tags": [
+            "ईरान",
+            "फोर्डो",
+            "परमाणु सुविधा",
+            "अमेरिका"
+          ]
+        },
+        "es": {
+          "title": "AP informa de que la Organización de Energía Atómica de Irán dice que la instalación nuclear de Fordow fue atacada en un ataque de Estados Unidos e Israel",
+          "location": "Irán · Fordow",
+          "summary": "Associated Press informó de que la Organización de Energía Atómica de Irán dijo que la instalación nuclear de Fordow fue atacada en un ataque de Estados Unidos e Israel. Al Jazeera, citando medios estatales iraníes, informó de que la Organización de Energía Atómica de Irán dijo que Estados Unidos e Israel habían atacado la instalación nuclear de Fordow. Fordow es una instalación iraní de enriquecimiento de uranio construida dentro de una montaña y ha sido durante mucho tiempo uno de los sitios centrales observados en relación con el programa nuclear de Irán. Los informes públicos hasta ahora son principalmente la versión iraní de que el sitio fue alcanzado, y el alcance de cualquier daño no ha sido confirmado de forma independiente.",
+          "why": "Si Fordow fue atacada, esta ronda de operaciones apunta directamente a una instalación clave del programa nuclear de Irán, lo que podría afectar las perspectivas del asunto nuclear y el riesgo de escalada regional.",
+          "tags": [
+            "Irán",
+            "Fordow",
+            "Instalación nuclear",
+            "Estados Unidos"
+          ]
+        },
+        "fr": {
+          "title": "L'AP rapporte que l'Organisation iranienne de l'énergie atomique dit que l'installation nucléaire de Fordow a été frappée lors d'une attaque américano-israélienne",
+          "location": "Iran · Fordow",
+          "summary": "L'Associated Press a rapporté que l'Organisation iranienne de l'énergie atomique a dit que l'installation nucléaire de Fordow avait été frappée lors d'une attaque américano-israélienne. Al Jazeera, citant des médias d'État iraniens, a rapporté que l'Organisation iranienne de l'énergie atomique a dit que les États-Unis et Israël avaient attaqué l'installation nucléaire de Fordow. Fordow est une installation iranienne d'enrichissement d'uranium construite dans une montagne et figure depuis longtemps parmi les sites centraux suivis au sujet du programme nucléaire iranien. Les informations publiques disponibles sont surtout la version iranienne selon laquelle le site a été touché, et l'ampleur d'éventuels dégâts n'a pas été confirmée de manière indépendante.",
+          "why": "Si Fordow a été frappée, cette série d'opérations vise directement une installation clé du programme nucléaire iranien, ce qui pourrait affecter les perspectives du dossier nucléaire et le risque d'escalade régionale.",
+          "tags": [
+            "Iran",
+            "Fordow",
+            "Installation nucléaire",
+            "États-Unis"
+          ]
+        },
+        "ar": {
+          "title": "أسوشيتد برس: منظمة الطاقة الذرية الإيرانية تقول إن منشأة فوردو النووية تعرضت لضربة في هجوم أمريكي إسرائيلي",
+          "location": "إيران · فوردو",
+          "summary": "ذكرت أسوشيتد برس أن منظمة الطاقة الذرية الإيرانية قالت إن المنشأة النووية في فوردو تعرضت لضربة في هجوم أمريكي إسرائيلي. وذكرت الجزيرة نقلاً عن وسائل إعلام رسمية إيرانية أن منظمة الطاقة الذرية الإيرانية قالت إن الولايات المتحدة وإسرائيل هاجمتا منشأة فوردو النووية. وفوردو منشأة إيرانية لتخصيب اليورانيوم بُنيت داخل جبل، وكانت منذ وقت طويل أحد المواقع المحورية التي يجري تتبعها في ما يتصل بالبرنامج النووي الإيراني. والتقارير العلنية حتى الآن هي أساساً الرواية الإيرانية بأن الموقع تعرض للضرب، ولم يتأكد حجم أي أضرار بشكل مستقل.",
+          "why": "إذا تعرضت فوردو لضربة، فإن هذه الجولة من العمليات تستهدف مباشرة منشأة رئيسية في البرنامج النووي الإيراني، وقد يؤثر ذلك في آفاق الملف النووي وفي خطر التصعيد الإقليمي.",
+          "tags": [
+            "إيران",
+            "فوردو",
+            "منشأة نووية",
+            "الولايات المتحدة"
+          ]
+        },
+        "ja": {
+          "title": "AP通信、イラン原子力庁がフォルドゥの核施設が米イスラエルの攻撃で打撃を受けたと発表したと報道",
+          "location": "イラン · フォルドゥ",
+          "summary": "AP通信は、イラン原子力庁がフォルドゥの核施設が米イスラエルの攻撃で打撃を受けたと述べた、と報じた。アルジャジーラはイラン国営メディアを引用し、イラン原子力庁が米国とイスラエルがフォルドゥの核施設を攻撃したと述べた、と報じた。フォルドゥは山中に建設されたイランのウラン濃縮施設で、イランの核計画に関連して長く注目されてきた中心的な施設の一つである。これまでの公開情報は主に、施設が攻撃されたというイラン側の説明であり、被害の程度は独自に確認されていない。",
+          "why": "フォルドゥが攻撃されたのであれば、今回の作戦はイランの核計画の重要施設を直接狙ったことになり、核問題の先行きと地域のエスカレーションのリスクに影響しうる。",
+          "tags": [
+            "イラン",
+            "フォルドゥ",
+            "核施設",
+            "米国"
+          ]
+        },
+        "ko": {
+          "title": "AP, 이란 원자력기구가 포르도 핵시설이 미국·이스라엘 공격으로 타격받았다고 밝혔다고 보도",
+          "location": "이란 · 포르도",
+          "summary": "AP통신은 이란 원자력기구가 포르도의 핵시설이 미국·이스라엘 공격으로 타격받았다고 밝혔다고 보도했다. 알자지라는 이란 국영 매체를 인용해, 이란 원자력기구가 미국과 이스라엘이 포르도 핵시설을 공격했다고 말했다고 전했다. 포르도는 산속에 건설된 이란의 우라늄 농축 시설로, 이란 핵 프로그램과 관련해 오랫동안 주목받아 온 핵심 시설 가운데 하나다. 지금까지 공개된 보도는 주로 시설이 공격받았다는 이란 측 설명이며, 피해 규모는 독립적으로 확인되지 않았다.",
+          "why": "포르도가 공격받았다면 이번 작전은 이란 핵 프로그램의 핵심 시설을 직접 겨냥한 것이어서, 핵 문제의 전망과 지역 확전 위험에 영향을 줄 수 있다.",
+          "tags": [
+            "이란",
+            "포르도",
+            "핵시설",
+            "미국"
+          ]
+        },
+        "id": {
+          "title": "AP melaporkan Organisasi Energi Atom Iran mengatakan fasilitas nuklir Fordow terkena serangan AS-Israel",
+          "location": "Iran · Fordow",
+          "summary": "Associated Press melaporkan bahwa Organisasi Energi Atom Iran mengatakan fasilitas nuklir di Fordow terkena serangan AS-Israel. Al Jazeera, mengutip media pemerintah Iran, melaporkan bahwa Organisasi Energi Atom Iran mengatakan Amerika Serikat dan Israel telah menyerang fasilitas nuklir Fordow. Fordow adalah fasilitas pengayaan uranium Iran yang dibangun di dalam gunung dan telah lama menjadi salah satu lokasi inti yang dipantau terkait program nuklir Iran. Laporan publik sejauh ini terutama merupakan keterangan Iran bahwa situs itu terkena serangan, dan tingkat kerusakan belum dikonfirmasi secara independen.",
+          "why": "Jika Fordow terkena serangan, putaran operasi ini langsung mengarah ke fasilitas kunci program nuklir Iran, yang dapat memengaruhi prospek isu nuklir dan risiko eskalasi regional.",
+          "tags": [
+            "Iran",
+            "Fordow",
+            "Fasilitas nuklir",
+            "Amerika Serikat"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "卡塔尔",
+        "伊朗",
+        "拦截",
+        "海湾"
+      ],
+      "why": "战事外溢到海湾国家，即使卡塔尔称居民区未受损，也显示地区防空和能源枢纽面临连带风险。",
+      "id": "2139207328566268327",
+      "title": "【卡塔尔·多哈】半岛电视台报道，卡塔尔内政部称成功拦截针对该国的袭击，居民区没有人员受伤或物质损失",
+      "location": "卡塔尔·多哈",
+      "summary": "半岛电视台报道，卡塔尔内政部称，在成功拦截针对该国的袭击后，居民区没有人员受伤，也没有物质损失。此前，卡塔尔国防部表示武装部队正在拦截“敌对空中攻击”，并敦促居民遵循安全指示。这些拦截发生在美以对伊朗发动新一轮打击、伊朗伊斯兰革命卫队宣布向美国和以色列目标发射导弹和无人机之后。卡塔尔方面没有在上述通报中说明袭击来源。",
+      "publishedAt": "2027-01-02T12:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2139207328566268327",
+      "lat": 25.2854,
+      "lng": 51.531,
+      "i18n": {
+        "en": {
+          "title": "Al Jazeera reports Qatar's Interior Ministry says attacks targeting the country were successfully intercepted, with no injuries or material damage in residential areas",
+          "location": "Qatar · Doha",
+          "summary": "Al Jazeera reported that Qatar's Ministry of Interior said no injuries or material damage were recorded in residential areas following the successful interception of attacks targeting the country. Earlier, Qatar's Ministry of Defence said the country's armed forces were intercepting \"hostile air attacks\" and urged residents to follow safety instructions. The interceptions came after the United States and Israel launched a new wave of strikes on Iran and Iran's Islamic Revolutionary Guard Corps announced missile and drone attacks against U.S. and Israeli targets. Qatar did not identify the source of the attacks in those statements.",
+          "why": "The fighting is spilling into Gulf states, and even if Qatar says residential areas were not damaged, it shows regional air defenses and energy hubs face knock-on risks.",
+          "tags": [
+            "Qatar",
+            "Iran",
+            "Interception",
+            "Gulf"
+          ]
+        },
+        "hi": {
+          "title": "अल जज़ीरा के अनुसार कतर के गृह मंत्रालय ने कहा कि देश को निशाना बनाने वाले हमले सफलतापूर्वक रोके गए, आवासीय क्षेत्रों में कोई चोट या भौतिक नुकसान नहीं हुआ",
+          "location": "कतर · दोहा",
+          "summary": "अल जज़ीरा ने बताया कि कतर के गृह मंत्रालय ने कहा कि देश को निशाना बनाने वाले हमलों को सफलतापूर्वक रोकने के बाद आवासीय क्षेत्रों में कोई चोट या भौतिक नुकसान दर्ज नहीं हुआ। इससे पहले कतर के रक्षा मंत्रालय ने कहा था कि देश के सशस्त्र बल \"शत्रुतापूर्ण हवाई हमलों\" को रोक रहे हैं और निवासियों से सुरक्षा निर्देशों का पालन करने को कहा था। ये अवरोधन तब हुए जब अमेरिका और इज़राइल ने ईरान पर हमलों की नई लहर शुरू की और ईरान की इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स ने अमेरिकी और इज़राइली ठिकानों के खिलाफ मिसाइल और ड्रोन हमलों की घोषणा की। कतर ने उन बयानों में हमलों के स्रोत का नाम नहीं बताया।",
+          "why": "लड़ाई खाड़ी देशों तक फैल रही है, और भले ही कतर कहे कि आवासीय क्षेत्रों को नुकसान नहीं हुआ, यह दिखाता है कि क्षेत्रीय हवाई रक्षा और ऊर्जा केंद्रों पर असर पड़ने का जोखिम है।",
+          "tags": [
+            "कतर",
+            "ईरान",
+            "अवरोधन",
+            "खाड़ी"
+          ]
+        },
+        "es": {
+          "title": "Al Jazeera informa de que el Ministerio del Interior de Catar dice que se interceptaron con éxito ataques contra el país, sin heridos ni daños materiales en zonas residenciales",
+          "location": "Catar · Doha",
+          "summary": "Al Jazeera informó de que el Ministerio del Interior de Catar dijo que no se registraron heridos ni daños materiales en zonas residenciales tras la interceptación exitosa de ataques dirigidos contra el país. Antes, el Ministerio de Defensa de Catar dijo que las fuerzas armadas estaban interceptando \"ataques aéreos hostiles\" e instó a los residentes a seguir las instrucciones de seguridad. Las interceptaciones ocurrieron después de que Estados Unidos e Israel lanzaran una nueva oleada de ataques contra Irán y de que el Cuerpo de la Guardia Revolucionaria Islámica de Irán anunciara ataques con misiles y drones contra objetivos estadounidenses e israelíes. Catar no identificó el origen de los ataques en esos comunicados.",
+          "why": "Los combates se están extendiendo a los países del Golfo, y aunque Catar diga que las zonas residenciales no sufrieron daños, muestra que las defensas aéreas regionales y los centros energéticos enfrentan riesgos indirectos.",
+          "tags": [
+            "Catar",
+            "Irán",
+            "Interceptación",
+            "Golfo"
+          ]
+        },
+        "fr": {
+          "title": "Al Jazeera rapporte que le ministère de l'Intérieur du Qatar dit que des attaques visant le pays ont été interceptées avec succès, sans blessés ni dégâts matériels dans les zones résidentielles",
+          "location": "Qatar · Doha",
+          "summary": "Al Jazeera a rapporté que le ministère de l'Intérieur du Qatar a dit qu'aucun blessé ni dégât matériel n'avait été enregistré dans les zones résidentielles après l'interception réussie d'attaques visant le pays. Plus tôt, le ministère de la Défense du Qatar avait dit que les forces armées interceptaient des « attaques aériennes hostiles » et avait exhorté les habitants à suivre les consignes de sécurité. Ces interceptions sont intervenues après que les États-Unis et Israël ont lancé une nouvelle vague de frappes contre l'Iran et après que le Corps des Gardiens de la révolution islamique d'Iran a annoncé des attaques de missiles et de drones contre des cibles américaines et israéliennes. Le Qatar n'a pas indiqué l'origine des attaques dans ces communiqués.",
+          "why": "Les combats débordent vers les pays du Golfe, et même si le Qatar dit que les zones résidentielles n'ont pas été endommagées, cela montre que les défenses aériennes régionales et les hubs énergétiques font face à des risques indirects.",
+          "tags": [
+            "Qatar",
+            "Iran",
+            "Interception",
+            "Golfe"
+          ]
+        },
+        "ar": {
+          "title": "الجزيرة: وزارة الداخلية القطرية تقول إن هجمات استهدفت البلاد اعتُرضت بنجاح، دون إصابات أو أضرار مادية في المناطق السكنية",
+          "location": "قطر · الدوحة",
+          "summary": "ذكرت الجزيرة أن وزارة الداخلية القطرية قالت إنه لم تُسجل إصابات أو أضرار مادية في المناطق السكنية بعد الاعتراض الناجح لهجمات استهدفت البلاد. وفي وقت سابق، قالت وزارة الدفاع القطرية إن القوات المسلحة تعترض \"هجمات جوية معادية\"، ودعت السكان إلى اتباع تعليمات السلامة. وجاءت عمليات الاعتراض بعد أن شنت الولايات المتحدة وإسرائيل موجة جديدة من الضربات على إيران، وبعد أن أعلن الحرس الثوري الإيراني إطلاق هجمات صاروخية ومسيّرة ضد أهداف أمريكية وإسرائيلية. ولم تحدد قطر مصدر الهجمات في تلك البيانات.",
+          "why": "القتال يمتد إلى دول الخليج، وحتى إن قالت قطر إن المناطق السكنية لم تتضرر، فإن ذلك يظهر أن الدفاعات الجوية الإقليمية ومراكز الطاقة تواجه مخاطر غير مباشرة.",
+          "tags": [
+            "قطر",
+            "إيران",
+            "اعتراض",
+            "الخليج"
+          ]
+        },
+        "ja": {
+          "title": "アルジャジーラ、カタール内務省が同国を狙った攻撃の迎撃に成功し、住宅地で負傷者や物的被害はなかったと発表したと報道",
+          "location": "カタール · ドーハ",
+          "summary": "アルジャジーラは、カタール内務省が、同国を狙った攻撃の迎撃に成功した後、住宅地で負傷者も物的被害も記録されなかったと述べた、と報じた。これに先立ち、カタール国防省は軍が「敵対的な空からの攻撃」を迎撃していると述べ、住民に安全指示に従うよう求めていた。これらの迎撃は、米国とイスラエルがイランへの新たな攻撃を始め、イランのイスラム革命防衛隊が米国とイスラエルの目標に対するミサイルとドローン攻撃を発表した後に起きた。カタールはこれらの発表で攻撃の出所を明らかにしていない。",
+          "why": "戦闘が湾岸諸国に波及しており、カタールが住宅地に被害はなかったとしても、地域の防空とエネルギー拠点が連鎖的なリスクにさらされていることを示す。",
+          "tags": [
+            "カタール",
+            "イラン",
+            "迎撃",
+            "湾岸"
+          ]
+        },
+        "ko": {
+          "title": "알자지라, 카타르 내무부가 카타르를 겨냥한 공격을 성공적으로 요격했으며 주거 지역에 인명 피해나 물적 피해는 없었다고 밝혀",
+          "location": "카타르 · 도하",
+          "summary": "알자지라는 카타르 내무부가 카타르를 겨냥한 공격을 성공적으로 요격한 뒤 주거 지역에서 인명 피해나 물적 피해가 기록되지 않았다고 밝혔다고 보도했다. 앞서 카타르 국방부는 군이 \"적대적 공중 공격\"을 요격하고 있다며 주민들에게 안전 지침을 따르라고 촉구했다. 이 요격은 미국과 이스라엘이 이란에 대한 새로운 공격 공세를 시작하고, 이란 이슬람혁명수비대가 미국과 이스라엘 목표에 대한 미사일·드론 공격을 발표한 뒤에 일어났다. 카타르는 해당 발표에서 공격의 출처를 밝히지 않았다.",
+          "why": "전투가 걸프 국가로 번지고 있으며, 카타르가 주거 지역 피해가 없었다고 하더라도 지역 방공망과 에너지 거점이 연쇄 위험에 놓여 있음을 보여 준다.",
+          "tags": [
+            "카타르",
+            "이란",
+            "요격",
+            "걸프"
+          ]
+        },
+        "id": {
+          "title": "Al Jazeera melaporkan Kementerian Dalam Negeri Qatar mengatakan serangan yang menargetkan negara itu berhasil dicegat, tanpa korban luka atau kerusakan material di kawasan permukiman",
+          "location": "Qatar · Doha",
+          "summary": "Al Jazeera melaporkan bahwa Kementerian Dalam Negeri Qatar mengatakan tidak ada korban luka atau kerusakan material yang tercatat di kawasan permukiman setelah keberhasilan mencegat serangan yang menargetkan negara itu. Sebelumnya, Kementerian Pertahanan Qatar mengatakan angkatan bersenjata sedang mencegat \"serangan udara bermusuhan\" dan mendesak warga mengikuti instruksi keselamatan. Pencegatan itu terjadi setelah Amerika Serikat dan Israel melancarkan gelombang serangan baru terhadap Iran dan Korps Garda Revolusi Islam Iran mengumumkan serangan rudal dan drone terhadap sasaran AS dan Israel. Qatar tidak menyebutkan sumber serangan dalam pernyataan-pernyataan itu.",
+          "why": "Pertempuran meluas ke negara-negara Teluk, dan meskipun Qatar mengatakan kawasan permukiman tidak rusak, hal itu menunjukkan pertahanan udara regional dan pusat energi menghadapi risiko ikutan.",
+          "tags": [
+            "Qatar",
+            "Iran",
+            "Pencegatan",
+            "Teluk"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "乌克兰",
+        "俄罗斯",
+        "停火",
+        "无人机"
+      ],
+      "why": "节日停火结束且双方互指大规模违规，意味着前线在2027年初仍处于持续交火，停火本身没有打开稳定的和谈窗口。",
+      "id": "2139210133355782291",
+      "title": "【乌克兰·基辅】乌克兰武装部队总参谋部称，为期48小时的新年停火第二阶段结束，期间记录俄方9775次违规",
+      "location": "乌克兰·基辅",
+      "summary": "乌克兰武装部队总参谋部称，新年停火的第二阶段于1月1日23时01分结束，持续48小时，覆盖乌克兰全境和各类武器。总参谋部称，期间俄罗斯没有发动导弹打击，也没有使用航空炸弹，但大量使用无人机、炮击阵地和居民点，并继续突击。乌方统计，从12月30日23时01分到1月1日23时01分，共记录俄方违反停火9775次，包括8068次无人机打击、1615次炮击和92次突击，造成16名平民死亡、44名平民受伤。总参谋部称，乌克兰国防军仅以对等、回应的方式行动。路透社此前报道，乌俄相互指责对方数千次违反新年停火，但双方都说自己严格遵守；这是美国推动结束战争所达成的三次节日停火中的第二次。",
+      "publishedAt": "2027-01-02T12:05:00+08:00",
+      "url": "https://x.com/GeneralStaffUA/status/2139210133355782291",
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "i18n": {
+        "en": {
+          "title": "Ukraine's General Staff says the second 48-hour stage of the New Year ceasefire has ended, with 9,775 Russian violations recorded during it",
+          "location": "Ukraine · Kyiv",
+          "summary": "Ukraine's General Staff said the second stage of the ceasefire regime ended on January 1 at 23:01, lasted 48 hours, applied throughout Ukraine and covered all types of weapons. The General Staff said Russia carried out no missile strikes and did not use aerial bombs during that time, but actively used unmanned aerial vehicles, shelled positions and settlements, and continued assault actions. Ukraine counted 9,775 violations of the ceasefire by Russia from 23:01 on December 30 to 23:01 on January 1, including 8,068 UAV strikes, 1,615 shelling attacks and 92 assault actions, killing 16 civilians and injuring another 44. The General Staff said Ukraine's Defence Forces acted only in a mirror manner and in response to enemy attacks. Reuters had earlier reported that Ukraine and Russia accused each other of violating the New Year truce thousands of times, while both said they were strictly observing it; it was the second of three holiday truces agreed in a U.S. push to end the war.",
+          "why": "The holiday ceasefire has ended with both sides alleging large-scale violations, meaning the front remains under sustained fire at the start of 2027 and the pause itself has not opened a stable window for talks.",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "Ceasefire",
+            "Drones"
+          ]
+        },
+        "hi": {
+          "title": "यूक्रेन के जनरल स्टाफ ने कहा कि नववर्ष युद्धविराम का 48 घंटे का दूसरा चरण समाप्त हो गया, इस दौरान रूस के 9,775 उल्लंघन दर्ज किए गए",
+          "location": "यूक्रेन · कीव",
+          "summary": "यूक्रेन के सशस्त्र बलों के जनरल स्टाफ ने कहा कि युद्धविराम व्यवस्था का दूसरा चरण 1 जनवरी को 23:01 पर समाप्त हुआ, यह 48 घंटे चला, पूरे यूक्रेन में लागू था और सभी प्रकार के हथियारों को कवर करता था। जनरल स्टाफ ने कहा कि इस दौरान रूस ने कोई मिसाइल हमला नहीं किया और हवाई बम इस्तेमाल नहीं किए, लेकिन ड्रोन का सक्रिय उपयोग किया, ठिकानों और बस्तियों पर गोलाबारी की और हमलावर कार्रवाई जारी रखी। यूक्रेन ने 30 दिसंबर 23:01 से 1 जनवरी 23:01 तक रूस द्वारा युद्धविराम के 9,775 उल्लंघन गिने, जिनमें 8,068 ड्रोन हमले, 1,615 गोलाबारी और 92 हमलावर कार्रवाइयां शामिल हैं, जिनसे 16 नागरिक मारे गए और 44 अन्य नागरिक घायल हुए। जनरल स्टाफ ने कहा कि यूक्रेन की रक्षा सेनाओं ने केवल जवाबी और समान रूप से कार्रवाई की। रॉयटर्स ने पहले बताया था कि यूक्रेन और रूस ने एक-दूसरे पर नववर्ष युद्धविराम के हजारों उल्लंघनों का आरोप लगाया, जबकि दोनों ने कहा कि वे इसका सख्ती से पालन कर रहे हैं; यह युद्ध समाप्त करने के अमेरिकी प्रयास में तय तीन छुट्टियों के युद्धविरामों में दूसरा था।",
+          "why": "छुट्टियों का युद्धविराम समाप्त हो गया है और दोनों पक्ष बड़े पैमाने पर उल्लंघन का आरोप लगा रहे हैं, जिसका अर्थ है कि 2027 की शुरुआत में मोर्चे पर लगातार गोलाबारी जारी है और इस विराम ने बातचीत के लिए स्थिर अवसर नहीं खोला।",
+          "tags": [
+            "यूक्रेन",
+            "रूस",
+            "युद्धविराम",
+            "ड्रोन"
+          ]
+        },
+        "es": {
+          "title": "El Estado Mayor de Ucrania dice que terminó la segunda etapa de 48 horas del alto el fuego de Año Nuevo, con 9.775 violaciones rusas registradas",
+          "location": "Ucrania · Kiev",
+          "summary": "El Estado Mayor de las Fuerzas Armadas de Ucrania dijo que la segunda etapa del régimen de alto el fuego terminó el 1 de enero a las 23:01, duró 48 horas, se aplicó en todo el territorio de Ucrania y abarcó todos los tipos de armas. El Estado Mayor dijo que Rusia no realizó ataques con misiles ni usó bombas aéreas en ese tiempo, pero usó activamente drones, bombardeó posiciones y localidades y continuó acciones de asalto. Ucrania contabilizó 9.775 violaciones rusas del alto el fuego desde las 23:01 del 30 de diciembre hasta las 23:01 del 1 de enero, incluidas 8.068 ataques con drones, 1.615 ataques de artillería y 92 acciones de asalto, que mataron a 16 civiles e hirieron a otros 44. El Estado Mayor dijo que las Fuerzas de Defensa de Ucrania actuaron solo de manera recíproca y en respuesta a ataques enemigos. Reuters había informado antes de que Ucrania y Rusia se acusaron mutuamente de violar miles de veces la tregua de Año Nuevo, aunque ambas dijeron que la observaban estrictamente; fue la segunda de tres treguas festivas acordadas en un impulso de Estados Unidos para poner fin a la guerra.",
+          "why": "El alto el fuego festivo terminó con ambas partes denunciando violaciones a gran escala, lo que significa que el frente sigue bajo fuego sostenido al inicio de 2027 y que la pausa no abrió por sí sola una ventana estable para negociar.",
+          "tags": [
+            "Ucrania",
+            "Rusia",
+            "Alto el fuego",
+            "Drones"
+          ]
+        },
+        "fr": {
+          "title": "L'état-major ukrainien dit que la deuxième étape de 48 heures du cessez-le-feu du Nouvel An est terminée, avec 9 775 violations russes enregistrées",
+          "location": "Ukraine · Kiev",
+          "summary": "L'état-major des forces armées ukrainiennes a dit que la deuxième étape du régime de cessez-le-feu s'est terminée le 1er janvier à 23 h 01, a duré 48 heures, s'appliquait à tout le territoire ukrainien et couvrait tous les types d'armes. L'état-major a dit que la Russie n'avait mené aucune frappe de missiles et n'avait pas utilisé de bombes aériennes pendant cette période, mais avait activement utilisé des drones, bombardé des positions et des localités et poursuivi des actions d'assaut. L'Ukraine a dénombré 9 775 violations russes du cessez-le-feu entre 23 h 01 le 30 décembre et 23 h 01 le 1er janvier, dont 8 068 frappes de drones, 1 615 tirs d'artillerie et 92 actions d'assaut, tuant 16 civils et en blessant 44 autres. L'état-major a dit que les forces de défense ukrainiennes n'avaient agi que de manière symétrique et en réponse aux attaques ennemies. Reuters avait précédemment rapporté que l'Ukraine et la Russie s'accusaient mutuellement d'avoir violé des milliers de fois la trêve du Nouvel An, tout en affirmant chacune l'observer strictement ; c'était la deuxième de trois trêves de fêtes convenues dans le cadre d'une initiative américaine pour mettre fin à la guerre.",
+          "why": "Le cessez-le-feu des fêtes s'est achevé alors que les deux camps dénoncent des violations à grande échelle, ce qui signifie que le front reste sous un feu soutenu au début de 2027 et que cette pause n'a pas ouvert à elle seule une fenêtre stable de négociations.",
+          "tags": [
+            "Ukraine",
+            "Russie",
+            "Cessez-le-feu",
+            "Drones"
+          ]
+        },
+        "ar": {
+          "title": "هيئة الأركان الأوكرانية تقول إن المرحلة الثانية من وقف إطلاق النار بمناسبة رأس السنة، ومدتها 48 ساعة، انتهت، مع تسجيل 9775 انتهاكاً روسياً خلالها",
+          "location": "أوكرانيا · كييف",
+          "summary": "قالت هيئة الأركان العامة للقوات المسلحة الأوكرانية إن المرحلة الثانية من نظام وقف إطلاق النار انتهت في 1 يناير عند الساعة 23:01، واستمرت 48 ساعة، وشملت كامل أراضي أوكرانيا وجميع أنواع الأسلحة. وقالت هيئة الأركان إن روسيا لم تنفذ ضربات صاروخية ولم تستخدم قنابل جوية خلال تلك الفترة، لكنها استخدمت المسيّرات بكثافة، وقصفت المواقع والمستوطنات، وواصلت أعمال الاقتحام. وأحصت أوكرانيا 9775 انتهاكاً روسياً لوقف إطلاق النار من الساعة 23:01 يوم 30 ديسمبر حتى الساعة 23:01 يوم 1 يناير، منها 8068 ضربة بالمسيّرات و1615 عملية قصف و92 عمل اقتحام، ما أسفر عن مقتل 16 مدنياً وإصابة 44 مدنياً آخرين. وقالت هيئة الأركان إن قوات الدفاع الأوكرانية تصرفت فقط بالمثل ورداً على هجمات العدو. وكانت رويترز قد ذكرت سابقاً أن أوكرانيا وروسيا تبادلتا الاتهام بانتهاك هدنة رأس السنة آلاف المرات، بينما قالت كل منهما إنها تلتزم بها بدقة؛ وكانت الثانية من ثلاث هدن للأعياد تم الاتفاق عليها في مسعى أمريكي لإنهاء الحرب.",
+          "why": "انتهت هدنة الأعياد وكل طرف يتهم الآخر بانتهاكات واسعة، ما يعني أن الجبهة لا تزال تحت نيران مستمرة في بداية 2027، وأن التوقف نفسه لم يفتح نافذة مستقرة للمفاوضات.",
+          "tags": [
+            "أوكرانيا",
+            "روسيا",
+            "وقف إطلاق النار",
+            "مسيّرات"
+          ]
+        },
+        "ja": {
+          "title": "ウクライナ軍参謀本部、48時間の新年停戦の第2段階が終了し、その間にロシア側の違反9775件を記録したと発表",
+          "location": "ウクライナ · キーウ",
+          "summary": "ウクライナ軍参謀本部は、停戦体制の第2段階が1月1日23時01分に終了し、48時間続き、ウクライナ全土とあらゆる種類の兵器を対象としていたと述べた。参謀本部は、この間ロシアはミサイル攻撃を行わず航空爆弾も使わなかったが、無人機を積極的に使い、陣地や居住地を砲撃し、突撃行動を続けたと述べた。ウクライナ側は、12月30日23時01分から1月1日23時01分までにロシアによる停戦違反9775件を記録し、その内訳は無人機攻撃8068件、砲撃1615件、突撃92件で、民間人16人が死亡し、さらに44人が負傷したとした。参謀本部は、ウクライナ国防軍は敵の攻撃への対応として、同等の行動のみを取ったと述べた。ロイターはこれより前に、ウクライナとロシアが新年休戦を数千回破ったと互いに非難しつつ、双方とも厳格に守っていると述べていたと報じており、これは戦争終結を目指す米国の働きかけで合意された3回の祝日休戦のうち2回目だった。",
+          "why": "祝日の停戦は終わり、双方が大規模な違反を主張している。2027年初めも前線では砲撃が続いており、休止そのものが安定した交渉の機会を開いたわけではない。",
+          "tags": [
+            "ウクライナ",
+            "ロシア",
+            "停戦",
+            "無人機"
+          ]
+        },
+        "ko": {
+          "title": "우크라이나군 총참모부, 48시간 새해 휴전 2단계가 끝났고 그 기간 러시아의 위반 9775건을 기록했다고 밝혀",
+          "location": "우크라이나 · 키이우",
+          "summary": "우크라이나 국군 총참모부는 휴전 체제의 2단계가 1월 1일 23시 01분에 끝났고, 48시간 동안 우크라이나 전역과 모든 종류의 무기에 적용됐다고 밝혔다. 총참모부는 그 기간 러시아가 미사일 공격을 하지 않았고 항공 폭탄도 사용하지 않았지만, 무인기를 적극 사용하고 진지와 거주지를 포격했으며 돌격 행동을 계속했다고 말했다. 우크라이나 측은 12월 30일 23시 01분부터 1월 1일 23시 01분까지 러시아의 휴전 위반 9775건을 기록했으며, 여기에는 무인기 공격 8068건, 포격 1615건, 돌격 92건이 포함되고 민간인 16명이 숨지고 44명이 다쳤다고 밝혔다. 총참모부는 우크라이나 국방군이 적의 공격에 대한 대응으로만, 상응하는 방식으로 행동했다고 말했다. 로이터는 앞서 우크라이나와 러시아가 새해 휴전을 수천 차례 위반했다고 서로 비난했지만, 양측 모두 엄격히 준수하고 있다고 말했다고 전했으며, 이는 전쟁 종식을 위한 미국의 추진으로 합의된 세 차례 휴일 휴전 가운데 두 번째였다.",
+          "why": "휴일 휴전이 끝났고 양측이 대규모 위반을 주장하고 있어, 2027년 초에도 전선에서 교전이 이어지고 있으며 휴전 자체가 안정적인 협상 기회를 연 것은 아니다.",
+          "tags": [
+            "우크라이나",
+            "러시아",
+            "휴전",
+            "무인기"
+          ]
+        },
+        "id": {
+          "title": "Staf Umum Ukraina mengatakan tahap kedua gencatan senjata Tahun Baru selama 48 jam telah berakhir, dengan 9.775 pelanggaran Rusia tercatat selama periode itu",
+          "location": "Ukraina · Kyiv",
+          "summary": "Staf Umum Angkatan Bersenjata Ukraina mengatakan tahap kedua rezim gencatan senjata berakhir pada 1 Januari pukul 23.01, berlangsung 48 jam, berlaku di seluruh wilayah Ukraina, dan mencakup semua jenis senjata. Staf Umum mengatakan Rusia tidak melakukan serangan rudal dan tidak menggunakan bom udara selama waktu itu, tetapi secara aktif menggunakan pesawat tanpa awak, menembaki posisi dan permukiman, serta melanjutkan aksi penyerbuan. Ukraina mencatat 9.775 pelanggaran gencatan senjata oleh Rusia dari pukul 23.01 pada 30 Desember hingga pukul 23.01 pada 1 Januari, termasuk 8.068 serangan pesawat tanpa awak, 1.615 serangan artileri, dan 92 aksi penyerbuan, yang menewaskan 16 warga sipil dan melukai 44 lainnya. Staf Umum mengatakan Pasukan Pertahanan Ukraina hanya bertindak secara setimpal dan sebagai respons terhadap serangan musuh. Reuters sebelumnya melaporkan bahwa Ukraina dan Rusia saling menuduh melanggar gencatan Tahun Baru ribuan kali, sementara keduanya mengatakan mereka mematuhinya secara ketat; itu adalah yang kedua dari tiga gencatan hari libur yang disepakati dalam dorongan AS untuk mengakhiri perang.",
+          "why": "Gencatan hari libur telah berakhir dengan kedua pihak menuduh pelanggaran berskala besar, yang berarti garis depan masih berada di bawah tembakan berkelanjutan pada awal 2027 dan jeda itu sendiri tidak membuka jendela perundingan yang stabil.",
+          "tags": [
+            "Ukraina",
+            "Rusia",
+            "Gencatan senjata",
+            "Pesawat tanpa awak"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "欧盟",
+        "俄罗斯",
+        "液化天然气",
+        "能源"
+      ],
+      "why": "禁令切断欧盟与俄罗斯之间剩余的液化天然气贸易，是欧洲在俄乌战争后继续降低对俄能源依赖的一步，也会影响全球液化天然气流向。",
+      "id": "2138952546995826935",
+      "title": "【比利时·布鲁塞尔】欧盟委员丹·约根森表示，自1月1日起欧盟禁止进口俄罗斯液化天然气",
+      "location": "比利时·布鲁塞尔",
+      "summary": "欧盟委员丹·约根森在社交媒体表示，自当天起，欧盟禁止进口俄罗斯液化天然气。他说，长期以来俄罗斯将能源武器化，把欧洲的依赖当作施压和讹诈工具。这项禁令于2027年1月1日生效。欧洲新闻台称，欧盟对俄罗斯液化天然气的禁令标志着与莫斯科的一次历史性切割。",
+      "publishedAt": "2027-01-02T12:05:00+08:00",
+      "url": "https://x.com/DanJoergensen/status/2138952546995826935",
+      "lat": 50.8503,
+      "lng": 4.3517,
+      "i18n": {
+        "en": {
+          "title": "EU Commissioner Dan Jorgensen says the European Union has banned imports of Russian liquefied natural gas as of January 1",
+          "location": "Belgium · Brussels",
+          "summary": "EU Commissioner Dan Jorgensen said on social media that, as of that day, imports of Russian liquefied natural gas are banned from the EU. He said Russia had for too long weaponised its energy, using Europe's dependence as a tool of pressure and blackmail. The ban took effect on January 1, 2027. Euronews said the EU ban on Russian LNG marks a historic break with Moscow.",
+          "why": "The ban cuts remaining liquefied natural gas trade between the EU and Russia, a further step in Europe's effort to reduce dependence on Russian energy after the war in Ukraine, and it will also affect global LNG flows.",
+          "tags": [
+            "European Union",
+            "Russia",
+            "Liquefied natural gas",
+            "Energy"
+          ]
+        },
+        "hi": {
+          "title": "यूरोपीय संघ के आयुक्त डैन जोर्गेनसन ने कहा कि 1 जनवरी से यूरोपीय संघ ने रूसी तरलीकृत प्राकृतिक गैस का आयात प्रतिबंधित कर दिया है",
+          "location": "बेल्जियम · ब्रसेल्स",
+          "summary": "यूरोपीय संघ के आयुक्त डैन जोर्गेनसन ने सोशल मीडिया पर कहा कि उसी दिन से यूरोपीय संघ में रूसी तरलीकृत प्राकृतिक गैस का आयात प्रतिबंधित है। उन्होंने कहा कि रूस ने बहुत लंबे समय तक ऊर्जा को हथियार बनाया और यूरोप की निर्भरता को दबाव और ब्लैकमेल के साधन के रूप में इस्तेमाल किया। यह प्रतिबंध 1 जनवरी 2027 से लागू हुआ। यूरोन्यूज ने कहा कि रूसी एलएनजी पर यूरोपीय संघ का प्रतिबंध मॉस्को के साथ एक ऐतिहासिक अलगाव है।",
+          "why": "यह प्रतिबंध यूरोपीय संघ और रूस के बीच बचे तरलीकृत प्राकृतिक गैस व्यापार को काटता है, यूक्रेन युद्ध के बाद रूसी ऊर्जा पर निर्भरता घटाने के यूरोप के प्रयास का अगला कदम है, और वैश्विक एलएनजी प्रवाह को भी प्रभावित करेगा।",
+          "tags": [
+            "यूरोपीय संघ",
+            "रूस",
+            "तरलीकृत प्राकृतिक गैस",
+            "ऊर्जा"
+          ]
+        },
+        "es": {
+          "title": "El comisario europeo Dan Jorgensen dice que la Unión Europea prohíbe las importaciones de gas natural licuado ruso desde el 1 de enero",
+          "location": "Bélgica · Bruselas",
+          "summary": "El comisario europeo Dan Jorgensen dijo en redes sociales que, desde ese día, las importaciones de gas natural licuado ruso están prohibidas en la UE. Dijo que Rusia había utilizado durante demasiado tiempo su energía como arma, usando la dependencia europea como herramienta de presión y chantaje. La prohibición entró en vigor el 1 de enero de 2027. Euronews dijo que la prohibición de la UE sobre el GNL ruso marca una ruptura histórica con Moscú.",
+          "why": "La prohibición corta el comercio restante de gas natural licuado entre la UE y Rusia, un paso más en el esfuerzo europeo por reducir la dependencia de la energía rusa tras la guerra en Ucrania, y también afectará los flujos mundiales de GNL.",
+          "tags": [
+            "Unión Europea",
+            "Rusia",
+            "Gas natural licuado",
+            "Energía"
+          ]
+        },
+        "fr": {
+          "title": "Le commissaire européen Dan Jorgensen dit que l'Union européenne interdit les importations de gaz naturel liquéfié russe à compter du 1er janvier",
+          "location": "Belgique · Bruxelles",
+          "summary": "Le commissaire européen Dan Jorgensen a déclaré sur les réseaux sociaux qu'à compter de ce jour, les importations de gaz naturel liquéfié russe sont interdites dans l'UE. Il a dit que la Russie avait trop longtemps fait de son énergie une arme, utilisant la dépendance de l'Europe comme un outil de pression et de chantage. L'interdiction est entrée en vigueur le 1er janvier 2027. Euronews a indiqué que l'interdiction par l'UE du GNL russe marque une rupture historique avec Moscou.",
+          "why": "L'interdiction coupe le commerce restant de gaz naturel liquéfié entre l'UE et la Russie, une nouvelle étape dans l'effort européen pour réduire la dépendance à l'énergie russe après la guerre en Ukraine, et elle affectera aussi les flux mondiaux de GNL.",
+          "tags": [
+            "Union européenne",
+            "Russie",
+            "Gaz naturel liquéfié",
+            "Énergie"
+          ]
+        },
+        "ar": {
+          "title": "المفوض الأوروبي دان يورغنسن يقول إن الاتحاد الأوروبي حظر واردات الغاز الطبيعي المسال الروسي اعتباراً من 1 يناير",
+          "location": "بلجيكا · بروكسل",
+          "summary": "قال المفوض الأوروبي دان يورغنسن على وسائل التواصل الاجتماعي إنه اعتباراً من ذلك اليوم حُظرت واردات الغاز الطبيعي المسال الروسي إلى الاتحاد الأوروبي. وقال إن روسيا استخدمت طاقتها كسلاح لفترة طويلة جداً، مستغلة اعتماد أوروبا كأداة للضغط والابتزاز. ودخل الحظر حيز التنفيذ في 1 يناير 2027. وقالت يورونيوز إن حظر الاتحاد الأوروبي للغاز الطبيعي المسال الروسي يمثل قطيعة تاريخية مع موسكو.",
+          "why": "يقطع الحظر ما تبقى من تجارة الغاز الطبيعي المسال بين الاتحاد الأوروبي وروسيا، وهو خطوة إضافية في مسعى أوروبا لتقليل الاعتماد على الطاقة الروسية بعد الحرب في أوكرانيا، وسيؤثر أيضاً في تدفقات الغاز المسال العالمية.",
+          "tags": [
+            "الاتحاد الأوروبي",
+            "روسيا",
+            "الغاز الطبيعي المسال",
+            "الطاقة"
+          ]
+        },
+        "ja": {
+          "title": "EU委員ダン・ヨルゲンセン氏、1月1日からEUがロシア産液化天然ガスの輸入を禁止したと表明",
+          "location": "ベルギー · ブリュッセル",
+          "summary": "EU委員のダン・ヨルゲンセン氏はSNSで、その日からロシア産液化天然ガスのEUへの輸入が禁止されたと述べた。同氏は、ロシアはあまりにも長い間エネルギーを武器化し、欧州の依存を圧力と脅しの手段として使ってきたと述べた。この禁止は2027年1月1日に発効した。ユーロニュースは、ロシア産LNGに対するEUの禁止はモスクワとの歴史的な断絶だと伝えた。",
+          "why": "この禁止はEUとロシアの間に残っていた液化天然ガス取引を断つもので、ウクライナ戦争後にロシア産エネルギーへの依存を減らす欧州の取り組みの一歩であり、世界のLNGの流れにも影響する。",
+          "tags": [
+            "EU",
+            "ロシア",
+            "液化天然ガス",
+            "エネルギー"
+          ]
+        },
+        "ko": {
+          "title": "EU 집행위원 단 요르겐센, 1월 1일부터 EU가 러시아산 액화천연가스 수입을 금지했다고 밝혀",
+          "location": "벨기에 · 브뤼셀",
+          "summary": "EU 집행위원 단 요르겐센은 소셜미디어에서 그날부터 러시아산 액화천연가스의 EU 수입이 금지됐다고 밝혔다. 그는 러시아가 너무 오랫동안 에너지를 무기화하며 유럽의 의존을 압박과 협박의 수단으로 사용했다고 말했다. 이 금지는 2027년 1월 1일 발효됐다. 유로뉴스는 러시아산 LNG에 대한 EU의 금지가 모스크바와의 역사적 단절을 의미한다고 전했다.",
+          "why": "이 금지는 EU와 러시아 사이에 남아 있던 액화천연가스 거래를 끊는 것으로, 우크라이나 전쟁 이후 러시아 에너지 의존을 줄이려는 유럽의 추가 조치이며 세계 LNG 흐름에도 영향을 준다.",
+          "tags": [
+            "EU",
+            "러시아",
+            "액화천연가스",
+            "에너지"
+          ]
+        },
+        "id": {
+          "title": "Komisaris UE Dan Jorgensen mengatakan Uni Eropa melarang impor gas alam cair Rusia mulai 1 Januari",
+          "location": "Belgia · Brussel",
+          "summary": "Komisaris UE Dan Jorgensen mengatakan di media sosial bahwa mulai hari itu, impor gas alam cair Rusia dilarang masuk ke UE. Ia mengatakan Rusia terlalu lama menjadikan energinya sebagai senjata, menggunakan ketergantungan Eropa sebagai alat tekanan dan pemerasan. Larangan itu berlaku pada 1 Januari 2027. Euronews mengatakan larangan UE atas LNG Rusia menandai pemutusan bersejarah dengan Moskwa.",
+          "why": "Larangan itu memutus sisa perdagangan gas alam cair antara UE dan Rusia, langkah lanjutan dalam upaya Eropa mengurangi ketergantungan pada energi Rusia setelah perang di Ukraina, dan juga akan memengaruhi arus LNG global.",
+          "tags": [
+            "Uni Eropa",
+            "Rusia",
+            "Gas alam cair",
+            "Energi"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "中国",
+        "欧元",
+        "美元",
+        "人民币"
+      ],
+      "why": "权重变化反映中国贸易结构的年度调整，欧元超过美元具有象征意义，但相关报道将其定性为例行审查，不宜直接解读为中国主动减持美元。",
+      "id": "2139041579599814718",
+      "title": "【中国·上海】市场资讯称，自1月1日起欧元在人民币汇率指数货币篮中的权重首次超过美元",
+      "location": "中国·上海",
+      "summary": "市场资讯账号DeItaone援引中国外汇交易中心相关调整称，自2027年1月1日起，欧元在人民币汇率指数（CFETS）货币篮中的权重升至18.375%，此前为17.862%；美元权重从18.307%降至15.946%，欧元成为该货币篮中权重最大的货币。报道称，日元、韩元和港元的权重也有所上调，此次调整属于基于贸易流量的例行年度审查。CFETS人民币汇率指数于2015年推出，这是美元首次失去该货币篮中的第一权重位置。",
+      "publishedAt": "2027-01-02T12:05:00+08:00",
+      "url": "https://x.com/DeItaone/status/2139041579599814718",
+      "lat": 31.2304,
+      "lng": 121.4737,
+      "i18n": {
+        "en": {
+          "title": "Market reports say that as of January 1 the euro's weight in the CFETS yuan basket exceeded the dollar's for the first time",
+          "location": "China · Shanghai",
+          "summary": "The market news account DeItaone, citing the adjustment by the China Foreign Exchange Trade System, said that as of January 1, 2027, the euro's weight in the CFETS yuan basket rose to 18.375% from 17.862%, while the dollar's weight fell to 15.946% from 18.307%, making the euro the largest currency in the basket. The report said weights for the Japanese yen, South Korean won and Hong Kong dollar were also increased, and that the changes are part of a routine annual review based on trade flows. The CFETS yuan index was launched in 2015, and this is the first time the dollar has lost the top weight in the basket.",
+          "why": "The weight change reflects an annual adjustment tied to China's trade structure. The euro overtaking the dollar is symbolic, but the reports describe it as a routine review, so it should not be read directly as China actively reducing dollar holdings.",
+          "tags": [
+            "China",
+            "Euro",
+            "US dollar",
+            "Yuan"
+          ]
+        },
+        "hi": {
+          "title": "बाजार रिपोर्टों के अनुसार 1 जनवरी से CFETS युआन बास्केट में यूरो का भार पहली बार डॉलर से अधिक हो गया",
+          "location": "चीन · शंघाई",
+          "summary": "बाजार समाचार खाते DeItaone ने चीन विदेशी मुद्रा व्यापार प्रणाली के समायोजन के हवाले से कहा कि 1 जनवरी 2027 से CFETS युआन बास्केट में यूरो का भार 17.862% से बढ़कर 18.375% हो गया, जबकि डॉलर का भार 18.307% से घटकर 15.946% रह गया, और यूरो बास्केट की सबसे बड़ी मुद्रा बन गया। रिपोर्ट में कहा गया कि जापानी येन, दक्षिण कोरियाई वोन और हांगकांग डॉलर का भार भी बढ़ाया गया, और ये बदलाव व्यापार प्रवाह पर आधारित नियमित वार्षिक समीक्षा का हिस्सा हैं। CFETS युआन सूचकांक 2015 में शुरू हुआ था, और यह पहली बार है कि डॉलर ने बास्केट में शीर्ष भार खोया है।",
+          "why": "भार में बदलाव चीन की व्यापार संरचना से जुड़ा वार्षिक समायोजन दर्शाता है। यूरो का डॉलर से आगे निकलना प्रतीकात्मक है, लेकिन रिपोर्टें इसे नियमित समीक्षा बताती हैं, इसलिए इसे सीधे चीन द्वारा डॉलर होल्डिंग घटाने के रूप में नहीं पढ़ना चाहिए।",
+          "tags": [
+            "चीन",
+            "यूरो",
+            "अमेरिकी डॉलर",
+            "युआन"
+          ]
+        },
+        "es": {
+          "title": "Informes de mercado dicen que desde el 1 de enero el peso del euro en la cesta del yuan CFETS superó por primera vez al del dólar",
+          "location": "China · Shanghái",
+          "summary": "La cuenta de noticias de mercado DeItaone, citando el ajuste del Sistema de Comercio de Divisas de China, dijo que desde el 1 de enero de 2027 el peso del euro en la cesta del yuan CFETS subió al 18,375% desde el 17,862%, mientras que el peso del dólar bajó al 15,946% desde el 18,307%, con lo que el euro pasó a ser la moneda de mayor peso en la cesta. El informe dijo que también aumentaron los pesos del yen japonés, el won surcoreano y el dólar de Hong Kong, y que los cambios forman parte de una revisión anual rutinaria basada en los flujos comerciales. El índice del yuan CFETS se lanzó en 2015, y esta es la primera vez que el dólar pierde el mayor peso de la cesta.",
+          "why": "El cambio de pesos refleja un ajuste anual ligado a la estructura comercial de China. Que el euro supere al dólar es simbólico, pero los informes lo describen como una revisión rutinaria, por lo que no debe leerse directamente como una reducción activa de las tenencias de dólares por parte de China.",
+          "tags": [
+            "China",
+            "Euro",
+            "Dólar estadounidense",
+            "Yuan"
+          ]
+        },
+        "fr": {
+          "title": "Des informations de marché indiquent qu'à compter du 1er janvier, le poids de l'euro dans le panier du yuan CFETS a dépassé pour la première fois celui du dollar",
+          "location": "Chine · Shanghai",
+          "summary": "Le compte d'informations de marché DeItaone, citant l'ajustement du China Foreign Exchange Trade System, a indiqué qu'à compter du 1er janvier 2027, le poids de l'euro dans le panier du yuan CFETS est passé à 18,375 %, contre 17,862 % auparavant, tandis que le poids du dollar est tombé à 15,946 %, contre 18,307 %, faisant de l'euro la monnaie la plus pondérée du panier. Le compte rendu indique que les poids du yen japonais, du won sud-coréen et du dollar de Hong Kong ont aussi été relevés, et que ces changements font partie d'un examen annuel de routine fondé sur les flux commerciaux. L'indice du yuan CFETS a été lancé en 2015, et c'est la première fois que le dollar perd la première place en poids dans le panier.",
+          "why": "Le changement de pondération reflète un ajustement annuel lié à la structure commerciale de la Chine. Le dépassement du dollar par l'euro est symbolique, mais les comptes rendus le présentent comme un examen de routine, et il ne faut donc pas le lire directement comme une réduction active des avoirs en dollars par la Chine.",
+          "tags": [
+            "Chine",
+            "Euro",
+            "Dollar américain",
+            "Yuan"
+          ]
+        },
+        "ar": {
+          "title": "تقارير سوقية تقول إنه اعتباراً من 1 يناير تجاوز وزن اليورو وزن الدولار لأول مرة في سلة اليوان لمؤشر CFETS",
+          "location": "الصين · شنغهاي",
+          "summary": "قال حساب الأخبار السوقية DeItaone، نقلاً عن تعديل نظام تداول النقد الأجنبي الصيني، إنه اعتباراً من 1 يناير 2027 ارتفع وزن اليورو في سلة اليوان لمؤشر CFETS إلى 18.375% من 17.862%، بينما انخفض وزن الدولار إلى 15.946% من 18.307%، ليصبح اليورو العملة الأكبر وزناً في السلة. وذكر التقرير أن أوزان الين الياباني والوون الكوري الجنوبي ودولار هونغ كونغ ارتفعت أيضاً، وأن التغييرات جزء من مراجعة سنوية روتينية تستند إلى التدفقات التجارية. وأُطلق مؤشر اليوان CFETS في 2015، وهذه أول مرة يفقد فيها الدولار المركز الأول من حيث الوزن في السلة.",
+          "why": "يعكس تغير الأوزان تعديلاً سنوياً مرتبطاً بهيكل تجارة الصين. وتجاوز اليورو للدولار رمزي، لكن التقارير تصفه بأنه مراجعة روتينية، لذلك لا ينبغي قراءته مباشرة على أنه خفض نشط من الصين لحيازاتها من الدولار.",
+          "tags": [
+            "الصين",
+            "اليورو",
+            "الدولار الأمريكي",
+            "اليوان"
+          ]
+        },
+        "ja": {
+          "title": "市場報道、1月1日からCFETS人民元バスケットでユーロの比重が初めてドルを上回ったと伝える",
+          "location": "中国 · 上海",
+          "summary": "市場ニュースのアカウントDeItaoneは、中国外貨取引センターの調整を引用し、2027年1月1日からCFETS人民元バスケットにおけるユーロの比重が17.862%から18.375%に上がり、ドルの比重は18.307%から15.946%に下がり、ユーロがバスケットで最大の比重を持つ通貨になったと伝えた。報道によると、日本円、韓国ウォン、香港ドルの比重も引き上げられ、今回の変更は貿易フローに基づく定例の年次見直しの一部だという。CFETS人民元指数は2015年に始まり、ドルがバスケットで首位の比重を失うのは初めてである。",
+          "why": "比重の変化は中国の貿易構造に伴う年次調整を反映している。ユーロがドルを上回ったことには象徴的な意味があるが、報道はこれを定例の見直しとしており、中国がドル保有を積極的に減らしたと直接読むべきではない。",
+          "tags": [
+            "中国",
+            "ユーロ",
+            "米ドル",
+            "人民元"
+          ]
+        },
+        "ko": {
+          "title": "시장 보도, 1월 1일부터 CFETS 위안화 바스켓에서 유로 비중이 처음으로 달러를 넘어섰다고 전해",
+          "location": "중국 · 상하이",
+          "summary": "시장 뉴스 계정 DeItaone은 중국외환거래센터의 조정을 인용해, 2027년 1월 1일부터 CFETS 위안화 바스켓에서 유로 비중이 17.862%에서 18.375%로 올랐고, 달러 비중은 18.307%에서 15.946%로 내려가 유로가 바스켓에서 비중이 가장 큰 통화가 됐다고 전했다. 보도는 일본 엔, 한국 원, 홍콩 달러의 비중도 높아졌으며, 이번 변경은 무역 흐름에 기반한 정기 연례 검토의 일부라고 밝혔다. CFETS 위안화 지수는 2015년에 시작됐고, 달러가 바스켓에서 1위 비중을 잃은 것은 이번이 처음이다.",
+          "why": "비중 변화는 중국 무역 구조에 따른 연례 조정을 반영한다. 유로가 달러를 넘어선 것은 상징적이지만, 보도는 이를 정기 검토로 설명하므로 중국이 달러 보유를 적극적으로 줄였다고 바로 해석해서는 안 된다.",
+          "tags": [
+            "중국",
+            "유로",
+            "미국 달러",
+            "위안"
+          ]
+        },
+        "id": {
+          "title": "Laporan pasar mengatakan mulai 1 Januari bobot euro dalam keranjang yuan CFETS untuk pertama kali melampaui dolar",
+          "location": "China · Shanghai",
+          "summary": "Akun berita pasar DeItaone, mengutip penyesuaian China Foreign Exchange Trade System, mengatakan bahwa mulai 1 Januari 2027 bobot euro dalam keranjang yuan CFETS naik menjadi 18,375% dari 17,862%, sementara bobot dolar turun menjadi 15,946% dari 18,307%, sehingga euro menjadi mata uang dengan bobot terbesar dalam keranjang itu. Laporan itu mengatakan bobot yen Jepang, won Korea Selatan, dan dolar Hong Kong juga dinaikkan, dan perubahan itu merupakan bagian dari tinjauan tahunan rutin berdasarkan arus perdagangan. Indeks yuan CFETS diluncurkan pada 2015, dan ini pertama kalinya dolar kehilangan bobot teratas dalam keranjang tersebut.",
+          "why": "Perubahan bobot mencerminkan penyesuaian tahunan yang terkait dengan struktur perdagangan China. Euro yang melampaui dolar bersifat simbolis, tetapi laporan menggambarkannya sebagai tinjauan rutin, sehingga tidak boleh langsung dibaca sebagai China secara aktif mengurangi kepemilikan dolar.",
+          "tags": [
+            "China",
+            "Euro",
+            "Dolar AS",
+            "Yuan"
+          ]
+        }
+      }
+    },
     {
       "region": "中东",
       "source": "X 热点",
