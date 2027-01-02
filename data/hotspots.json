@@ -1,7 +1,943 @@
 {
-  "updatedAt": "2027-01-02T12:05:00+08:00",
+  "updatedAt": "2027-01-02T20:05:00+08:00",
   "title": "全球热点时间线",
   "items": [
+    {
+      "region": "北美",
+      "source": "X 热点",
+      "tags": [
+        "美国",
+        "弹劾",
+        "特朗普",
+        "伊朗"
+      ],
+      "why": "民主党即将掌控国会两院，弹劾条款和战争权力决议将检验立法机构能否约束总统未经国会授权的军事行动。",
+      "id": "2139329221478777130",
+      "title": "【美国·华盛顿】新华社报道，美国民主党议员将于1月3日就特朗普对伊朗和古巴的军事行动提出弹劾条款",
+      "location": "美国·华盛顿",
+      "summary": "新华社报道，美国民主党议员将于1月3日提出针对总统唐纳德·特朗普的弹劾条款，理由是他对伊朗和古巴采取军事行动，届时该党准备接管国会参众两院。民主党籍加利福尼亚州众议员罗·卡纳说，他正与候任众议员安杰拉·冈萨雷斯-托雷斯合作推动此事，并称特朗普在未事先咨询国会的情况下对古巴和伊朗发动攻击。美国全国广播公司报道，卡纳同时表示，在民主党党团达成共识之前不会把弹劾条款提交表决，但国会不会对此坐视不管。法新社报道，特朗普对伊朗的打击发生在民主党接管国会前几天，即将上任的议员誓言迫使停止战争。",
+      "publishedAt": "2027-01-02T20:05:00+08:00",
+      "url": "https://x.com/XHNews/status/2139329221478777130",
+      "lat": 38.9072,
+      "lng": -77.0369,
+      "i18n": {
+        "en": {
+          "title": "Xinhua reports that U.S. Democratic lawmakers will introduce articles of impeachment against Trump on January 3 over his military actions against Iran and Cuba",
+          "location": "United States · Washington",
+          "summary": "Xinhua reported that U.S. Democratic lawmakers are set to introduce articles of impeachment against President Donald Trump on January 3 over his military actions against Iran and Cuba, as the party prepares to take control of both chambers of Congress. Democratic Representative Ro Khanna of California said he is working with Representative-elect Angela Gonzales-Torres on the effort, and said Trump launched attacks on Cuba and Iran without consulting Congress in advance. NBC News reported that Khanna also said the articles would not be called up until there is consensus in the Democratic caucus, but that Congress would not simply lie dormant. AFP reported that Trump's strikes on Iran came just days before Democrats take control of Congress, and that incoming lawmakers are vowing to force a stop to the war.",
+          "why": "With Democrats about to control both chambers of Congress, impeachment articles and war powers resolutions will test whether lawmakers can constrain military action the president took without congressional authorization.",
+          "tags": [
+            "United States",
+            "impeachment",
+            "Trump",
+            "Iran"
+          ]
+        },
+        "hi": {
+          "title": "शिन्हुआ की रिपोर्ट: अमेरिकी डेमोक्रेटिक सांसद ईरान और क्यूबा के खिलाफ ट्रंप की सैन्य कार्रवाइयों पर 3 जनवरी को महाभियोग के अनुच्छेद पेश करेंगे",
+          "location": "संयुक्त राज्य अमेरिका · वाशिंगटन",
+          "summary": "शिन्हुआ ने बताया कि अमेरिकी डेमोक्रेटिक सांसद 3 जनवरी को राष्ट्रपति डोनाल्ड ट्रंप के खिलाफ महाभियोग के अनुच्छेद पेश करने वाले हैं, क्योंकि उन्होंने ईरान और क्यूबा के खिलाफ सैन्य कार्रवाई की, और उस समय यह पार्टी कांग्रेस के दोनों सदनों का नियंत्रण लेने की तैयारी कर रही है। कैलिफोर्निया के डेमोक्रेटिक प्रतिनिधि रो खन्ना ने कहा कि वे इस प्रयास में निर्वाचित प्रतिनिधि एंजेला गोंजालेस-टोरेस के साथ काम कर रहे हैं, और कहा कि ट्रंप ने कांग्रेस से पहले सलाह किए बिना क्यूबा और ईरान पर हमले किए। एनबीसी न्यूज ने बताया कि खन्ना ने यह भी कहा कि डेमोक्रेटिक कॉकस में सहमति बनने तक महाभियोग के अनुच्छेद मतदान के लिए नहीं लाए जाएंगे, लेकिन कांग्रेस चुपचाप नहीं बैठी रहेगी। एएफपी ने बताया कि ईरान पर ट्रंप के हमले डेमोक्रेट्स के कांग्रेस नियंत्रण संभालने से कुछ दिन पहले हुए, और आने वाले सांसद युद्ध रोकने के लिए दबाव बनाने की कसम खा रहे हैं।",
+          "why": "डेमोक्रेट्स जल्द ही कांग्रेस के दोनों सदनों पर नियंत्रण पाने वाले हैं, और महाभियोग के अनुच्छेद तथा युद्ध शक्ति प्रस्ताव यह परखेंगे कि विधायिका राष्ट्रपति की बिना कांग्रेस की मंजूरी वाली सैन्य कार्रवाई को सीमित कर सकती है या नहीं।",
+          "tags": [
+            "संयुक्त राज्य अमेरिका",
+            "महाभियोग",
+            "ट्रंप",
+            "ईरान"
+          ]
+        },
+        "es": {
+          "title": "Xinhua informa de que legisladores demócratas de EE. UU. presentarán el 3 de enero artículos de impeachment contra Trump por sus acciones militares contra Irán y Cuba",
+          "location": "Estados Unidos · Washington",
+          "summary": "Xinhua informó de que legisladores demócratas de Estados Unidos presentarán el 3 de enero artículos de impeachment contra el presidente Donald Trump por sus acciones militares contra Irán y Cuba, mientras el partido se prepara para tomar el control de ambas cámaras del Congreso. El representante demócrata de California Ro Khanna dijo que trabaja con la representante electa Angela Gonzales-Torres en ese esfuerzo, y afirmó que Trump lanzó ataques contra Cuba e Irán sin consultar antes al Congreso. NBC News informó de que Khanna también dijo que los artículos no se someterán a votación hasta que haya consenso en el grupo demócrata, pero que el Congreso no se quedará de brazos cruzados. AFP informó de que los ataques de Trump contra Irán ocurrieron pocos días antes de que los demócratas tomen el control del Congreso, y de que los legisladores entrantes prometen forzar el fin de la guerra.",
+          "why": "Con los demócratas a punto de controlar ambas cámaras del Congreso, los artículos de impeachment y las resoluciones sobre poderes de guerra pondrán a prueba si el legislativo puede limitar una acción militar que el presidente emprendió sin autorización del Congreso.",
+          "tags": [
+            "Estados Unidos",
+            "impeachment",
+            "Trump",
+            "Irán"
+          ]
+        },
+        "fr": {
+          "title": "Selon Xinhua, des élus démocrates américains présenteront le 3 janvier des articles de destitution contre Trump pour ses actions militaires contre l'Iran et Cuba",
+          "location": "États-Unis · Washington",
+          "summary": "Xinhua a rapporté que des élus démocrates américains doivent présenter le 3 janvier des articles de destitution contre le président Donald Trump en raison de ses actions militaires contre l'Iran et Cuba, alors que le parti se prépare à prendre le contrôle des deux chambres du Congrès. Le représentant démocrate de Californie Ro Khanna a dit qu'il travaille avec la représentante élue Angela Gonzales-Torres sur cette démarche, et a affirmé que Trump avait lancé des attaques contre Cuba et l'Iran sans consulter le Congrès au préalable. NBC News a rapporté que Khanna a aussi dit que les articles ne seraient pas soumis au vote avant un consensus au sein du groupe démocrate, mais que le Congrès ne resterait pas inactif. L'AFP a rapporté que les frappes de Trump contre l'Iran sont intervenues quelques jours avant que les démocrates ne prennent le contrôle du Congrès, et que les élus entrants promettent de forcer l'arrêt de la guerre.",
+          "why": "Alors que les démocrates s'apprêtent à contrôler les deux chambres du Congrès, les articles de destitution et les résolutions sur les pouvoirs de guerre testeront si le législatif peut encadrer une action militaire menée par le président sans autorisation du Congrès.",
+          "tags": [
+            "États-Unis",
+            "destitution",
+            "Trump",
+            "Iran"
+          ]
+        },
+        "ar": {
+          "title": "شينخوا: نواب ديمقراطيون أمريكيون سيقدمون في 3 يناير مواد عزل ضد ترامب بسبب عملياته العسكرية ضد إيران وكوبا",
+          "location": "الولايات المتحدة · واشنطن",
+          "summary": "ذكرت شينخوا أن نوابا ديمقراطيين أمريكيين سيقدمون في 3 يناير مواد عزل ضد الرئيس دونالد ترامب بسبب عملياته العسكرية ضد إيران وكوبا، في وقت يستعد فيه الحزب لتولي السيطرة على مجلسي الكونغرس. وقال النائب الديمقراطي عن كاليفورنيا رو خانا إنه يعمل مع النائبة المنتخبة أنجيلا غونزاليس-توريس على هذا المسعى، وإن ترامب شن هجمات على كوبا وإيران من دون التشاور مسبقا مع الكونغرس. وذكرت إن بي سي نيوز أن خانا قال أيضا إن مواد العزل لن تُطرح للتصويت قبل التوصل إلى توافق داخل الكتلة الديمقراطية، لكن الكونغرس لن يقف مكتوف الأيدي. وذكرت وكالة فرانس برس أن ضربات ترامب على إيران جاءت قبل أيام قليلة من تولي الديمقراطيين السيطرة على الكونغرس، وأن النواب القادمين يتعهدون بإجباره على وقف الحرب.",
+          "why": "مع اقتراب سيطرة الديمقراطيين على مجلسي الكونغرس، ستختبر مواد العزل وقرارات صلاحيات الحرب ما إذا كان بإمكان السلطة التشريعية تقييد عمل عسكري قام به الرئيس من دون تفويض من الكونغرس.",
+          "tags": [
+            "الولايات المتحدة",
+            "عزل",
+            "ترامب",
+            "إيران"
+          ]
+        },
+        "ja": {
+          "title": "新華社報道、米民主党議員はイランとキューバへのトランプ氏の軍事行動を理由に1月3日に弾劾条項を提出する予定",
+          "location": "アメリカ · ワシントン",
+          "summary": "新華社は、米民主党の議員がドナルド・トランプ大統領のイランとキューバに対する軍事行動を理由に、1月3日に弾劾条項を提出する予定だと報じた。その時点で民主党は連邦議会の上下両院の主導権を握る準備を進めている。カリフォルニア州選出の民主党下院議員ロー・カナ氏は、当選したアンヘラ・ゴンサレス＝トレス氏とこの取り組みで協力していると述べ、トランプ氏が事前に議会に相談せずキューバとイランを攻撃したと述べた。NBCニュースは、カナ氏が民主党の議員団で合意ができるまで弾劾条項を採決にかけないとも述べたが、議会がただ傍観することはないと伝えた。AFPは、トランプ氏のイラン攻撃が民主党の議会掌握の数日前に行われ、就任予定の議員らが戦争停止を迫ると誓っていると報じた。",
+          "why": "民主党が近く上下両院を掌握するため、弾劾条項と戦争権限決議は、大統領が議会の承認なしに行った軍事行動を立法府が制約できるかを試すことになる。",
+          "tags": [
+            "アメリカ",
+            "弾劾",
+            "トランプ",
+            "イラン"
+          ]
+        },
+        "ko": {
+          "title": "신화통신, 미국 민주당 의원들이 이란과 쿠바에 대한 트럼프의 군사 행동을 이유로 1월 3일 탄핵 조항을 제출할 예정이라고 보도",
+          "location": "미국 · 워싱턴",
+          "summary": "신화통신은 미국 민주당 의원들이 도널드 트럼프 대통령의 이란과 쿠바에 대한 군사 행동을 이유로 1월 3일 탄핵 조항을 제출할 예정이며, 당시 민주당은 의회 상하 양원 장악을 준비하고 있다고 보도했다. 캘리포니아주의 민주당 하원의원 로 칸나는 당선인 안젤라 곤살레스-토레스와 이 작업을 함께하고 있으며, 트럼프가 의회와 사전에 협의하지 않고 쿠바와 이란을 공격했다고 말했다. NBC 뉴스는 칸나가 민주당 원내 합의가 이뤄지기 전에는 탄핵 조항을 표결에 부치지 않겠다고도 했지만, 의회가 수수방관하지는 않을 것이라고 전했다. AFP는 트럼프의 이란 공격이 민주당의 의회 장악 며칠 전에 이뤄졌고, 새로 들어오는 의원들이 전쟁 중단을 강제하겠다고 다짐하고 있다고 보도했다.",
+          "why": "민주당이 곧 의회 상하 양원을 장악하게 되므로, 탄핵 조항과 전쟁 권한 결의는 대통령이 의회 승인 없이 한 군사 행동을 입법부가 제약할 수 있는지 시험하게 된다.",
+          "tags": [
+            "미국",
+            "탄핵",
+            "트럼프",
+            "이란"
+          ]
+        },
+        "id": {
+          "title": "Xinhua melaporkan anggota parlemen Demokrat AS akan mengajukan pasal pemakzulan terhadap Trump pada 3 Januari atas tindakan militernya terhadap Iran dan Kuba",
+          "location": "Amerika Serikat · Washington",
+          "summary": "Xinhua melaporkan bahwa anggota parlemen Demokrat Amerika Serikat akan mengajukan pasal pemakzulan terhadap Presiden Donald Trump pada 3 Januari atas tindakan militernya terhadap Iran dan Kuba, saat partai itu bersiap mengambil kendali kedua kamar Kongres. Anggota DPR Demokrat dari California Ro Khanna mengatakan ia bekerja sama dengan anggota DPR terpilih Angela Gonzales-Torres dalam upaya itu, dan mengatakan Trump melancarkan serangan terhadap Kuba dan Iran tanpa berkonsultasi terlebih dahulu dengan Kongres. NBC News melaporkan bahwa Khanna juga mengatakan pasal-pasal itu tidak akan dibawa ke pemungutan suara sampai ada konsensus di kaukus Demokrat, tetapi Kongres tidak akan tinggal diam. AFP melaporkan serangan Trump terhadap Iran terjadi beberapa hari sebelum Demokrat mengambil kendali Kongres, dan para anggota parlemen yang akan menjabat bersumpah memaksa penghentian perang.",
+          "why": "Karena Demokrat segera menguasai kedua kamar Kongres, pasal pemakzulan dan resolusi wewenang perang akan menguji apakah lembaga legislatif dapat membatasi tindakan militer yang dilakukan presiden tanpa otorisasi Kongres.",
+          "tags": [
+            "Amerika Serikat",
+            "pemakzulan",
+            "Trump",
+            "Iran"
+          ]
+        }
+      }
+    },
+    {
+      "region": "欧洲",
+      "source": "X 热点",
+      "tags": [
+        "乌克兰",
+        "俄罗斯",
+        "停火",
+        "平民伤亡"
+      ],
+      "why": "停火结束后的平民死亡显示新年休战未能带来持续缓和，俄乌战场在地区局势紧张之际再度升温。",
+      "id": "2139325866802897084",
+      "title": "【乌克兰·基辅】法新社报道，新年停火结束后俄乌相互指责对方违反停火，基辅称周六俄罗斯打击造成16人死亡，其中包括一名儿童",
+      "location": "乌克兰·基辅",
+      "summary": "法新社报道，新年停火结束后，俄罗斯和乌克兰相互指责对方违反停火。基辅周六表示，俄罗斯的打击造成16人死亡，其中包括一名儿童。此前实施的新年停火到期后，双方围绕违规的指责再次公开化。乌克兰方面把这些死亡与停火结束后恢复的打击联系起来，俄方则继续与乌方相互指责。平民伤亡，尤其是一名儿童遇难，使短暂停火结束后的战事重新成为关注焦点。",
+      "publishedAt": "2027-01-02T20:05:00+08:00",
+      "url": "https://x.com/AFP/status/2139325866802897084",
+      "lat": 50.4501,
+      "lng": 30.5234,
+      "i18n": {
+        "en": {
+          "title": "AFP reports that Russia and Ukraine traded accusations of ceasefire violations after the New Year truce ended, with Kyiv saying Russian strikes killed 16 people on Saturday, including a child",
+          "location": "Ukraine · Kyiv",
+          "summary": "AFP reported that after the New Year truce ended, Russia and Ukraine traded accusations of ceasefire violations. Kyiv said on Saturday that Russian strikes killed 16 people, including a child. After the earlier New Year truce expired, accusations of violations between the two sides became public again. Ukraine linked the deaths to strikes that resumed after the truce ended, while Russia continued to trade accusations with Ukraine. Civilian deaths, especially the killing of a child, have again focused attention on the fighting after the brief truce ended.",
+          "why": "Civilian deaths after the truce ended show that the New Year pause did not bring lasting calm, and the Russia-Ukraine battlefield is heating up again amid wider regional tension.",
+          "tags": [
+            "Ukraine",
+            "Russia",
+            "ceasefire",
+            "civilian casualties"
+          ]
+        },
+        "hi": {
+          "title": "एएफपी की रिपोर्ट: नववर्ष युद्धविराम समाप्त होने के बाद रूस और यूक्रेन ने एक-दूसरे पर युद्धविराम उल्लंघन का आरोप लगाया, कीव ने कहा कि शनिवार को रूसी हमलों में एक बच्चे सहित 16 लोग मारे गए",
+          "location": "यूक्रेन · कीव",
+          "summary": "एएफपी ने बताया कि नववर्ष युद्धविराम समाप्त होने के बाद रूस और यूक्रेन ने एक-दूसरे पर युद्धविराम उल्लंघन का आरोप लगाया। कीव ने शनिवार को कहा कि रूसी हमलों में एक बच्चे सहित 16 लोग मारे गए। पहले लागू नववर्ष युद्धविराम की अवधि खत्म होने के बाद दोनों पक्षों के उल्लंघन संबंधी आरोप फिर सार्वजनिक हुए। यूक्रेन ने इन मौतों को युद्धविराम समाप्त होने के बाद फिर शुरू हुए हमलों से जोड़ा, जबकि रूस यूक्रेन के साथ आरोप-प्रत्यारोप जारी रखे हुए है। नागरिक मौतें, खासकर एक बच्चे की मौत, छोटे युद्धविराम के अंत के बाद लड़ाई को फिर चर्चा का केंद्र बना रही हैं।",
+          "why": "युद्धविराम समाप्त होने के बाद नागरिक मौतें दिखाती हैं कि नववर्ष का विराम स्थायी शांति नहीं ला सका, और व्यापक क्षेत्रीय तनाव के बीच रूस-यूक्रेन मोर्चा फिर गर्म हो रहा है।",
+          "tags": [
+            "यूक्रेन",
+            "रूस",
+            "युद्धविराम",
+            "नागरिक हताहत"
+          ]
+        },
+        "es": {
+          "title": "AFP informa de que Rusia y Ucrania se acusaron mutuamente de violar el alto el fuego tras terminar la tregua de Año Nuevo, y Kiev dice que los ataques rusos mataron el sábado a 16 personas, incluido un niño",
+          "location": "Ucrania · Kiev",
+          "summary": "AFP informó de que, tras terminar la tregua de Año Nuevo, Rusia y Ucrania se acusaron mutuamente de violar el alto el fuego. Kiev dijo el sábado que los ataques rusos mataron a 16 personas, incluido un niño. Después de que expirara la tregua de Año Nuevo aplicada antes, las acusaciones de violaciones entre ambos bandos volvieron a hacerse públicas. Ucrania vinculó esas muertes a ataques reanudados tras el fin de la tregua, mientras Rusia siguió intercambiando acusaciones con Ucrania. Las muertes de civiles, en especial la de un niño, vuelven a centrar la atención en los combates después de que terminara la breve tregua.",
+          "why": "Las muertes de civiles tras el fin de la tregua muestran que la pausa de Año Nuevo no trajo una calma duradera, y el frente entre Rusia y Ucrania vuelve a calentarse en medio de una tensión regional más amplia.",
+          "tags": [
+            "Ucrania",
+            "Rusia",
+            "alto el fuego",
+            "víctimas civiles"
+          ]
+        },
+        "fr": {
+          "title": "Selon l'AFP, la Russie et l'Ukraine se sont accusées mutuellement de violations du cessez-le-feu après la fin de la trêve du Nouvel An, Kiev affirmant que des frappes russes ont tué samedi 16 personnes, dont un enfant",
+          "location": "Ukraine · Kiev",
+          "summary": "L'AFP a rapporté qu'après la fin de la trêve du Nouvel An, la Russie et l'Ukraine se sont accusées mutuellement de violations du cessez-le-feu. Kiev a dit samedi que des frappes russes avaient tué 16 personnes, dont un enfant. Après l'expiration de la trêve du Nouvel An appliquée auparavant, les accusations de violations entre les deux camps sont redevenues publiques. L'Ukraine a lié ces morts à des frappes reprises après la fin de la trêve, tandis que la Russie a continué d'échanger des accusations avec l'Ukraine. Les morts de civils, en particulier celle d'un enfant, ramènent l'attention sur les combats après la fin de la brève trêve.",
+          "why": "Les morts de civils après la fin de la trêve montrent que la pause du Nouvel An n'a pas apporté d'accalmie durable, et le front russo-ukrainien se réchauffe à nouveau dans un contexte de tension régionale plus large.",
+          "tags": [
+            "Ukraine",
+            "Russie",
+            "cessez-le-feu",
+            "victimes civiles"
+          ]
+        },
+        "ar": {
+          "title": "فرانس برس: روسيا وأوكرانيا تبادلتا اتهامات بانتهاك وقف إطلاق النار بعد انتهاء هدنة رأس السنة، وكييف تقول إن الضربات الروسية قتلت السبت 16 شخصا بينهم طفل",
+          "location": "أوكرانيا · كييف",
+          "summary": "ذكرت وكالة فرانس برس أنه بعد انتهاء هدنة رأس السنة، تبادلت روسيا وأوكرانيا الاتهامات بانتهاك وقف إطلاق النار. وقالت كييف يوم السبت إن الضربات الروسية قتلت 16 شخصا، بينهم طفل. وبعد انتهاء هدنة رأس السنة التي طُبقت سابقا، عادت اتهامات الانتهاك بين الجانبين إلى العلن. وربطت أوكرانيا هذه الوفيات بضربات استؤنفت بعد انتهاء الهدنة، بينما واصلت روسيا تبادل الاتهامات مع أوكرانيا. وتعيد وفيات المدنيين، ولا سيما مقتل طفل، تركيز الاهتمام على القتال بعد انتهاء الهدنة القصيرة.",
+          "why": "تظهر وفيات المدنيين بعد انتهاء الهدنة أن توقف رأس السنة لم يجلب هدوءا دائما، وأن جبهة روسيا وأوكرانيا تعود إلى التصعيد وسط توتر إقليمي أوسع.",
+          "tags": [
+            "أوكرانيا",
+            "روسيا",
+            "وقف إطلاق النار",
+            "ضحايا مدنيون"
+          ]
+        },
+        "ja": {
+          "title": "AFP報道、新年停戦の終了後にロシアとウクライナが停戦違反を相互に非難し、キーウは土曜日のロシアの攻撃で子ども1人を含む16人が死亡したと発表",
+          "location": "ウクライナ · キーウ",
+          "summary": "AFPは、新年停戦が終わった後、ロシアとウクライナが停戦違反を相互に非難したと報じた。キーウは土曜日、ロシアの攻撃で子ども1人を含む16人が死亡したと述べた。先に実施された新年停戦の期限が切れた後、双方の違反をめぐる非難が再び公になった。ウクライナはこれらの死亡を停戦終了後に再開された攻撃と結びつけ、ロシアはウクライナとの非難の応酬を続けている。民間人の死亡、とりわけ子どもの死亡は、短い停戦の終了後の戦闘に再び関心を集めている。",
+          "why": "停戦終了後の民間人の死亡は、新年の休戦が持続的な沈静をもたらさなかったことを示し、より広い地域の緊張の中でロシアとウクライナの戦線が再び緊迫している。",
+          "tags": [
+            "ウクライナ",
+            "ロシア",
+            "停戦",
+            "民間人犠牲"
+          ]
+        },
+        "ko": {
+          "title": "AFP, 새해 휴전이 끝난 뒤 러시아와 우크라이나가 휴전 위반을 서로 비난했고 키이우는 토요일 러시아 공격으로 어린이 1명을 포함해 16명이 숨졌다고 밝혔다고 보도",
+          "location": "우크라이나 · 키이우",
+          "summary": "AFP는 새해 휴전이 끝난 뒤 러시아와 우크라이나가 휴전 위반을 서로 비난했다고 보도했다. 키이우는 토요일 러시아의 공격으로 어린이 1명을 포함해 16명이 숨졌다고 밝혔다. 앞서 시행된 새해 휴전이 만료된 뒤 양측의 위반 공방이 다시 공개됐다. 우크라이나는 이 사망을 휴전 종료 뒤 재개된 공격과 연결했고, 러시아는 우크라이나와 비난을 주고받는 상황을 이어갔다. 민간인 사망, 특히 어린이 한 명의 사망은 짧은 휴전이 끝난 뒤의 전투에 다시 관심을 모으고 있다.",
+          "why": "휴전 종료 뒤의 민간인 사망은 새해 휴식이 지속적인 진정을 가져오지 못했음을 보여 주며, 더 넓은 지역 긴장 속에서 러시아와 우크라이나 전선이 다시 달아오르고 있다.",
+          "tags": [
+            "우크라이나",
+            "러시아",
+            "휴전",
+            "민간인 피해"
+          ]
+        },
+        "id": {
+          "title": "AFP melaporkan Rusia dan Ukraina saling menuduh pelanggaran gencatan senjata setelah gencatan Tahun Baru berakhir, dan Kyiv mengatakan serangan Rusia menewaskan 16 orang pada Sabtu, termasuk seorang anak",
+          "location": "Ukraina · Kyiv",
+          "summary": "AFP melaporkan bahwa setelah gencatan Tahun Baru berakhir, Rusia dan Ukraina saling menuduh pelanggaran gencatan senjata. Kyiv mengatakan pada Sabtu bahwa serangan Rusia menewaskan 16 orang, termasuk seorang anak. Setelah gencatan Tahun Baru yang sebelumnya berlaku berakhir, tuduhan pelanggaran antara kedua pihak kembali mencuat. Ukraina mengaitkan kematian itu dengan serangan yang kembali terjadi setelah gencatan berakhir, sementara Rusia terus saling menuduh dengan Ukraina. Kematian warga sipil, terutama tewasnya seorang anak, kembali memusatkan perhatian pada pertempuran setelah gencatan singkat itu berakhir.",
+          "why": "Kematian warga sipil setelah gencatan berakhir menunjukkan jeda Tahun Baru tidak membawa ketenangan yang bertahan, dan medan Rusia-Ukraina kembali memanas di tengah ketegangan regional yang lebih luas.",
+          "tags": [
+            "Ukraina",
+            "Rusia",
+            "gencatan senjata",
+            "korban sipil"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊拉克",
+        "伊朗",
+        "美国",
+        "地区冲突"
+      ],
+      "why": "伊拉克成为伊朗反击和地区冲突的延伸战场，美国使馆和机场遇袭显示战事正把更多目标卷入其中。",
+      "id": "2139326604669301245",
+      "title": "【伊拉克·巴格达】半岛电视台报道，伊拉克武装部队总司令办公室称全国各地的袭击已造成至少28人死亡、120人受伤",
+      "location": "伊拉克·巴格达",
+      "summary": "半岛电视台报道，伊拉克武装部队总司令办公室称，周六全国各地的袭击已造成至少28人死亡、120人受伤，袭击发生在10个省份的25个地点。《国民报》援引武装部队总司令安全媒体小组的声明称，袭击涉及巴格达、迪亚拉、巴比伦、卡尔巴拉、瓦西特、穆萨纳、安巴尔、萨拉赫丁、基尔库克和尼尼微，并确认巴格达的美国大使馆和库尔德地区的埃尔比勒机场也遭到袭击。伊拉克的人民动员部队称，其10名成员死亡、另有10人受伤，并谴责这些袭击严重侵犯伊拉克主权。这些袭击发生在美国和以色列恢复对伊朗的打击、伊朗向地区目标反击之际。",
+      "publishedAt": "2027-01-02T20:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2139326604669301245",
+      "lat": 33.3152,
+      "lng": 44.3661,
+      "i18n": {
+        "en": {
+          "title": "Al Jazeera reports that the office of Iraq's commander-in-chief says attacks across the country have killed at least 28 people and injured 120",
+          "location": "Iraq · Baghdad",
+          "summary": "Al Jazeera reported that the office of the commander-in-chief of Iraq's armed forces said attacks across the country on Saturday had killed at least 28 people and injured 120, with strikes reported in 25 locations across 10 provinces. The National, citing a statement from the Security Media Cell of the commander-in-chief, said the attacks involved Baghdad, Diyala, Babil, Karbala, Wasit, Muthanna, Anbar, Salahuddin, Kirkuk and Nineveh, and confirmed that the U.S. embassy in Baghdad and Erbil airport in the Kurdistan region were also attacked. Iraq's Popular Mobilization Forces said 10 of their members were killed and another 10 wounded, and condemned the attacks as a serious violation of Iraqi sovereignty. The attacks came as the United States and Israel resumed strikes on Iran and Iran retaliated against targets in the region.",
+          "why": "Iraq has become an extended battlefield for Iran's retaliation and regional conflict, and attacks on the U.S. embassy and an airport show the war is drawing in more targets.",
+          "tags": [
+            "Iraq",
+            "Iran",
+            "United States",
+            "regional conflict"
+          ]
+        },
+        "hi": {
+          "title": "अल जज़ीरा की रिपोर्ट: इराक के सशस्त्र बलों के कमांडर-इन-चीफ के कार्यालय ने कहा कि देश भर के हमलों में कम से कम 28 लोग मारे गए और 120 घायल हुए",
+          "location": "इराक · बगदाद",
+          "summary": "अल जज़ीरा ने बताया कि इराक के सशस्त्र बलों के कमांडर-इन-चीफ के कार्यालय ने कहा कि शनिवार को देश भर के हमलों में कम से कम 28 लोग मारे गए और 120 घायल हुए, और 10 प्रांतों के 25 स्थानों पर हमले दर्ज किए गए। द नेशनल ने कमांडर-इन-चीफ के सुरक्षा मीडिया प्रकोष्ठ के बयान के हवाले से कहा कि हमलों में बगदाद, दियाला, बाबिल, कर्बला, वासित, मुथन्ना, अंबार, सलाहुद्दीन, किरकुक और नीनवा शामिल थे, और पुष्टि की कि बगदाद में अमेरिकी दूतावास और कुर्दिस्तान क्षेत्र का एरबिल हवाई अड्डा भी निशाना बने। इराक के पॉपुलर मोबिलाइजेशन फोर्सेज ने कहा कि उसके 10 सदस्य मारे गए और 10 अन्य घायल हुए, और इन हमलों को इराकी संप्रभुता का गंभीर उल्लंघन बताकर निंदा की। ये हमले तब हुए जब अमेरिका और इज़राइल ने ईरान पर हमले फिर शुरू किए और ईरान ने क्षेत्र के ठिकानों पर जवाबी कार्रवाई की।",
+          "why": "इराक ईरान की जवाबी कार्रवाई और क्षेत्रीय संघर्ष का विस्तारित युद्धक्षेत्र बन गया है, और अमेरिकी दूतावास तथा हवाई अड्डे पर हमले दिखाते हैं कि युद्ध अधिक ठिकानों को अपनी चपेट में ले रहा है।",
+          "tags": [
+            "इराक",
+            "ईरान",
+            "संयुक्त राज्य अमेरिका",
+            "क्षेत्रीय संघर्ष"
+          ]
+        },
+        "es": {
+          "title": "Al Jazeera informa de que la oficina del comandante en jefe de Irak dice que los ataques en todo el país han matado al menos a 28 personas y herido a 120",
+          "location": "Irak · Bagdad",
+          "summary": "Al Jazeera informó de que la oficina del comandante en jefe de las fuerzas armadas de Irak dijo que los ataques en todo el país el sábado habían matado al menos a 28 personas y herido a 120, con ataques registrados en 25 lugares de 10 provincias. The National, citando un comunicado de la Célula de Medios de Seguridad del comandante en jefe, dijo que los ataques afectaron a Bagdad, Diyala, Babil, Karbala, Wasit, Muthanna, Anbar, Salahuddin, Kirkuk y Nínive, y confirmó que también fueron atacados la embajada de Estados Unidos en Bagdad y el aeropuerto de Erbil, en la región del Kurdistán. Las Fuerzas de Movilización Popular de Irak dijeron que 10 de sus miembros murieron y otros 10 resultaron heridos, y condenaron los ataques como una grave violación de la soberanía iraquí. Los ataques ocurrieron cuando Estados Unidos e Israel reanudaron los ataques contra Irán e Irán respondió contra objetivos en la región.",
+          "why": "Irak se ha convertido en un campo de batalla extendido de la represalia iraní y del conflicto regional, y los ataques contra la embajada de Estados Unidos y un aeropuerto muestran que la guerra está alcanzando más objetivos.",
+          "tags": [
+            "Irak",
+            "Irán",
+            "Estados Unidos",
+            "conflicto regional"
+          ]
+        },
+        "fr": {
+          "title": "Selon Al Jazeera, le bureau du commandant en chef irakien dit que des attaques dans tout le pays ont tué au moins 28 personnes et en ont blessé 120",
+          "location": "Irak · Bagdad",
+          "summary": "Al Jazeera a rapporté que le bureau du commandant en chef des forces armées irakiennes a dit que des attaques dans tout le pays samedi avaient tué au moins 28 personnes et en avaient blessé 120, des frappes ayant été signalées dans 25 lieux de 10 provinces. The National, citant un communiqué de la cellule des médias de sécurité du commandant en chef, a indiqué que les attaques concernaient Bagdad, Diyala, Babil, Kerbala, Wasit, Muthanna, Anbar, Salah al-Din, Kirkouk et Ninive, et a confirmé que l'ambassade des États-Unis à Bagdad et l'aéroport d'Erbil, dans la région du Kurdistan, avaient aussi été visés. Les Forces de mobilisation populaire irakiennes ont dit que 10 de leurs membres avaient été tués et 10 autres blessés, et ont condamné ces attaques comme une grave violation de la souveraineté irakienne. Ces attaques sont intervenues alors que les États-Unis et Israël reprenaient leurs frappes contre l'Iran et que l'Iran ripostait contre des cibles dans la région.",
+          "why": "L'Irak est devenu un champ de bataille élargi de la riposte iranienne et du conflit régional, et les attaques contre l'ambassade américaine et un aéroport montrent que la guerre touche davantage de cibles.",
+          "tags": [
+            "Irak",
+            "Iran",
+            "États-Unis",
+            "conflit régional"
+          ]
+        },
+        "ar": {
+          "title": "الجزيرة: مكتب القائد العام للقوات المسلحة العراقية يقول إن هجمات في أنحاء البلاد قتلت ما لا يقل عن 28 شخصا وأصابت 120",
+          "location": "العراق · بغداد",
+          "summary": "ذكرت الجزيرة أن مكتب القائد العام للقوات المسلحة العراقية قال إن هجمات في أنحاء البلاد يوم السبت قتلت ما لا يقل عن 28 شخصا وأصابت 120، وإن الضربات سُجلت في 25 موقعا عبر 10 محافظات. وذكرت صحيفة ذا ناشونال، نقلا عن بيان للخلية الإعلامية الأمنية للقائد العام، أن الهجمات شملت بغداد وديالى وبابل وكربلاء وواسط والمثنى والأنبار وصلاح الدين وكركوك ونينوى، وأكدت أن السفارة الأمريكية في بغداد ومطار أربيل في إقليم كردستان تعرضا أيضا للهجوم. وقالت قوات الحشد الشعبي العراقية إن 10 من عناصرها قتلوا وأصيب 10 آخرون، وأدانت الهجمات بوصفها انتهاكا خطيرا للسيادة العراقية. وجاءت هذه الهجمات مع استئناف الولايات المتحدة وإسرائيل الضربات على إيران ورد إيران على أهداف في المنطقة.",
+          "why": "أصبح العراق ساحة ممتدة لرد إيران والصراع الإقليمي، وتظهر الهجمات على السفارة الأمريكية ومطار أن الحرب تطال أهدافا أكثر.",
+          "tags": [
+            "العراق",
+            "إيران",
+            "الولايات المتحدة",
+            "صراع إقليمي"
+          ]
+        },
+        "ja": {
+          "title": "アルジャジーラ報道、イラク軍総司令官室は全国各地の攻撃で少なくとも28人が死亡し120人が負傷したと発表",
+          "location": "イラク · バグダード",
+          "summary": "アルジャジーラは、イラク軍総司令官室が、土曜日に全国各地で起きた攻撃で少なくとも28人が死亡し120人が負傷し、10州の25地点で攻撃が報告されたと述べたと伝えた。ザ・ナショナルは総司令官の治安メディア班の声明を引用し、攻撃はバグダード、ディヤーラー、バービル、カルバラー、ワーシト、ムサンナー、アンバール、サラーフッディーン、キルクーク、ニナワに及び、バグダードの米国大使館とクルディスタン地域のエルビル空港も攻撃されたと確認されたと報じた。イラクの人民動員部隊は、隊員10人が死亡しさらに10人が負傷したと述べ、これらの攻撃をイラクの主権に対する重大な侵害だとして非難した。これらの攻撃は、米国とイスラエルがイランへの攻撃を再開し、イランが地域の目標に報復する中で起きた。",
+          "why": "イラクはイランの報復と地域紛争の拡大した戦場になっており、米国大使館と空港への攻撃は戦争がより多くの目標を巻き込んでいることを示している。",
+          "tags": [
+            "イラク",
+            "イラン",
+            "アメリカ",
+            "地域紛争"
+          ]
+        },
+        "ko": {
+          "title": "알자지라, 이라크 군 총사령관실이 전국 각지의 공격으로 최소 28명이 숨지고 120명이 다쳤다고 밝혔다고 보도",
+          "location": "이라크 · 바그다드",
+          "summary": "알자지라는 이라크 군 총사령관실이 토요일 전국 각지의 공격으로 최소 28명이 숨지고 120명이 다쳤으며, 10개 주의 25개 지점에서 공격이 보고됐다고 밝혔다고 전했다. 더 내셔널은 총사령관의 안보 미디어 셀 성명을 인용해 공격이 바그다드, 디얄라, 바빌, 카르발라, 와시트, 무탄나, 안바르, 살라흐딘, 키르쿠크, 니나와에 미쳤고, 바그다드의 미국 대사관과 쿠르디스탄 지역의 아르빌 공항도 공격받았다고 확인됐다고 보도했다. 이라크 인민동원군은 대원 10명이 숨지고 10명이 더 다쳤다고 밝히며 이 공격이 이라크 주권에 대한 심각한 침해라고 규탄했다. 이 공격은 미국과 이스라엘이 이란에 대한 공격을 재개하고 이란이 역내 목표에 보복하는 가운데 일어났다.",
+          "why": "이라크는 이란의 보복과 지역 분쟁의 확장된 전장이 되었고, 미국 대사관과 공항에 대한 공격은 전쟁이 더 많은 목표를 끌어들이고 있음을 보여 준다.",
+          "tags": [
+            "이라크",
+            "이란",
+            "미국",
+            "지역 분쟁"
+          ]
+        },
+        "id": {
+          "title": "Al Jazeera melaporkan kantor panglima tertinggi Irak mengatakan serangan di seluruh negeri menewaskan sedikitnya 28 orang dan melukai 120",
+          "location": "Irak · Baghdad",
+          "summary": "Al Jazeera melaporkan kantor panglima tertinggi angkatan bersenjata Irak mengatakan serangan di seluruh negeri pada Sabtu menewaskan sedikitnya 28 orang dan melukai 120, dengan serangan dilaporkan di 25 lokasi di 10 provinsi. The National, mengutip pernyataan Sel Media Keamanan panglima tertinggi, mengatakan serangan itu melibatkan Baghdad, Diyala, Babil, Karbala, Wasit, Muthanna, Anbar, Salahuddin, Kirkuk, dan Nineveh, serta memastikan kedutaan Amerika Serikat di Baghdad dan bandara Erbil di wilayah Kurdistan juga diserang. Pasukan Mobilisasi Rakyat Irak mengatakan 10 anggotanya tewas dan 10 lainnya terluka, serta mengecam serangan itu sebagai pelanggaran serius terhadap kedaulatan Irak. Serangan itu terjadi ketika Amerika Serikat dan Israel kembali menyerang Iran dan Iran membalas sasaran di kawasan.",
+          "why": "Irak menjadi medan yang lebih luas bagi pembalasan Iran dan konflik regional, dan serangan terhadap kedutaan AS serta sebuah bandara menunjukkan perang itu menyeret lebih banyak sasaran.",
+          "tags": [
+            "Irak",
+            "Iran",
+            "Amerika Serikat",
+            "konflik regional"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "沙特阿拉伯",
+        "美国使馆",
+        "伊朗",
+        "无人机"
+      ],
+      "why": "美国驻沙特使馆遇袭把海湾盟友直接卷入伊朗的反击，可能影响地区安全安排和能源运输风险。",
+      "id": "2139332972897882165",
+      "title": "【沙特阿拉伯·利雅得】半岛电视台报道，沙特国防部称美国驻利雅得大使馆遭两架从伊朗发射的无人机袭击，造成有限火灾和轻微损坏",
+      "location": "沙特阿拉伯·利雅得",
+      "summary": "半岛电视台报道，沙特阿拉伯国防部称，美国驻利雅得大使馆遭到两架从伊朗发射的无人机袭击，造成有限火灾和轻微损坏。美联社早些时候援引官员称，利雅得的美国大使馆在遇袭后起火。路透社援引《华尔街日报》报道称，美国驻利雅得大使馆被击中，没有人员伤亡。沙特方面把无人机的发射来源指向伊朗，这是美国和以色列恢复打击伊朗后，海湾国家境内美国目标遭到反击的一部分。",
+      "publishedAt": "2027-01-02T20:05:00+08:00",
+      "url": "https://x.com/AJEnglish/status/2139332972897882165",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "i18n": {
+        "en": {
+          "title": "Al Jazeera reports that Saudi Arabia's Defense Ministry says the U.S. embassy in Riyadh was attacked by two drones launched from Iran, causing a limited fire and minor damage",
+          "location": "Saudi Arabia · Riyadh",
+          "summary": "Al Jazeera reported that Saudi Arabia's Ministry of Defense said the U.S. embassy in Riyadh was attacked by two drones launched from Iran, causing a limited fire and minor damage. Earlier, AP cited officials as saying the U.S. embassy in Riyadh was on fire after being struck. Reuters, citing The Wall Street Journal, reported that the U.S. embassy in Riyadh was hit and that there were no casualties. Saudi authorities pointed to Iran as the launch origin of the drones, part of retaliation against U.S. targets in Gulf states after the United States and Israel resumed strikes on Iran.",
+          "why": "An attack on the U.S. embassy in Saudi Arabia draws a Gulf ally directly into Iran's retaliation and could affect regional security arrangements and risks to energy shipments.",
+          "tags": [
+            "Saudi Arabia",
+            "U.S. embassy",
+            "Iran",
+            "drones"
+          ]
+        },
+        "hi": {
+          "title": "अल जज़ीरा की रिपोर्ट: सऊदी रक्षा मंत्रालय ने कहा कि रियाद स्थित अमेरिकी दूतावास पर ईरान से दागे गए दो ड्रोन से हमला हुआ, जिससे सीमित आग और मामूली नुकसान हुआ",
+          "location": "सऊदी अरब · रियाद",
+          "summary": "अल जज़ीरा ने बताया कि सऊदी अरब के रक्षा मंत्रालय ने कहा कि रियाद स्थित अमेरिकी दूतावास पर ईरान से दागे गए दो ड्रोन से हमला हुआ, जिससे सीमित आग लगी और मामूली नुकसान हुआ। इससे पहले एपी ने अधिकारियों के हवाले से कहा था कि हमले के बाद रियाद का अमेरिकी दूतावास आग की चपेट में था। रॉयटर्स ने वॉल स्ट्रीट जर्नल के हवाले से बताया कि रियाद में अमेरिकी दूतावास पर हमला हुआ और कोई हताहत नहीं हुआ। सऊदी पक्ष ने ड्रोन के प्रक्षेपण का स्रोत ईरान बताया, और यह अमेरिका तथा इज़राइल द्वारा ईरान पर हमले फिर शुरू करने के बाद खाड़ी देशों में अमेरिकी ठिकानों पर जवाबी कार्रवाई का हिस्सा है।",
+          "why": "सऊदी अरब में अमेरिकी दूतावास पर हमला खाड़ी सहयोगी को ईरान की जवाबी कार्रवाई में सीधे खींचता है, और क्षेत्रीय सुरक्षा व्यवस्था तथा ऊर्जा ढुलाई के जोखिम को प्रभावित कर सकता है।",
+          "tags": [
+            "सऊदी अरब",
+            "अमेरिकी दूतावास",
+            "ईरान",
+            "ड्रोन"
+          ]
+        },
+        "es": {
+          "title": "Al Jazeera informa de que el Ministerio de Defensa saudí dice que la embajada de EE. UU. en Riad fue atacada por dos drones lanzados desde Irán, lo que causó un incendio limitado y daños menores",
+          "location": "Arabia Saudí · Riad",
+          "summary": "Al Jazeera informó de que el Ministerio de Defensa de Arabia Saudí dijo que la embajada de Estados Unidos en Riad fue atacada por dos drones lanzados desde Irán, lo que causó un incendio limitado y daños menores. Antes, AP citó a funcionarios que dijeron que la embajada de Estados Unidos en Riad estaba en llamas tras ser alcanzada. Reuters, citando a The Wall Street Journal, informó de que la embajada de Estados Unidos en Riad fue alcanzada y de que no hubo víctimas. Las autoridades saudíes señalaron a Irán como el origen del lanzamiento de los drones, como parte de la represalia contra objetivos estadounidenses en países del Golfo después de que Estados Unidos e Israel reanudaran los ataques contra Irán.",
+          "why": "Un ataque contra la embajada de Estados Unidos en Arabia Saudí involucra directamente a un aliado del Golfo en la represalia iraní y podría afectar los arreglos de seguridad regional y los riesgos para el transporte de energía.",
+          "tags": [
+            "Arabia Saudí",
+            "embajada de EE. UU.",
+            "Irán",
+            "drones"
+          ]
+        },
+        "fr": {
+          "title": "Selon Al Jazeera, le ministère saoudien de la Défense dit que l'ambassade des États-Unis à Riyad a été attaquée par deux drones lancés depuis l'Iran, provoquant un incendie limité et des dégâts mineurs",
+          "location": "Arabie saoudite · Riyad",
+          "summary": "Al Jazeera a rapporté que le ministère saoudien de la Défense a dit que l'ambassade des États-Unis à Riyad avait été attaquée par deux drones lancés depuis l'Iran, provoquant un incendie limité et des dégâts mineurs. Plus tôt, l'AP avait cité des responsables selon lesquels l'ambassade des États-Unis à Riyad était en feu après avoir été touchée. Reuters, citant le Wall Street Journal, a rapporté que l'ambassade des États-Unis à Riyad avait été touchée et qu'il n'y avait pas de victimes. Les autorités saoudiennes ont désigné l'Iran comme origine du lancement des drones, dans le cadre de représailles contre des cibles américaines dans les pays du Golfe après la reprise des frappes américaines et israéliennes contre l'Iran.",
+          "why": "Une attaque contre l'ambassade des États-Unis en Arabie saoudite entraîne directement un allié du Golfe dans la riposte iranienne et pourrait affecter les dispositifs de sécurité régionaux et les risques pour le transport d'énergie.",
+          "tags": [
+            "Arabie saoudite",
+            "ambassade des États-Unis",
+            "Iran",
+            "drones"
+          ]
+        },
+        "ar": {
+          "title": "الجزيرة: وزارة الدفاع السعودية تقول إن السفارة الأمريكية في الرياض تعرضت لهجوم بطائرتين مسيرتين أطلقتا من إيران، ما سبب حريقا محدودا وأضرارا طفيفة",
+          "location": "السعودية · الرياض",
+          "summary": "ذكرت الجزيرة أن وزارة الدفاع السعودية قالت إن السفارة الأمريكية في الرياض تعرضت لهجوم بطائرتين مسيرتين أطلقتا من إيران، ما سبب حريقا محدودا وأضرارا طفيفة. وفي وقت سابق نقلت أسوشيتد برس عن مسؤولين أن السفارة الأمريكية في الرياض اشتعلت فيها النيران بعد تعرضها للضرب. ونقلت رويترز عن صحيفة وول ستريت جورنال أن السفارة الأمريكية في الرياض أصيبت وأنه لم تقع إصابات. وأشار الجانب السعودي إلى إيران مصدرا لإطلاق المسيرتين، في إطار رد على أهداف أمريكية في دول الخليج بعد استئناف الولايات المتحدة وإسرائيل الضربات على إيران.",
+          "why": "هجوم على السفارة الأمريكية في السعودية يدخل حليفا خليجيا مباشرة في رد إيران، وقد يؤثر في ترتيبات الأمن الإقليمي ومخاطر نقل الطاقة.",
+          "tags": [
+            "السعودية",
+            "السفارة الأمريكية",
+            "إيران",
+            "مسيرات"
+          ]
+        },
+        "ja": {
+          "title": "アルジャジーラ報道、サウジ国防省はリヤドの米国大使館がイランから発射された無人機2機の攻撃を受け、限定的な火災と軽微な損傷が出たと発表",
+          "location": "サウジアラビア · リヤド",
+          "summary": "アルジャジーラは、サウジアラビア国防省が、リヤドの米国大使館がイランから発射された無人機2機の攻撃を受け、限定的な火災と軽微な損傷が出たと述べたと伝えた。これに先立ちAP通信は当局者の話として、攻撃を受けた後にリヤドの米国大使館が炎上していると報じていた。ロイターはウォール・ストリート・ジャーナルを引用し、リヤドの米国大使館が攻撃され、死傷者はいなかったと報じた。サウジ側は無人機の発射元をイランとし、これは米国とイスラエルがイランへの攻撃を再開した後、湾岸諸国の米国の目標に対する報復の一部である。",
+          "why": "サウジアラビアの米国大使館への攻撃は、湾岸の同盟国をイランの報復に直接巻き込み、地域の安全保障体制やエネルギー輸送のリスクに影響しうる。",
+          "tags": [
+            "サウジアラビア",
+            "米国大使館",
+            "イラン",
+            "無人機"
+          ]
+        },
+        "ko": {
+          "title": "알자지라, 사우디 국방부가 리야드 주재 미국 대사관이 이란에서 발사된 드론 2대의 공격을 받아 제한적인 화재와 경미한 피해가 났다고 밝혔다고 보도",
+          "location": "사우디아라비아 · 리야드",
+          "summary": "알자지라는 사우디아라비아 국방부가 리야드 주재 미국 대사관이 이란에서 발사된 드론 2대의 공격을 받아 제한적인 화재와 경미한 피해가 났다고 밝혔다고 전했다. 이에 앞서 AP는 관리들을 인용해 피격 뒤 리야드의 미국 대사관에 불이 났다고 보도했다. 로이터는 월스트리트저널을 인용해 리야드의 미국 대사관이 피격됐고 사상자는 없었다고 보도했다. 사우디 측은 드론의 발사 출처를 이란으로 지목했으며, 이는 미국과 이스라엘이 이란 공격을 재개한 뒤 걸프 국가 내 미국 목표에 대한 보복의 일부다.",
+          "why": "사우디아라비아의 미국 대사관 공격은 걸프 동맹국을 이란의 보복에 직접 끌어들이며, 지역 안보 배치와 에너지 수송 위험에 영향을 줄 수 있다.",
+          "tags": [
+            "사우디아라비아",
+            "미국 대사관",
+            "이란",
+            "드론"
+          ]
+        },
+        "id": {
+          "title": "Al Jazeera melaporkan Kementerian Pertahanan Saudi mengatakan kedutaan AS di Riyadh diserang dua drone yang diluncurkan dari Iran, menyebabkan kebakaran terbatas dan kerusakan ringan",
+          "location": "Arab Saudi · Riyadh",
+          "summary": "Al Jazeera melaporkan Kementerian Pertahanan Arab Saudi mengatakan kedutaan Amerika Serikat di Riyadh diserang dua drone yang diluncurkan dari Iran, menyebabkan kebakaran terbatas dan kerusakan ringan. Sebelumnya, AP mengutip pejabat yang mengatakan kedutaan AS di Riyadh terbakar setelah terkena serangan. Reuters, mengutip The Wall Street Journal, melaporkan kedutaan AS di Riyadh terkena serangan dan tidak ada korban. Pihak Saudi menunjuk Iran sebagai asal peluncuran drone itu, sebagai bagian dari pembalasan terhadap sasaran AS di negara-negara Teluk setelah Amerika Serikat dan Israel kembali menyerang Iran.",
+          "why": "Serangan terhadap kedutaan AS di Arab Saudi menyeret sekutu Teluk langsung ke dalam pembalasan Iran, dan dapat memengaruhi pengaturan keamanan regional serta risiko pengiriman energi.",
+          "tags": [
+            "Arab Saudi",
+            "kedutaan AS",
+            "Iran",
+            "drone"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊朗",
+        "革命卫队",
+        "油轮",
+        "石油"
+      ],
+      "why": "革命卫队把海湾石油码头列为打击目标，直接威胁全球原油运输，可能放大新一轮伊朗战事对能源价格的冲击。",
+      "id": "2139287707369247129",
+      "title": "【伊朗·波斯湾】路透社援引伊朗国家电视台报道，伊朗革命卫队禁止油轮自德黑兰时间下午5时起在波斯湾和阿曼湾的石油码头靠泊",
+      "location": "伊朗·波斯湾",
+      "summary": "路透社援引伊朗国家电视台报道，伊朗伊斯兰革命卫队表示，自1月2日德黑兰时间下午5时（格林尼治标准时间13时30分）起，禁止油轮在波斯湾和阿曼湾的石油码头靠泊。革命卫队警告，任何违反这一禁令的石油码头都将成为其合法打击目标。这一禁令是在美国和以色列对伊朗发动新一轮打击、伊朗向地区目标反击之后宣布的。海湾石油出口通道因此面临直接威胁，市场担心供应中断进一步推高油价。",
+      "publishedAt": "2027-01-02T20:05:00+08:00",
+      "url": "https://x.com/Reuters/status/2139287707369247129",
+      "lat": 26.5667,
+      "lng": 56.25,
+      "i18n": {
+        "en": {
+          "title": "Reuters, citing Iranian state television, reports that Iran's Revolutionary Guards are barring oil tankers from docking at oil terminals in the Persian Gulf and the Gulf of Oman from 5 p.m. Tehran time",
+          "location": "Iran · Persian Gulf",
+          "summary": "Reuters, citing Iranian state television, reported that Iran's Islamic Revolutionary Guard Corps said oil tankers would be prohibited from docking at oil terminals in the Persian Gulf and the Gulf of Oman from 5 p.m. Tehran time on January 2 (1330 GMT). The Guards warned that any oil terminal that defied the order would be considered a legitimate target. The order was announced after the United States and Israel launched a new round of strikes on Iran and Iran retaliated against targets in the region. Gulf oil export routes therefore face a direct threat, and markets worry that supply disruptions could push oil prices higher.",
+          "why": "By treating Gulf oil terminals as targets, the Revolutionary Guards directly threaten global crude shipments and could magnify the energy-price shock from the new round of fighting with Iran.",
+          "tags": [
+            "Iran",
+            "Revolutionary Guards",
+            "oil tankers",
+            "oil"
+          ]
+        },
+        "hi": {
+          "title": "रॉयटर्स ने ईरानी सरकारी टेलीविजन के हवाले से बताया कि ईरान के रिवोल्यूशनरी गार्ड्स ने तेहरान समय शाम 5 बजे से फारस की खाड़ी और ओमान की खाड़ी के तेल टर्मिनलों पर तेल टैंकरों को लगने से रोक दिया है",
+          "location": "ईरान · फारस की खाड़ी",
+          "summary": "रॉयटर्स ने ईरानी सरकारी टेलीविजन के हवाले से बताया कि ईरान की इस्लामिक रिवोल्यूशनरी गार्ड कॉर्प्स ने कहा कि 2 जनवरी को तेहरान समय शाम 5 बजे (ग्रीनविच मानक समय 13:30) से फारस की खाड़ी और ओमान की खाड़ी के तेल टर्मिनलों पर तेल टैंकरों का लगना प्रतिबंधित होगा। गार्ड्स ने चेतावनी दी कि इस आदेश की अवहेलना करने वाला कोई भी तेल टर्मिनल वैध निशाना माना जाएगा। यह आदेश अमेरिका और इज़राइल द्वारा ईरान पर नए हमले और ईरान द्वारा क्षेत्र के ठिकानों पर जवाबी कार्रवाई के बाद घोषित किया गया। इससे खाड़ी के तेल निर्यात मार्गों को सीधा खतरा है, और बाजार को आशंका है कि आपूर्ति बाधित होने से तेल कीमतें और बढ़ सकती हैं।",
+          "why": "खाड़ी के तेल टर्मिनलों को निशाना मानकर रिवोल्यूशनरी गार्ड्स वैश्विक कच्चे तेल की ढुलाई को सीधे खतरे में डालते हैं, और ईरान के साथ नए दौर की लड़ाई के ऊर्जा कीमतों पर असर को बढ़ा सकते हैं।",
+          "tags": [
+            "ईरान",
+            "रिवोल्यूशनरी गार्ड्स",
+            "तेल टैंकर",
+            "तेल"
+          ]
+        },
+        "es": {
+          "title": "Reuters, citando la televisión estatal iraní, informa de que la Guardia Revolucionaria de Irán prohíbe a los petroleros atracar en terminales petroleras del Golfo Pérsico y del Golfo de Omán desde las 5 de la tarde, hora de Teherán",
+          "location": "Irán · Golfo Pérsico",
+          "summary": "Reuters, citando la televisión estatal iraní, informó de que el Cuerpo de la Guardia Revolucionaria Islámica de Irán dijo que los petroleros tendrían prohibido atracar en terminales petroleras del Golfo Pérsico y del Golfo de Omán desde las 5 de la tarde, hora de Teherán, del 2 de enero (13:30 GMT). La Guardia advirtió de que cualquier terminal petrolera que desafiara la orden sería considerada un objetivo legítimo. La orden se anunció después de que Estados Unidos e Israel lanzaran una nueva ronda de ataques contra Irán e Irán respondiera contra objetivos en la región. Las rutas de exportación de petróleo del Golfo afrontan así una amenaza directa, y los mercados temen que las interrupciones del suministro eleven aún más los precios del petróleo.",
+          "why": "Al tratar las terminales petroleras del Golfo como objetivos, la Guardia Revolucionaria amenaza directamente el transporte mundial de crudo y podría ampliar el impacto de la nueva ronda de combates con Irán sobre los precios de la energía.",
+          "tags": [
+            "Irán",
+            "Guardia Revolucionaria",
+            "petroleros",
+            "petróleo"
+          ]
+        },
+        "fr": {
+          "title": "Selon Reuters, citant la télévision d'État iranienne, les Gardiens de la révolution iraniens interdisent aux pétroliers d'accoster aux terminaux pétroliers du Golfe Persique et du golfe d'Oman à partir de 17 heures, heure de Téhéran",
+          "location": "Iran · Golfe Persique",
+          "summary": "Reuters, citant la télévision d'État iranienne, a rapporté que le Corps des Gardiens de la révolution islamique d'Iran a dit que les pétroliers seraient interdits d'accoster aux terminaux pétroliers du Golfe Persique et du golfe d'Oman à partir de 17 heures, heure de Téhéran, le 2 janvier (13 h 30 GMT). Les Gardiens ont averti que tout terminal pétrolier qui défierait cet ordre serait considéré comme une cible légitime. L'ordre a été annoncé après que les États-Unis et Israël ont lancé une nouvelle série de frappes contre l'Iran et que l'Iran a riposté contre des cibles dans la région. Les routes d'exportation pétrolière du Golfe font donc face à une menace directe, et les marchés craignent que des perturbations de l'offre ne fassent encore monter les prix du pétrole.",
+          "why": "En traitant les terminaux pétroliers du Golfe comme des cibles, les Gardiens de la révolution menacent directement le transport mondial de brut et pourraient amplifier le choc sur les prix de l'énergie lié à la nouvelle série de combats avec l'Iran.",
+          "tags": [
+            "Iran",
+            "Gardiens de la révolution",
+            "pétroliers",
+            "pétrole"
+          ]
+        },
+        "ar": {
+          "title": "رويترز نقلا عن التلفزيون الرسمي الإيراني: الحرس الثوري الإيراني يمنع ناقلات النفط من الرسو في محطات النفط في الخليج الفارسي وخليج عمان اعتبارا من الساعة 5 مساء بتوقيت طهران",
+          "location": "إيران · الخليج الفارسي",
+          "summary": "نقلت رويترز عن التلفزيون الرسمي الإيراني أن الحرس الثوري الإسلامي الإيراني قال إن ناقلات النفط ستُمنع من الرسو في محطات النفط في الخليج الفارسي وخليج عمان اعتبارا من الساعة 5 مساء بتوقيت طهران يوم 2 يناير (13:30 بتوقيت غرينتش). وحذر الحرس من أن أي محطة نفط تخالف هذا الأمر ستُعد هدفا مشروعا. وأُعلن الأمر بعد أن شنت الولايات المتحدة وإسرائيل جولة جديدة من الضربات على إيران وردت إيران على أهداف في المنطقة. وبذلك تواجه طرق تصدير نفط الخليج تهديدا مباشرا، وتخشى الأسواق أن يؤدي تعطل الإمدادات إلى مزيد من ارتفاع أسعار النفط.",
+          "why": "باعتبار محطات نفط الخليج أهدافا، يهدد الحرس الثوري مباشرة شحن النفط الخام العالمي، وقد يضخم صدمة أسعار الطاقة الناجمة عن الجولة الجديدة من القتال مع إيران.",
+          "tags": [
+            "إيران",
+            "الحرس الثوري",
+            "ناقلات النفط",
+            "النفط"
+          ]
+        },
+        "ja": {
+          "title": "ロイター、イラン国営テレビ引用、革命防衛隊はテヘラン時間午後5時からペルシャ湾とオマーン湾の石油ターミナルへのタンカー接岸を禁止",
+          "location": "イラン · ペルシャ湾",
+          "summary": "ロイターはイラン国営テレビを引用し、イランのイスラム革命防衛隊が、1月2日のテヘラン時間午後5時（グリニッジ標準時13時30分）から、ペルシャ湾とオマーン湾の石油ターミナルへの石油タンカーの接岸を禁止すると述べたと報じた。革命防衛隊は、この命令に違反する石油ターミナルは正当な攻撃目標になると警告した。この命令は、米国とイスラエルがイランへの新たな攻撃を行い、イランが地域の目標に報復した後に発表された。このため湾岸の石油輸出ルートは直接の脅威にさらされ、市場は供給の混乱が原油価格をさらに押し上げることを懸念している。",
+          "why": "革命防衛隊が湾岸の石油ターミナルを攻撃目標とすることで、世界の原油輸送が直接脅かされ、イランとの新たな戦闘がエネルギー価格に与える衝撃を拡大させうる。",
+          "tags": [
+            "イラン",
+            "革命防衛隊",
+            "石油タンカー",
+            "石油"
+          ]
+        },
+        "ko": {
+          "title": "로이터, 이란 국영TV 인용, 혁명수비대가 테헤란 시간 오후 5시부터 페르시아만과 오만만의 석유 터미널에 유조선 접안을 금지한다고 보도",
+          "location": "이란 · 페르시아만",
+          "summary": "로이터는 이란 국영 텔레비전을 인용해 이란 이슬람혁명수비대가 1월 2일 테헤란 시간 오후 5시(그리니치 표준시 13시 30분)부터 페르시아만과 오만만의 석유 터미널에 유조선이 접안하는 것을 금지한다고 밝혔다고 보도했다. 혁명수비대는 이 명령을 어기는 석유 터미널은 정당한 공격 목표가 될 것이라고 경고했다. 이 명령은 미국과 이스라엘이 이란에 새로운 공격을 가하고 이란이 역내 목표에 보복한 뒤 발표됐다. 이에 따라 걸프 석유 수출 경로가 직접적인 위협에 놓였고, 시장은 공급 차질이 유가를 더 끌어올릴 수 있다고 우려하고 있다.",
+          "why": "혁명수비대가 걸프 석유 터미널을 공격 목표로 삼으면서 세계 원유 수송이 직접 위협받고, 이란과의 새로운 전투가 에너지 가격에 주는 충격을 키울 수 있다.",
+          "tags": [
+            "이란",
+            "혁명수비대",
+            "유조선",
+            "석유"
+          ]
+        },
+        "id": {
+          "title": "Reuters, mengutip televisi negara Iran, melaporkan Garda Revolusi Iran melarang kapal tanker minyak berlabuh di terminal minyak Teluk Persia dan Teluk Oman mulai pukul 17.00 waktu Teheran",
+          "location": "Iran · Teluk Persia",
+          "summary": "Reuters, mengutip televisi negara Iran, melaporkan Korps Garda Revolusi Islam Iran mengatakan kapal tanker minyak dilarang berlabuh di terminal minyak di Teluk Persia dan Teluk Oman mulai pukul 17.00 waktu Teheran pada 2 Januari (13.30 GMT). Garda memperingatkan bahwa terminal minyak mana pun yang melanggar perintah itu akan dianggap sebagai sasaran yang sah. Perintah itu diumumkan setelah Amerika Serikat dan Israel melancarkan putaran serangan baru terhadap Iran dan Iran membalas sasaran di kawasan. Jalur ekspor minyak Teluk karena itu menghadapi ancaman langsung, dan pasar khawatir gangguan pasokan dapat mendorong harga minyak lebih tinggi.",
+          "why": "Dengan memperlakukan terminal minyak Teluk sebagai sasaran, Garda Revolusi secara langsung mengancam pengiriman minyak mentah global dan dapat memperbesar guncangan harga energi dari putaran pertempuran baru dengan Iran.",
+          "tags": [
+            "Iran",
+            "Garda Revolusi",
+            "kapal tanker minyak",
+            "minyak"
+          ]
+        }
+      }
+    },
+    {
+      "region": "拉美",
+      "source": "X 热点",
+      "tags": [
+        "古巴",
+        "无人机",
+        "美国",
+        "哈瓦那"
+      ],
+      "why": "古巴首次公开承认被炸地点研发无人机，却与美方关于威胁的说法对立，关系到美国是否对古巴发动进一步打击。",
+      "id": "2139320830895006059",
+      "title": "【古巴·哈瓦那】法新社报道，古巴军方承认遭美国战机轰炸的哈瓦那造船厂正在研发大量空中和海上无人机，但坚称这些设备纯属防御用途",
+      "location": "古巴·哈瓦那",
+      "summary": "法新社报道，古巴军方承认，遭美国战机轰炸的哈瓦那造船厂正在研发大量空中和海上无人机，但坚称这些设备纯属防御用途。格拉玛军事工业企业综合体负责人拉萨罗·埃尔南德斯·戈麦斯上尉带记者参观被弹片损坏的建筑，并否认美国总统唐纳德·特朗普关于那里存放着对美国构成威胁的武器的说法。他说空中无人机装有小型电动机，技术“纯属防御”，并表示该综合体最多有30架空中无人机和50架海上无人机。美军参谋长联席会议主席丹·凯恩此前称，打击该地点的四架F-35战斗机投下了“小直径炸弹”。",
+      "publishedAt": "2027-01-02T20:05:00+08:00",
+      "url": "https://x.com/AFP/status/2139320830895006059",
+      "lat": 23.1136,
+      "lng": -82.3666,
+      "i18n": {
+        "en": {
+          "title": "AFP reports that Cuba's military acknowledged that scores of air and naval drones were being developed at the Havana shipyard bombed by U.S. warplanes, but insisted the devices were purely defensive",
+          "location": "Cuba · Havana",
+          "summary": "AFP reported that Cuba's military acknowledged that scores of air and naval drones were being developed at the Havana shipyard bombed by U.S. warplanes, but insisted the devices were purely defensive. Captain Lazaro Hernandez Gomez, head of the Granma Military Industrial Enterprise complex, showed reporters around buildings damaged by shrapnel and rejected U.S. President Donald Trump's claim that the site housed weapons posing a threat to the United States. He said the aerial drones had small electric motors and that the technology was \"purely defensive,\" and said the complex contained up to 30 air drones and 50 naval drones. General Dan Caine, chairman of the U.S. Joint Chiefs of Staff, had previously said the four F-35 fighter jets that struck the site dropped \"small diameter bombs.\"",
+          "why": "Cuba's first public acknowledgment that drones were being developed at the bombed site, set against Washington's threat claims, bears on whether the United States launches further strikes on Cuba.",
+          "tags": [
+            "Cuba",
+            "drones",
+            "United States",
+            "Havana"
+          ]
+        },
+        "hi": {
+          "title": "एएफपी की रिपोर्ट: क्यूबा की सेना ने माना कि अमेरिकी लड़ाकू विमानों द्वारा बमबारी किए गए हवाना शिपयार्ड में बड़ी संख्या में हवाई और नौसैनिक ड्रोन विकसित किए जा रहे थे, लेकिन कहा कि ये उपकरण पूरी तरह रक्षात्मक थे",
+          "location": "क्यूबा · हवाना",
+          "summary": "एएफपी ने बताया कि क्यूबा की सेना ने माना कि अमेरिकी लड़ाकू विमानों द्वारा बमबारी किए गए हवाना शिपयार्ड में बड़ी संख्या में हवाई और नौसैनिक ड्रोन विकसित किए जा रहे थे, लेकिन जोर देकर कहा कि ये उपकरण पूरी तरह रक्षात्मक थे। ग्रामा सैन्य औद्योगिक उद्यम परिसर के प्रमुख कैप्टन लाज़ारो एर्नान्देस गोमेस ने पत्रकारों को छर्रों से क्षतिग्रस्त इमारतें दिखाईं और अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के इस दावे को खारिज किया कि वहां अमेरिका के लिए खतरा पैदा करने वाले हथियार रखे थे। उन्होंने कहा कि हवाई ड्रोन में छोटे बिजली के मोटर थे और तकनीक \"पूरी तरह रक्षात्मक\" थी, और बताया कि परिसर में अधिकतम 30 हवाई ड्रोन और 50 नौसैनिक ड्रोन थे। अमेरिकी संयुक्त चीफ ऑफ स्टाफ के अध्यक्ष जनरल डैन केन ने पहले कहा था कि उस स्थान पर हमला करने वाले चार एफ-35 लड़ाकू विमानों ने \"छोटे व्यास के बम\" गिराए थे।",
+          "why": "बमबारी वाली जगह पर ड्रोन विकसित होने की क्यूबा की पहली सार्वजनिक स्वीकृति, वाशिंगटन के खतरे संबंधी दावों के विपरीत, इस बात से जुड़ी है कि अमेरिका क्यूबा पर आगे और हमले करता है या नहीं।",
+          "tags": [
+            "क्यूबा",
+            "ड्रोन",
+            "संयुक्त राज्य अमेरिका",
+            "हवाना"
+          ]
+        },
+        "es": {
+          "title": "AFP informa de que el ejército de Cuba reconoció que en el astillero de La Habana bombardeado por aviones estadounidenses se desarrollaban decenas de drones aéreos y navales, pero insistió en que eran puramente defensivos",
+          "location": "Cuba · La Habana",
+          "summary": "AFP informó de que el ejército de Cuba reconoció que en el astillero de La Habana bombardeado por aviones estadounidenses se desarrollaban decenas de drones aéreos y navales, pero insistió en que eran puramente defensivos. El capitán Lázaro Hernández Gómez, jefe del complejo de la Empresa Industrial Militar Granma, mostró a periodistas edificios dañados por metralla y rechazó la afirmación del presidente de Estados Unidos, Donald Trump, de que allí se guardaban armas que amenazaban a Estados Unidos. Dijo que los drones aéreos tenían pequeños motores eléctricos y que la tecnología era \"puramente defensiva\", y señaló que el complejo contenía hasta 30 drones aéreos y 50 drones navales. El general Dan Caine, presidente del Estado Mayor Conjunto de Estados Unidos, había dicho antes que los cuatro cazas F-35 que atacaron el lugar lanzaron \"bombas de pequeño diámetro\".",
+          "why": "El primer reconocimiento público de Cuba de que se desarrollaban drones en el lugar bombardeado, frente a las afirmaciones de amenaza de Washington, influye en si Estados Unidos lanza nuevos ataques contra Cuba.",
+          "tags": [
+            "Cuba",
+            "drones",
+            "Estados Unidos",
+            "La Habana"
+          ]
+        },
+        "fr": {
+          "title": "Selon l'AFP, l'armée cubaine a reconnu que des dizaines de drones aériens et navals étaient développés au chantier naval de La Havane bombardé par des avions américains, tout en affirmant qu'ils étaient purement défensifs",
+          "location": "Cuba · La Havane",
+          "summary": "L'AFP a rapporté que l'armée cubaine a reconnu que des dizaines de drones aériens et navals étaient développés au chantier naval de La Havane bombardé par des avions américains, tout en affirmant que ces appareils étaient purement défensifs. Le capitaine Lazaro Hernandez Gomez, responsable du complexe de l'entreprise industrielle militaire Granma, a fait visiter à des journalistes des bâtiments endommagés par des éclats et a rejeté l'affirmation du président américain Donald Trump selon laquelle le site abritait des armes menaçant les États-Unis. Il a dit que les drones aériens avaient de petits moteurs électriques et que la technologie était « purement défensive », et a indiqué que le complexe contenait jusqu'à 30 drones aériens et 50 drones navals. Le général Dan Caine, président de l'état-major interarmées américain, avait dit auparavant que les quatre chasseurs F-35 qui ont frappé le site avaient largué des « bombes de petit diamètre ».",
+          "why": "La première reconnaissance publique par Cuba que des drones étaient développés sur le site bombardé, opposée aux affirmations de menace de Washington, pèse sur la question de savoir si les États-Unis lancent de nouvelles frappes contre Cuba.",
+          "tags": [
+            "Cuba",
+            "drones",
+            "États-Unis",
+            "La Havane"
+          ]
+        },
+        "ar": {
+          "title": "فرانس برس: الجيش الكوبي يعترف بأن عشرات المسيرات الجوية والبحرية كانت تُطور في حوض بناء السفن في هافانا الذي قصفته طائرات أمريكية، لكنه يؤكد أنها دفاعية بحتة",
+          "location": "كوبا · هافانا",
+          "summary": "ذكرت وكالة فرانس برس أن الجيش الكوبي اعترف بأن عشرات المسيرات الجوية والبحرية كانت تُطور في حوض بناء السفن في هافانا الذي قصفته طائرات حربية أمريكية، لكنه أكد أن هذه الأجهزة دفاعية بحتة. وأطلع النقيب لازارو إيرنانديس غوميس، رئيس مجمع مؤسسة غرانما الصناعية العسكرية، صحفيين على مبان تضررت بالشظايا، ورفض قول الرئيس الأمريكي دونالد ترامب إن الموقع كان يضم أسلحة تشكل تهديدا للولايات المتحدة. وقال إن المسيرات الجوية كانت مزودة بمحركات كهربائية صغيرة وإن التقنية \"دفاعية بحتة\"، وذكر أن المجمع كان يضم ما يصل إلى 30 مسيرة جوية و50 مسيرة بحرية. وكان الجنرال دان كين، رئيس هيئة الأركان المشتركة الأمريكية، قد قال سابقا إن مقاتلات إف-35 الأربع التي ضربت الموقع ألقت \"قنابل صغيرة القطر\".",
+          "why": "اعتراف كوبا العلني الأول بأن مسيرات كانت تُطور في الموقع المقصوف، في مقابل مزاعم واشنطن عن التهديد، يرتبط بما إذا كانت الولايات المتحدة ستشن ضربات إضافية على كوبا.",
+          "tags": [
+            "كوبا",
+            "مسيرات",
+            "الولايات المتحدة",
+            "هافانا"
+          ]
+        },
+        "ja": {
+          "title": "AFP報道、キューバ軍は米軍機に爆撃されたハバナの造船所で多数の空中・海上無人機が開発されていたと認めたが、純粋に防御用だと主張",
+          "location": "キューバ · ハバナ",
+          "summary": "AFPは、キューバ軍が、米軍機に爆撃されたハバナの造船所で多数の空中無人機と海上無人機が開発されていたと認めた一方、これらの装置は純粋に防御用だと主張したと報じた。グランマ軍事産業企業複合施設の責任者ラサロ・エルナンデス・ゴメス大尉は、破片で損傷した建物を記者に案内し、そこに米国への脅威となる兵器があったとするドナルド・トランプ米大統領の主張を否定した。同氏は空中無人機には小型の電動モーターが付いており、技術は「純粋に防御的」だと述べ、複合施設には最大で空中無人機30機と海上無人機50機があったと述べた。米統合参謀本部議長のダン・ケイン将軍は以前、この地点を攻撃した4機のF-35戦闘機が「小直径爆弾」を投下したと述べていた。",
+          "why": "爆撃された地点で無人機が開発されていたというキューバの初めての公式な認めは、脅威だとする米側の主張と対立しており、米国がキューバへのさらなる攻撃に踏み切るかに関わる。",
+          "tags": [
+            "キューバ",
+            "無人機",
+            "アメリカ",
+            "ハバナ"
+          ]
+        },
+        "ko": {
+          "title": "AFP, 쿠바군이 미군 전투기의 폭격을 받은 아바나 조선소에서 다수의 공중·해상 드론이 개발되고 있었다고 인정했지만 순전히 방어용이라고 주장했다고 보도",
+          "location": "쿠바 · 아바나",
+          "summary": "AFP는 쿠바군이 미군 전투기의 폭격을 받은 아바나 조선소에서 다수의 공중 드론과 해상 드론이 개발되고 있었다고 인정했지만, 이 장비들은 순전히 방어용이라고 주장했다고 보도했다. 그란마 군사산업기업 단지의 책임자인 라사로 에르난데스 고메스 대위는 파편으로 손상된 건물을 기자들에게 보여 주며, 그곳에 미국에 위협이 되는 무기가 있었다는 도널드 트럼프 미국 대통령의 주장을 부인했다. 그는 공중 드론에 소형 전기 모터가 달려 있고 기술은 \"순전히 방어적\"이라고 말했으며, 단지에 최대 공중 드론 30대와 해상 드론 50대가 있었다고 밝혔다. 미국 합동참모본부 의장 댄 케인 장군은 앞서 그 장소를 공격한 F-35 전투기 4대가 \"소구경 폭탄\"을 투하했다고 말했다.",
+          "why": "폭격 지점에서 드론이 개발되고 있었다는 쿠바의 첫 공개 인정은 위협이라는 미국 측 주장과 맞서며, 미국이 쿠바에 추가 공격을 할지에 영향을 준다.",
+          "tags": [
+            "쿠바",
+            "드론",
+            "미국",
+            "아바나"
+          ]
+        },
+        "id": {
+          "title": "AFP melaporkan militer Kuba mengakui puluhan drone udara dan laut sedang dikembangkan di galangan kapal Havana yang dibom pesawat tempur AS, tetapi bersikeras perangkat itu murni defensif",
+          "location": "Kuba · Havana",
+          "summary": "AFP melaporkan militer Kuba mengakui bahwa puluhan drone udara dan laut sedang dikembangkan di galangan kapal Havana yang dibom pesawat tempur Amerika Serikat, tetapi bersikeras perangkat itu murni defensif. Kapten Lazaro Hernandez Gomez, kepala kompleks Granma Military Industrial Enterprise, memperlihatkan kepada wartawan bangunan yang rusak akibat pecahan dan menolak klaim Presiden AS Donald Trump bahwa lokasi itu menyimpan senjata yang mengancam Amerika Serikat. Ia mengatakan drone udara memiliki motor listrik kecil dan teknologinya \"murni defensif\", serta menyatakan kompleks itu berisi hingga 30 drone udara dan 50 drone laut. Jenderal Dan Caine, ketua Kepala Staf Gabungan AS, sebelumnya mengatakan empat jet tempur F-35 yang menyerang lokasi itu menjatuhkan \"bom berdiameter kecil\".",
+          "why": "Pengakuan publik pertama Kuba bahwa drone sedang dikembangkan di lokasi yang dibom, yang bertentangan dengan klaim ancaman Washington, berkaitan dengan apakah Amerika Serikat melancarkan serangan lanjutan terhadap Kuba.",
+          "tags": [
+            "Kuba",
+            "drone",
+            "Amerika Serikat",
+            "Havana"
+          ]
+        }
+      }
+    },
+    {
+      "region": "亚太",
+      "source": "X 热点",
+      "tags": [
+        "孟加拉国",
+        "谢赫·哈西娜",
+        "戈帕尔甘杰",
+        "冲突"
+      ],
+      "why": "哈西娜试图回国后戈帕尔甘杰暴力升级，死亡人数上升和安全行动持续，考验孟加拉国过渡时期的政治稳定。",
+      "id": "2139281951789895802",
+      "title": "【孟加拉国·戈帕尔甘杰】法新社报道，孟加拉国内政部长为针对被罢黜总理谢赫·哈西娜支持者使用武力辩护，相关冲突造成6人死亡",
+      "location": "孟加拉国·戈帕尔甘杰",
+      "summary": "法新社报道，孟加拉国内政部长为针对被罢黜总理谢赫·哈西娜支持者使用武力进行辩护，戈帕尔甘杰的冲突造成6人死亡、数十人受伤。当局誓言在哈西娜家乡戈帕尔甘杰继续开展安全行动，此前这位前领导人上个月从印度返回的尝试失败，当地局势持续紧张。bdnews24报道，周五傍晚联合部队与人民联盟活动人士在通吉帕拉发生冲突，6名死者均有枪伤，地方当局随后实施《刑事诉讼法》第144条，禁止五人及以上集会。达卡论坛报随后援引警察总监阿里·侯赛因·法基尔周六的说法称，死亡人数升至9人、另有25人受伤；内政部长萨拉赫丁·艾哈迈德则否认过度使用武力。",
+      "publishedAt": "2027-01-02T20:05:00+08:00",
+      "url": "https://x.com/AFP/status/2139281951789895802",
+      "lat": 23.0051,
+      "lng": 89.8266,
+      "i18n": {
+        "en": {
+          "title": "AFP reports that Bangladesh's interior minister defended the use of force against supporters of ousted prime minister Sheikh Hasina, as clashes left six dead",
+          "location": "Bangladesh · Gopalganj",
+          "summary": "AFP reported that Bangladesh's interior minister defended the use of force against supporters of ousted prime minister Sheikh Hasina, as clashes left six dead and dozens wounded. Authorities vowed to continue security operations in Gopalganj, Hasina's home district, after tensions over the former leader's failed attempt to return from India last month. bdnews24 reported that joint forces clashed on Friday evening with Awami League activists in Tungipara, that all six of the dead had gunshot wounds, and that local authorities then imposed Section 144 of the Code of Criminal Procedure, banning gatherings of five or more people. The Dhaka Tribune later cited Inspector General of Police Ali Hossain Fakir as saying on Saturday that the death toll had risen to nine, with 25 others injured, while Interior Minister Salahuddin Ahmed denied excessive use of force.",
+          "why": "Violence in Gopalganj has escalated after Hasina's attempt to return, and a rising death toll plus continuing security operations test political stability in Bangladesh's transition.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "Gopalganj",
+            "clashes"
+          ]
+        },
+        "hi": {
+          "title": "एएफपी की रिपोर्ट: बांग्लादेश के गृह मंत्री ने अपदस्थ प्रधानमंत्री शेख हसीना के समर्थकों के खिलाफ बल प्रयोग का बचाव किया, झड़पों में छह लोग मारे गए",
+          "location": "बांग्लादेश · गोपालगंज",
+          "summary": "एएफपी ने बताया कि बांग्लादेश के गृह मंत्री ने अपदस्थ प्रधानमंत्री शेख हसीना के समर्थकों के खिलाफ बल प्रयोग का बचाव किया, और गोपालगंज की झड़पों में छह लोग मारे गए तथा दर्जनों घायल हुए। अधिकारियों ने हसीना के गृह जिले गोपालगंज में सुरक्षा अभियान जारी रखने की बात कही, क्योंकि पिछले महीने भारत से लौटने की पूर्व नेता की कोशिश विफल होने के बाद तनाव बना हुआ है। bdnews24 ने बताया कि शुक्रवार शाम संयुक्त बलों की टुंगीपाड़ा में अवामी लीग कार्यकर्ताओं से झड़प हुई, छहों मृतकों को गोली के घाव थे, और स्थानीय प्रशासन ने बाद में दंड प्रक्रिया संहिता की धारा 144 लागू कर पांच या अधिक लोगों के जमावड़े पर रोक लगा दी। ढाका ट्रिब्यून ने बाद में पुलिस महानिरीक्षक अली हुसैन फकीर के शनिवार के हवाले से कहा कि मृतक संख्या बढ़कर नौ हो गई और 25 अन्य घायल हुए, जबकि गृह मंत्री सलाहुद्दीन अहमद ने अत्यधिक बल प्रयोग से इनकार किया।",
+          "why": "हसीना की वापसी की कोशिश के बाद गोपालगंज में हिंसा बढ़ी है, और बढ़ती मौतों तथा जारी सुरक्षा अभियान बांग्लादेश के संक्रमण काल की राजनीतिक स्थिरता की परीक्षा ले रहे हैं।",
+          "tags": [
+            "बांग्लादेश",
+            "शेख हसीना",
+            "गोपालगंज",
+            "झड़पें"
+          ]
+        },
+        "es": {
+          "title": "AFP informa de que el ministro del Interior de Bangladés defendió el uso de la fuerza contra partidarios de la primera ministra destituida Sheikh Hasina, mientras los enfrentamientos dejaron seis muertos",
+          "location": "Bangladés · Gopalganj",
+          "summary": "AFP informó de que el ministro del Interior de Bangladés defendió el uso de la fuerza contra partidarios de la primera ministra destituida Sheikh Hasina, mientras los enfrentamientos dejaron seis muertos y decenas de heridos. Las autoridades prometieron continuar las operaciones de seguridad en Gopalganj, el distrito natal de Hasina, tras las tensiones por el intento fallido de la exlíder de regresar desde India el mes pasado. bdnews24 informó de que las fuerzas conjuntas se enfrentaron el viernes por la tarde con activistas de la Liga Awami en Tungipara, de que los seis muertos tenían heridas de bala y de que las autoridades locales impusieron después el artículo 144 del Código de Procedimiento Penal, que prohíbe las reuniones de cinco o más personas. Dhaka Tribune citó después al inspector general de Policía Ali Hossain Fakir, quien dijo el sábado que el número de muertos había subido a nueve, con otros 25 heridos, mientras el ministro del Interior Salahuddin Ahmed negó un uso excesivo de la fuerza.",
+          "why": "La violencia en Gopalganj se ha agravado tras el intento de regreso de Hasina, y el aumento de muertos junto con las operaciones de seguridad en curso ponen a prueba la estabilidad política de la transición en Bangladés.",
+          "tags": [
+            "Bangladés",
+            "Sheikh Hasina",
+            "Gopalganj",
+            "enfrentamientos"
+          ]
+        },
+        "fr": {
+          "title": "Selon l'AFP, le ministre de l'Intérieur du Bangladesh a défendu l'usage de la force contre des partisans de la Première ministre destituée Sheikh Hasina, alors que des affrontements ont fait six morts",
+          "location": "Bangladesh · Gopalganj",
+          "summary": "L'AFP a rapporté que le ministre de l'Intérieur du Bangladesh a défendu l'usage de la force contre des partisans de la Première ministre destituée Sheikh Hasina, alors que des affrontements ont fait six morts et des dizaines de blessés. Les autorités ont promis de poursuivre les opérations de sécurité à Gopalganj, le district d'origine de Hasina, après les tensions liées à la tentative manquée de l'ancienne dirigeante de revenir d'Inde le mois dernier. bdnews24 a rapporté que les forces conjointes se sont affrontées vendredi soir avec des militants de la Ligue Awami à Tungipara, que les six morts présentaient des blessures par balle, et que les autorités locales ont ensuite imposé l'article 144 du Code de procédure pénale, interdisant les rassemblements de cinq personnes ou plus. Le Dhaka Tribune a ensuite cité l'inspecteur général de la police Ali Hossain Fakir, qui a dit samedi que le bilan était monté à neuf morts et 25 autres blessés, tandis que le ministre de l'Intérieur Salahuddin Ahmed a nié un usage excessif de la force.",
+          "why": "La violence à Gopalganj s'est aggravée après la tentative de retour de Hasina, et la hausse du bilan ainsi que la poursuite des opérations de sécurité mettent à l'épreuve la stabilité politique de la transition au Bangladesh.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "Gopalganj",
+            "affrontements"
+          ]
+        },
+        "ar": {
+          "title": "فرانس برس: وزير الداخلية البنغلاديشي يدافع عن استخدام القوة ضد أنصار رئيسة الوزراء المقالة الشيخة حسينة، فيما أسفرت الاشتباكات عن مقتل ستة أشخاص",
+          "location": "بنغلاديش · غوبالغانج",
+          "summary": "ذكرت وكالة فرانس برس أن وزير الداخلية البنغلاديشي دافع عن استخدام القوة ضد أنصار رئيسة الوزراء المقالة الشيخة حسينة، فيما أسفرت الاشتباكات عن مقتل ستة أشخاص وإصابة عشرات. وتعهدت السلطات بمواصلة العمليات الأمنية في غوبالغانج، مسقط رأس حسينة، بعد توترات أعقبت محاولة الزعيمة السابقة الفاشلة للعودة من الهند الشهر الماضي. وذكر موقع بي دي نيوز 24 أن القوات المشتركة اشتبكت مساء الجمعة مع نشطاء رابطة عوامي في تونغيبارة، وأن القتلى الستة أصيبوا بأعيرة نارية، وأن السلطات المحلية فرضت بعد ذلك المادة 144 من قانون الإجراءات الجنائية التي تحظر تجمع خمسة أشخاص أو أكثر. ونقلت صحيفة ذاكا تريبيون لاحقا عن المفتش العام للشرطة علي حسين فقير قوله يوم السبت إن عدد القتلى ارتفع إلى تسعة، مع إصابة 25 آخرين، بينما نفى وزير الداخلية صلاح الدين أحمد الاستخدام المفرط للقوة.",
+          "why": "تصاعد العنف في غوبالغانج بعد محاولة حسينة العودة، وارتفاع عدد القتلى واستمرار العمليات الأمنية يختبران الاستقرار السياسي في المرحلة الانتقالية في بنغلاديش.",
+          "tags": [
+            "بنغلاديش",
+            "الشيخة حسينة",
+            "غوبالغانج",
+            "اشتباكات"
+          ]
+        },
+        "ja": {
+          "title": "AFP報道、バングラデシュの内相は追放されたシェイク・ハシナ元首相の支持者への武力行使を擁護、衝突で6人が死亡",
+          "location": "バングラデシュ · ゴパルガンジ",
+          "summary": "AFPは、バングラデシュの内相が、追放されたシェイク・ハシナ元首相の支持者に対する武力行使を擁護し、ゴパルガンジの衝突で6人が死亡し数十人が負傷したと報じた。当局はハシナの故郷ゴパルガンジで治安作戦を続けると表明した。先月、この元指導者がインドから戻ろうとした試みが失敗した後、現地の緊張が続いていた。bdnews24は、金曜夕方に統合部隊がトゥンギパラでアワミ連盟の活動家と衝突し、死者6人はいずれも銃創があり、地方当局はその後刑事訴訟法144条を適用して5人以上の集会を禁じたと報じた。ダッカ・トリビューンはその後、警察長官アリ・フセイン・ファキルが土曜日に死者は9人に増え、ほかに25人が負傷したと述べたと伝え、内相サラフッディン・アハメドは過剰な武力行使を否定した。",
+          "why": "ハシナの帰国の試みの後、ゴパルガンジの暴力が激化しており、死者の増加と続く治安作戦はバングラデシュの移行期の政治的安定を試している。",
+          "tags": [
+            "バングラデシュ",
+            "シェイク・ハシナ",
+            "ゴパルガンジ",
+            "衝突"
+          ]
+        },
+        "ko": {
+          "title": "AFP, 방글라데시 내무장관이 축출된 셰이크 하시나 전 총리 지지자에 대한 무력 사용을 옹호했고 충돌로 6명이 숨졌다고 보도",
+          "location": "방글라데시 · 고팔간지",
+          "summary": "AFP는 방글라데시 내무장관이 축출된 셰이크 하시나 전 총리 지지자에 대한 무력 사용을 옹호했으며, 고팔간지 충돌로 6명이 숨지고 수십 명이 다쳤다고 보도했다. 당국은 하시나의 고향인 고팔간지에서 치안 작전을 계속하겠다고 밝혔다. 지난달 이 전 지도자가 인도에서 돌아오려던 시도가 실패한 뒤 현지 긴장이 이어지고 있었다. bdnews24는 금요일 저녁 합동 병력이 퉁기파라에서 아와미 연맹 활동가들과 충돌했고, 숨진 6명 모두 총상을 입었으며, 지방 당국이 이후 형사소송법 144조를 적용해 5명 이상의 집회를 금지했다고 보도했다. 다카 트리뷴은 이후 경찰청장 알리 후세인 파키르가 토요일 사망자가 9명으로 늘고 25명이 더 다쳤다고 말했다고 전했으며, 내무장관 살라후딘 아흐메드는 과도한 무력 사용을 부인했다.",
+          "why": "하시나의 귀국 시도 이후 고팔간지 폭력이 격화했고, 사망자 증가와 계속되는 치안 작전은 방글라데시 과도기의 정치적 안정을 시험하고 있다.",
+          "tags": [
+            "방글라데시",
+            "셰이크 하시나",
+            "고팔간지",
+            "충돌"
+          ]
+        },
+        "id": {
+          "title": "AFP melaporkan menteri dalam negeri Bangladesh membela penggunaan kekuatan terhadap pendukung perdana menteri yang digulingkan Sheikh Hasina, sementara bentrokan menewaskan enam orang",
+          "location": "Bangladesh · Gopalganj",
+          "summary": "AFP melaporkan menteri dalam negeri Bangladesh membela penggunaan kekuatan terhadap pendukung perdana menteri yang digulingkan Sheikh Hasina, sementara bentrokan menewaskan enam orang dan melukai puluhan. Pihak berwenang bersumpah melanjutkan operasi keamanan di Gopalganj, distrik asal Hasina, setelah ketegangan akibat upaya gagal mantan pemimpin itu kembali dari India bulan lalu. bdnews24 melaporkan pasukan gabungan bentrok pada Jumat sore dengan aktivis Liga Awami di Tungipara, keenam korban tewas mengalami luka tembak, dan otoritas setempat kemudian memberlakukan Pasal 144 Kitab Undang-Undang Hukum Acara Pidana yang melarang berkumpulnya lima orang atau lebih. Dhaka Tribune kemudian mengutip Inspektur Jenderal Polisi Ali Hossain Fakir yang mengatakan pada Sabtu bahwa jumlah korban tewas naik menjadi sembilan, dengan 25 lainnya terluka, sementara Menteri Dalam Negeri Salahuddin Ahmed membantah penggunaan kekuatan berlebihan.",
+          "why": "Kekerasan di Gopalganj meningkat setelah upaya Hasina untuk kembali, dan kenaikan jumlah korban serta operasi keamanan yang berlanjut menguji stabilitas politik masa transisi Bangladesh.",
+          "tags": [
+            "Bangladesh",
+            "Sheikh Hasina",
+            "Gopalganj",
+            "bentrokan"
+          ]
+        }
+      }
+    },
+    {
+      "region": "中东",
+      "source": "X 热点",
+      "tags": [
+        "伊朗",
+        "纳坦兹",
+        "伊斯法罕",
+        "以色列"
+      ],
+      "why": "纳坦兹和伊斯法罕是伊朗核计划的关键地点，连续遭袭关系到浓缩能力、核材料安全和地区升级风险。",
+      "id": "2139322698450841748",
+      "title": "【伊朗·纳坦兹】美联社报道，以色列军方称正在打击伊朗纳坦兹铀浓缩设施",
+      "location": "伊朗·纳坦兹",
+      "summary": "美联社报道，以色列军方称正在打击伊朗纳坦兹铀浓缩设施。该设施位于德黑兰东南，在此前几轮与伊朗的交战中已遭以色列空袭。路透社报道，国际原子能机构表示，伊朗告知该机构伊斯法罕核综合体也在袭击中被击中。国际原子能机构说，据伊朗方面通报，伊斯法罕场外辐射水平没有上升。此前伊朗已报告福尔多核设施遭到打击，纳坦兹和伊斯法罕再遭袭击意味着本轮行动触及伊朗多处关键核设施。",
+      "publishedAt": "2027-01-02T20:05:00+08:00",
+      "url": "https://x.com/AP/status/2139322698450841748",
+      "lat": 33.725,
+      "lng": 51.726,
+      "i18n": {
+        "en": {
+          "title": "AP reports that the Israeli military says it is striking Iran's Natanz uranium enrichment facility",
+          "location": "Iran · Natanz",
+          "summary": "AP reported that the Israeli military said it was striking Iran's Natanz uranium enrichment facility. The facility, southeast of Tehran, had already been targeted by Israeli airstrikes in previous rounds of fighting with Iran. Reuters reported that the International Atomic Energy Agency said Iran had informed it that the Isfahan nuclear complex was also hit in the attacks. The IAEA said that, according to Iran, no increase in off-site radiation levels had been reported at Isfahan. Iran had earlier reported that the Fordow nuclear facility was struck, and the attacks on Natanz and Isfahan mean this round of operations has reached several key Iranian nuclear sites.",
+          "why": "Natanz and Isfahan are key sites in Iran's nuclear program, and successive strikes bear on enrichment capacity, the safety of nuclear material and the risk of regional escalation.",
+          "tags": [
+            "Iran",
+            "Natanz",
+            "Isfahan",
+            "Israel"
+          ]
+        },
+        "hi": {
+          "title": "एपी की रिपोर्ट: इज़राइली सेना ने कहा कि वह ईरान के नतान्ज़ यूरेनियम संवर्धन संयंत्र पर हमला कर रही है",
+          "location": "ईरान · नतान्ज़",
+          "summary": "एपी ने बताया कि इज़राइली सेना ने कहा कि वह ईरान के नतान्ज़ यूरेनियम संवर्धन संयंत्र पर हमला कर रही है। तेहरान के दक्षिण-पूर्व में स्थित यह संयंत्र ईरान के साथ पिछले दौर की लड़ाइयों में पहले ही इज़राइली हवाई हमलों का निशाना बन चुका था। रॉयटर्स ने बताया कि अंतरराष्ट्रीय परमाणु ऊर्जा एजेंसी ने कहा कि ईरान ने उसे सूचित किया कि इस्फ़हान परमाणु परिसर भी हमलों में निशाना बना। एजेंसी ने कहा कि ईरान के अनुसार इस्फ़हान में स्थल के बाहर विकिरण स्तर में कोई वृद्धि नहीं बताई गई। ईरान ने पहले बताया था कि फोर्डो परमाणु सुविधा पर हमला हुआ था, और नतान्ज़ तथा इस्फ़हान पर हमलों का अर्थ है कि इस दौर की कार्रवाई ईरान के कई प्रमुख परमाणु ठिकानों तक पहुंची है।",
+          "why": "नतान्ज़ और इस्फ़हान ईरान के परमाणु कार्यक्रम के प्रमुख ठिकाने हैं, और लगातार हमले संवर्धन क्षमता, परमाणु सामग्री की सुरक्षा और क्षेत्रीय तनाव बढ़ने के जोखिम से जुड़े हैं।",
+          "tags": [
+            "ईरान",
+            "नतान्ज़",
+            "इस्फ़हान",
+            "इज़राइल"
+          ]
+        },
+        "es": {
+          "title": "AP informa de que el ejército israelí dice que está atacando la instalación de enriquecimiento de uranio de Natanz, en Irán",
+          "location": "Irán · Natanz",
+          "summary": "AP informó de que el ejército israelí dijo que estaba atacando la instalación de enriquecimiento de uranio de Natanz, en Irán. La instalación, al sureste de Teherán, ya había sido blanco de ataques aéreos israelíes en rondas anteriores de combates con Irán. Reuters informó de que el Organismo Internacional de Energía Atómica dijo que Irán le había informado de que el complejo nuclear de Isfahán también fue alcanzado en los ataques. El organismo dijo que, según Irán, no se había informado de un aumento de los niveles de radiación fuera del emplazamiento en Isfahán. Irán había informado antes de que la instalación nuclear de Fordow fue atacada, y los ataques contra Natanz e Isfahán significan que esta ronda de operaciones ha alcanzado varios sitios nucleares clave de Irán.",
+          "why": "Natanz e Isfahán son sitios clave del programa nuclear iraní, y los ataques sucesivos afectan a la capacidad de enriquecimiento, la seguridad del material nuclear y el riesgo de escalada regional.",
+          "tags": [
+            "Irán",
+            "Natanz",
+            "Isfahán",
+            "Israel"
+          ]
+        },
+        "fr": {
+          "title": "Selon l'AP, l'armée israélienne dit frapper l'installation d'enrichissement d'uranium de Natanz, en Iran",
+          "location": "Iran · Natanz",
+          "summary": "L'AP a rapporté que l'armée israélienne a dit qu'elle frappait l'installation d'enrichissement d'uranium de Natanz, en Iran. Cette installation, au sud-est de Téhéran, avait déjà été visée par des frappes aériennes israéliennes lors de précédentes séries de combats avec l'Iran. Reuters a rapporté que l'Agence internationale de l'énergie atomique a dit que l'Iran l'avait informée que le complexe nucléaire d'Ispahan avait aussi été touché dans les attaques. L'agence a dit que, selon l'Iran, aucune hausse des niveaux de radiation hors site n'avait été signalée à Ispahan. L'Iran avait déjà indiqué que l'installation nucléaire de Fordow avait été frappée, et les attaques contre Natanz et Ispahan signifient que cette série d'opérations a atteint plusieurs sites nucléaires clés iraniens.",
+          "why": "Natanz et Ispahan sont des sites clés du programme nucléaire iranien, et des frappes successives concernent la capacité d'enrichissement, la sûreté des matières nucléaires et le risque d'escalade régionale.",
+          "tags": [
+            "Iran",
+            "Natanz",
+            "Ispahan",
+            "Israël"
+          ]
+        },
+        "ar": {
+          "title": "أسوشيتد برس: الجيش الإسرائيلي يقول إنه يضرب منشأة نطنز لتخصيب اليورانيوم في إيران",
+          "location": "إيران · نطنز",
+          "summary": "ذكرت أسوشيتد برس أن الجيش الإسرائيلي قال إنه يضرب منشأة نطنز لتخصيب اليورانيوم في إيران. وكانت هذه المنشأة، الواقعة جنوب شرق طهران، قد استهدفت بغارات إسرائيلية في جولات سابقة من القتال مع إيران. ونقلت رويترز عن الوكالة الدولية للطاقة الذرية أن إيران أبلغتها بأن مجمع أصفهان النووي تعرض أيضا للضرب في الهجمات. وقالت الوكالة إنه وفقا لإيران لم يُبلغ عن ارتفاع في مستويات الإشعاع خارج الموقع في أصفهان. وكانت إيران قد ذكرت في وقت سابق أن منشأة فوردو النووية تعرضت للضرب، وتعني الهجمات على نطنز وأصفهان أن هذه الجولة من العمليات طالت عدة مواقع نووية إيرانية رئيسية.",
+          "why": "نطنز وأصفهان موقعان رئيسيان في البرنامج النووي الإيراني، والضربات المتتالية تتصل بقدرة التخصيب وسلامة المواد النووية وخطر التصعيد الإقليمي.",
+          "tags": [
+            "إيران",
+            "نطنز",
+            "أصفهان",
+            "إسرائيل"
+          ]
+        },
+        "ja": {
+          "title": "AP報道、イスラエル軍はイランのナタンズのウラン濃縮施設を攻撃していると発表",
+          "location": "イラン · ナタンズ",
+          "summary": "AP通信は、イスラエル軍がイランのナタンズのウラン濃縮施設を攻撃していると述べたと報じた。テヘランの南東にあるこの施設は、イランとの過去の戦闘でもイスラエルの空爆の対象になっていた。ロイターは、国際原子力機関が、エスファハンの核施設も攻撃で被弾したとイランから通報を受けたと述べたと報じた。国際原子力機関は、イランによるとエスファハンの敷地外で放射線量の上昇は報告されていないと述べた。イランは以前、フォルドゥの核施設が攻撃されたと報告しており、ナタンズとエスファハンへの攻撃は、今回の作戦がイランの複数の主要な核施設に及んだことを意味する。",
+          "why": "ナタンズとエスファハンはイランの核計画の重要な拠点であり、相次ぐ攻撃は濃縮能力、核物質の安全、地域のエスカレーションのリスクに関わる。",
+          "tags": [
+            "イラン",
+            "ナタンズ",
+            "エスファハン",
+            "イスラエル"
+          ]
+        },
+        "ko": {
+          "title": "AP, 이스라엘군이 이란 나탄즈 우라늄 농축 시설을 공격하고 있다고 밝혔다고 보도",
+          "location": "이란 · 나탄즈",
+          "summary": "AP는 이스라엘군이 이란의 나탄즈 우라늄 농축 시설을 공격하고 있다고 밝혔다고 보도했다. 테헤란 남동쪽에 있는 이 시설은 이란과의 이전 교전에서도 이스라엘 공습의 대상이 된 적이 있다. 로이터는 국제원자력기구가 이스파한 핵 단지도 공격으로 피격됐다는 통보를 이란으로부터 받았다고 밝혔다고 보도했다. 국제원자력기구는 이란에 따르면 이스파한 부지 밖 방사선 수치 상승은 보고되지 않았다고 말했다. 이란은 앞서 포르도 핵시설이 피격됐다고 밝혔으며, 나탄즈와 이스파한에 대한 공격은 이번 작전이 이란의 여러 핵심 핵시설에 미쳤음을 뜻한다.",
+          "why": "나탄즈와 이스파한은 이란 핵 프로그램의 핵심 시설이며, 잇따른 공격은 농축 능력, 핵물질 안전, 지역 확전 위험과 관련된다.",
+          "tags": [
+            "이란",
+            "나탄즈",
+            "이스파한",
+            "이스라엘"
+          ]
+        },
+        "id": {
+          "title": "AP melaporkan militer Israel mengatakan sedang menyerang fasilitas pengayaan uranium Natanz di Iran",
+          "location": "Iran · Natanz",
+          "summary": "AP melaporkan militer Israel mengatakan sedang menyerang fasilitas pengayaan uranium Natanz di Iran. Fasilitas di tenggara Teheran itu sudah menjadi sasaran serangan udara Israel dalam putaran pertempuran sebelumnya dengan Iran. Reuters melaporkan Badan Tenaga Atom Internasional mengatakan Iran telah memberitahunya bahwa kompleks nuklir Isfahan juga terkena dalam serangan. Badan itu mengatakan, menurut Iran, tidak ada laporan kenaikan tingkat radiasi di luar lokasi di Isfahan. Iran sebelumnya melaporkan fasilitas nuklir Fordow terkena serangan, dan serangan terhadap Natanz serta Isfahan berarti putaran operasi ini telah menjangkau beberapa situs nuklir utama Iran.",
+          "why": "Natanz dan Isfahan adalah situs kunci program nuklir Iran, dan serangan berturut-turut berkaitan dengan kapasitas pengayaan, keselamatan bahan nuklir, dan risiko eskalasi regional.",
+          "tags": [
+            "Iran",
+            "Natanz",
+            "Isfahan",
+            "Israel"
+          ]
+        }
+      }
+    },
     {
       "region": "中东",
       "source": "X 热点",
